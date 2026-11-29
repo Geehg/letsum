@@ -10077,5 +10077,35 @@
   "sha256ByWeight": {
    "400": "9800c4e7a5c92d4165ef7c01b0804917562ae44ebe8bc2408c711c033827cd2f"
   }
+ },
+ "e-marelle": {
+  "name": "Marelle",
+  "en": "Marelle",
+  "page": "https://marelle.forge.apps.education.fr/",
+  "source": "https://forge.apps.education.fr/api/v4/projects/10339/packages/generic/marelle/v1.005/marelle-ttf.zip",
+  "license": "Marelle OFL 1.1",
+  "weights": {
+   "400": "https://geehg.github.io/letsum-mirror/webfonts/e-marelle/400.ttf"
+  },
+  "source_files": [
+   "Marelle-Regular.ttf"
+  ],
+  "originalUnmodified": true,
+  "sha256": "e72b6332ccd52ae441bd4175411287afce321a84ddb222ca3846c306c293e7e7"
+ },
+ "e-trickster": {
+  "name": "Trickster",
+  "en": "Trickster",
+  "page": "https://github.com/velvetyne/Trickster",
+  "source": "https://raw.githubusercontent.com/velvetyne/Trickster/master/webfonts/Trickster-Regular.woff2",
+  "license": "OFL 1.1 · 파일 판매 금지",
+  "weights": {
+   "400": "https://geehg.github.io/letsum-mirror/webfonts/e-trickster/400.woff2"
+  },
+  "source_files": [
+   "Trickster-Regular.woff2"
+  ],
+  "originalUnmodified": true,
+  "sha256": "087fbfdcd213db0b21797e87c7b0c0cf4bebde36fc7d832bbaef2694f71a7753"
  }
 }
