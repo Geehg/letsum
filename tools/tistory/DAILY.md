@@ -23,9 +23,10 @@ git add tools/tistory/upload && git commit -m "티스토리 게시 묶음 $(date
 push 후 `curl -sI https://raw.githubusercontent.com/Geehg/letsum/main/tools/tistory/upload/posts.json`이 200인지 확인.
 남은 기관이 0이면 "모두 게시 완료"를 보고하고 끝낸다.
 
-## 2. 브라우저로 게시 (Claude 앱 내장 브라우저, 운영자가 로그인해 둔 상태)
+## 2. 브라우저로 게시 (운영자의 Chrome — Claude in Chrome, 운영자가 로그인해 둔 상태)
+2026-11-29부터 Chrome에서 한다(내장 브라우저는 카카오 로그인 정보가 며칠마다 지워져 매번 로그인이 풀렸다). mcp__claude-in-chrome__* 도구를 쓰고, tabs_context_mcp(createIfEmpty) → 새 탭을 만들어 그 탭에서만 작업하며 끝나면 그 탭을 닫는다. 운영자가 열어 둔 다른 탭은 건드리지 않는다.
 글쓰기 화면은 로컬 파일을 직접 못 올리므로, 화면 안 스크립트가 GitHub raw에서 이미지·본문을 읽어 티스토리에 붙인다.
-창 크기는 1280x900으로 두면 버튼이 다 보인다.
+창 크기는 1280x900 정도로 두면 버튼이 다 보인다(Chrome은 운영자 창이므로 크기를 바꿨다면 끝날 때 되돌린다).
 
 글 n(0~29, 오늘 이미 올린 수를 뺀 만큼)마다:
 1. `https://leicax.tistory.com/manage/newpost` 로 이동. 로그인 화면이면 멈춤.
