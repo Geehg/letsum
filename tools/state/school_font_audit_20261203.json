@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-03",
+ "registered": [
+  "k-hakgyoansim-omyomi"
+ ],
+ "originalFiles": [
+  {
+   "file": "files/omyomi/HakgyoansimOmyomi.otf",
+   "sha256": "8f81b8dc704c0e042d696ac404bbcce564c8eaa1b6221ddcaf89424f637f8b57",
+   "names": {
+    "0": [
+     "Copyright © 2026 by KERIS. All rights reserved."
+    ],
+    "1": [
+     "Hakgyoansim Omyomi",
+     "학교안심 오묘미"
+    ],
+    "2": [
+     "Regular"
+    ],
+    "4": [
+     "Hakgyoansim Omyomi",
+     "학교안심 오묘미"
+    ],
+    "5": [
+     "Version 1.000;Build 20261123"
+    ],
+    "6": [
+     "HakgyoansimOmyomi-Regular"
+    ],
+    "13": [
+     "KERIS (Korea Education And Research Information Service)"
+    ],
+    "14": [
+     "https://www.keris.or.kr/"
+    ],
+    "16": [],
+    "17": []
+   },
+   "weight": 400,
+   "fsType": 8,
+   "hangul": 2792,
+   "hanja": 0,
+   "ascii": 94
+  },
+  {
+   "file": "files/omyomi/HakgyoansimOmyomiTTF.ttf",
+   "sha256": "b3b423aa8b781541d7b3aca7445947010ad0426274caf5c8ebeafe8ded97bc5b",
+   "names": {
+    "0": [
+     "Copyright © 2026 by KERIS. All rights reserved."
+    ],
+    "1": [
+     "Hakgyoansim Omyomi TTF",
+     "학교안심 오묘미 TTF"
+    ],
+    "2": [
+     "Regular"
+    ],
+    "4": [
+     "Hakgyoansim Omyomi TTF",
+     "학교안심 오묘미 TTF"
+    ],
+    "5": [
+     "Version 1.000;Build 20261123"
+    ],
+    "6": [
+     "HakgyoansimOmyomiTTF-Regular"
+    ],
+    "13": [
+     "KERIS (Korea Education And Research Information Service)"
+    ],
+    "14": [
+     "https://www.keris.or.kr/"
+    ],
+    "16": [],
+    "17": []
+   },
+   "weight": 400,
+   "fsType": 8,
+   "hangul": 2792,
+   "hanja": 0,
+   "ascii": 94
+  }
+ ],
+ "browserValidation": "Chrome TTF and OTF loaded and rendered; 2/2 passed; screenshot visually checked",
+ "holds": [
+  "소우주·더하기펜·가지롱히: 공식 파일 다운로드가 Chrome ERR_BLOCKED_BY_CLIENT로 차단되어 파일 미확보."
+ ]
+}

@@ -11184,5 +11184,21 @@
    "400": "f01c04c6ecd434cb3e27d12fd3e3f0cdb725c5c95b167cb2ef1a268a022ca8cb",
    "700": "1a5afd482f14022787be19c9766c3f382e9a41c1491d56ec0220d3aa644c42f8"
   }
+ },
+ "k-hakgyoansim-omyomi": {
+  "name": "학교안심 오묘미",
+  "en": "Hakgyoansim Omyomi",
+  "page": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202611260000000000004",
+  "license": "OFL",
+  "weights": {
+   "400": "https://geehg.github.io/letsum-mirror/webfonts/k-hakgyoansim-omyomi/400.ttf"
+  },
+  "source_files": [
+   "HakgyoansimOmyomiTTF.ttf"
+  ],
+  "originalUnmodified": true,
+  "sha256": {
+   "400": "b3b423aa8b781541d7b3aca7445947010ad0426274caf5c8ebeafe8ded97bc5b"
+  }
  }
 }
