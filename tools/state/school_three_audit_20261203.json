@@ -1,0 +1,1020 @@
+{
+ "date": "2026-12-03",
+ "registered": [
+  "k-hakgyoansim-sowooju",
+  "k-hakgyoansim-deohagipen",
+  "k-hakgyoansim-gajironghi"
+ ],
+ "originalFiles": {
+  "k-hakgyoansim-sowooju": [
+   {
+    "file": "files/sowooju/HakgyoansimSowooju-Black.otf",
+    "sha256": "293a68b3d60b5dc79f637df44c050071486ce1aa72246e04885930ff25c60ebe",
+    "names": {
+     "0": [
+      "Copyright © 2026 by KERIS. All rights reserved."
+     ],
+     "1": [
+      "Hakgyoansim Sowooju",
+      "Hakgyoansim Sowooju Black",
+      "학교안심 소우주",
+      "학교안심 소우주 Black"
+     ],
+     "2": [
+      "Black",
+      "Regular"
+     ],
+     "4": [
+      "Hakgyoansim Sowooju Black",
+      "학교안심 소우주 Black"
+     ],
+     "5": [
+      "Version 1.000;Build 20261123"
+     ],
+     "6": [
+      "HakgyoansimSowooju-Black"
+     ],
+     "13": [
+      "KERIS (Korea Education And Research Information Service)"
+     ],
+     "14": [
+      "https://www.keris.or.kr/"
+     ],
+     "16": [
+      "Hakgyoansim Sowooju",
+      "학교안심 소우주"
+     ],
+     "17": [
+      "Black"
+     ]
+    },
+    "weight": 900,
+    "fsType": 8,
+    "hangul": 2780,
+    "hanja": 0,
+    "ascii": 94
+   },
+   {
+    "file": "files/sowooju/HakgyoansimSowooju-Bold.otf",
+    "sha256": "4eb7b354bc7a659b95cefda3a5db72153dc06abe7f827a75a0c25f0925fe51a8",
+    "names": {
+     "0": [
+      "Copyright © 2026 by KERIS. All rights reserved."
+     ],
+     "1": [
+      "Hakgyoansim Sowooju",
+      "Hakgyoansim Sowooju Bold",
+      "학교안심 소우주",
+      "학교안심 소우주 Bold"
+     ],
+     "2": [
+      "Bold",
+      "Regular"
+     ],
+     "4": [
+      "Hakgyoansim Sowooju Bold",
+      "학교안심 소우주 Bold"
+     ],
+     "5": [
+      "Version 1.000;Build 20261123"
+     ],
+     "6": [
+      "HakgyoansimSowooju-Bold"
+     ],
+     "13": [
+      "KERIS (Korea Education And Research Information Service)"
+     ],
+     "14": [
+      "https://www.keris.or.kr/"
+     ],
+     "16": [
+      "Hakgyoansim Sowooju",
+      "학교안심 소우주"
+     ],
+     "17": [
+      "Bold"
+     ]
+    },
+    "weight": 700,
+    "fsType": 8,
+    "hangul": 2780,
+    "hanja": 0,
+    "ascii": 94
+   },
+   {
+    "file": "files/sowooju/HakgyoansimSowooju-ExtraBold.otf",
+    "sha256": "8ae71e68a0f34aaa16436bb2e9282e09f6874be44a06fea4b222c4f831685fc5",
+    "names": {
+     "0": [
+      "Copyright © 2026 by KERIS. All rights reserved."
+     ],
+     "1": [
+      "Hakgyoansim Sowooju",
+      "Hakgyoansim Sowooju ExtraBold",
+      "학교안심 소우주",
+      "학교안심 소우주 ExtraBold"
+     ],
+     "2": [
+      "ExtraBold",
+      "Regular"
+     ],
+     "4": [
+      "Hakgyoansim Sowooju ExtraBold",
+      "학교안심 소우주 ExtraBold"
+     ],
+     "5": [
+      "Version 1.000;Build 20261123"
+     ],
+     "6": [
+      "HakgyoansimSowooju-ExtraBold"
+     ],
+     "13": [
+      "KERIS (Korea Education And Research Information Service)"
+     ],
+     "14": [
+      "https://www.keris.or.kr/"
+     ],
+     "16": [
+      "Hakgyoansim Sowooju",
+      "학교안심 소우주"
+     ],
+     "17": [
+      "ExtraBold"
+     ]
+    },
+    "weight": 800,
+    "fsType": 8,
+    "hangul": 2780,
+    "hanja": 0,
+    "ascii": 94
+   },
+   {
+    "file": "files/sowooju/HakgyoansimSowooju-ExtraLight.otf",
+    "sha256": "5caebbe2dc4a7bc7712f6f9d5eb53e36db79ea67d7004e447c81ddc17587497a",
+    "names": {
+     "0": [
+      "Copyright © 2026 by KERIS. All rights reserved."
+     ],
+     "1": [
+      "Hakgyoansim Sowooju",
+      "Hakgyoansim Sowooju ExtraLight",
+      "학교안심 소우주",
+      "학교안심 소우주 ExtraLight"
+     ],
+     "2": [
+      "ExtraLight",
+      "Regular"
+     ],
+     "4": [
+      "Hakgyoansim Sowooju ExtraLight",
+      "학교안심 소우주 ExtraLight"
+     ],
+     "5": [
+      "Version 1.000;Build 20261123"
+     ],
+     "6": [
+      "HakgyoansimSowooju-ExtraLight"
+     ],
+     "13": [
+      "KERIS (Korea Education And Research Information Service)"
+     ],
+     "14": [
+      "https://www.keris.or.kr/"
+     ],
+     "16": [
+      "Hakgyoansim Sowooju",
+      "학교안심 소우주"
+     ],
+     "17": [
+      "ExtraLight"
+     ]
+    },
+    "weight": 200,
+    "fsType": 8,
+    "hangul": 2780,
+    "hanja": 0,
+    "ascii": 94
+   },
+   {
+    "file": "files/sowooju/HakgyoansimSowooju-Light.otf",
+    "sha256": "3c6d94912212312c94bdb750ced34bec2b1c072c8d204c81afe61c2a90eb861a",
+    "names": {
+     "0": [
+      "Copyright © 2026 by KERIS. All rights reserved."
+     ],
+     "1": [
+      "Hakgyoansim Sowooju",
+      "Hakgyoansim Sowooju Light",
+      "학교안심 소우주",
+      "학교안심 소우주 Light"
+     ],
+     "2": [
+      "Light",
+      "Regular"
+     ],
+     "4": [
+      "Hakgyoansim Sowooju Light",
+      "학교안심 소우주 Light"
+     ],
+     "5": [
+      "Version 1.000;Build 20261123"
+     ],
+     "6": [
+      "HakgyoansimSowooju-Light"
+     ],
+     "13": [
+      "KERIS (Korea Education And Research Information Service)"
+     ],
+     "14": [
+      "https://www.keris.or.kr/"
+     ],
+     "16": [
+      "Hakgyoansim Sowooju",
+      "학교안심 소우주"
+     ],
+     "17": [
+      "Light"
+     ]
+    },
+    "weight": 300,
+    "fsType": 8,
+    "hangul": 2780,
+    "hanja": 0,
+    "ascii": 94
+   },
+   {
+    "file": "files/sowooju/HakgyoansimSowooju-Medium.otf",
+    "sha256": "b7f28a5d7cc91cc304b7c1fe01f55b2d59054e2b04361e9dbaaba72d130830e6",
+    "names": {
+     "0": [
+      "Copyright © 2026 by KERIS. All rights reserved."
+     ],
+     "1": [
+      "Hakgyoansim Sowooju",
+      "Hakgyoansim Sowooju Medium",
+      "학교안심 소우주",
+      "학교안심 소우주 Medium"
+     ],
+     "2": [
+      "Medium",
+      "Regular"
+     ],
+     "4": [
+      "Hakgyoansim Sowooju Medium",
+      "학교안심 소우주 Medium"
+     ],
+     "5": [
+      "Version 1.000;Build 20261123"
+     ],
+     "6": [
+      "HakgyoansimSowooju-Medium"
+     ],
+     "13": [
+      "KERIS (Korea Education And Research Information Service)"
+     ],
+     "14": [
+      "https://www.keris.or.kr/"
+     ],
+     "16": [
+      "Hakgyoansim Sowooju",
+      "학교안심 소우주"
+     ],
+     "17": [
+      "Medium"
+     ]
+    },
+    "weight": 500,
+    "fsType": 8,
+    "hangul": 2780,
+    "hanja": 0,
+    "ascii": 94
+   },
+   {
+    "file": "files/sowooju/HakgyoansimSowooju-Regular.otf",
+    "sha256": "1093fe025c54e123b4350301fc2918f8c78b37cc9656675ae5379a9281206732",
+    "names": {
+     "0": [
+      "Copyright © 2026 by KERIS. All rights reserved."
+     ],
+     "1": [
+      "Hakgyoansim Sowooju",
+      "Hakgyoansim Sowooju Regular",
+      "학교안심 소우주",
+      "학교안심 소우주 Regular"
+     ],
+     "2": [
+      "Regular"
+     ],
+     "4": [
+      "Hakgyoansim Sowooju",
+      "Hakgyoansim Sowooju Regular",
+      "학교안심 소우주 Regular"
+     ],
+     "5": [
+      "Version 1.000;Build 20261123"
+     ],
+     "6": [
+      "HakgyoansimSowooju-Regular"
+     ],
+     "13": [
+      "KERIS (Korea Education And Research Information Service)"
+     ],
+     "14": [
+      "https://www.keris.or.kr/"
+     ],
+     "16": [
+      "Hakgyoansim Sowooju",
+      "학교안심 소우주"
+     ],
+     "17": [
+      "Regular"
+     ]
+    },
+    "weight": 400,
+    "fsType": 8,
+    "hangul": 2780,
+    "hanja": 0,
+    "ascii": 94
+   },
+   {
+    "file": "files/sowooju/HakgyoansimSowooju-SemiBold.otf",
+    "sha256": "d69eea03ccf5a67ee745e07d2435d0c5832e75d5b322933704dd7fc680880299",
+    "names": {
+     "0": [
+      "Copyright © 2026 by KERIS. All rights reserved."
+     ],
+     "1": [
+      "Hakgyoansim Sowooju",
+      "Hakgyoansim Sowooju SemiBold",
+      "학교안심 소우주",
+      "학교안심 소우주 SemiBold"
+     ],
+     "2": [
+      "Regular",
+      "SemiBold"
+     ],
+     "4": [
+      "Hakgyoansim Sowooju SemiBold",
+      "학교안심 소우주 SemiBold"
+     ],
+     "5": [
+      "Version 1.000;Build 20261123"
+     ],
+     "6": [
+      "HakgyoansimSowooju-SemiBold"
+     ],
+     "13": [
+      "KERIS (Korea Education And Research Information Service)"
+     ],
+     "14": [
+      "https://www.keris.or.kr/"
+     ],
+     "16": [
+      "Hakgyoansim Sowooju",
+      "학교안심 소우주"
+     ],
+     "17": [
+      "SemiBold"
+     ]
+    },
+    "weight": 600,
+    "fsType": 8,
+    "hangul": 2780,
+    "hanja": 0,
+    "ascii": 94
+   },
+   {
+    "file": "files/sowooju/HakgyoansimSowooju-Thin.otf",
+    "sha256": "ac9d099e0e1f0564539cc48fe9baf71f5933e579633e681a317b3490c6790c3a",
+    "names": {
+     "0": [
+      "Copyright © 2026 by KERIS. All rights reserved."
+     ],
+     "1": [
+      "Hakgyoansim Sowooju",
+      "Hakgyoansim Sowooju Thin",
+      "학교안심 소우주",
+      "학교안심 소우주 Thin"
+     ],
+     "2": [
+      "Regular",
+      "Thin"
+     ],
+     "4": [
+      "Hakgyoansim Sowooju Thin",
+      "학교안심 소우주 Thin"
+     ],
+     "5": [
+      "Version 1.000;Build 20261123"
+     ],
+     "6": [
+      "HakgyoansimSowooju-Thin"
+     ],
+     "13": [
+      "KERIS (Korea Education And Research Information Service)"
+     ],
+     "14": [
+      "https://www.keris.or.kr/"
+     ],
+     "16": [
+      "Hakgyoansim Sowooju",
+      "학교안심 소우주"
+     ],
+     "17": [
+      "Thin"
+     ]
+    },
+    "weight": 100,
+    "fsType": 8,
+    "hangul": 2780,
+    "hanja": 0,
+    "ascii": 94
+   },
+   {
+    "file": "files/sowooju/HakgyoansimSowoojuTTF-Black.ttf",
+    "sha256": "1cc7510373b453c2855b950865350328d116b22db54b84f6708a1d9935d236a1",
+    "names": {
+     "0": [
+      "Copyright © 2026 by KERIS. All rights reserved."
+     ],
+     "1": [
+      "Hakgyoansim Sowooju TTF",
+      "Hakgyoansim Sowooju TTF Black",
+      "학교안심 소우주 TTF",
+      "학교안심 소우주 TTF Black"
+     ],
+     "2": [
+      "Black",
+      "Regular"
+     ],
+     "4": [
+      "Hakgyoansim Sowooju TTF Black",
+      "학교안심 소우주 TTF Black"
+     ],
+     "5": [
+      "Version 1.000;Build 20261123"
+     ],
+     "6": [
+      "HakgyoansimSowoojuTTF-Black"
+     ],
+     "13": [
+      "KERIS (Korea Education And Research Information Service)"
+     ],
+     "14": [
+      "https://www.keris.or.kr/"
+     ],
+     "16": [
+      "Hakgyoansim Sowooju TTF",
+      "학교안심 소우주 TTF"
+     ],
+     "17": [
+      "Black"
+     ]
+    },
+    "weight": 900,
+    "fsType": 8,
+    "hangul": 2780,
+    "hanja": 0,
+    "ascii": 94
+   },
+   {
+    "file": "files/sowooju/HakgyoansimSowoojuTTF-Bold.ttf",
+    "sha256": "93067ee17a0fe9a2951abc7d72ab5a1a82fb6bb9184e748ab722ca672b05dfa3",
+    "names": {
+     "0": [
+      "Copyright © 2026 by KERIS. All rights reserved."
+     ],
+     "1": [
+      "Hakgyoansim Sowooju TTF",
+      "Hakgyoansim Sowooju TTF Bold",
+      "학교안심 소우주 TTF",
+      "학교안심 소우주 TTF Bold"
+     ],
+     "2": [
+      "Bold",
+      "Regular"
+     ],
+     "4": [
+      "Hakgyoansim Sowooju TTF Bold",
+      "학교안심 소우주 TTF Bold"
+     ],
+     "5": [
+      "Version 1.000;Build 20261123"
+     ],
+     "6": [
+      "HakgyoansimSowoojuTTF-Bold"
+     ],
+     "13": [
+      "KERIS (Korea Education And Research Information Service)"
+     ],
+     "14": [
+      "https://www.keris.or.kr/"
+     ],
+     "16": [
+      "Hakgyoansim Sowooju TTF",
+      "학교안심 소우주 TTF"
+     ],
+     "17": [
+      "Bold"
+     ]
+    },
+    "weight": 700,
+    "fsType": 8,
+    "hangul": 2780,
+    "hanja": 0,
+    "ascii": 94
+   },
+   {
+    "file": "files/sowooju/HakgyoansimSowoojuTTF-ExtraBold.ttf",
+    "sha256": "408839ec4c554918b9d3ac63a159e1a7599ee30ff2f08741643bbd7f6514bf2f",
+    "names": {
+     "0": [
+      "Copyright © 2026 by KERIS. All rights reserved."
+     ],
+     "1": [
+      "Hakgyoansim Sowooju TTF",
+      "Hakgyoansim Sowooju TTF ExtraBold",
+      "학교안심 소우주 TTF",
+      "학교안심 소우주 TTF ExtraBold"
+     ],
+     "2": [
+      "ExtraBold",
+      "Regular"
+     ],
+     "4": [
+      "Hakgyoansim Sowooju TTF ExtraBold",
+      "학교안심 소우주 TTF ExtraBold"
+     ],
+     "5": [
+      "Version 1.000;Build 20261123"
+     ],
+     "6": [
+      "HakgyoansimSowoojuTTF-ExtraBold"
+     ],
+     "13": [
+      "KERIS (Korea Education And Research Information Service)"
+     ],
+     "14": [
+      "https://www.keris.or.kr/"
+     ],
+     "16": [
+      "Hakgyoansim Sowooju TTF",
+      "학교안심 소우주 TTF"
+     ],
+     "17": [
+      "ExtraBold"
+     ]
+    },
+    "weight": 800,
+    "fsType": 8,
+    "hangul": 2780,
+    "hanja": 0,
+    "ascii": 94
+   },
+   {
+    "file": "files/sowooju/HakgyoansimSowoojuTTF-ExtraLight.ttf",
+    "sha256": "8eb755d3bef2fe3e1c2b8faa1df85880c1cba716ec64745793c170177edd7cd4",
+    "names": {
+     "0": [
+      "Copyright © 2026 by KERIS. All rights reserved."
+     ],
+     "1": [
+      "Hakgyoansim Sowooju TTF",
+      "Hakgyoansim Sowooju TTF ExtraLight",
+      "학교안심 소우주 TTF",
+      "학교안심 소우주 TTF ExtraLight"
+     ],
+     "2": [
+      "ExtraLight",
+      "Regular"
+     ],
+     "4": [
+      "Hakgyoansim Sowooju TTF ExtraLight",
+      "학교안심 소우주 TTF ExtraLight"
+     ],
+     "5": [
+      "Version 1.000;Build 20261123"
+     ],
+     "6": [
+      "HakgyoansimSowoojuTTF-ExtraLight"
+     ],
+     "13": [
+      "KERIS (Korea Education And Research Information Service)"
+     ],
+     "14": [
+      "https://www.keris.or.kr/"
+     ],
+     "16": [
+      "Hakgyoansim Sowooju TTF",
+      "학교안심 소우주 TTF"
+     ],
+     "17": [
+      "ExtraLight"
+     ]
+    },
+    "weight": 200,
+    "fsType": 8,
+    "hangul": 2780,
+    "hanja": 0,
+    "ascii": 94
+   },
+   {
+    "file": "files/sowooju/HakgyoansimSowoojuTTF-Light.ttf",
+    "sha256": "8b1756f79e66e2fe06b76a80138f6388859f53074a6576f6a4a4ecec5a942ffd",
+    "names": {
+     "0": [
+      "Copyright © 2026 by KERIS. All rights reserved."
+     ],
+     "1": [
+      "Hakgyoansim Sowooju TTF",
+      "Hakgyoansim Sowooju TTF Light",
+      "학교안심 소우주 TTF",
+      "학교안심 소우주 TTF Light"
+     ],
+     "2": [
+      "Light",
+      "Regular"
+     ],
+     "4": [
+      "Hakgyoansim Sowooju TTF Light",
+      "학교안심 소우주 TTF Light"
+     ],
+     "5": [
+      "Version 1.000;Build 20261123"
+     ],
+     "6": [
+      "HakgyoansimSowoojuTTF-Light"
+     ],
+     "13": [
+      "KERIS (Korea Education And Research Information Service)"
+     ],
+     "14": [
+      "https://www.keris.or.kr/"
+     ],
+     "16": [
+      "Hakgyoansim Sowooju TTF",
+      "학교안심 소우주 TTF"
+     ],
+     "17": [
+      "Light"
+     ]
+    },
+    "weight": 300,
+    "fsType": 8,
+    "hangul": 2780,
+    "hanja": 0,
+    "ascii": 94
+   },
+   {
+    "file": "files/sowooju/HakgyoansimSowoojuTTF-Medium.ttf",
+    "sha256": "e1f598dcf4b3ab451263ac6fe1c44ff19416d1b257bab44d0ddd7461f1c145d9",
+    "names": {
+     "0": [
+      "Copyright © 2026 by KERIS. All rights reserved."
+     ],
+     "1": [
+      "Hakgyoansim Sowooju TTF",
+      "Hakgyoansim Sowooju TTF Medium",
+      "학교안심 소우주 TTF",
+      "학교안심 소우주 TTF Medium"
+     ],
+     "2": [
+      "Medium",
+      "Regular"
+     ],
+     "4": [
+      "Hakgyoansim Sowooju TTF Medium",
+      "학교안심 소우주 TTF Medium"
+     ],
+     "5": [
+      "Version 1.000;Build 20261123"
+     ],
+     "6": [
+      "HakgyoansimSowoojuTTF-Medium"
+     ],
+     "13": [
+      "KERIS (Korea Education And Research Information Service)"
+     ],
+     "14": [
+      "https://www.keris.or.kr/"
+     ],
+     "16": [
+      "Hakgyoansim Sowooju TTF",
+      "학교안심 소우주 TTF"
+     ],
+     "17": [
+      "Medium"
+     ]
+    },
+    "weight": 500,
+    "fsType": 8,
+    "hangul": 2780,
+    "hanja": 0,
+    "ascii": 94
+   },
+   {
+    "file": "files/sowooju/HakgyoansimSowoojuTTF-Regular.ttf",
+    "sha256": "18616c9afb13930301535889a6826b86a16e8c4f01cc220c1fc7e1a4f725bd45",
+    "names": {
+     "0": [
+      "Copyright © 2026 by KERIS. All rights reserved."
+     ],
+     "1": [
+      "Hakgyoansim Sowooju TTF",
+      "Hakgyoansim Sowooju TTF Regular",
+      "학교안심 소우주 TTF",
+      "학교안심 소우주 TTF Regular"
+     ],
+     "2": [
+      "Regular"
+     ],
+     "4": [
+      "Hakgyoansim Sowooju TTF",
+      "Hakgyoansim Sowooju TTF Regular",
+      "학교안심 소우주 TTF Regular"
+     ],
+     "5": [
+      "Version 1.000;Build 20261123"
+     ],
+     "6": [
+      "HakgyoansimSowoojuTTF-Regular"
+     ],
+     "13": [
+      "KERIS (Korea Education And Research Information Service)"
+     ],
+     "14": [
+      "https://www.keris.or.kr/"
+     ],
+     "16": [
+      "Hakgyoansim Sowooju TTF",
+      "학교안심 소우주 TTF"
+     ],
+     "17": [
+      "Regular"
+     ]
+    },
+    "weight": 400,
+    "fsType": 8,
+    "hangul": 2780,
+    "hanja": 0,
+    "ascii": 94
+   },
+   {
+    "file": "files/sowooju/HakgyoansimSowoojuTTF-SemiBold.ttf",
+    "sha256": "83ef108d33fb6f8f1a5893aa5354cc48ebc9d54ee0b147e2c6a7750da9bb58a7",
+    "names": {
+     "0": [
+      "Copyright © 2026 by KERIS. All rights reserved."
+     ],
+     "1": [
+      "Hakgyoansim Sowooju TTF",
+      "Hakgyoansim Sowooju TTF SemiBold",
+      "학교안심 소우주 TTF",
+      "학교안심 소우주 TTF SemiBold"
+     ],
+     "2": [
+      "Regular",
+      "SemiBold"
+     ],
+     "4": [
+      "Hakgyoansim Sowooju TTF SemiBold",
+      "학교안심 소우주 TTF SemiBold"
+     ],
+     "5": [
+      "Version 1.000;Build 20261123"
+     ],
+     "6": [
+      "HakgyoansimSowoojuTTF-SemiBold"
+     ],
+     "13": [
+      "KERIS (Korea Education And Research Information Service)"
+     ],
+     "14": [
+      "https://www.keris.or.kr/"
+     ],
+     "16": [
+      "Hakgyoansim Sowooju TTF",
+      "학교안심 소우주 TTF"
+     ],
+     "17": [
+      "SemiBold"
+     ]
+    },
+    "weight": 600,
+    "fsType": 8,
+    "hangul": 2780,
+    "hanja": 0,
+    "ascii": 94
+   },
+   {
+    "file": "files/sowooju/HakgyoansimSowoojuTTF-Thin.ttf",
+    "sha256": "6e34626d0791fe11be31fbbdd6291f8d2a311859d3f43746440802db8bbfd5a4",
+    "names": {
+     "0": [
+      "Copyright © 2026 by KERIS. All rights reserved."
+     ],
+     "1": [
+      "Hakgyoansim Sowooju TTF",
+      "Hakgyoansim Sowooju TTF Thin",
+      "학교안심 소우주 TTF",
+      "학교안심 소우주 TTF Thin"
+     ],
+     "2": [
+      "Regular",
+      "Thin"
+     ],
+     "4": [
+      "Hakgyoansim Sowooju TTF Thin",
+      "학교안심 소우주 TTF Thin"
+     ],
+     "5": [
+      "Version 1.000;Build 20261123"
+     ],
+     "6": [
+      "HakgyoansimSowoojuTTF-Thin"
+     ],
+     "13": [
+      "KERIS (Korea Education And Research Information Service)"
+     ],
+     "14": [
+      "https://www.keris.or.kr/"
+     ],
+     "16": [
+      "Hakgyoansim Sowooju TTF",
+      "학교안심 소우주 TTF"
+     ],
+     "17": [
+      "Thin"
+     ]
+    },
+    "weight": 100,
+    "fsType": 8,
+    "hangul": 2780,
+    "hanja": 0,
+    "ascii": 94
+   }
+  ],
+  "k-hakgyoansim-deohagipen": [
+   {
+    "file": "files/deohagipen/HakgyoansimDeohagipen.otf",
+    "sha256": "daa8aca8a23a519359bfed5d3238b20636249ff2cd3401e56301dabd9217db94",
+    "names": {
+     "0": [
+      "Copyright © 2026 by KERIS. All rights reserved."
+     ],
+     "1": [
+      "Hakgyoansim Deohagipen",
+      "학교안심 더하기펜"
+     ],
+     "2": [
+      "Regular"
+     ],
+     "4": [
+      "Hakgyoansim Deohagipen",
+      "학교안심 더하기펜"
+     ],
+     "5": [
+      "Version 1.000;Build 20261123"
+     ],
+     "6": [
+      "HakgyoansimDeohagipen-Regular"
+     ],
+     "13": [
+      "KERIS (Korea Education And Research Information Service)"
+     ],
+     "14": [
+      "https://www.keris.or.kr/"
+     ],
+     "16": [],
+     "17": []
+    },
+    "weight": 400,
+    "fsType": 8,
+    "hangul": 2792,
+    "hanja": 0,
+    "ascii": 94
+   },
+   {
+    "file": "files/deohagipen/HakgyoansimDeohagipenTTF.ttf",
+    "sha256": "681f384c39892be1130f75dea84cc5320f210a7dd7644c22939993f468fcc094",
+    "names": {
+     "0": [
+      "Copyright © 2026 by KERIS. All rights reserved."
+     ],
+     "1": [
+      "Hakgyoansim Deohagipen TTF",
+      "학교안심 더하기펜 TTF"
+     ],
+     "2": [
+      "Regular"
+     ],
+     "4": [
+      "Hakgyoansim Deohagipen TTF",
+      "학교안심 더하기펜 TTF"
+     ],
+     "5": [
+      "Version 1.000;Build 20261123"
+     ],
+     "6": [
+      "HakgyoansimDeohagipenTTF-Regular"
+     ],
+     "13": [
+      "KERIS (Korea Education And Research Information Service)"
+     ],
+     "14": [
+      "https://www.keris.or.kr/"
+     ],
+     "16": [],
+     "17": []
+    },
+    "weight": 400,
+    "fsType": 8,
+    "hangul": 2792,
+    "hanja": 0,
+    "ascii": 94
+   }
+  ],
+  "k-hakgyoansim-gajironghi": [
+   {
+    "file": "files/gajironghi/HakgyoansimGajironghi.otf",
+    "sha256": "cc3149ae2fef0a709b8ff8b54a673e3d769662b9dfe2c215e1de5094a530adaa",
+    "names": {
+     "0": [
+      "Copyright © 2026 by KERIS. All rights reserved."
+     ],
+     "1": [
+      "Hakgyoansim Gajironghi",
+      "학교안심 가지롱히"
+     ],
+     "2": [
+      "Regular"
+     ],
+     "4": [
+      "Hakgyoansim Gajironghi",
+      "학교안심 가지롱히"
+     ],
+     "5": [
+      "Version 1.000;Build 20261123"
+     ],
+     "6": [
+      "HakgyoansimGajironghi-Regular"
+     ],
+     "13": [
+      "KERIS (Korea Education And Research Information Service)"
+     ],
+     "14": [
+      "https://www.keris.or.kr/"
+     ],
+     "16": [],
+     "17": []
+    },
+    "weight": 400,
+    "fsType": 8,
+    "hangul": 2792,
+    "hanja": 0,
+    "ascii": 94
+   },
+   {
+    "file": "files/gajironghi/HakgyoansimGajironghiTTF.ttf",
+    "sha256": "ce3a64a7ee3a9c18d4e00069b518f00622170a9644c07f0e0336decbe9ccefd7",
+    "names": {
+     "0": [
+      "Copyright © 2026 by KERIS. All rights reserved."
+     ],
+     "1": [
+      "Hakgyoansim Gajironghi TTF",
+      "학교안심 가지롱히 TTF"
+     ],
+     "2": [
+      "Regular"
+     ],
+     "4": [
+      "Hakgyoansim Gajironghi TTF",
+      "학교안심 가지롱히 TTF"
+     ],
+     "5": [
+      "Version 1.000;Build 20261123"
+     ],
+     "6": [
+      "HakgyoansimGajironghiTTF-Regular"
+     ],
+     "13": [
+      "KERIS (Korea Education And Research Information Service)"
+     ],
+     "14": [
+      "https://www.keris.or.kr/"
+     ],
+     "16": [],
+     "17": []
+    },
+    "weight": 400,
+    "fsType": 8,
+    "hangul": 2792,
+    "hanja": 0,
+    "ascii": 94
+   }
+  ]
+ },
+ "browserValidation": "Chrome TTF and OTF loaded and rendered; 22/22 passed; specimens visually checked",
+ "holds": []
+}

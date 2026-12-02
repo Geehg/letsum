@@ -11200,5 +11200,77 @@
   "sha256": {
    "400": "b3b423aa8b781541d7b3aca7445947010ad0426274caf5c8ebeafe8ded97bc5b"
   }
+ },
+ "k-hakgyoansim-sowooju": {
+  "name": "학교안심 소우주",
+  "en": "Hakgyoansim Sowooju",
+  "page": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202611260000000000001",
+  "license": "OFL",
+  "weights": {
+   "100": "https://geehg.github.io/letsum-mirror/webfonts/k-hakgyoansim-sowooju/100.ttf",
+   "200": "https://geehg.github.io/letsum-mirror/webfonts/k-hakgyoansim-sowooju/200.ttf",
+   "300": "https://geehg.github.io/letsum-mirror/webfonts/k-hakgyoansim-sowooju/300.ttf",
+   "400": "https://geehg.github.io/letsum-mirror/webfonts/k-hakgyoansim-sowooju/400.ttf",
+   "500": "https://geehg.github.io/letsum-mirror/webfonts/k-hakgyoansim-sowooju/500.ttf",
+   "600": "https://geehg.github.io/letsum-mirror/webfonts/k-hakgyoansim-sowooju/600.ttf",
+   "700": "https://geehg.github.io/letsum-mirror/webfonts/k-hakgyoansim-sowooju/700.ttf",
+   "800": "https://geehg.github.io/letsum-mirror/webfonts/k-hakgyoansim-sowooju/800.ttf",
+   "900": "https://geehg.github.io/letsum-mirror/webfonts/k-hakgyoansim-sowooju/900.ttf"
+  },
+  "source_files": [
+   "HakgyoansimSowoojuTTF-Black.ttf",
+   "HakgyoansimSowoojuTTF-Bold.ttf",
+   "HakgyoansimSowoojuTTF-ExtraBold.ttf",
+   "HakgyoansimSowoojuTTF-ExtraLight.ttf",
+   "HakgyoansimSowoojuTTF-Light.ttf",
+   "HakgyoansimSowoojuTTF-Medium.ttf",
+   "HakgyoansimSowoojuTTF-Regular.ttf",
+   "HakgyoansimSowoojuTTF-SemiBold.ttf",
+   "HakgyoansimSowoojuTTF-Thin.ttf"
+  ],
+  "originalUnmodified": true,
+  "sha256": {
+   "100": "6e34626d0791fe11be31fbbdd6291f8d2a311859d3f43746440802db8bbfd5a4",
+   "200": "8eb755d3bef2fe3e1c2b8faa1df85880c1cba716ec64745793c170177edd7cd4",
+   "300": "8b1756f79e66e2fe06b76a80138f6388859f53074a6576f6a4a4ecec5a942ffd",
+   "400": "18616c9afb13930301535889a6826b86a16e8c4f01cc220c1fc7e1a4f725bd45",
+   "500": "e1f598dcf4b3ab451263ac6fe1c44ff19416d1b257bab44d0ddd7461f1c145d9",
+   "600": "83ef108d33fb6f8f1a5893aa5354cc48ebc9d54ee0b147e2c6a7750da9bb58a7",
+   "700": "93067ee17a0fe9a2951abc7d72ab5a1a82fb6bb9184e748ab722ca672b05dfa3",
+   "800": "408839ec4c554918b9d3ac63a159e1a7599ee30ff2f08741643bbd7f6514bf2f",
+   "900": "1cc7510373b453c2855b950865350328d116b22db54b84f6708a1d9935d236a1"
+  }
+ },
+ "k-hakgyoansim-deohagipen": {
+  "name": "학교안심 더하기펜",
+  "en": "Hakgyoansim Deohagipen",
+  "page": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202611260000000000002",
+  "license": "OFL",
+  "weights": {
+   "400": "https://geehg.github.io/letsum-mirror/webfonts/k-hakgyoansim-deohagipen/400.ttf"
+  },
+  "source_files": [
+   "HakgyoansimDeohagipenTTF.ttf"
+  ],
+  "originalUnmodified": true,
+  "sha256": {
+   "400": "681f384c39892be1130f75dea84cc5320f210a7dd7644c22939993f468fcc094"
+  }
+ },
+ "k-hakgyoansim-gajironghi": {
+  "name": "학교안심 가지롱히",
+  "en": "Hakgyoansim Gajironghi",
+  "page": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202611260000000000003",
+  "license": "OFL",
+  "weights": {
+   "400": "https://geehg.github.io/letsum-mirror/webfonts/k-hakgyoansim-gajironghi/400.ttf"
+  },
+  "source_files": [
+   "HakgyoansimGajironghiTTF.ttf"
+  ],
+  "originalUnmodified": true,
+  "sha256": {
+   "400": "ce3a64a7ee3a9c18d4e00069b518f00622170a9644c07f0e0336decbe9ccefd7"
+  }
  }
 }
