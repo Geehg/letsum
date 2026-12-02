@@ -1,0 +1,1037 @@
+{
+ "date": "2026-12-02",
+ "families": 101,
+ "ko": 68,
+ "en": 33,
+ "originalFileVerification": "font-survey-20261202-round2: 140/140 original files parsed and Chrome FontFace loaded; all 101 selected families visually reviewed",
+ "files": [
+  {
+   "id": "k-griun-allahyuna",
+   "name": "그리운 알라",
+   "intro": true,
+   "sha256": {
+    "400": "012466f06a757cb0342e4a6fe2996e87b54d6984867caeb6dfc645c6a1cc41eb"
+   },
+   "official": "https://www.griun.co.kr/fonts/allahyuna"
+  },
+  {
+   "id": "k-griun-sejongbaragikimchaeeun",
+   "name": "그리운 세종대왕바라기 김채은",
+   "intro": true,
+   "sha256": {
+    "400": "7357a6878d8c499341c93175a2aca186a5fa6d2e6e41ecd662887946f1af634c"
+   },
+   "official": "https://www.griun.co.kr/fonts/sejongbaragikimchaeeun"
+  },
+  {
+   "id": "k-griun-hajefont",
+   "name": "그리운 하제체",
+   "intro": true,
+   "sha256": {
+    "400": "28f816fe44309ea5dfe5e49f1f9ee5f63de6ccf83b138b00a98a74703695ac7c"
+   },
+   "official": "https://www.griun.co.kr/fonts/hajefont"
+  },
+  {
+   "id": "k-griun-migahandwriting",
+   "name": "그리운 미가 손글씨",
+   "intro": true,
+   "sha256": {
+    "400": "e6ae49bb89646f11ca274767b6dbec529c03244a2d7e2c6f31dbd3c3524b7eaa"
+   },
+   "official": "https://www.griun.co.kr/fonts/migahandwriting"
+  },
+  {
+   "id": "k-griun-myoamrikicheori",
+   "name": "그리운 묘암리 기철이",
+   "intro": true,
+   "sha256": {
+    "400": "6dfef18de203ce2f80525b52b34c2c92c3ea36b9e170445261a83ce5353f4360"
+   },
+   "official": "https://www.griun.co.kr/fonts/myoamrikicheori"
+  },
+  {
+   "id": "k-griun-baenge",
+   "name": "그리운 뱅이",
+   "intro": true,
+   "sha256": {
+    "400": "bf557b25bfedf7ba97a82498efca624a196ca6504e0804b84c08e11ac1b9fad2"
+   },
+   "official": "https://www.griun.co.kr/fonts/baenge"
+  },
+  {
+   "id": "k-griun-yaongeommafont",
+   "name": "그리운 야옹이엄마 손글씨",
+   "intro": true,
+   "sha256": {
+    "400": "1a21fac04536290f3efc60132f1c10efce50e186882366e3b247cf324e785fdf"
+   },
+   "official": "https://www.griun.co.kr/fonts/yaongeommafont"
+  },
+  {
+   "id": "k-griun-popcorn",
+   "name": "그리운 팝콘체",
+   "intro": true,
+   "sha256": {
+    "400": "4ceac2a44c12bf66e862a89d13cfc5f9aaecc718d52b8bb3160112c6c1b72c78"
+   },
+   "official": "https://www.griun.co.kr/fonts/popcorn"
+  },
+  {
+   "id": "k-griun-nulnul",
+   "name": "그리운 눌눌체",
+   "intro": true,
+   "sha256": {
+    "400": "3255d38de385fc97bc7f0ea3813433ed1017d4f878252a120828d8b56daa7d82"
+   },
+   "official": "https://www.griun.co.kr/fonts/nulnul"
+  },
+  {
+   "id": "k-griun-kimtang",
+   "name": "그리운 김탕체",
+   "intro": true,
+   "sha256": {
+    "400": "7bb22a296fa1736150ac90f0f101c0d03e2af30edee74d0afc308317cc2c5eeb"
+   },
+   "official": "https://www.griun.co.kr/fonts/kimtang"
+  },
+  {
+   "id": "k-griun-dolce",
+   "name": "그리운 돌체",
+   "intro": true,
+   "sha256": {
+    "400": "eb575ba17271ec51511520153388b6dfaaeeaab3666c558910e03bcf54143cb2"
+   },
+   "official": "https://www.griun.co.kr/fonts/dolce"
+  },
+  {
+   "id": "k-griun-dujundujun",
+   "name": "그리운 두준두준체",
+   "intro": true,
+   "sha256": {
+    "400": "f3dd603c557e25dd4d830499965f519ad44e87f436571dfaafcdfa7789930dda"
+   },
+   "official": "https://www.griun.co.kr/fonts/dujundujun"
+  },
+  {
+   "id": "k-griun-naram",
+   "name": "그리운 나람체",
+   "intro": true,
+   "sha256": {
+    "400": "984003392531a7589ce42cdb4bba756fdd76b88dc5645eb7ed148500a73b19a4"
+   },
+   "official": "https://www.griun.co.kr/fonts/naram"
+  },
+  {
+   "id": "k-griun-puhafont",
+   "name": "그리운 푸하체",
+   "intro": true,
+   "sha256": {
+    "400": "1598921ee87657050f5d55d1f5e3c4b7e09c30cd8f1a822464ee5470e6334a9e"
+   },
+   "official": "https://www.griun.co.kr/fonts/puhafont"
+  },
+  {
+   "id": "k-griun-omiri",
+   "name": "그리운 오미리 손글씨",
+   "intro": true,
+   "sha256": {
+    "400": "0926cf08c110f1dcc5a79df50c0d787c461156b871fd875c01f57c2118dc35ed"
+   },
+   "official": "https://www.griun.co.kr/fonts/omiri"
+  },
+  {
+   "id": "k-griun-cherry1spoon",
+   "name": "그리운 체리 한스푼",
+   "intro": true,
+   "sha256": {
+    "400": "884efe22bda90783e2de3b42386a27724c6f67d6760cd23288be1584c4b920fb"
+   },
+   "official": "https://www.griun.co.kr/fonts/cherry1spoon"
+  },
+  {
+   "id": "k-griun-sein",
+   "name": "그리운 세인",
+   "intro": true,
+   "sha256": {
+    "400": "eb90e3bc99829a09a8aba1300450ecd729a91261f93fb67ade74ddb90174cd15"
+   },
+   "official": "https://www.griun.co.kr/fonts/sein"
+  },
+  {
+   "id": "k-griun-onhandwriting",
+   "name": "그리운 오엔손글씨체",
+   "intro": true,
+   "sha256": {
+    "400": "e804bf9af99461a073eccd95b750d7b6d42517f3f64cefaaab71ae0d1c6a01ef"
+   },
+   "official": "https://www.griun.co.kr/fonts/onhandwriting"
+  },
+  {
+   "id": "k-griun-pont",
+   "name": "그리운 손글씨",
+   "intro": true,
+   "sha256": {
+    "400": "903af79cbbf39aef2c5f61bf505219f7cf645e7a1168a0ce4600332d00abbf56"
+   },
+   "official": "https://www.griun.co.kr/fonts/pont"
+  },
+  {
+   "id": "k-griun-hanahanadool",
+   "name": "그리운 이하나벼룩둘 손글씨",
+   "intro": true,
+   "sha256": {
+    "400": "8d5d43a663b0fdcb41d61e2633b5f1f32e3844be8ba319042a94fdc75e42d762"
+   },
+   "official": "https://www.griun.co.kr/fonts/hanahanadool"
+  },
+  {
+   "id": "k-griun-donguri",
+   "name": "그리운 동구리체",
+   "intro": true,
+   "sha256": {
+    "400": "835fe0a9dfec3277093bade35ba1d994ece2965dddf9863e643f5ae313a694b2"
+   },
+   "official": "https://www.griun.co.kr/fonts/donguri"
+  },
+  {
+   "id": "k-griun-bora",
+   "name": "그리운 보라",
+   "intro": true,
+   "sha256": {
+    "400": "ba0d7d36eb8f570aae7ac1cb3cea69314d263f4c1efaa6abcbb30f728b3c3197"
+   },
+   "official": "https://www.griun.co.kr/fonts/bora"
+  },
+  {
+   "id": "k-griun-anna",
+   "name": "그리운 안나",
+   "intro": true,
+   "sha256": {
+    "400": "d57810bff93cdb7ddea0b92d215c6b683436f36bea7e169a131d024f083cce2e"
+   },
+   "official": "https://www.griun.co.kr/fonts/anna"
+  },
+  {
+   "id": "k-griun-yujuzzang",
+   "name": "그리운 유주짱",
+   "intro": true,
+   "sha256": {
+    "400": "9b38e1a699a4259f64be23d60cbc5f3cb9a6c0c0dd1c253c5766d969c25ffc9e"
+   },
+   "official": "https://www.griun.co.kr/fonts/yujuzzang"
+  },
+  {
+   "id": "k-griun-semfafa",
+   "name": "그리운 셈빠성희",
+   "intro": true,
+   "sha256": {
+    "400": "db0471f3bb3a50c5ac01bccd18de677a86259b89becf94b4517da29b3f3991f3"
+   },
+   "official": "https://www.griun.co.kr/fonts/semfafa"
+  },
+  {
+   "id": "k-griun-neathandwriting",
+   "name": "그리운 단정한 손글씨",
+   "intro": true,
+   "sha256": {
+    "400": "72852cee5eea34709d40d3181b67a44c575ffe4155e1debf240fc31aabecc285"
+   },
+   "official": "https://www.griun.co.kr/fonts/neathandwriting"
+  },
+  {
+   "id": "k-griun-moji",
+   "name": "그리운 지여잉손글씨",
+   "intro": true,
+   "sha256": {
+    "400": "01ba218fd43de190f3e0c6e8122a1fa4a98eee41f88a9f3c8d640cc1a3d058a3"
+   },
+   "official": "https://www.griun.co.kr/fonts/moji"
+  },
+  {
+   "id": "k-griun-everydayjeong",
+   "name": "그리운 정매일체",
+   "intro": true,
+   "sha256": {
+    "400": "7680417b63a58808403b3472cfa3aa974bbf8082a382f92952df284e3378cfe7"
+   },
+   "official": "https://www.griun.co.kr/fonts/everydayjeong"
+  },
+  {
+   "id": "k-griun-hoisin",
+   "name": "그리운 회민",
+   "intro": true,
+   "sha256": {
+    "400": "bc8e37ff5f929b0d8abe988006eb810ad868518593312ec0dadc98edd65b8d51"
+   },
+   "official": "https://www.griun.co.kr/fonts/hoisin"
+  },
+  {
+   "id": "k-griun-solyfont",
+   "name": "그리운 솔이손글씨",
+   "intro": true,
+   "sha256": {
+    "400": "99c8901cdc990a20af71ae38b23d2f35e73977e1c1b6e16c42cdee261fa1186a"
+   },
+   "official": "https://www.griun.co.kr/fonts/solyfont"
+  },
+  {
+   "id": "k-griun-seowonfont",
+   "name": "그리운 아홉살 서원 폰트",
+   "intro": true,
+   "sha256": {
+    "400": "17904e68872abb0888669a215bb1f8fad2d4a6eda8fa45da5ef6ec1b089bc6a3"
+   },
+   "official": "https://www.griun.co.kr/fonts/seowonfont"
+  },
+  {
+   "id": "k-griun-jeong",
+   "name": "그리운X국한박 제옹체",
+   "intro": true,
+   "sha256": {
+    "400": "fc4b576c65a47edcec2d9e37544a55e446b9be44d72c792bbf18a2d5bc579865"
+   },
+   "official": "https://www.griun.co.kr/fonts/jeong"
+  },
+  {
+   "id": "k-griun-equal",
+   "name": "그리운X국한박 이꼴체",
+   "intro": true,
+   "sha256": {
+    "400": "df2ef16e2b434f5463a88a012a04d528cc11f3788296046e75b9b246f3dd8283"
+   },
+   "official": "https://www.griun.co.kr/fonts/equal"
+  },
+  {
+   "id": "k-griun-bbangsim",
+   "name": "그리운X국한박 빵심",
+   "intro": true,
+   "sha256": {
+    "400": "c1639215e1931ce47f5636f0c0be8fcc31df26e7c2bccebcea05804bb22056da"
+   },
+   "official": "https://www.griun.co.kr/fonts/bbangsim"
+  },
+  {
+   "id": "k-griun-banguri",
+   "name": "그리운X국한박 글방구리체",
+   "intro": true,
+   "sha256": {
+    "400": "561dfaeb6e5e2e1dbc7f288fd4953e334dab20a548deb33dbe0bd2bbb5b9e258"
+   },
+   "official": "https://www.griun.co.kr/fonts/banguri"
+  },
+  {
+   "id": "k-griun-songlesongeulheullim",
+   "name": "그리운X국한박 송글손글 감성 흘림체",
+   "intro": true,
+   "sha256": {
+    "400": "8081f59cbaed0ea75478e51bfad803eb5a038e3d97d09ce7c2f500a4e87d7cb0"
+   },
+   "official": "https://www.griun.co.kr/fonts/songlesongeulheullim"
+  },
+  {
+   "id": "k-griun-naerijjoenhyunju",
+   "name": "그리운 내리쬐는 현주체",
+   "intro": true,
+   "sha256": {
+    "400": "385e6d63ce462b5edad7cb3f84884afb381f86438334773514a5ec1f8ee4a0bf"
+   },
+   "official": "https://www.griun.co.kr/fonts/naerijjoenhyunju"
+  },
+  {
+   "id": "k-griun-hangeulaforeignhand",
+   "name": "그리운X국한박 낯선손글",
+   "intro": true,
+   "sha256": {
+    "400": "d90325d11382a4b6e230397a60d501edfa61ee6b91f345ddbbb3313a2e00463d"
+   },
+   "official": "https://www.griun.co.kr/fonts/hangeulaforeignhand"
+  },
+  {
+   "id": "k-griun-hangeulddurae",
+   "name": "그리운X국한박 뚜레",
+   "intro": true,
+   "sha256": {
+    "400": "d2f158f174bded00d3470e8b6c2870bb3a250e524451d3142fb3b37fd385b306"
+   },
+   "official": "https://www.griun.co.kr/fonts/hangeulddurae"
+  },
+  {
+   "id": "k-griun-hangeulochungikim",
+   "name": "그리운X국한박 오춘기 김작가",
+   "intro": true,
+   "sha256": {
+    "400": "7a31f7bda160725674dad6b9d0ed224cd3e41eaf647c0dfb2cd64e9a78029109"
+   },
+   "official": "https://www.griun.co.kr/fonts/hangeulochungikim"
+  },
+  {
+   "id": "k-griun-hangeulsarangseureoun",
+   "name": "그리운X국한박 사랑스러운",
+   "intro": true,
+   "sha256": {
+    "400": "12ae54a1454f1cfa0965856452ba2c02ba6d1f8abcb15587c3193f635cfa5ffd"
+   },
+   "official": "https://www.griun.co.kr/fonts/hangeulsarangseureoun"
+  },
+  {
+   "id": "k-griun-hangeulmin",
+   "name": "그리운X국한박 민",
+   "intro": true,
+   "sha256": {
+    "400": "a05c8fcc58326177fd11d3393710d977f95d1872f1f81252113fef6a5d76d26d"
+   },
+   "official": "https://www.griun.co.kr/fonts/hangeulmin"
+  },
+  {
+   "id": "k-griun-ahyoungshandwritein2019",
+   "name": "그리운 2019년도 아영의 손글씨",
+   "intro": true,
+   "sha256": {
+    "400": "05f985c895ecf0a5e2e9aa698a031c691383bd9ff80a9b3f714fe581bccd9f4f"
+   },
+   "official": "https://www.griun.co.kr/fonts/ahyoungshandwritein2019"
+  },
+  {
+   "id": "k-griun-memyself",
+   "name": "그리운 푸르링세화의 손글씨",
+   "intro": true,
+   "sha256": {
+    "400": "d74c0eb7bc142f880a2ffb3ce0fcb3f470a848ee3bd284e077cda34917e3bce3"
+   },
+   "official": "https://www.griun.co.kr/fonts/memyself"
+  },
+  {
+   "id": "k-griun-happysung2",
+   "name": "그리운 해피성이체",
+   "intro": true,
+   "sha256": {
+    "400": "79ec3a46738eb48fa8f9577a4a7091fa7a171a33afbfe7a0f3898f0658d32f0d"
+   },
+   "official": "https://www.griun.co.kr/fonts/happysung2"
+  },
+  {
+   "id": "k-griun-fromsol",
+   "name": "그리운 프롬솔",
+   "intro": true,
+   "sha256": {
+    "400": "98e9ed5b3210d999ec834e277cb2845c1286dd8ba21ba181bb1788a60a0399e2"
+   },
+   "official": "https://www.griun.co.kr/fonts/fromsol"
+  },
+  {
+   "id": "k-griun-hyoje",
+   "name": "그리운 효제체",
+   "intro": true,
+   "sha256": {
+    "400": "b848b5b34aeb0a48160a52b51c00ecc0d70d4408cc9cefbd3c7939356afc954a"
+   },
+   "official": "https://www.griun.co.kr/fonts/hyoje"
+  },
+  {
+   "id": "k-griun-resinnykkuuk",
+   "name": "그리운 레지니 꾸욱체",
+   "intro": true,
+   "sha256": {
+    "400": "89f8042ee8079bd944f03ebc8c358f22922c905726de656cb28660684ac3afb6"
+   },
+   "official": "https://www.griun.co.kr/fonts/resinnykkuuk"
+  },
+  {
+   "id": "k-griun-oksooni",
+   "name": "그리운 옥수니 손글씨",
+   "intro": true,
+   "sha256": {
+    "400": "9375a20a3c6a92ef853a23dd358fea58c6c1efb900b19e0d0473d16bacb4d732"
+   },
+   "official": "https://www.griun.co.kr/fonts/oksooni"
+  },
+  {
+   "id": "k-griun-602",
+   "name": "그리운 육공이체",
+   "intro": true,
+   "sha256": {
+    "400": "4c45303e1d93cf9802510600395c17712ec88ef7fe61aa5fbc566d9be1a5e33e"
+   },
+   "official": "https://www.griun.co.kr/fonts/602"
+  },
+  {
+   "id": "k-griun-yeeun",
+   "name": "그리운 예은체",
+   "intro": true,
+   "sha256": {
+    "400": "866cfc5bfb52eacf4e39059524d719775895856eb94f170bcc4f4c89b2ae1aaa"
+   },
+   "official": "https://www.griun.co.kr/fonts/yeeun"
+  },
+  {
+   "id": "k-griun-hangeul-fter",
+   "name": "그리운X국한박 프터",
+   "intro": true,
+   "sha256": {
+    "400": "9e15a37b84d2f1ce2acb6db5b948c5c060117496f6cbd5dfef8a5174390a75d7"
+   },
+   "official": "https://www.griun.co.kr/fonts/hangeul-fter"
+  },
+  {
+   "id": "k-griun-hangeul-shincat",
+   "name": "그리운X국한박 신고양이",
+   "intro": true,
+   "sha256": {
+    "400": "a910f76824d7fb1bf0b52ea03cd4db91266fdeff1c65f28637771fffe545176f"
+   },
+   "official": "https://www.griun.co.kr/fonts/hangeul-shincat"
+  },
+  {
+   "id": "k-griun-hangeul-dahl",
+   "name": "그리운X국한박 다흘체",
+   "intro": true,
+   "sha256": {
+    "400": "337c145e32d3495edc12296746ba0b874bcb28b5e88a8be2d0318a9b9a4cee11"
+   },
+   "official": "https://www.griun.co.kr/fonts/hangeul-dahl"
+  },
+  {
+   "id": "k-griun-hangeul-cwshandwriting",
+   "name": "그리운X국한박 권찬욱 떨림체",
+   "intro": true,
+   "sha256": {
+    "400": "96af52a87498bfc3c557ca1edb3f9acd3d5da2c25fa9f62c2cbf58c4c2ff366d"
+   },
+   "official": "https://www.griun.co.kr/fonts/hangeul-cwshandwriting"
+  },
+  {
+   "id": "k-griun-hangeul-gowoon",
+   "name": "그리운X국한박 고운",
+   "intro": true,
+   "sha256": {
+    "400": "c662003479258120850cb56ac992dcae0a5d5435a39ed29337ec9625c7dfe8db"
+   },
+   "official": "https://www.griun.co.kr/fonts/hangeul-gowoon"
+  },
+  {
+   "id": "k-griun-polsensibility",
+   "name": "그리운 경찰감성체",
+   "intro": true,
+   "sha256": {
+    "400": "057472e1b8e4528421a5b30953a33992ffce06f2bf9546993c364e264cd1887f"
+   },
+   "official": "https://www.griun.co.kr/fonts/polsensibility"
+  },
+  {
+   "id": "k-griun-polfairness",
+   "name": "그리운 경찰공평체",
+   "intro": true,
+   "sha256": {
+    "400": "d1db45f67bbdbe86240e473d8046a7586a65dba56c7bb729f2c86e924fbcf51e"
+   },
+   "official": "https://www.griun.co.kr/fonts/polfairness"
+  },
+  {
+   "id": "k-griun-polhumanrights",
+   "name": "그리운 경찰인권체",
+   "intro": true,
+   "sha256": {
+    "400": "5d6e85693c468e3c27d9b87137eaa7cc1b7b5ad14b6b4c7ff7ab138c263c0dc7"
+   },
+   "official": "https://www.griun.co.kr/fonts/polhumanrights"
+  },
+  {
+   "id": "k-griun-yuridaggu",
+   "name": "그리운 유리 다꾸체",
+   "intro": true,
+   "sha256": {
+    "400": "37c76fdc441297b23c4612dd688bfef1391d416cb76926593d26c944d54c5a86"
+   },
+   "official": "https://www.griun.co.kr/fonts/yuridaggu"
+  },
+  {
+   "id": "k-griun-leftsg",
+   "name": "그리운 왼손자비슬기루체",
+   "intro": true,
+   "sha256": {
+    "400": "237697af8cd115f23e942bd90157c24ec057d2085faa1db50c23bff1ee79576e"
+   },
+   "official": "https://www.griun.co.kr/fonts/leftsg"
+  },
+  {
+   "id": "k-griun-noltotaenggu",
+   "name": "그리운 놀토서기탱구체",
+   "intro": true,
+   "sha256": {
+    "400": "ae02b0c2c7937180cf9860f272eeba72b2d2eb48e9b974b4066622b771ab7431"
+   },
+   "official": "https://www.griun.co.kr/fonts/noltotaenggu"
+  },
+  {
+   "id": "k-griun-gellyroll",
+   "name": "그리운 겔리롤",
+   "intro": true,
+   "sha256": {
+    "400": "89c2ff3f3a9fed7c8dadcd5cd9bb574e618cfd89d15b7c5d93aab325df02a664"
+   },
+   "official": "https://www.griun.co.kr/fonts/gellyroll"
+  },
+  {
+   "id": "k-griun-shakshakshak",
+   "name": "그리운 샥샥샥",
+   "intro": true,
+   "sha256": {
+    "400": "9b0e5f3f8284d8887935f17832d83605032f6e2b1e3d9c445da9352c5977babb"
+   },
+   "official": "https://www.griun.co.kr/fonts/shakshakshak"
+  },
+  {
+   "id": "k-griun-mongtori",
+   "name": "그리운 몽토리체",
+   "intro": true,
+   "sha256": {
+    "300": "936a41c5b7a0a21ff4c670ca2b8745d22d1d2b0fc72ccd57b84e242697c0cee6",
+    "400": "ce0e72752591f59540ebb227c8dad75ebd54934b40aa70c0353342a67461bd33"
+   },
+   "official": "https://www.griun.co.kr/fonts/mongtori"
+  },
+  {
+   "id": "k-chai-hwaljjak",
+   "name": "차이 활짝체",
+   "intro": true,
+   "sha256": {
+    "700": "592416fbdf60f920078f1996849e5381f45549e14e788868967c15101194a016",
+    "800": "6c277c0feb5ec377166c29a23c36c175e87c73916741bcf1a8ae0267294bb28f",
+    "500": "8c4c0fce0664217527d61caaf98f3707f0d2be6ec4287371731a5b851c7b1bb6",
+    "400": "c6cc00fb46f22f2de06a4bc003eeb2bb72683c76990f4440f5428701d3d676f4"
+   },
+   "official": "https://www.artistchai.co.kr/#/pride/identity_font"
+  },
+  {
+   "id": "k-chai-rising",
+   "name": "차이 상승체",
+   "intro": true,
+   "sha256": {
+    "300": "6097191d3d36fccaab2953f171980201d0b6f5ed8b9c07484bf8980c1a954fc3",
+    "800": "19431f1ddc2d22f09730685aacb1e4dd4b4bad59fc3defb5a017f01296d93fe3"
+   },
+   "official": "https://www.artistchai.co.kr/#/pride/identity_font"
+  },
+  {
+   "id": "k-stellar-serif",
+   "name": "동서대학교 스텔라체",
+   "intro": true,
+   "sha256": {
+    "400": "6974efe02c62fc7dd4a777a409752b741b263089c9e1a0efb1d7b8c2ce41e160"
+   },
+   "official": "https://stellararts.dongseo.ac.kr/stellarkor/index.php?pCode=MN1000016"
+  },
+  {
+   "id": "e-redaction10",
+   "name": "Redaction 10",
+   "intro": false,
+   "sha256": {
+    "400": "70a916f8d35b34435a7e63c85ef9b08bb25dbabe9a1d480a4f5a6172cf222727",
+    "700": "31e1b68a704e2c921937de2f805d701fc6b31210da7e7b84808767132dedb981"
+   },
+   "official": "https://fonts.google.com/specimen/Redaction%2010"
+  },
+  {
+   "id": "e-redaction35",
+   "name": "Redaction 35",
+   "intro": false,
+   "sha256": {
+    "400": "ed2ca063f26964b72e4dfab68bda6bd2972eaa30a3b6bfe8617a2fe1072193e4",
+    "700": "4395b2b6956daafdc7809302c450c845a42703675c78f1bbd05562174b8e1c13"
+   },
+   "official": "https://fonts.google.com/specimen/Redaction%2035"
+  },
+  {
+   "id": "e-redaction50",
+   "name": "Redaction 50",
+   "intro": false,
+   "sha256": {
+    "400": "21cf460c76edd534c2eaa61ed4a36d29bfaa80416b8198e669b28939cf978619",
+    "700": "a553c6587e129f2a0c4e424d304870235d059b70739548d9b8d145914de00850"
+   },
+   "official": "https://fonts.google.com/specimen/Redaction%2050"
+  },
+  {
+   "id": "e-redaction70",
+   "name": "Redaction 70",
+   "intro": false,
+   "sha256": {
+    "400": "f6179e088100313dd35e03c232078790ca67fa262d3acd16e5f33e2622e2d49b",
+    "700": "bfb6e857f5ef6cc1359f9192f2e21607929d4a88059cf60a2984822442024670"
+   },
+   "official": "https://fonts.google.com/specimen/Redaction%2070"
+  },
+  {
+   "id": "e-caacupeone",
+   "name": "Caacupe One",
+   "intro": false,
+   "sha256": {
+    "400": "2f95e76b7df7f29c722c9bafb248cffd3970d92a19dd6b3f545e6934b64998cd"
+   },
+   "official": "https://fonts.google.com/specimen/Caacupe%20One"
+  },
+  {
+   "id": "e-montenegringothicone",
+   "name": "Montenegrin Gothic One",
+   "intro": false,
+   "sha256": {
+    "400": "9312b0cdbdda50e4663138742e8906501096a12341fa8f8484a81330d292e134"
+   },
+   "official": "https://fonts.google.com/specimen/Montenegrin%20Gothic%20One"
+  },
+  {
+   "id": "e-yuyu",
+   "name": "Yuyu",
+   "intro": false,
+   "sha256": {
+    "400": "5ef97303f294fb1a06ceb3d4855f5fc85c772f22746a977732104349c32834a2"
+   },
+   "official": "https://fonts.google.com/specimen/Yuyu"
+  },
+  {
+   "id": "e-yuyushort",
+   "name": "Yuyu Short",
+   "intro": false,
+   "sha256": {
+    "400": "13bb408857eacc7c0d97abcc6565209b1fd61b8c5de0fa6023d60932e14f129a"
+   },
+   "official": "https://fonts.google.com/specimen/Yuyu%20Short"
+  },
+  {
+   "id": "e-alienblock",
+   "name": "Alien Block",
+   "intro": false,
+   "sha256": {
+    "400": "377e2a998a5b19cd937ab37483a31b17b5b52434c5065ba6751d7a9f38f75a4b"
+   },
+   "official": "https://fonts.google.com/specimen/Alien%20Block"
+  },
+  {
+   "id": "e-pliant",
+   "name": "Pliant",
+   "intro": false,
+   "sha256": {
+    "100": "11cb215c4380f2e7e4cb40e38cf799cba36faf89dae69a688eb7cca6f30f0915",
+    "200": "11cb215c4380f2e7e4cb40e38cf799cba36faf89dae69a688eb7cca6f30f0915",
+    "300": "11cb215c4380f2e7e4cb40e38cf799cba36faf89dae69a688eb7cca6f30f0915",
+    "400": "11cb215c4380f2e7e4cb40e38cf799cba36faf89dae69a688eb7cca6f30f0915",
+    "500": "11cb215c4380f2e7e4cb40e38cf799cba36faf89dae69a688eb7cca6f30f0915",
+    "600": "11cb215c4380f2e7e4cb40e38cf799cba36faf89dae69a688eb7cca6f30f0915",
+    "700": "11cb215c4380f2e7e4cb40e38cf799cba36faf89dae69a688eb7cca6f30f0915",
+    "800": "11cb215c4380f2e7e4cb40e38cf799cba36faf89dae69a688eb7cca6f30f0915",
+    "900": "11cb215c4380f2e7e4cb40e38cf799cba36faf89dae69a688eb7cca6f30f0915"
+   },
+   "official": "https://fonts.google.com/specimen/Pliant"
+  },
+  {
+   "id": "e-akt",
+   "name": "Akt",
+   "intro": false,
+   "sha256": {
+    "100": "3da5013ec56bf5a83cccd1d5601b89fa58a6cda5b3fd0e5f8d18ee3690272c05",
+    "200": "3da5013ec56bf5a83cccd1d5601b89fa58a6cda5b3fd0e5f8d18ee3690272c05",
+    "300": "3da5013ec56bf5a83cccd1d5601b89fa58a6cda5b3fd0e5f8d18ee3690272c05",
+    "400": "3da5013ec56bf5a83cccd1d5601b89fa58a6cda5b3fd0e5f8d18ee3690272c05",
+    "500": "3da5013ec56bf5a83cccd1d5601b89fa58a6cda5b3fd0e5f8d18ee3690272c05",
+    "600": "3da5013ec56bf5a83cccd1d5601b89fa58a6cda5b3fd0e5f8d18ee3690272c05",
+    "700": "3da5013ec56bf5a83cccd1d5601b89fa58a6cda5b3fd0e5f8d18ee3690272c05",
+    "800": "3da5013ec56bf5a83cccd1d5601b89fa58a6cda5b3fd0e5f8d18ee3690272c05",
+    "900": "3da5013ec56bf5a83cccd1d5601b89fa58a6cda5b3fd0e5f8d18ee3690272c05"
+   },
+   "official": "https://fonts.google.com/specimen/Akt"
+  },
+  {
+   "id": "e-finlandicaheadline",
+   "name": "Finlandica Headline",
+   "intro": false,
+   "sha256": {
+    "100": "807735d6aa1f8dfb34c93256d9f696a0573f3c337e166c26666ac17137b3abfc",
+    "200": "807735d6aa1f8dfb34c93256d9f696a0573f3c337e166c26666ac17137b3abfc",
+    "300": "807735d6aa1f8dfb34c93256d9f696a0573f3c337e166c26666ac17137b3abfc",
+    "400": "807735d6aa1f8dfb34c93256d9f696a0573f3c337e166c26666ac17137b3abfc",
+    "500": "807735d6aa1f8dfb34c93256d9f696a0573f3c337e166c26666ac17137b3abfc",
+    "600": "807735d6aa1f8dfb34c93256d9f696a0573f3c337e166c26666ac17137b3abfc",
+    "700": "807735d6aa1f8dfb34c93256d9f696a0573f3c337e166c26666ac17137b3abfc",
+    "800": "807735d6aa1f8dfb34c93256d9f696a0573f3c337e166c26666ac17137b3abfc",
+    "900": "807735d6aa1f8dfb34c93256d9f696a0573f3c337e166c26666ac17137b3abfc"
+   },
+   "official": "https://fonts.google.com/specimen/Finlandica%20Headline"
+  },
+  {
+   "id": "e-strichpunktsans",
+   "name": "Strichpunkt Sans",
+   "intro": false,
+   "sha256": {
+    "400": "fe0d16855fd52eb54300f69ebcbfd0bd0323faf0abd8e112d7e42cee2d2804ea",
+    "500": "fe0d16855fd52eb54300f69ebcbfd0bd0323faf0abd8e112d7e42cee2d2804ea",
+    "600": "fe0d16855fd52eb54300f69ebcbfd0bd0323faf0abd8e112d7e42cee2d2804ea",
+    "700": "fe0d16855fd52eb54300f69ebcbfd0bd0323faf0abd8e112d7e42cee2d2804ea",
+    "800": "fe0d16855fd52eb54300f69ebcbfd0bd0323faf0abd8e112d7e42cee2d2804ea",
+    "900": "fe0d16855fd52eb54300f69ebcbfd0bd0323faf0abd8e112d7e42cee2d2804ea"
+   },
+   "official": "https://fonts.google.com/specimen/Strichpunkt%20Sans"
+  },
+  {
+   "id": "e-mirandasans",
+   "name": "Miranda Sans",
+   "intro": false,
+   "sha256": {
+    "400": "378e5e03484506cab7118e053505b12f531aa9d070960fe17af0c17b6ea48ca8",
+    "500": "378e5e03484506cab7118e053505b12f531aa9d070960fe17af0c17b6ea48ca8",
+    "600": "378e5e03484506cab7118e053505b12f531aa9d070960fe17af0c17b6ea48ca8",
+    "700": "378e5e03484506cab7118e053505b12f531aa9d070960fe17af0c17b6ea48ca8"
+   },
+   "official": "https://fonts.google.com/specimen/Miranda%20Sans"
+  },
+  {
+   "id": "e-sairastencil",
+   "name": "Saira Stencil",
+   "intro": false,
+   "sha256": {
+    "100": "d459062d39d002f22d25348ab0c7d31db63f25a7b43714fe206a3d85bdb91fc7",
+    "200": "d459062d39d002f22d25348ab0c7d31db63f25a7b43714fe206a3d85bdb91fc7",
+    "300": "d459062d39d002f22d25348ab0c7d31db63f25a7b43714fe206a3d85bdb91fc7",
+    "400": "d459062d39d002f22d25348ab0c7d31db63f25a7b43714fe206a3d85bdb91fc7",
+    "500": "d459062d39d002f22d25348ab0c7d31db63f25a7b43714fe206a3d85bdb91fc7",
+    "600": "d459062d39d002f22d25348ab0c7d31db63f25a7b43714fe206a3d85bdb91fc7",
+    "700": "d459062d39d002f22d25348ab0c7d31db63f25a7b43714fe206a3d85bdb91fc7",
+    "800": "d459062d39d002f22d25348ab0c7d31db63f25a7b43714fe206a3d85bdb91fc7",
+    "900": "d459062d39d002f22d25348ab0c7d31db63f25a7b43714fe206a3d85bdb91fc7"
+   },
+   "official": "https://fonts.google.com/specimen/Saira%20Stencil"
+  },
+  {
+   "id": "e-iosevkacharon",
+   "name": "Iosevka Charon",
+   "intro": false,
+   "sha256": {
+    "300": "47bf91a4348e0079f5ddcfe6649f6617e43e663541d8b51c05a512597eca09a2",
+    "400": "a5a85271575eefce115a0c029c787bc8914d0c771bd1fdfc3776b7280a57d047",
+    "500": "fe4236724c45b1fe2073c30c0fb212fcd361a2f6f22c776a777e464fb8917553",
+    "700": "6929f4d263eef34bf72992782b8fd49aaf06a94a3bd02bc418bdc9e25892dbc5"
+   },
+   "official": "https://fonts.google.com/specimen/Iosevka%20Charon"
+  },
+  {
+   "id": "e-betaniapatmos",
+   "name": "Betania Patmos",
+   "intro": false,
+   "sha256": {
+    "400": "80865bcce14817490403dfaf6fd06f85753a8f2b36903d108f102979446dc5d2"
+   },
+   "official": "https://fonts.google.com/specimen/Betania%20Patmos"
+  },
+  {
+   "id": "e-betaniapatmosin",
+   "name": "Betania Patmos In",
+   "intro": false,
+   "sha256": {
+    "400": "56212679126bc724725926529a147c600e6bee751cc5ccf3fee13035f2a84e41"
+   },
+   "official": "https://fonts.google.com/specimen/Betania%20Patmos%20In"
+  },
+  {
+   "id": "e-betaniapatmosingdl",
+   "name": "Betania Patmos In GDL",
+   "intro": false,
+   "sha256": {
+    "400": "732fa9eb8b97b927ac605e083285ab280f5679d40638b6b312bfa3c8131f6e6b"
+   },
+   "official": "https://fonts.google.com/specimen/Betania%20Patmos%20In%20GDL"
+  },
+  {
+   "id": "e-snpro",
+   "name": "SN Pro",
+   "intro": false,
+   "sha256": {
+    "200": "63abf11c85df08dde6cec421c133c723408ee1e5744bb280b660dfd8be3fe061",
+    "300": "63abf11c85df08dde6cec421c133c723408ee1e5744bb280b660dfd8be3fe061",
+    "400": "63abf11c85df08dde6cec421c133c723408ee1e5744bb280b660dfd8be3fe061",
+    "500": "63abf11c85df08dde6cec421c133c723408ee1e5744bb280b660dfd8be3fe061",
+    "600": "63abf11c85df08dde6cec421c133c723408ee1e5744bb280b660dfd8be3fe061",
+    "700": "63abf11c85df08dde6cec421c133c723408ee1e5744bb280b660dfd8be3fe061",
+    "800": "63abf11c85df08dde6cec421c133c723408ee1e5744bb280b660dfd8be3fe061",
+    "900": "63abf11c85df08dde6cec421c133c723408ee1e5744bb280b660dfd8be3fe061"
+   },
+   "official": "https://fonts.google.com/specimen/SN%20Pro"
+  },
+  {
+   "id": "e-amarna",
+   "name": "Amarna",
+   "intro": false,
+   "sha256": {
+    "100": "257f905b7a84302726995daef4aac1bb62c94171b8e29803d2eeb43c3d105bd4",
+    "200": "257f905b7a84302726995daef4aac1bb62c94171b8e29803d2eeb43c3d105bd4",
+    "300": "257f905b7a84302726995daef4aac1bb62c94171b8e29803d2eeb43c3d105bd4",
+    "400": "257f905b7a84302726995daef4aac1bb62c94171b8e29803d2eeb43c3d105bd4",
+    "500": "257f905b7a84302726995daef4aac1bb62c94171b8e29803d2eeb43c3d105bd4",
+    "600": "257f905b7a84302726995daef4aac1bb62c94171b8e29803d2eeb43c3d105bd4",
+    "700": "257f905b7a84302726995daef4aac1bb62c94171b8e29803d2eeb43c3d105bd4"
+   },
+   "official": "https://fonts.google.com/specimen/Amarna"
+  },
+  {
+   "id": "e-bbhbartle",
+   "name": "BBH Bartle",
+   "intro": false,
+   "sha256": {
+    "400": "f0de1a96b31ed2ce012172dd28d4a5a7c3d4c7fdee84f32f311608ec4eca3431"
+   },
+   "official": "https://fonts.google.com/specimen/BBH%20Bartle"
+  },
+  {
+   "id": "e-bbhhegarty",
+   "name": "BBH Hegarty",
+   "intro": false,
+   "sha256": {
+    "400": "34ce60212aa1d835bf44fd61c9fc24092c9e34c1182dd91f2cbf41f69999af21"
+   },
+   "official": "https://fonts.google.com/specimen/BBH%20Hegarty"
+  },
+  {
+   "id": "e-cause",
+   "name": "Cause",
+   "intro": false,
+   "sha256": {
+    "100": "3f6b01fa9cfe6d84948ae903f954effa5cdf37a3ec0e3a67e15276d9ccbf95f2",
+    "200": "3f6b01fa9cfe6d84948ae903f954effa5cdf37a3ec0e3a67e15276d9ccbf95f2",
+    "300": "3f6b01fa9cfe6d84948ae903f954effa5cdf37a3ec0e3a67e15276d9ccbf95f2",
+    "400": "3f6b01fa9cfe6d84948ae903f954effa5cdf37a3ec0e3a67e15276d9ccbf95f2",
+    "500": "3f6b01fa9cfe6d84948ae903f954effa5cdf37a3ec0e3a67e15276d9ccbf95f2",
+    "600": "3f6b01fa9cfe6d84948ae903f954effa5cdf37a3ec0e3a67e15276d9ccbf95f2",
+    "700": "3f6b01fa9cfe6d84948ae903f954effa5cdf37a3ec0e3a67e15276d9ccbf95f2",
+    "800": "3f6b01fa9cfe6d84948ae903f954effa5cdf37a3ec0e3a67e15276d9ccbf95f2",
+    "900": "3f6b01fa9cfe6d84948ae903f954effa5cdf37a3ec0e3a67e15276d9ccbf95f2"
+   },
+   "official": "https://fonts.google.com/specimen/Cause"
+  },
+  {
+   "id": "e-geom",
+   "name": "Geom",
+   "intro": false,
+   "sha256": {
+    "300": "4509ad62e97c2e07c7fbc51180caba092b66fb2967e4de7dcba149ab3beb3b15",
+    "400": "4509ad62e97c2e07c7fbc51180caba092b66fb2967e4de7dcba149ab3beb3b15",
+    "500": "4509ad62e97c2e07c7fbc51180caba092b66fb2967e4de7dcba149ab3beb3b15",
+    "600": "4509ad62e97c2e07c7fbc51180caba092b66fb2967e4de7dcba149ab3beb3b15",
+    "700": "4509ad62e97c2e07c7fbc51180caba092b66fb2967e4de7dcba149ab3beb3b15",
+    "800": "4509ad62e97c2e07c7fbc51180caba092b66fb2967e4de7dcba149ab3beb3b15",
+    "900": "4509ad62e97c2e07c7fbc51180caba092b66fb2967e4de7dcba149ab3beb3b15"
+   },
+   "official": "https://fonts.google.com/specimen/Geom"
+  },
+  {
+   "id": "e-lilex",
+   "name": "Lilex",
+   "intro": false,
+   "sha256": {
+    "100": "ac99facd1db106a77d662a8285d97f1f241fb1f5316a41f8ceee8279b4750d82",
+    "200": "ac99facd1db106a77d662a8285d97f1f241fb1f5316a41f8ceee8279b4750d82",
+    "300": "ac99facd1db106a77d662a8285d97f1f241fb1f5316a41f8ceee8279b4750d82",
+    "400": "ac99facd1db106a77d662a8285d97f1f241fb1f5316a41f8ceee8279b4750d82",
+    "500": "ac99facd1db106a77d662a8285d97f1f241fb1f5316a41f8ceee8279b4750d82",
+    "600": "ac99facd1db106a77d662a8285d97f1f241fb1f5316a41f8ceee8279b4750d82",
+    "700": "ac99facd1db106a77d662a8285d97f1f241fb1f5316a41f8ceee8279b4750d82"
+   },
+   "official": "https://fonts.google.com/specimen/Lilex"
+  },
+  {
+   "id": "e-sekuya",
+   "name": "Sekuya",
+   "intro": false,
+   "sha256": {
+    "400": "88d8f98973abd22df4660a2b64b9ad775a63b317010025069cd0738617221a72"
+   },
+   "official": "https://fonts.google.com/specimen/Sekuya"
+  },
+  {
+   "id": "e-stacksansnotch",
+   "name": "Stack Sans Notch",
+   "intro": false,
+   "sha256": {
+    "200": "95ffd7f11127cce2f7c16017b0538498850183c58467b57d15a31e9613be3a40",
+    "300": "95ffd7f11127cce2f7c16017b0538498850183c58467b57d15a31e9613be3a40",
+    "400": "95ffd7f11127cce2f7c16017b0538498850183c58467b57d15a31e9613be3a40",
+    "500": "95ffd7f11127cce2f7c16017b0538498850183c58467b57d15a31e9613be3a40",
+    "600": "95ffd7f11127cce2f7c16017b0538498850183c58467b57d15a31e9613be3a40",
+    "700": "95ffd7f11127cce2f7c16017b0538498850183c58467b57d15a31e9613be3a40"
+   },
+   "official": "https://fonts.google.com/specimen/Stack%20Sans%20Notch"
+  },
+  {
+   "id": "e-momotrustdisplay",
+   "name": "Momo Trust Display",
+   "intro": false,
+   "sha256": {
+    "400": "f10dcc94ccc58c6a1c538d18f53008ac7d02a9e1e54b6b7cfd219a01d56ec0d3"
+   },
+   "official": "https://fonts.google.com/specimen/Momo%20Trust%20Display"
+  },
+  {
+   "id": "e-momotrustsans",
+   "name": "Momo Trust Sans",
+   "intro": false,
+   "sha256": {
+    "200": "c29f50ffe3aa991ec7d02d8b37d2bc8b0cca1bf296e7b04023a819e6c1e91611",
+    "300": "c29f50ffe3aa991ec7d02d8b37d2bc8b0cca1bf296e7b04023a819e6c1e91611",
+    "400": "c29f50ffe3aa991ec7d02d8b37d2bc8b0cca1bf296e7b04023a819e6c1e91611",
+    "500": "c29f50ffe3aa991ec7d02d8b37d2bc8b0cca1bf296e7b04023a819e6c1e91611",
+    "600": "c29f50ffe3aa991ec7d02d8b37d2bc8b0cca1bf296e7b04023a819e6c1e91611",
+    "700": "c29f50ffe3aa991ec7d02d8b37d2bc8b0cca1bf296e7b04023a819e6c1e91611",
+    "800": "c29f50ffe3aa991ec7d02d8b37d2bc8b0cca1bf296e7b04023a819e6c1e91611"
+   },
+   "official": "https://fonts.google.com/specimen/Momo%20Trust%20Sans"
+  },
+  {
+   "id": "e-susemono",
+   "name": "SUSE Mono",
+   "intro": false,
+   "sha256": {
+    "100": "d1ad49b5aa76a3136046ff0fde4918e01d895fecb703cea6390d2be3166579d2",
+    "200": "d1ad49b5aa76a3136046ff0fde4918e01d895fecb703cea6390d2be3166579d2",
+    "300": "d1ad49b5aa76a3136046ff0fde4918e01d895fecb703cea6390d2be3166579d2",
+    "400": "d1ad49b5aa76a3136046ff0fde4918e01d895fecb703cea6390d2be3166579d2",
+    "500": "d1ad49b5aa76a3136046ff0fde4918e01d895fecb703cea6390d2be3166579d2",
+    "600": "d1ad49b5aa76a3136046ff0fde4918e01d895fecb703cea6390d2be3166579d2",
+    "700": "d1ad49b5aa76a3136046ff0fde4918e01d895fecb703cea6390d2be3166579d2",
+    "800": "d1ad49b5aa76a3136046ff0fde4918e01d895fecb703cea6390d2be3166579d2"
+   },
+   "official": "https://fonts.google.com/specimen/SUSE%20Mono"
+  },
+  {
+   "id": "e-bitcountgriddoubleink",
+   "name": "Bitcount Grid Double Ink",
+   "intro": false,
+   "sha256": {
+    "100": "6da42b0c3bef339d827afcb4f8bf3aa90b780b18cfe752e468771757d5a42c4c",
+    "200": "6da42b0c3bef339d827afcb4f8bf3aa90b780b18cfe752e468771757d5a42c4c",
+    "300": "6da42b0c3bef339d827afcb4f8bf3aa90b780b18cfe752e468771757d5a42c4c",
+    "400": "6da42b0c3bef339d827afcb4f8bf3aa90b780b18cfe752e468771757d5a42c4c",
+    "500": "6da42b0c3bef339d827afcb4f8bf3aa90b780b18cfe752e468771757d5a42c4c",
+    "600": "6da42b0c3bef339d827afcb4f8bf3aa90b780b18cfe752e468771757d5a42c4c",
+    "700": "6da42b0c3bef339d827afcb4f8bf3aa90b780b18cfe752e468771757d5a42c4c",
+    "800": "6da42b0c3bef339d827afcb4f8bf3aa90b780b18cfe752e468771757d5a42c4c",
+    "900": "6da42b0c3bef339d827afcb4f8bf3aa90b780b18cfe752e468771757d5a42c4c"
+   },
+   "official": "https://fonts.google.com/specimen/Bitcount%20Grid%20Double%20Ink"
+  },
+  {
+   "id": "e-libron",
+   "name": "Libron",
+   "intro": false,
+   "sha256": {
+    "400": "ac13417bc998f061bd1ab21a0dfde690f551592c1b2f298234b3e59ec7ff9780",
+    "700": "4c7cbd6787d1e03dd80a028c7ff6cef60d2e2a72eecc0209a673cd7d30e41d63"
+   },
+   "official": "https://github.com/nicoverbruggen/libron"
+  }
+ ],
+ "holds": [
+  "그리운 향기·향수: PostScript 이름 충돌",
+  "말모이: 상업 이용·재배포 원문 미확인",
+  "Flor de Ruina: 제작자 README 별도 CUTE 조건",
+  "OKTICON 4종: 원본 다운로드 미확보",
+  "Interlope·Letters: 원본 파일 미확보"
+ ]
+}

@@ -806,3 +806,10 @@ collection_blocks.json + collection_policy.py를 수집 병합/후보 내보내�
 - 2026-11-20 캐릭터 히어로 높이 약 30% 축소: 데스크톱 기본 전체 826→586px, 메인 패널 500→338px. 소개 여백·썸네일 높이 축소, 이동 버튼을 순위 옆으로 배치. 모바일 이미지 340→238px, 영상 영역 510→364px. 영상은 최소 200px 플레이어 높이와 2칸 배치 유지; 모바일 전면 이미지 겹침 없음 확인.
 
 - 2026-11-20 캐릭터 히어로 컬러 글로우 제거. 전면 캐릭터에는 0 5px 6px / 14% 드롭 섀도만 적용.
+
+### 2026-12-02 font expansion: 101 verified entries
+- KO 68: Griun 65 (exclude perfume/perfume-1), Chai Hwaljjak/Rising, Stellar Serif. Introduction-only static specimens and official download pages; no restricted font files published. Stellar BI/CI prohibited; Chai original-preservation and redistribution conditions; Griun file redistribution prohibited.
+- EN 33: 32 unregistered Google Fonts families/variants plus Libron. Official original TTF/WOFF2 unchanged with complete OFL notices. Mirror commit 980dab81f8ce55d97051098899ab4d3307d96f59. Unknown release dates left blank.
+- Updated installer/PostScript aliases, document scanner catalogue and image scanner catalogue. New protected fonts use local-installed comparison mode, with no public font URL; no new image signature training in this task.
+- Verified 41 public originals by SHA-256 and CORS, 100 official source URLs; Chrome passed 140 font weights and 68 static specimens.
+- Audit: /Volumes/AI_dev/web/output/font-register-round2-20261202/. Holds: Griun Perfume pair (PS collision), Malmoi (unclear terms), Flor de Ruina (additional CUTE terms), OKTICON four (official download blocked by Chrome), Interlope/Letters (originals not acquired).
