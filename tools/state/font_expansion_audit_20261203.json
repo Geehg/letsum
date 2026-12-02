@@ -1,0 +1,171 @@
+{
+ "date": "2026-12-03",
+ "families": 13,
+ "ko": 1,
+ "en": 12,
+ "weights": 50,
+ "originalFileVerification": "17 selected original TTF files parsed; Chrome FontFace loaded and rendered all 50 weight choices; contact sheets and Hangul preview visually reviewed",
+ "files": [
+  {
+   "id": "e-asimovian",
+   "name": "Asimovian",
+   "intro": false,
+   "sha256": {
+    "400": "0ca907ed08a2d43785fabdda6be798771cce01df266e6c42a8dd28b7c36ea5df"
+   },
+   "official": "https://fonts.google.com/specimen/Asimovian"
+  },
+  {
+   "id": "e-cossettetexte",
+   "name": "Cossette Texte",
+   "intro": false,
+   "sha256": {
+    "400": "7375a5cbf8fa78165a14e8ef5fa8074eab5c5553d1ef2fddd6fa77e8ef6e81a6",
+    "700": "0b1bdc34c0cd001e2f84d507c87f990c21c1ce5034b448bf201d6f074313b190"
+   },
+   "official": "https://fonts.google.com/specimen/Cossette%20Texte"
+  },
+  {
+   "id": "e-cossettetitre",
+   "name": "Cossette Titre",
+   "intro": false,
+   "sha256": {
+    "400": "552ee5848f2afd5abdf52f6ec7896a4aa443aaadd68fa5d5048e5788f0850f00",
+    "700": "05635008898dd896df9da3daf04312e22ba59db5774bc091dc2680a20ca571bb"
+   },
+   "official": "https://fonts.google.com/specimen/Cossette%20Titre"
+  },
+  {
+   "id": "e-epundasans",
+   "name": "Epunda Sans",
+   "intro": false,
+   "sha256": {
+    "300": "5b66232f4da371c82f22c5c4fd50ef99d46c1511e9a23a757e085e3060c2b0c0",
+    "400": "5b66232f4da371c82f22c5c4fd50ef99d46c1511e9a23a757e085e3060c2b0c0",
+    "500": "5b66232f4da371c82f22c5c4fd50ef99d46c1511e9a23a757e085e3060c2b0c0",
+    "600": "5b66232f4da371c82f22c5c4fd50ef99d46c1511e9a23a757e085e3060c2b0c0",
+    "700": "5b66232f4da371c82f22c5c4fd50ef99d46c1511e9a23a757e085e3060c2b0c0",
+    "800": "5b66232f4da371c82f22c5c4fd50ef99d46c1511e9a23a757e085e3060c2b0c0",
+    "900": "5b66232f4da371c82f22c5c4fd50ef99d46c1511e9a23a757e085e3060c2b0c0"
+   },
+   "official": "https://fonts.google.com/specimen/Epunda%20Sans"
+  },
+  {
+   "id": "e-epundaslab",
+   "name": "Epunda Slab",
+   "intro": false,
+   "sha256": {
+    "300": "a0e338c2514c6f6511466131b1dfb2cc20d03dfd408bbcd759fbca8ad3b1210c",
+    "400": "a0e338c2514c6f6511466131b1dfb2cc20d03dfd408bbcd759fbca8ad3b1210c",
+    "500": "a0e338c2514c6f6511466131b1dfb2cc20d03dfd408bbcd759fbca8ad3b1210c",
+    "600": "a0e338c2514c6f6511466131b1dfb2cc20d03dfd408bbcd759fbca8ad3b1210c",
+    "700": "a0e338c2514c6f6511466131b1dfb2cc20d03dfd408bbcd759fbca8ad3b1210c",
+    "800": "a0e338c2514c6f6511466131b1dfb2cc20d03dfd408bbcd759fbca8ad3b1210c",
+    "900": "a0e338c2514c6f6511466131b1dfb2cc20d03dfd408bbcd759fbca8ad3b1210c"
+   },
+   "official": "https://fonts.google.com/specimen/Epunda%20Slab"
+  },
+  {
+   "id": "e-hiburmono",
+   "name": "Hibur Mono",
+   "intro": false,
+   "sha256": {
+    "400": "b53037ea7a7610a99fda2b1eaf29cabcf19225f4c9b97f635d2ae6ff00bcd8bb"
+   },
+   "official": "https://fonts.google.com/specimen/Hibur%20Mono"
+  },
+  {
+   "id": "e-intelonemono",
+   "name": "Intel One Mono",
+   "intro": false,
+   "sha256": {
+    "300": "e5354cc14c6f9299c06a81b76760a5d2a20cee56466b88d6b6fc6aa295694779",
+    "400": "e5354cc14c6f9299c06a81b76760a5d2a20cee56466b88d6b6fc6aa295694779",
+    "500": "e5354cc14c6f9299c06a81b76760a5d2a20cee56466b88d6b6fc6aa295694779",
+    "600": "e5354cc14c6f9299c06a81b76760a5d2a20cee56466b88d6b6fc6aa295694779",
+    "700": "e5354cc14c6f9299c06a81b76760a5d2a20cee56466b88d6b6fc6aa295694779"
+   },
+   "official": "https://fonts.google.com/specimen/Intel%20One%20Mono"
+  },
+  {
+   "id": "e-libertinussans",
+   "name": "Libertinus Sans",
+   "intro": false,
+   "sha256": {
+    "400": "2d261d21add710a08b2ffbd89072d7fd2f29a19582e872da4b8f8f6d622cd78b",
+    "700": "92e1e56b0d949241c400e3bca9a772a5318d3b49de7c5f7ccff0413d1a4cc339"
+   },
+   "official": "https://fonts.google.com/specimen/Libertinus%20Sans"
+  },
+  {
+   "id": "e-mozillatext",
+   "name": "Mozilla Text",
+   "intro": false,
+   "sha256": {
+    "200": "a74b1a5c77811bab140c8c30b02adea4f6a90fe8811c669c52541dd78f5c5e87",
+    "300": "a74b1a5c77811bab140c8c30b02adea4f6a90fe8811c669c52541dd78f5c5e87",
+    "400": "a74b1a5c77811bab140c8c30b02adea4f6a90fe8811c669c52541dd78f5c5e87",
+    "500": "a74b1a5c77811bab140c8c30b02adea4f6a90fe8811c669c52541dd78f5c5e87",
+    "600": "a74b1a5c77811bab140c8c30b02adea4f6a90fe8811c669c52541dd78f5c5e87",
+    "700": "a74b1a5c77811bab140c8c30b02adea4f6a90fe8811c669c52541dd78f5c5e87"
+   },
+   "official": "https://fonts.google.com/specimen/Mozilla%20Text"
+  },
+  {
+   "id": "e-tasaexplorer",
+   "name": "TASA Explorer",
+   "intro": false,
+   "sha256": {
+    "400": "118a786cfc37bda16d1c5650085523b7f3ef4d49b8d366b89c1c800aee876cc2",
+    "500": "118a786cfc37bda16d1c5650085523b7f3ef4d49b8d366b89c1c800aee876cc2",
+    "600": "118a786cfc37bda16d1c5650085523b7f3ef4d49b8d366b89c1c800aee876cc2",
+    "700": "118a786cfc37bda16d1c5650085523b7f3ef4d49b8d366b89c1c800aee876cc2",
+    "800": "118a786cfc37bda16d1c5650085523b7f3ef4d49b8d366b89c1c800aee876cc2"
+   },
+   "official": "https://fonts.google.com/specimen/TASA%20Explorer"
+  },
+  {
+   "id": "e-tasaorbiter",
+   "name": "TASA Orbiter",
+   "intro": false,
+   "sha256": {
+    "400": "7126649ec754cd651eff02dfb01b1e9aa834419efb6af0a7f5fc57f63e5759f5",
+    "500": "7126649ec754cd651eff02dfb01b1e9aa834419efb6af0a7f5fc57f63e5759f5",
+    "600": "7126649ec754cd651eff02dfb01b1e9aa834419efb6af0a7f5fc57f63e5759f5",
+    "700": "7126649ec754cd651eff02dfb01b1e9aa834419efb6af0a7f5fc57f63e5759f5",
+    "800": "7126649ec754cd651eff02dfb01b1e9aa834419efb6af0a7f5fc57f63e5759f5"
+   },
+   "official": "https://fonts.google.com/specimen/TASA%20Orbiter"
+  },
+  {
+   "id": "e-vendsans",
+   "name": "Vend Sans",
+   "intro": false,
+   "sha256": {
+    "300": "2cb848ca14258afcffc47b1e63ab7d562de915f0de5fe7a68079633880565d36",
+    "400": "2cb848ca14258afcffc47b1e63ab7d562de915f0de5fe7a68079633880565d36",
+    "500": "2cb848ca14258afcffc47b1e63ab7d562de915f0de5fe7a68079633880565d36",
+    "600": "2cb848ca14258afcffc47b1e63ab7d562de915f0de5fe7a68079633880565d36",
+    "700": "2cb848ca14258afcffc47b1e63ab7d562de915f0de5fe7a68079633880565d36"
+   },
+   "official": "https://fonts.google.com/specimen/Vend%20Sans"
+  },
+  {
+   "id": "k-modu-dunggeul-pen",
+   "name": "모두의 둥글펜",
+   "intro": false,
+   "sha256": {
+    "400": "f01c04c6ecd434cb3e27d12fd3e3f0cdb725c5c95b167cb2ef1a268a022ca8cb",
+    "700": "1a5afd482f14022787be19c9766c3f382e9a41c1491d56ec0220d3aa644c42f8"
+   },
+   "official": "https://github.com/yskim3271/modu-font-skill/releases/tag/fonts-v1.100"
+  }
+ ],
+ "holds": [
+  "학교안심 소우주·더하기펜·가지롱히·오묘미: 공식 다운로드의 소속 설문에 임의 응답하지 않고 보류"
+ ],
+ "limitations": [
+  "모두의 둥글펜 v1.100 실제 한글 윤곽 2338자. 전체 한글 지원 아님.",
+  "출시일 미확인: 등록일이나 Google Fonts 추가일을 출시일로 사용하지 않음."
+ ]
+}

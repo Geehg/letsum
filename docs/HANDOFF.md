@@ -813,3 +813,13 @@ collection_blocks.json + collection_policy.py를 수집 병합/후보 내보내�
 - Updated installer/PostScript aliases, document scanner catalogue and image scanner catalogue. New protected fonts use local-installed comparison mode, with no public font URL; no new image signature training in this task.
 - Verified 41 public originals by SHA-256 and CORS, 100 official source URLs; Chrome passed 140 font weights and 68 static specimens.
 - Audit: /Volumes/AI_dev/web/output/font-register-round2-20261202/. Holds: Griun Perfume pair (PS collision), Malmoi (unclear terms), Flor de Ruina (additional CUTE terms), OKTICON four (official download blocked by Chrome), Interlope/Letters (originals not acquired).
+
+## 2026-12-03 — 추가 조사: 원본 OFL 13종
+
+- 한글 **모두의 둥글펜**(공식 fonts-v1.100, Regular/Bold) + 영문 **Asimovian, Cossette Texte, Cossette Titre, Epunda Sans, Epunda Slab, Hibur Mono, Intel One Mono, Libertinus Sans, Mozilla Text, TASA Explorer, TASA Orbiter, Vend Sans** 등록. 기존 이름·PostScript 이름과 중복 없음.
+- 총 50개 정체 굵기 선택, 실제 원본 TTF 17개를 무변환 미러링하고 각 패밀리 OFL 전문 보존. Intel One Mono RFN `Intel` 유지. 영문 이탤릭은 이번 미리보기 선택 대상 아님. 다운로드는 제작자 GitHub/Google Fonts 공식 페이지 우선.
+- 모두의 둥글펜은 실제 한글 윤곽 2,338자, 전체 한글 지원 아님. cov·설명·글자 지원 자료에 제한 명시. 출시일은 미확인으로 비움. Google Fonts 추가일을 출시일로 사용하지 않음.
+- 프로그램 이름표·문서 폰트 스캐너 카탈로그 동기화. 모두의 둥글펜 2굵기 이미지 스캐너 윤곽 인덱스 추가. 이미지 스캐너 인덱스 갱신 시 기존 나눔 에코 700/800 미지원 경고는 이번 추가와 무관한 기존 상태.
+- 파일 구조·지원 글자 검사, 견본 시각 검수, Chrome 원본 50/50 및 공개 미러 50/50 로드·실제 렌더링 통과. 공개 원본/라이선스 30개 해시·CORS 확인. 공식 페이지 13곳 HTTP 200.
+- 학교안심 소우주·더하기펜·가지롱히·오묘미는 미등록 후보이나 공식 다운로드가 소속·이용 설문을 요구해 임의 응답 없이 보류. 공식 파일 미확보로 등록하지 않음.
+- 조사·검증 기록: `/Volumes/AI_dev/web/output/font-register-20261203/`, 저장소 감사 기록 `tools/state/font_expansion_audit_20261203.json`.

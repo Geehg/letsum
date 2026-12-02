@@ -10898,5 +10898,291 @@
    "400": "ac13417bc998f061bd1ab21a0dfde690f551592c1b2f298234b3e59ec7ff9780",
    "700": "4c7cbd6787d1e03dd80a028c7ff6cef60d2e2a72eecc0209a673cd7d30e41d63"
   }
+ },
+ "e-asimovian": {
+  "name": "Asimovian",
+  "en": "Asimovian",
+  "page": "https://fonts.google.com/specimen/Asimovian",
+  "license": "공식 원본 OFL 1.1",
+  "weights": {
+   "400": "https://geehg.github.io/letsum-mirror/webfonts/e-asimovian/400.ttf"
+  },
+  "source_files": [
+   "asimovian--Asimovian-Regular.ttf"
+  ],
+  "originalUnmodified": true,
+  "sha256": {
+   "400": "0ca907ed08a2d43785fabdda6be798771cce01df266e6c42a8dd28b7c36ea5df"
+  }
+ },
+ "e-cossettetexte": {
+  "name": "Cossette Texte",
+  "en": "Cossette Texte",
+  "page": "https://fonts.google.com/specimen/Cossette%20Texte",
+  "license": "공식 원본 OFL 1.1",
+  "weights": {
+   "400": "https://geehg.github.io/letsum-mirror/webfonts/e-cossettetexte/400.ttf",
+   "700": "https://geehg.github.io/letsum-mirror/webfonts/e-cossettetexte/700.ttf"
+  },
+  "source_files": [
+   "cossettetexte--CossetteTexte-Bold.ttf",
+   "cossettetexte--CossetteTexte-Regular.ttf"
+  ],
+  "originalUnmodified": true,
+  "sha256": {
+   "400": "7375a5cbf8fa78165a14e8ef5fa8074eab5c5553d1ef2fddd6fa77e8ef6e81a6",
+   "700": "0b1bdc34c0cd001e2f84d507c87f990c21c1ce5034b448bf201d6f074313b190"
+  }
+ },
+ "e-cossettetitre": {
+  "name": "Cossette Titre",
+  "en": "Cossette Titre",
+  "page": "https://fonts.google.com/specimen/Cossette%20Titre",
+  "license": "공식 원본 OFL 1.1",
+  "weights": {
+   "400": "https://geehg.github.io/letsum-mirror/webfonts/e-cossettetitre/400.ttf",
+   "700": "https://geehg.github.io/letsum-mirror/webfonts/e-cossettetitre/700.ttf"
+  },
+  "source_files": [
+   "cossettetitre--CossetteTitre-Bold.ttf",
+   "cossettetitre--CossetteTitre-Regular.ttf"
+  ],
+  "originalUnmodified": true,
+  "sha256": {
+   "400": "552ee5848f2afd5abdf52f6ec7896a4aa443aaadd68fa5d5048e5788f0850f00",
+   "700": "05635008898dd896df9da3daf04312e22ba59db5774bc091dc2680a20ca571bb"
+  }
+ },
+ "e-epundasans": {
+  "name": "Epunda Sans",
+  "en": "Epunda Sans",
+  "page": "https://fonts.google.com/specimen/Epunda%20Sans",
+  "license": "공식 원본 OFL 1.1",
+  "weights": {
+   "300": "https://geehg.github.io/letsum-mirror/webfonts/e-epundasans/variable.ttf",
+   "400": "https://geehg.github.io/letsum-mirror/webfonts/e-epundasans/variable.ttf",
+   "500": "https://geehg.github.io/letsum-mirror/webfonts/e-epundasans/variable.ttf",
+   "600": "https://geehg.github.io/letsum-mirror/webfonts/e-epundasans/variable.ttf",
+   "700": "https://geehg.github.io/letsum-mirror/webfonts/e-epundasans/variable.ttf",
+   "800": "https://geehg.github.io/letsum-mirror/webfonts/e-epundasans/variable.ttf",
+   "900": "https://geehg.github.io/letsum-mirror/webfonts/e-epundasans/variable.ttf"
+  },
+  "source_files": [
+   "epundasans--EpundaSans[wght].ttf"
+  ],
+  "originalUnmodified": true,
+  "sha256": {
+   "300": "5b66232f4da371c82f22c5c4fd50ef99d46c1511e9a23a757e085e3060c2b0c0",
+   "400": "5b66232f4da371c82f22c5c4fd50ef99d46c1511e9a23a757e085e3060c2b0c0",
+   "500": "5b66232f4da371c82f22c5c4fd50ef99d46c1511e9a23a757e085e3060c2b0c0",
+   "600": "5b66232f4da371c82f22c5c4fd50ef99d46c1511e9a23a757e085e3060c2b0c0",
+   "700": "5b66232f4da371c82f22c5c4fd50ef99d46c1511e9a23a757e085e3060c2b0c0",
+   "800": "5b66232f4da371c82f22c5c4fd50ef99d46c1511e9a23a757e085e3060c2b0c0",
+   "900": "5b66232f4da371c82f22c5c4fd50ef99d46c1511e9a23a757e085e3060c2b0c0"
+  }
+ },
+ "e-epundaslab": {
+  "name": "Epunda Slab",
+  "en": "Epunda Slab",
+  "page": "https://fonts.google.com/specimen/Epunda%20Slab",
+  "license": "공식 원본 OFL 1.1",
+  "weights": {
+   "300": "https://geehg.github.io/letsum-mirror/webfonts/e-epundaslab/variable.ttf",
+   "400": "https://geehg.github.io/letsum-mirror/webfonts/e-epundaslab/variable.ttf",
+   "500": "https://geehg.github.io/letsum-mirror/webfonts/e-epundaslab/variable.ttf",
+   "600": "https://geehg.github.io/letsum-mirror/webfonts/e-epundaslab/variable.ttf",
+   "700": "https://geehg.github.io/letsum-mirror/webfonts/e-epundaslab/variable.ttf",
+   "800": "https://geehg.github.io/letsum-mirror/webfonts/e-epundaslab/variable.ttf",
+   "900": "https://geehg.github.io/letsum-mirror/webfonts/e-epundaslab/variable.ttf"
+  },
+  "source_files": [
+   "epundaslab--EpundaSlab[wght].ttf"
+  ],
+  "originalUnmodified": true,
+  "sha256": {
+   "300": "a0e338c2514c6f6511466131b1dfb2cc20d03dfd408bbcd759fbca8ad3b1210c",
+   "400": "a0e338c2514c6f6511466131b1dfb2cc20d03dfd408bbcd759fbca8ad3b1210c",
+   "500": "a0e338c2514c6f6511466131b1dfb2cc20d03dfd408bbcd759fbca8ad3b1210c",
+   "600": "a0e338c2514c6f6511466131b1dfb2cc20d03dfd408bbcd759fbca8ad3b1210c",
+   "700": "a0e338c2514c6f6511466131b1dfb2cc20d03dfd408bbcd759fbca8ad3b1210c",
+   "800": "a0e338c2514c6f6511466131b1dfb2cc20d03dfd408bbcd759fbca8ad3b1210c",
+   "900": "a0e338c2514c6f6511466131b1dfb2cc20d03dfd408bbcd759fbca8ad3b1210c"
+  }
+ },
+ "e-hiburmono": {
+  "name": "Hibur Mono",
+  "en": "Hibur Mono",
+  "page": "https://fonts.google.com/specimen/Hibur%20Mono",
+  "license": "공식 원본 OFL 1.1",
+  "weights": {
+   "400": "https://geehg.github.io/letsum-mirror/webfonts/e-hiburmono/400.ttf"
+  },
+  "source_files": [
+   "hiburmono--HiburMono-Regular.ttf"
+  ],
+  "originalUnmodified": true,
+  "sha256": {
+   "400": "b53037ea7a7610a99fda2b1eaf29cabcf19225f4c9b97f635d2ae6ff00bcd8bb"
+  }
+ },
+ "e-intelonemono": {
+  "name": "Intel One Mono",
+  "en": "Intel One Mono",
+  "page": "https://fonts.google.com/specimen/Intel%20One%20Mono",
+  "license": "공식 원본 OFL 1.1",
+  "weights": {
+   "300": "https://geehg.github.io/letsum-mirror/webfonts/e-intelonemono/variable.ttf",
+   "400": "https://geehg.github.io/letsum-mirror/webfonts/e-intelonemono/variable.ttf",
+   "500": "https://geehg.github.io/letsum-mirror/webfonts/e-intelonemono/variable.ttf",
+   "600": "https://geehg.github.io/letsum-mirror/webfonts/e-intelonemono/variable.ttf",
+   "700": "https://geehg.github.io/letsum-mirror/webfonts/e-intelonemono/variable.ttf"
+  },
+  "source_files": [
+   "intelonemono--IntelOneMono[wght].ttf"
+  ],
+  "originalUnmodified": true,
+  "sha256": {
+   "300": "e5354cc14c6f9299c06a81b76760a5d2a20cee56466b88d6b6fc6aa295694779",
+   "400": "e5354cc14c6f9299c06a81b76760a5d2a20cee56466b88d6b6fc6aa295694779",
+   "500": "e5354cc14c6f9299c06a81b76760a5d2a20cee56466b88d6b6fc6aa295694779",
+   "600": "e5354cc14c6f9299c06a81b76760a5d2a20cee56466b88d6b6fc6aa295694779",
+   "700": "e5354cc14c6f9299c06a81b76760a5d2a20cee56466b88d6b6fc6aa295694779"
+  }
+ },
+ "e-libertinussans": {
+  "name": "Libertinus Sans",
+  "en": "Libertinus Sans",
+  "page": "https://fonts.google.com/specimen/Libertinus%20Sans",
+  "license": "공식 원본 OFL 1.1",
+  "weights": {
+   "400": "https://geehg.github.io/letsum-mirror/webfonts/e-libertinussans/400.ttf",
+   "700": "https://geehg.github.io/letsum-mirror/webfonts/e-libertinussans/700.ttf"
+  },
+  "source_files": [
+   "libertinussans--LibertinusSans-Bold.ttf",
+   "libertinussans--LibertinusSans-Regular.ttf"
+  ],
+  "originalUnmodified": true,
+  "sha256": {
+   "400": "2d261d21add710a08b2ffbd89072d7fd2f29a19582e872da4b8f8f6d622cd78b",
+   "700": "92e1e56b0d949241c400e3bca9a772a5318d3b49de7c5f7ccff0413d1a4cc339"
+  }
+ },
+ "e-mozillatext": {
+  "name": "Mozilla Text",
+  "en": "Mozilla Text",
+  "page": "https://fonts.google.com/specimen/Mozilla%20Text",
+  "license": "공식 원본 OFL 1.1",
+  "weights": {
+   "200": "https://geehg.github.io/letsum-mirror/webfonts/e-mozillatext/variable.ttf",
+   "300": "https://geehg.github.io/letsum-mirror/webfonts/e-mozillatext/variable.ttf",
+   "400": "https://geehg.github.io/letsum-mirror/webfonts/e-mozillatext/variable.ttf",
+   "500": "https://geehg.github.io/letsum-mirror/webfonts/e-mozillatext/variable.ttf",
+   "600": "https://geehg.github.io/letsum-mirror/webfonts/e-mozillatext/variable.ttf",
+   "700": "https://geehg.github.io/letsum-mirror/webfonts/e-mozillatext/variable.ttf"
+  },
+  "source_files": [
+   "mozillatext--MozillaText[wght].ttf"
+  ],
+  "originalUnmodified": true,
+  "sha256": {
+   "200": "a74b1a5c77811bab140c8c30b02adea4f6a90fe8811c669c52541dd78f5c5e87",
+   "300": "a74b1a5c77811bab140c8c30b02adea4f6a90fe8811c669c52541dd78f5c5e87",
+   "400": "a74b1a5c77811bab140c8c30b02adea4f6a90fe8811c669c52541dd78f5c5e87",
+   "500": "a74b1a5c77811bab140c8c30b02adea4f6a90fe8811c669c52541dd78f5c5e87",
+   "600": "a74b1a5c77811bab140c8c30b02adea4f6a90fe8811c669c52541dd78f5c5e87",
+   "700": "a74b1a5c77811bab140c8c30b02adea4f6a90fe8811c669c52541dd78f5c5e87"
+  }
+ },
+ "e-tasaexplorer": {
+  "name": "TASA Explorer",
+  "en": "TASA Explorer",
+  "page": "https://fonts.google.com/specimen/TASA%20Explorer",
+  "license": "공식 원본 OFL 1.1",
+  "weights": {
+   "400": "https://geehg.github.io/letsum-mirror/webfonts/e-tasaexplorer/variable.ttf",
+   "500": "https://geehg.github.io/letsum-mirror/webfonts/e-tasaexplorer/variable.ttf",
+   "600": "https://geehg.github.io/letsum-mirror/webfonts/e-tasaexplorer/variable.ttf",
+   "700": "https://geehg.github.io/letsum-mirror/webfonts/e-tasaexplorer/variable.ttf",
+   "800": "https://geehg.github.io/letsum-mirror/webfonts/e-tasaexplorer/variable.ttf"
+  },
+  "source_files": [
+   "tasaexplorer--TASAExplorer[wght].ttf"
+  ],
+  "originalUnmodified": true,
+  "sha256": {
+   "400": "118a786cfc37bda16d1c5650085523b7f3ef4d49b8d366b89c1c800aee876cc2",
+   "500": "118a786cfc37bda16d1c5650085523b7f3ef4d49b8d366b89c1c800aee876cc2",
+   "600": "118a786cfc37bda16d1c5650085523b7f3ef4d49b8d366b89c1c800aee876cc2",
+   "700": "118a786cfc37bda16d1c5650085523b7f3ef4d49b8d366b89c1c800aee876cc2",
+   "800": "118a786cfc37bda16d1c5650085523b7f3ef4d49b8d366b89c1c800aee876cc2"
+  }
+ },
+ "e-tasaorbiter": {
+  "name": "TASA Orbiter",
+  "en": "TASA Orbiter",
+  "page": "https://fonts.google.com/specimen/TASA%20Orbiter",
+  "license": "공식 원본 OFL 1.1",
+  "weights": {
+   "400": "https://geehg.github.io/letsum-mirror/webfonts/e-tasaorbiter/variable.ttf",
+   "500": "https://geehg.github.io/letsum-mirror/webfonts/e-tasaorbiter/variable.ttf",
+   "600": "https://geehg.github.io/letsum-mirror/webfonts/e-tasaorbiter/variable.ttf",
+   "700": "https://geehg.github.io/letsum-mirror/webfonts/e-tasaorbiter/variable.ttf",
+   "800": "https://geehg.github.io/letsum-mirror/webfonts/e-tasaorbiter/variable.ttf"
+  },
+  "source_files": [
+   "tasaorbiter--TASAOrbiter[wght].ttf"
+  ],
+  "originalUnmodified": true,
+  "sha256": {
+   "400": "7126649ec754cd651eff02dfb01b1e9aa834419efb6af0a7f5fc57f63e5759f5",
+   "500": "7126649ec754cd651eff02dfb01b1e9aa834419efb6af0a7f5fc57f63e5759f5",
+   "600": "7126649ec754cd651eff02dfb01b1e9aa834419efb6af0a7f5fc57f63e5759f5",
+   "700": "7126649ec754cd651eff02dfb01b1e9aa834419efb6af0a7f5fc57f63e5759f5",
+   "800": "7126649ec754cd651eff02dfb01b1e9aa834419efb6af0a7f5fc57f63e5759f5"
+  }
+ },
+ "e-vendsans": {
+  "name": "Vend Sans",
+  "en": "Vend Sans",
+  "page": "https://fonts.google.com/specimen/Vend%20Sans",
+  "license": "공식 원본 OFL 1.1",
+  "weights": {
+   "300": "https://geehg.github.io/letsum-mirror/webfonts/e-vendsans/variable.ttf",
+   "400": "https://geehg.github.io/letsum-mirror/webfonts/e-vendsans/variable.ttf",
+   "500": "https://geehg.github.io/letsum-mirror/webfonts/e-vendsans/variable.ttf",
+   "600": "https://geehg.github.io/letsum-mirror/webfonts/e-vendsans/variable.ttf",
+   "700": "https://geehg.github.io/letsum-mirror/webfonts/e-vendsans/variable.ttf"
+  },
+  "source_files": [
+   "vendsans--VendSans[wght].ttf"
+  ],
+  "originalUnmodified": true,
+  "sha256": {
+   "300": "2cb848ca14258afcffc47b1e63ab7d562de915f0de5fe7a68079633880565d36",
+   "400": "2cb848ca14258afcffc47b1e63ab7d562de915f0de5fe7a68079633880565d36",
+   "500": "2cb848ca14258afcffc47b1e63ab7d562de915f0de5fe7a68079633880565d36",
+   "600": "2cb848ca14258afcffc47b1e63ab7d562de915f0de5fe7a68079633880565d36",
+   "700": "2cb848ca14258afcffc47b1e63ab7d562de915f0de5fe7a68079633880565d36"
+  }
+ },
+ "k-modu-dunggeul-pen": {
+  "name": "모두의 둥글펜",
+  "en": "Modu Dunggeul Pen",
+  "page": "https://github.com/yskim3271/modu-font-skill/releases/tag/fonts-v1.100",
+  "license": "공식 원본 OFL 1.1",
+  "weights": {
+   "400": "https://geehg.github.io/letsum-mirror/webfonts/k-modu-dunggeul-pen/400.ttf",
+   "700": "https://geehg.github.io/letsum-mirror/webfonts/k-modu-dunggeul-pen/700.ttf"
+  },
+  "source_files": [
+   "ModuDunggeulPen-Bold.ttf",
+   "ModuDunggeulPen-Regular.ttf"
+  ],
+  "originalUnmodified": true,
+  "sha256": {
+   "400": "f01c04c6ecd434cb3e27d12fd3e3f0cdb725c5c95b167cb2ef1a268a022ca8cb",
+   "700": "1a5afd482f14022787be19c9766c3f382e9a41c1491d56ec0220d3aa644c42f8"
+  }
  }
 }

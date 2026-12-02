@@ -9692,5 +9692,96 @@
   "checked": "2026-12-02",
   "evidence": "상업적 이용·임베딩·재배포가 가능합니다. 폰트 파일 자체의 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포해야 합니다. 예약 글꼴 이름이 지정된 경우 허가 없이 수정본에 그 이름을 쓸 수 없습니다. LETSUM은 공식 원본 파일을 변환하지 않고 사용합니다.",
   "licenseUrl": "https://github.com/nicoverbruggen/libron/blob/main/LICENSE"
+ },
+ "e-asimovian": {
+  "license": "공식 원본 OFL 1.1",
+  "page": "https://fonts.google.com/specimen/Asimovian",
+  "checked": "2026-12-03",
+  "evidence": "상업적 이용·임베딩·재배포가 가능합니다. 폰트 파일 자체의 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포해야 합니다. 예약 글꼴 이름이 지정된 경우 허가 없이 수정본에 그 이름을 쓸 수 없습니다. 공식 원본 파일을 변환하지 않고 사용합니다.",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/asimovian/OFL.txt"
+ },
+ "e-cossettetexte": {
+  "license": "공식 원본 OFL 1.1",
+  "page": "https://fonts.google.com/specimen/Cossette%20Texte",
+  "checked": "2026-12-03",
+  "evidence": "상업적 이용·임베딩·재배포가 가능합니다. 폰트 파일 자체의 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포해야 합니다. 예약 글꼴 이름이 지정된 경우 허가 없이 수정본에 그 이름을 쓸 수 없습니다. 공식 원본 파일을 변환하지 않고 사용합니다.",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/cossettetexte/OFL.txt"
+ },
+ "e-cossettetitre": {
+  "license": "공식 원본 OFL 1.1",
+  "page": "https://fonts.google.com/specimen/Cossette%20Titre",
+  "checked": "2026-12-03",
+  "evidence": "상업적 이용·임베딩·재배포가 가능합니다. 폰트 파일 자체의 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포해야 합니다. 예약 글꼴 이름이 지정된 경우 허가 없이 수정본에 그 이름을 쓸 수 없습니다. 공식 원본 파일을 변환하지 않고 사용합니다.",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/cossettetitre/OFL.txt"
+ },
+ "e-epundasans": {
+  "license": "공식 원본 OFL 1.1",
+  "page": "https://fonts.google.com/specimen/Epunda%20Sans",
+  "checked": "2026-12-03",
+  "evidence": "상업적 이용·임베딩·재배포가 가능합니다. 폰트 파일 자체의 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포해야 합니다. 예약 글꼴 이름이 지정된 경우 허가 없이 수정본에 그 이름을 쓸 수 없습니다. 공식 원본 파일을 변환하지 않고 사용합니다.",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/epundasans/OFL.txt"
+ },
+ "e-epundaslab": {
+  "license": "공식 원본 OFL 1.1",
+  "page": "https://fonts.google.com/specimen/Epunda%20Slab",
+  "checked": "2026-12-03",
+  "evidence": "상업적 이용·임베딩·재배포가 가능합니다. 폰트 파일 자체의 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포해야 합니다. 예약 글꼴 이름이 지정된 경우 허가 없이 수정본에 그 이름을 쓸 수 없습니다. 공식 원본 파일을 변환하지 않고 사용합니다.",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/epundaslab/OFL.txt"
+ },
+ "e-hiburmono": {
+  "license": "공식 원본 OFL 1.1",
+  "page": "https://fonts.google.com/specimen/Hibur%20Mono",
+  "checked": "2026-12-03",
+  "evidence": "상업적 이용·임베딩·재배포가 가능합니다. 폰트 파일 자체의 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포해야 합니다. 예약 글꼴 이름이 지정된 경우 허가 없이 수정본에 그 이름을 쓸 수 없습니다. 공식 원본 파일을 변환하지 않고 사용합니다.",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/hiburmono/OFL.txt"
+ },
+ "e-intelonemono": {
+  "license": "공식 원본 OFL 1.1",
+  "page": "https://fonts.google.com/specimen/Intel%20One%20Mono",
+  "checked": "2026-12-03",
+  "evidence": "상업적 이용·임베딩·재배포가 가능합니다. 폰트 파일 자체의 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포해야 합니다. 예약 글꼴 이름이 지정된 경우 허가 없이 수정본에 그 이름을 쓸 수 없습니다. 공식 원본 파일을 변환하지 않고 사용합니다. RFN: Intel. 원본 이름과 파일을 유지했습니다.",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/intelonemono/OFL.txt"
+ },
+ "e-libertinussans": {
+  "license": "공식 원본 OFL 1.1",
+  "page": "https://fonts.google.com/specimen/Libertinus%20Sans",
+  "checked": "2026-12-03",
+  "evidence": "상업적 이용·임베딩·재배포가 가능합니다. 폰트 파일 자체의 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포해야 합니다. 예약 글꼴 이름이 지정된 경우 허가 없이 수정본에 그 이름을 쓸 수 없습니다. 공식 원본 파일을 변환하지 않고 사용합니다.",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/libertinussans/OFL.txt"
+ },
+ "e-mozillatext": {
+  "license": "공식 원본 OFL 1.1",
+  "page": "https://fonts.google.com/specimen/Mozilla%20Text",
+  "checked": "2026-12-03",
+  "evidence": "상업적 이용·임베딩·재배포가 가능합니다. 폰트 파일 자체의 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포해야 합니다. 예약 글꼴 이름이 지정된 경우 허가 없이 수정본에 그 이름을 쓸 수 없습니다. 공식 원본 파일을 변환하지 않고 사용합니다.",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/mozillatext/OFL.txt"
+ },
+ "e-tasaexplorer": {
+  "license": "공식 원본 OFL 1.1",
+  "page": "https://fonts.google.com/specimen/TASA%20Explorer",
+  "checked": "2026-12-03",
+  "evidence": "상업적 이용·임베딩·재배포가 가능합니다. 폰트 파일 자체의 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포해야 합니다. 예약 글꼴 이름이 지정된 경우 허가 없이 수정본에 그 이름을 쓸 수 없습니다. 공식 원본 파일을 변환하지 않고 사용합니다.",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/tasaexplorer/OFL.txt"
+ },
+ "e-tasaorbiter": {
+  "license": "공식 원본 OFL 1.1",
+  "page": "https://fonts.google.com/specimen/TASA%20Orbiter",
+  "checked": "2026-12-03",
+  "evidence": "상업적 이용·임베딩·재배포가 가능합니다. 폰트 파일 자체의 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포해야 합니다. 예약 글꼴 이름이 지정된 경우 허가 없이 수정본에 그 이름을 쓸 수 없습니다. 공식 원본 파일을 변환하지 않고 사용합니다.",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/tasaorbiter/OFL.txt"
+ },
+ "e-vendsans": {
+  "license": "공식 원본 OFL 1.1",
+  "page": "https://fonts.google.com/specimen/Vend%20Sans",
+  "checked": "2026-12-03",
+  "evidence": "상업적 이용·임베딩·재배포가 가능합니다. 폰트 파일 자체의 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포해야 합니다. 예약 글꼴 이름이 지정된 경우 허가 없이 수정본에 그 이름을 쓸 수 없습니다. 공식 원본 파일을 변환하지 않고 사용합니다.",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/vendsans/OFL.txt"
+ },
+ "k-modu-dunggeul-pen": {
+  "license": "공식 원본 OFL 1.1",
+  "page": "https://github.com/yskim3271/modu-font-skill/releases/tag/fonts-v1.100",
+  "checked": "2026-12-03",
+  "evidence": "상업적 이용·임베딩·재배포가 가능합니다. 폰트 파일 자체의 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포해야 합니다. 예약 글꼴 이름이 지정된 경우 허가 없이 수정본에 그 이름을 쓸 수 없습니다. 공식 원본 파일을 변환하지 않고 사용합니다.",
+  "licenseUrl": "https://github.com/yskim3271/modu-font-skill/releases/tag/fonts-v1.100"
  }
 }
