@@ -10107,5 +10107,46 @@
   ],
   "originalUnmodified": true,
   "sha256": "087fbfdcd213db0b21797e87c7b0c0cf4bebde36fc7d832bbaef2694f71a7753"
+ },
+ "e-sligoil": {
+  "name": "Sligoil",
+  "en": "Sligoil",
+  "page": "https://gitlab.com/velvetyne/sligoil",
+  "license": "Sligoil OFL 1.1",
+  "weights": {
+   "400": "https://geehg.github.io/letsum-mirror/webfonts/e-sligoil/400.woff2",
+   "500": "https://geehg.github.io/letsum-mirror/webfonts/e-sligoil/500.woff2",
+   "700": "https://geehg.github.io/letsum-mirror/webfonts/e-sligoil/700.woff2"
+  },
+  "source_files": [
+   "Sligoil-Micro.woff2",
+   "Sligoil-MicroMedium.woff2",
+   "Sligoil-MicroBold.woff2"
+  ],
+  "originalUnmodified": true,
+  "sha256": {
+   "400": "c4381c326f79b05a2be64386cc3ef7231935422195c4b2f1a25d8d7391d253d3",
+   "500": "7d9708c22c66e99a9d5bce7ebf2060d72ecb6cb9b22e8c8fc5abf6f2049ddb97",
+   "700": "edf6507b22c468a4caf959d170ae5b24e6d2e86deefa25132a8cadba23574a7b"
+  }
+ },
+ "e-basteleur": {
+  "name": "Basteleur",
+  "en": "Basteleur",
+  "page": "https://gitlab.com/velvetyne/basteleur",
+  "license": "Basteleur OFL 1.1",
+  "weights": {
+   "300": "https://geehg.github.io/letsum-mirror/webfonts/e-basteleur/300.woff2",
+   "400": "https://geehg.github.io/letsum-mirror/webfonts/e-basteleur/400.woff2"
+  },
+  "source_files": [
+   "Basteleur-Moonlight.woff2",
+   "Basteleur-Bold.woff2"
+  ],
+  "originalUnmodified": true,
+  "sha256": {
+   "300": "9517a47c65fcdb75c82fa138130593f86deda1b977b98f5bd9738a352802e64a",
+   "400": "2a43b63af007450e81a19fb184a8bb19f4a72e9a9d8461694fd495087ce3d4af"
+  }
  }
 }

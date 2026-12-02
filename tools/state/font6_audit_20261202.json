@@ -1,0 +1,843 @@
+{
+ "date": "2026-12-02",
+ "entries": [
+  {
+   "id": "k-griun-songyang",
+   "name": "그리운 송양",
+   "en": "Griun Songyang",
+   "designer": "그리운 × 송선미",
+   "holder": "타이비(TypeE) · 송선미",
+   "family": "'LS k-griun-songyang', sans-serif",
+   "category": "손글씨",
+   "tags": [
+    "손글씨",
+    "일기",
+    "카드"
+   ],
+   "mood": [
+    "따뜻한"
+   ],
+   "weights": [
+    400
+   ],
+   "formats": [
+    "TTF"
+   ],
+   "cov": 2780,
+   "glyphs": "공식 원본 윤곽 검사: 한글 2,780자 · 영문 대소문자·숫자",
+   "old": false,
+   "hanja": false,
+   "variable": false,
+   "dl": {
+    "page": "https://www.griun.co.kr/fonts/songyang",
+    "srcName": "그리운 GRIUN(공식)"
+   },
+   "license": "그리운 송양 이용조건",
+   "matrix": {
+    "print": "ok",
+    "web": "ok",
+    "video": "ok",
+    "embed": "ok",
+    "bici": "ok",
+    "package": "ok",
+    "ofl": "no"
+   },
+   "verified": "2026-12-02",
+   "status": "verified",
+   "pair": "inter",
+   "pop": 0,
+   "added": "2026-12-02",
+   "manual": true,
+   "manualSource": true,
+   "desc": "가늘고 둥근 획과 길쭉한 자형이 특징인 손글씨입니다. 일기·카드·짧은 안내 문구에 어울립니다.",
+   "intro": true,
+   "introReason": "폰트 파일의 수정·재배포 제한으로 원본 글꼴로 만든 견본 이미지와 공식 다운로드 링크를 제공합니다. 입력 문장과 크기·굵기 조절은 견본에 적용되지 않습니다.",
+   "specimen": "img/specimen/k-griun-songyang.png",
+   "searchAliases": [
+    "Griun Songyang",
+    "Griun Songyang Regular",
+    "GriunSongyang",
+    "GriunSongyang-Regular",
+    "그리운 송양",
+    "그리운 송양 Regular",
+    "송양"
+   ]
+  },
+  {
+   "id": "k-griun-yeonwooharu",
+   "name": "그리운 연우의 하루",
+   "en": "Griun YeonwooHaru",
+   "designer": "그리운 × 김현아",
+   "holder": "타이비(TypeE) · 김현아",
+   "family": "'LS k-griun-yeonwooharu', sans-serif",
+   "category": "손글씨",
+   "tags": [
+    "손글씨",
+    "일기",
+    "카드"
+   ],
+   "mood": [
+    "따뜻한"
+   ],
+   "weights": [
+    400
+   ],
+   "formats": [
+    "TTF"
+   ],
+   "cov": 2780,
+   "glyphs": "공식 원본 윤곽 검사: 한글 2,780자 · 영문 대소문자·숫자",
+   "old": false,
+   "hanja": false,
+   "variable": false,
+   "dl": {
+    "page": "https://www.griun.co.kr/fonts/yeonwooharu",
+    "srcName": "그리운 GRIUN(공식)"
+   },
+   "license": "그리운 연우의 하루 이용조건",
+   "matrix": {
+    "print": "ok",
+    "web": "ok",
+    "video": "ok",
+    "embed": "ok",
+    "bici": "ok",
+    "package": "ok",
+    "ofl": "no"
+   },
+   "verified": "2026-12-02",
+   "status": "verified",
+   "pair": "inter",
+   "pop": 0,
+   "added": "2026-12-02",
+   "manual": true,
+   "manualSource": true,
+   "desc": "둥근 획 끝과 또박또박한 자형의 손글씨입니다. 육아 기록·다이어리·카드 문구에 어울립니다.",
+   "intro": true,
+   "introReason": "폰트 파일의 수정·재배포 제한으로 원본 글꼴로 만든 견본 이미지와 공식 다운로드 링크를 제공합니다. 입력 문장과 크기·굵기 조절은 견본에 적용되지 않습니다.",
+   "specimen": "img/specimen/k-griun-yeonwooharu.png",
+   "searchAliases": [
+    "Griun YeonwooHaru",
+    "GriunYeonwooHaru",
+    "그리운 연우의 하루",
+    "연우의 하루"
+   ]
+  },
+  {
+   "id": "k-griun-duksoon",
+   "name": "그리운 덕순씨",
+   "en": "Griun DukSoon",
+   "designer": "그리운 × 조덕순",
+   "holder": "타이비(TypeE) · 조덕순",
+   "family": "'LS k-griun-duksoon', sans-serif",
+   "category": "손글씨",
+   "tags": [
+    "손글씨",
+    "일기",
+    "카드"
+   ],
+   "mood": [
+    "따뜻한"
+   ],
+   "weights": [
+    400
+   ],
+   "formats": [
+    "TTF"
+   ],
+   "cov": 2780,
+   "glyphs": "공식 원본 윤곽 검사: 한글 2,780자 · 영문 대소문자·숫자",
+   "old": false,
+   "hanja": false,
+   "variable": false,
+   "dl": {
+    "page": "https://www.griun.co.kr/fonts/duksoon",
+    "srcName": "그리운 GRIUN(공식)"
+   },
+   "license": "그리운 덕순씨 이용조건",
+   "matrix": {
+    "print": "ok",
+    "web": "ok",
+    "video": "ok",
+    "embed": "ok",
+    "bici": "ok",
+    "package": "ok",
+    "ofl": "no"
+   },
+   "verified": "2026-12-02",
+   "status": "verified",
+   "pair": "inter",
+   "pop": 0,
+   "added": "2026-12-02",
+   "manual": true,
+   "manualSource": true,
+   "desc": "가느다란 획과 자연스러운 기울기가 있는 손글씨입니다. 편지·일기·짧은 인용문에 어울립니다.",
+   "intro": true,
+   "introReason": "폰트 파일의 수정·재배포 제한으로 원본 글꼴로 만든 견본 이미지와 공식 다운로드 링크를 제공합니다. 입력 문장과 크기·굵기 조절은 견본에 적용되지 않습니다.",
+   "specimen": "img/specimen/k-griun-duksoon.png",
+   "searchAliases": [
+    "Griun DukSoon",
+    "Griun DukSoon Regular",
+    "GriunDukSoon",
+    "GriunDukSoon-Regular",
+    "그리운 덕순씨",
+    "그리운 덕순씨 Regular",
+    "덕순씨"
+   ]
+  },
+  {
+   "id": "k-griun-cocochoitoon",
+   "name": "그리운 코코초이툰",
+   "en": "Griun Cocochoitoon",
+   "designer": "그리운 × 코코초이",
+   "holder": "타이비(TypeE) · 코코초이",
+   "family": "'LS k-griun-cocochoitoon', sans-serif",
+   "category": "손글씨",
+   "tags": [
+    "손글씨",
+    "일기",
+    "카드"
+   ],
+   "mood": [
+    "따뜻한"
+   ],
+   "weights": [
+    400
+   ],
+   "formats": [
+    "TTF"
+   ],
+   "cov": 2780,
+   "glyphs": "공식 원본 윤곽 검사: 한글 2,780자 · 영문 대소문자·숫자",
+   "old": false,
+   "hanja": false,
+   "variable": false,
+   "dl": {
+    "page": "https://www.griun.co.kr/fonts/cocochoitoon",
+    "srcName": "그리운 GRIUN(공식)"
+   },
+   "license": "그리운 코코초이툰 이용조건",
+   "matrix": {
+    "print": "ok",
+    "web": "ok",
+    "video": "ok",
+    "embed": "ok",
+    "bici": "ok",
+    "package": "ok",
+    "ofl": "no"
+   },
+   "verified": "2026-12-02",
+   "status": "verified",
+   "pair": "inter",
+   "pop": 0,
+   "added": "2026-12-02",
+   "manual": true,
+   "manualSource": true,
+   "desc": "둥글고 도톰한 획의 손글씨입니다. 인스타툰·메모·다이어리의 짧은 문구에 어울립니다.",
+   "intro": true,
+   "introReason": "폰트 파일의 수정·재배포 제한으로 원본 글꼴로 만든 견본 이미지와 공식 다운로드 링크를 제공합니다. 입력 문장과 크기·굵기 조절은 견본에 적용되지 않습니다.",
+   "specimen": "img/specimen/k-griun-cocochoitoon.png",
+   "searchAliases": [
+    "Griun Cocochoitoon",
+    "Griun Cocochoitoon Rg",
+    "GriunCocochoitoon",
+    "Griun_Cocochoitoon-Rg",
+    "그리운 코코초이툰",
+    "그리운 코코초이툰 Rg",
+    "코코초이툰"
+   ]
+  },
+  {
+   "id": "e-sligoil",
+   "name": "Sligoil",
+   "en": "Sligoil",
+   "designer": "Ariel Martín Pérez · Đông Trúc Nguyễn",
+   "holder": "Ariel Martín Pérez · Đông Trúc Nguyễn",
+   "family": "'LS e-sligoil', sans-serif",
+   "category": "고딕",
+   "tags": [
+    "고정폭",
+    "코딩",
+    "라틴"
+   ],
+   "mood": [
+    "단정한"
+   ],
+   "weights": [
+    400,
+    500,
+    700
+   ],
+   "formats": [
+    "TTF",
+    "OTF",
+    "WOFF2"
+   ],
+   "cov": 0,
+   "glyphs": "영문 대·소문자·숫자 (공식 원본 검사)",
+   "old": false,
+   "hanja": false,
+   "variable": false,
+   "dl": {
+    "page": "https://gitlab.com/velvetyne/sligoil",
+    "srcName": "Velvetyne 공식 저장소"
+   },
+   "license": "Sligoil OFL 1.1",
+   "matrix": {
+    "print": "ok",
+    "web": "ok",
+    "video": "ok",
+    "embed": "ok",
+    "bici": "ok",
+    "package": "ok",
+    "ofl": "ok"
+   },
+   "verified": "2026-12-02",
+   "status": "verified",
+   "pair": "inter",
+   "pop": 0,
+   "added": "2026-12-02",
+   "manual": true,
+   "manualSource": true,
+   "desc": "획 연결부의 깊은 파임과 고정된 글자 폭이 특징인 영문 서체입니다. 코드 화면·기술 안내·게임 인터페이스에 어울리며 Micro·Micro Medium·Micro Bold 3종을 제공합니다.",
+   "webfont": {
+    "400": "https://geehg.github.io/letsum-mirror/webfonts/e-sligoil/400.woff2",
+    "500": "https://geehg.github.io/letsum-mirror/webfonts/e-sligoil/500.woff2",
+    "700": "https://geehg.github.io/letsum-mirror/webfonts/e-sligoil/700.woff2"
+   },
+   "webfontSrc": "공식 원본 WOFF2 (무변환)",
+   "subsets": [
+    "latin",
+    "latin-ext"
+   ],
+   "searchAliases": [
+    "슬리고일",
+    "Sligoil-Micro",
+    "Sligoil-MicroMedium",
+    "Sligoil-MicroBold"
+   ]
+  },
+  {
+   "id": "e-basteleur",
+   "name": "Basteleur",
+   "en": "Basteleur",
+   "designer": "Keussel · George Triantafyllakos",
+   "holder": "Keussel · George Triantafyllakos",
+   "family": "'LS e-basteleur', sans-serif",
+   "category": "디스플레이",
+   "tags": [
+    "장식",
+    "제목",
+    "세리프"
+   ],
+   "mood": [
+    "고전적"
+   ],
+   "weights": [
+    300,
+    400
+   ],
+   "formats": [
+    "TTF",
+    "OTF",
+    "WOFF2"
+   ],
+   "cov": 0,
+   "glyphs": "영문 대·소문자·숫자 (공식 원본 검사)",
+   "old": false,
+   "hanja": false,
+   "variable": false,
+   "dl": {
+    "page": "https://gitlab.com/velvetyne/basteleur",
+    "srcName": "Velvetyne 공식 저장소"
+   },
+   "license": "Basteleur OFL 1.1",
+   "matrix": {
+    "print": "ok",
+    "web": "ok",
+    "video": "ok",
+    "embed": "ok",
+    "bici": "ok",
+    "package": "ok",
+    "ofl": "ok"
+   },
+   "verified": "2026-12-02",
+   "status": "verified",
+   "pair": "inter",
+   "pop": 0,
+   "added": "2026-12-02",
+   "manual": true,
+   "manualSource": true,
+   "desc": "곡선적인 부리와 독특한 획 대비가 있는 장식 서체입니다. 포스터·표지·큰 제목에 어울리며 Moonlight·Bold 2종을 제공합니다. 공식 Bold 파일의 내부 굵기 값은 400입니다.",
+   "webfont": {
+    "300": "https://geehg.github.io/letsum-mirror/webfonts/e-basteleur/300.woff2",
+    "400": "https://geehg.github.io/letsum-mirror/webfonts/e-basteleur/400.woff2"
+   },
+   "webfontSrc": "공식 원본 WOFF2 (무변환)",
+   "subsets": [
+    "latin",
+    "latin-ext"
+   ],
+   "searchAliases": [
+    "바스틀뢰르",
+    "Basteleur-Moonlight",
+    "Basteleur-Bold"
+   ]
+  }
+ ],
+ "originals": {
+  "k-griun-songyang": {
+   "400": {
+    "file": "files/songyang/Griun_Songyang-Rg.ttf",
+    "sha256": "b7ff01ac4f1e065f81a5829d09701c72e0c36e8b7da89e238c90d42e359516dd",
+    "names": {
+     "0": [
+      "Copyright © TypeE. Corp. & Song Sun Mi, All rights reserved. Modification of this file requires prior written permission from TypeE. Corp.",
+      "Copyright © 타이비 & 송선미, 모든 권리는 저작권자에게 있으며, 이 파일을 수정하기 위해서는 반드시 타이비의 사전 허가를 받아야 합니다."
+     ],
+     "1": [
+      "Griun Songyang",
+      "그리운 송양"
+     ],
+     "2": [
+      "Regular"
+     ],
+     "4": [
+      "Griun Songyang Regular",
+      "그리운 송양 Regular"
+     ],
+     "5": [
+      "Version 1.000"
+     ],
+     "6": [
+      "GriunSongyang-Regular"
+     ],
+     "8": [
+      "TypeE. Corp."
+     ],
+     "9": [
+      "Griun Type Design Team",
+      "그리운 타입 디자인팀"
+     ],
+     "13": [
+      "https://www.griun.co.kr/license"
+     ],
+     "14": [
+      "https://www.griun.co.kr/license"
+     ],
+     "16": [
+      "Griun Songyang",
+      "그리운 송양"
+     ],
+     "17": [
+      "Regular"
+     ]
+    },
+    "weight": 400,
+    "hangulOutlines": 2780,
+    "bytes": 1242556,
+    "axes": []
+   }
+  },
+  "k-griun-yeonwooharu": {
+   "400": {
+    "file": "files/yeonwooharu/Griun_YeonwooHaru-Rg.ttf",
+    "sha256": "8764c9ab80819d6f7bdf99d032fbde1b3a4f6f9898df1cb038de3be540aec0f8",
+    "names": {
+     "0": [
+      "Copyright © TypeE. Corp. & KimHyunA, All rights reserved. Modification of this file requires prior written permission from TypeE. Corp.",
+      "Copyright © 타이비 & 김현아, 모든 권리는 저작권자에게 있으며, 이 파일을 수정하기 위해서는 반드시 타이비의 사전 허가를 받아야 합니다."
+     ],
+     "1": [
+      "Griun YeonwooHaru",
+      "그리운 연우의 하루"
+     ],
+     "2": [
+      "Regular"
+     ],
+     "4": [
+      "Griun YeonwooHaru",
+      "그리운 연우의 하루"
+     ],
+     "5": [
+      "Version 1.000"
+     ],
+     "6": [
+      "GriunYeonwooHaru"
+     ],
+     "8": [
+      "TypeE. Corp.",
+      "타이비"
+     ],
+     "9": [
+      "Griun Type Design Team",
+      "그리운 타입 디자인팀"
+     ],
+     "13": [
+      "https://www.griun.co.kr/license"
+     ],
+     "14": [
+      "https://www.griun.co.kr/license"
+     ],
+     "16": [
+      "Griun YeonwooHaru",
+      "그리운 연우의 하루"
+     ],
+     "17": [
+      "Regular"
+     ]
+    },
+    "weight": 400,
+    "hangulOutlines": 2780,
+    "bytes": 1342056,
+    "axes": []
+   }
+  },
+  "k-griun-duksoon": {
+   "400": {
+    "file": "files/duksoon/Griun_DukSoon-Rg.ttf",
+    "sha256": "8b2841fac2672478d5a300b5ae943e98ea0facb3b30dcee9d2bb624c407d4a5b",
+    "names": {
+     "0": [
+      "Copyright © TypeE. Corp. & Jo Duk Soon, All rights reserved. Modification of this file requires prior written permission from TypeE. Corp.",
+      "Copyright © 타이비 & 조덕순, 모든 권리는 저작권자에게 있으며, 이 파일을 수정하기 위해서는 반드시 타이비의 사전 허가를 받아야 합니다."
+     ],
+     "1": [
+      "Griun DukSoon",
+      "그리운 덕순씨"
+     ],
+     "2": [
+      "Regular"
+     ],
+     "4": [
+      "Griun DukSoon Regular",
+      "그리운 덕순씨 Regular"
+     ],
+     "5": [
+      "Version 1.000"
+     ],
+     "6": [
+      "GriunDukSoon-Regular"
+     ],
+     "8": [
+      "TypeE. Corp."
+     ],
+     "9": [
+      "Griun Type Design Team",
+      "그리운 타입 디자인팀"
+     ],
+     "13": [
+      "https://www.griun.co.kr/license"
+     ],
+     "14": [
+      "https://www.griun.co.kr/license"
+     ],
+     "16": [
+      "Griun DukSoon",
+      "그리운 덕순씨"
+     ],
+     "17": [
+      "Regular"
+     ]
+    },
+    "weight": 400,
+    "hangulOutlines": 2780,
+    "bytes": 1579804,
+    "axes": []
+   }
+  },
+  "k-griun-cocochoitoon": {
+   "400": {
+    "file": "files/cocochoitoon/Griun_Cocochoitoon-Rg.ttf",
+    "sha256": "a57a40d01bda102674c55c8593700323570a4a3b89271982a2f06a4172f845a9",
+    "names": {
+     "0": [
+      "Copyright © TypeE. Corp. & ChoiYoungJoo, All rights reserved. Modification of this file requires prior written permission from © TypeE. Corp.",
+      "Copyright © 타이비 & 코코초이, 모든 권리는 저작권자에게 있으며, 이 파일을 수정하기 위해서는 반드시 타이비의 사전 허가를 받아야 합니다."
+     ],
+     "1": [
+      "Griun Cocochoitoon",
+      "그리운 코코초이툰"
+     ],
+     "2": [
+      "Regular"
+     ],
+     "4": [
+      "Griun Cocochoitoon Rg",
+      "그리운 코코초이툰 Rg"
+     ],
+     "5": [
+      "Version 1.000"
+     ],
+     "6": [
+      "Griun_Cocochoitoon-Rg"
+     ],
+     "8": [
+      "© TypeE. Corp."
+     ],
+     "9": [
+      "Griun Type Design Team",
+      "그리운 타입 디자인팀"
+     ],
+     "13": [
+      "www.griun.co.kr"
+     ],
+     "14": [
+      "www.griun.co.kr"
+     ],
+     "16": [
+      "Griun Cocochoitoon",
+      "그리운 코코초이툰"
+     ],
+     "17": [
+      "Regular"
+     ]
+    },
+    "weight": 400,
+    "hangulOutlines": 2780,
+    "bytes": 1162212,
+    "axes": []
+   }
+  },
+  "e-sligoil": {
+   "400": {
+    "file": "files/sligoil/fonts/web/Sligoil-Micro.woff2",
+    "sha256": "c4381c326f79b05a2be64386cc3ef7231935422195c4b2f1a25d8d7391d253d3",
+    "names": {
+     "0": [
+      "©2025 Ariel Martín Pérez"
+     ],
+     "1": [
+      "Sligoil Micro"
+     ],
+     "2": [
+      "Regular"
+     ],
+     "4": [
+      "Sligoil Micro"
+     ],
+     "5": [
+      "Version 1.000;Glyphs 3.5 (3526)"
+     ],
+     "6": [
+      "Sligoil-Micro"
+     ],
+     "8": [
+      "Velvetyne Type Foundry"
+     ],
+     "9": [
+      "Created by Ariel Martín Pérez with contributions by Đông-Trúc Nguyễn"
+     ],
+     "13": [
+      "SIL Open Font License v1.1"
+     ],
+     "14": [
+      "http://scripts.sil.org/OFL"
+     ],
+     "16": [
+      "Sligoil"
+     ],
+     "17": [
+      "Micro"
+     ]
+    },
+    "weight": 400,
+    "hangulOutlines": 0,
+    "bytes": 42420,
+    "axes": []
+   },
+   "500": {
+    "file": "files/sligoil/fonts/web/Sligoil-MicroMedium.woff2",
+    "sha256": "7d9708c22c66e99a9d5bce7ebf2060d72ecb6cb9b22e8c8fc5abf6f2049ddb97",
+    "names": {
+     "0": [
+      "©2025 Ariel Martín Pérez"
+     ],
+     "1": [
+      "Sligoil Micro"
+     ],
+     "2": [
+      "Bold"
+     ],
+     "4": [
+      "Sligoil Micro Medium"
+     ],
+     "5": [
+      "Version 1.000;Glyphs 3.5 (3526)"
+     ],
+     "6": [
+      "Sligoil-MicroMedium"
+     ],
+     "8": [
+      "Velvetyne Type Foundry"
+     ],
+     "9": [
+      "Created by Ariel Martín Pérez with contributions by Đông-Trúc Nguyễn"
+     ],
+     "13": [
+      "SIL Open Font License v1.1"
+     ],
+     "14": [
+      "http://scripts.sil.org/OFL"
+     ],
+     "16": [
+      "Sligoil"
+     ],
+     "17": [
+      "Micro Medium"
+     ]
+    },
+    "weight": 500,
+    "hangulOutlines": 0,
+    "bytes": 43932,
+    "axes": []
+   },
+   "700": {
+    "file": "files/sligoil/fonts/web/Sligoil-MicroBold.woff2",
+    "sha256": "edf6507b22c468a4caf959d170ae5b24e6d2e86deefa25132a8cadba23574a7b",
+    "names": {
+     "0": [
+      "©2025 Ariel Martín Pérez"
+     ],
+     "1": [
+      "Sligoil Micro Bold"
+     ],
+     "2": [
+      "Bold"
+     ],
+     "4": [
+      "Sligoil Micro Bold"
+     ],
+     "5": [
+      "Version 1.000;Glyphs 3.5 (3526)"
+     ],
+     "6": [
+      "Sligoil-MicroBold"
+     ],
+     "8": [
+      "Velvetyne Type Foundry"
+     ],
+     "9": [
+      "Created by Ariel Martín Pérez with contributions by Đông-Trúc Nguyễn"
+     ],
+     "13": [
+      "SIL Open Font License v1.1"
+     ],
+     "14": [
+      "http://scripts.sil.org/OFL"
+     ],
+     "16": [
+      "Sligoil"
+     ],
+     "17": [
+      "Micro Bold"
+     ]
+    },
+    "weight": 700,
+    "hangulOutlines": 0,
+    "bytes": 45240,
+    "axes": []
+   }
+  },
+  "e-basteleur": {
+   "300": {
+    "file": "files/basteleur/fonts/webfonts/Basteleur-Moonlight.woff2",
+    "sha256": "9517a47c65fcdb75c82fa138130593f86deda1b977b98f5bd9738a352802e64a",
+    "names": {
+     "0": [
+      "None"
+     ],
+     "1": [
+      "Basteleur Moonlight"
+     ],
+     "2": [
+      "Regular"
+     ],
+     "4": [
+      "Basteleur Moonlight"
+     ],
+     "5": [
+      "Version 1.300;Glyphs 3.2 (3192)"
+     ],
+     "6": [
+      "Basteleur-Moonlight"
+     ],
+     "8": [
+      "Keussel Studio"
+     ],
+     "9": [
+      "George Triantafyllakos (atypical.gr + backpacker.gr)",
+      "Keussel"
+     ],
+     "13": [
+      "SIL OFL"
+     ],
+     "14": [],
+     "16": [
+      "Basteleur"
+     ],
+     "17": [
+      "Moonlight"
+     ]
+    },
+    "weight": 300,
+    "hangulOutlines": 0,
+    "bytes": 44820,
+    "axes": []
+   },
+   "400": {
+    "file": "files/basteleur/fonts/webfonts/Basteleur-Bold.woff2",
+    "sha256": "2a43b63af007450e81a19fb184a8bb19f4a72e9a9d8461694fd495087ce3d4af",
+    "names": {
+     "0": [
+      "None"
+     ],
+     "1": [
+      "Basteleur Bold"
+     ],
+     "2": [
+      "Regular"
+     ],
+     "4": [
+      "Basteleur Bold"
+     ],
+     "5": [
+      "Version 1.300;Glyphs 3.2 (3192)"
+     ],
+     "6": [
+      "Basteleur-Bold"
+     ],
+     "8": [
+      "Keussel Studio"
+     ],
+     "9": [
+      "George Triantafyllakos (atypical.gr + backpacker.gr)",
+      "Keussel"
+     ],
+     "13": [],
+     "14": [],
+     "16": [
+      "Basteleur"
+     ],
+     "17": [
+      "Bold"
+     ]
+    },
+    "weight": 400,
+    "hangulOutlines": 0,
+    "bytes": 48040,
+    "axes": []
+   }
+  }
+ },
+ "browser": {
+  "originalFilesPassed": 21,
+  "total": 21,
+  "environment": "Chrome macOS localhost"
+ },
+ "sources": {
+  "k-griun-songyang": "https://d26ciffk7xlrlz.cloudfront.net/free-fonts/songyang/Griun_Songyang-Rg.ttf",
+  "k-griun-yeonwooharu": "https://d26ciffk7xlrlz.cloudfront.net/free-fonts/yeonwooharu/regular/Griun_YeonwooHaru-Rg.ttf",
+  "k-griun-duksoon": "https://d26ciffk7xlrlz.cloudfront.net/free-fonts/duksoon/Griun_DukSoon-Rg.ttf",
+  "k-griun-cocochoitoon": "https://d26ciffk7xlrlz.cloudfront.net/free-fonts/cocochoitoon/Griun_Cocochoitoon-Rg.ttf"
+ }
+}
