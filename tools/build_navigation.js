@@ -15,7 +15,7 @@ exports.build=function(){
  fs.writeFileSync(path.join(root,'symbols.html'),'<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>특수기호 — 딩벳&특수 | LETSUM</title><link rel="canonical" href="https://letsum.app/dingbat/"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0;url=/dingbat/?view=symbols"></head><body><p><a href="/dingbat/?view=symbols">특수기호 통합 페이지로 이동</a></p><script>location.replace("/dingbat/?view=symbols"+location.hash)</script></body></html>');
  // /mascots/ is the mascot directory built by tools/build_mascots.mjs (run from build_pages.js after the logos).
  const files=fs.readdirSync(root).filter(n=>n.endsWith('.html')&&n!=='admin.html');
- for(const dir of ['font','topics','en','dingbat','multilingual'])for(const name of fs.readdirSync(path.join(root,dir)))if(name.endsWith('.html'))files.push(dir+'/'+name);
+ for(const dir of ['font','fonts','topics','en','dingbat','multilingual'])for(const name of fs.readdirSync(path.join(root,dir)))if(name.endsWith('.html'))files.push(dir+'/'+name);
  // Include retained directory detail pages that the current catalogue no longer rebuilds.
  function addDirectory(dir){for(const item of fs.readdirSync(path.join(root,dir),{withFileTypes:true})){const name=dir+'/'+item.name;if(item.isDirectory())addDirectory(name);else if(name.endsWith('.html'))files.push(name);}}
  for(const dir of ['logos','mascots'])if(fs.existsSync(path.join(root,dir)))addDirectory(dir);

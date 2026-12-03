@@ -209,3 +209,4 @@ Disallow: /admin.html
 Disallow: /api/
 
 Sitemap: https://letsum.app/sitemap.xml
+Sitemap: https://letsum.app/sitemap-fonts.xml

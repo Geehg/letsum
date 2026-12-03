@@ -62,10 +62,10 @@ function page(f, en, db) {
   const faceCss = !f.webfont ? "" : Object.entries(f.webfont).map(([w, u]) => `@font-face{font-family:"${famName}";src:url("${u}") format("${((v) => /\.otf$/.test(v) ? "opentype" : /\.ttf$/.test(v) ? "truetype" : /\.woff$/.test(v) ? "woff" : "woff2")(u.split("?")[0])}");font-weight:${w};font-display:swap}`).join("");
   const allOk = LICENSE_CATS.every((c) => f.matrix[c.key] === "ok");
   const commercial = (f.matrix || {}).print === "ok" || (f.matrix || {}).web === "ok"; // 상업 이용이 원문으로 확인된 폰트만 '상업용 무료'
-  const title = `${f.name} 다운로드 — ${commercial ? "상업용 무료" : "무료 배포"} ${db ? "딩벳 " + f.category : en ? "영문 " + (f.tags[0] || f.category) : f.category} 폰트, 사용 범위 표 | LETSUM`;
-  const desc = `${f.name}(${f.en}) 무료 폰트 다운로드와 라이선스 사용 범위(인쇄·웹·영상·임베딩·BI/CI·포장지). ${f.desc}`;
+  const title = `${f.name}${db ? " 딩벳" : ""} 폰트 — ${f.intro ? "견본·사용 조건" : "미리보기·라이선스"}·다운로드 | 렛섬`;
+  const desc = `${f.name}${f.en !== f.name ? `(${f.en})` : ""}. ${f.desc} ${f.intro ? "견본과 사용 제한" : "미리보기와 사용 조건"}을 확인하고 공식 배포처에서 다운로드하세요.`;
   const ld = { "@context": "https://schema.org", "@type": "WebPage", name: title, description: desc, url: `${SITE}/font/${f.id}.html`,
-    mainEntity: { "@type": "CreativeWork", name: f.name, alternateName: f.en, author: { "@type": "Organization", name: f.designer }, copyrightHolder: { "@type": "Organization", name: f.holder },
+    mainEntity: { "@type": "CreativeWork", name: f.name, alternateName: [...new Set([f.en, NAMES[f.id]?.fam, NAMES[f.id]?.famEn].filter(n => n && n !== f.name))], author: { "@type": "Organization", name: f.designer }, copyrightHolder: { "@type": "Organization", name: f.holder },
       license: (LICENSE_INFO[f.license] || {}).url || dl.page, isAccessibleForFree: true, inLanguage: en || db ? "en" : "ko", keywords: [f.category, ...f.tags, ...f.mood].join(", ") } };
   return `<!DOCTYPE html>
 <html lang="ko">
@@ -96,7 +96,7 @@ function page(f, en, db) {
   </div>
 </header>
 <main class="wrap fp">
-  <nav class="crumb" aria-label="현재 위치"><a href="${home}">홈</a>${topicsOf(f)[0] ? ` › <a href="${home}?topic=${topicsOf(f)[0].slug}">${esc(topicsOf(f)[0].short)}</a>` : ""} › <span>${esc(f.name)}</span></nav>
+  <nav class="crumb" aria-label="현재 위치"><a href="${home}">홈</a>${topicsOf(f)[0] ? ` › <a href="../topics/${topicsOf(f)[0].slug}.html">${esc(topicsOf(f)[0].short)}</a>` : ""} › <span>${esc(f.name)}</span></nav>
   <p class="k">${esc(f.category)} · ${esc(f.designer)} · ${f.weightsUnknown ? "굵기 배포처 확인" : `굵기 ${f.weights.length}종`} · ${esc(f.glyphs)}</p>
   <h1>${esc(f.name)} <span style="font-family:var(--mono);font-size:16px;font-weight:500;color:var(--ink3)">${esc(f.en)}</span></h1>
   <p class="sub" data-ui-editorial>${esc(f.desc)}</p>
@@ -347,7 +347,8 @@ fs.writeFileSync(path.join(ROOT, "data", "topics.json"), JSON.stringify(Object.f
 }
 fs.mkdirSync(path.join(ROOT, "topics"), { recursive: true });
 TOPIC_LISTS.forEach(([t, l]) => fs.writeFileSync(path.join(ROOT, "topics", t.slug + ".html"), topicPage(t, l)));
-const urls = [`${SITE}/contact.html`, `${SITE}/about.html`, `${SITE}/`, `${SITE}/en/`, `${SITE}/multilingual/`, `${SITE}/dingbat/`, `${SITE}/symbols.html`, `${SITE}/guide.html`, `${SITE}/font-extractor.html`, `${SITE}/subset.html`, `${SITE}/notice.html`, ...FONTS.map((f) => `${SITE}/font/${f.id}.html`), ...FONTS_EN.map((f) => `${SITE}/font/${f.id}.html`), ...FONTS_DB.map((f) => `${SITE}/font/${f.id}.html`), ...TOPIC_LISTS.map(([t]) => `${SITE}/topics/${t.slug}.html`)];
+const fontDirectoryUrls = require("./build_font_directory.cjs").build({root: ROOT, site: SITE, groups: [["ko", "한글", FONTS], ["en", "영문", FONTS_EN], ["dingbat", "딩벳", FONTS_DB]]});
+const urls = [...fontDirectoryUrls, `${SITE}/contact.html`, `${SITE}/about.html`, `${SITE}/`, `${SITE}/en/`, `${SITE}/multilingual/`, `${SITE}/dingbat/`, `${SITE}/symbols.html`, `${SITE}/guide.html`, `${SITE}/font-extractor.html`, `${SITE}/subset.html`, `${SITE}/notice.html`, ...FONTS.map((f) => `${SITE}/font/${f.id}.html`), ...FONTS_EN.map((f) => `${SITE}/font/${f.id}.html`), ...FONTS_DB.map((f) => `${SITE}/font/${f.id}.html`), ...TOPIC_LISTS.map(([t]) => `${SITE}/topics/${t.slug}.html`)];
 fs.writeFileSync(path.join(ROOT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${u}</loc></url>`).join("\n")}\n</urlset>\n`);
 // robots.txt: 검색엔진·링크 미리보기는 허용, AI 학습용 수집기·대량 수집 봇은 금지.
 // 봇 목록은 tools/state/ai_bots.json 하나에서만 관리한다(build_ai_block.py와 같은 형식으로 쓴다 — 여기에 봇 이름을 적지 말 것).
@@ -362,9 +363,10 @@ Disallow: /admin.html
 Disallow: /api/
 
 Sitemap: ${SITE}/sitemap.xml
+Sitemap: ${SITE}/sitemap-fonts.xml
 `);
 // type.letsum.app 도 같은 규칙, 사이트맵만 자기 것
-fs.writeFileSync(path.join(ROOT, "type", "robots.txt"), fs.readFileSync(path.join(ROOT, "robots.txt"), "utf8").replace("# LETSUM(렛섬)", "# LETSUM 필사독서(type.letsum.app)").replace(`Sitemap: ${SITE}/sitemap.xml`, "Sitemap: https://type.letsum.app/sitemap.xml"));
+fs.writeFileSync(path.join(ROOT, "type", "robots.txt"), fs.readFileSync(path.join(ROOT, "robots.txt"), "utf8").replace(`Sitemap: ${SITE}/sitemap-fonts.xml\n`, "").replace("# LETSUM(렛섬)", "# LETSUM 필사독서(type.letsum.app)").replace(`Sitemap: ${SITE}/sitemap.xml`, "Sitemap: https://type.letsum.app/sitemap.xml"));
 console.log(`font pages ${FONTS.length} + 영문 ${FONTS_EN.length} + 딩벳 ${FONTS_DB.length} + 주제 ${TOPIC_LISTS.length}(${TOPIC_LISTS.map(([t, l]) => t.short + " " + l.length).join(", ")}), sitemap ${urls.length} urls`);
 
 require("./build_typing_site.js").build();
@@ -413,4 +415,11 @@ require("node:child_process").execFileSync(process.execPath, [path.join(__dirnam
   fs.writeFileSync(mp, xml);
   fs.writeFileSync(SP, JSON.stringify(Object.fromEntries(Object.keys(next).sort().map((k) => [k, next[k]])), null, 0).replace(/\],"/g, '],\n"') + "\n");
   console.log(`sitemap lastmod: 그대로 ${kept} · 내용 바뀜 ${changed} · 처음 기록 ${fresh}`);
+}
+
+// Font-only sitemap reuses the exact content-based lastmod from the main sitemap.
+{
+  const xml = fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8");
+  const entries = [...xml.matchAll(/<url><loc>https:\/\/letsum\.app\/fonts?\/[^<]*<\/loc>[\s\S]*?<\/url>/g)].map(m => m[0]);
+  fs.writeFileSync(path.join(ROOT, "sitemap-fonts.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries.join("\n")}\n</urlset>\n`);
 }

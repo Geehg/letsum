@@ -858,3 +858,15 @@ collection_blocks.json + collection_policy.py를 수집 병합/후보 내보내�
 - 공식 https://peartype.kr/#font-avocado 의 이메일 없는 다운로드로 ZIP 확보. OFL 1.1, RFN Avocadong/아보카동. 원본 Light/Regular 두 굵기 각각 한글 11,172자와 중복 이름 검사 통과. 공개 미러 Chrome 2/2 굵기 및 4개 원본·고지 파일 HTTP/CORS/hash 확인. 제작자 홍보 활용 안내도 desc에 표시.
 - 최종 합계 87종(한글10·영문77), 미리보기86·소개전용1, 검증 굵기371. 한글 총1,368, 영문1,045.
 - 첫 86종의 tools/run.sh all 완료 후 마지막 추가 중 컴퓨터 재시작으로 임시 환경 복구. 중복 전체 watch/verify 원격 수집은 중단하고 공식 원문 직접 대조, coverage/OG/evidence/icons/extractor/image-index/pages/validate 생성기로 마무리. 기존 카탈로그 보존.
+
+
+## 2026-12-03 — 폰트 이름 검색 노출 개선
+- 사용자 요청: Google 등 웹 검색에서 폰트명으로 LETSUM 발견 가능하도록 개선·운영 반영.
+- Search Console 11/30 집계: 색인 1, 미색인 2,901. 403 22, 발견 후 미색인 2,874, 크롤링 후 미색인 4, 대체 canonical 1. 기존 sitemap.xml 마지막 읽기 11/9 HTTP403. 숫자는 검색 콘솔 지연 집계이며 현재 전체 접근 상태가 아님.
+- SUIT 과거 Googlebot 스마트폰 크롤링 11/30 02:03 KST 403. 12/3 22:30 KST 실시간 URL 검사 성공·색인 가능, 색인 생성 요청 접수. 403 22건 유효성 검사 시작. 기존 sitemap 재제출 접수, 즉시 화면에는 과거 가져오기 실패 남음. 요청 접수를 색인 완료로 해석하지 않음.
+- build_font_directory.cjs: /fonts/ 허브 + 한글 14·영문 11·딩벳 1페이지, 페이지당 최대 100종의 일반 HTML 링크. 모든 2,463 상세 페이지를 허브에서 2단계 이내 연결. 푸터에는 목록 링크 하나만 추가; 기존 숨긴 전체 한글 폰트 토글 비노출 유지.
+- 상세 페이지 제목은 폰트명 우선, 소개 전용 견본/사용 조건 구분, 설명·설치 이름 alternateName·주제 breadcrumb 실주소 보강. 기존 상세 URL 보존.
+- sitemap-fonts.xml은 상세 2,463 + 이름 목록 27 = 2,490 URL. 메인 sitemap과 동일한 실제 내용 변경 lastmod 사용; robots에 함께 안내. 검색엔진 허용 및 기존 AI 봇 차단 정책 보존.
+- 필수 run.sh all 완료. 파이프라인이 자동 변경한 1,190종 verified 날짜 및 무관한 외부 링크/수집 상태는 별도 보관 후 원복, 폰트 카탈로그 원본 보존. 최종 build_pages 생성 후 test_font_seo.py로 제목 중복·canonical·h1·JSON-LD·내부 링크 도달·사이트맵 범위·robots 검증.
+- 원인 한계: NAS active nginx 설정은 저장소와 일치, 검색봇 차단 정규식 없음. 최근 로그의 Googlebot 성공은 이미지/robots 중심이라 전체 HTML 차단 해소 증거로 삼지 않음. Cloudflare 현재 로그인 계정에는 letsum 도메인이 없어 해당 보안 이벤트 미확인. 방화벽 완화 변경 없음.
+- 조사/콘솔/검증 기록: /Volumes/AI_dev/web/output/font-seo-20261203/. 제출 후 실제 재수집·색인 완료 여부는 Search Console 후속 집계로 확인해야 함.

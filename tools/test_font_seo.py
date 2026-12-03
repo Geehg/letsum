@@ -1,0 +1,61 @@
+from pathlib import Path
+from html.parser import HTMLParser
+from urllib.parse import urljoin,urlparse
+import xml.etree.ElementTree as ET,json,collections,subprocess
+r=Path(__file__).resolve().parents[1]/'html'
+class Page(HTMLParser):
+ def __init__(self,s):
+  super().__init__();self.links=[];self.canonical=[];self.robots=[];self.jsonld=[];self.titles=[];self.title=False;self.ld=False;self.buf='';self.h1=0;self.feed(s)
+ def handle_starttag(self,t,a):
+  a=dict(a)
+  if t=='a' and a.get('href'):self.links.append(a['href'])
+  if t=='link' and a.get('rel')=='canonical':self.canonical.append(a.get('href'))
+  if t=='meta' and a.get('name')=='robots':self.robots.append(a.get('content',''))
+  if t=='h1':self.h1+=1
+  if t=='title':self.title=True;self.buf=''
+  if t=='script' and a.get('type')=='application/ld+json':self.ld=True;self.buf=''
+ def handle_data(self,d):
+  if self.title or self.ld:self.buf+=d
+ def handle_endtag(self,t):
+  if t=='title' and self.title:self.titles.append(self.buf);self.title=False
+  if t=='script' and self.ld:self.jsonld.append(json.loads(self.buf));self.ld=False
+xml=ET.parse(r/'sitemap.xml');urls=[n.text for n in xml.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')];errors=[];titles=collections.defaultdict(list);docs={}
+for d in ['font','fonts']:
+ for f in (r/d).glob('*.html'):
+  rel=str(f.relative_to(r));url='https://letsum.app/'+(rel[:-10] if rel.endswith('index.html') else rel);p=Page(f.read_text());docs[url]=p
+  if p.canonical!=[url]:errors.append([rel,'canonical',p.canonical])
+  if any('noindex' in n for n in p.robots):errors.append([rel,'noindex'])
+  if url not in urls:errors.append([rel,'missing sitemap'])
+  if len(p.titles)!=1 or p.h1!=1:errors.append([rel,'title/h1'])
+  if not p.jsonld:errors.append([rel,'missing JSON-LD'])
+  for title in p.titles:titles[title].append(rel)
+for title,paths in titles.items():
+ if len(paths)>1:errors.append(['duplicate title',title,paths])
+# Every font must be reachable from directory hub using visible, ordinary links in <=2 hops.
+hub='https://letsum.app/fonts/';seen={hub:0};q=collections.deque([hub])
+while q:
+ u=q.popleft()
+ for link in docs[u].links:
+  v=urljoin(u,link).split('#')[0].split('?')[0]
+  if v in docs and v not in seen:seen[v]=seen[u]+1;q.append(v)
+fonturls=[u for u in docs if '/font/' in u]
+for u in fonturls:
+ if u not in seen or seen[u]>2:errors.append([u,'not reachable within 2 links',seen.get(u)])
+home=Page((r/'index.html').read_text())
+if '/fonts/' not in home.links:errors.append(['home missing directory link'])
+# User-requested hidden Korean footer toggle remains hidden.
+if 'data-korean-font-directory hidden' not in (r/'index.html').read_text():errors.append(['Korean footer toggle visibility regressed'])
+ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
+def sitemap_entries(name):
+ return {u.find('s:loc',ns).text:u.find('s:lastmod',ns).text for u in ET.parse(r/name).findall('s:url',ns)}
+main=sitemap_entries('sitemap.xml'); focused=sitemap_entries('sitemap-fonts.xml')
+if set(focused)!=set(docs):errors.append(['font sitemap coverage mismatch'])
+if any(main.get(u)!=date for u,date in focused.items()):errors.append(['sitemap lastmod mismatch'])
+from urllib.robotparser import RobotFileParser
+robots=RobotFileParser();robots.parse((r/'robots.txt').read_text().splitlines())
+for bot in ['Googlebot','Google-InspectionTool','bingbot','Yeti']:
+ for url in [hub,*fonturls]:
+  if not robots.can_fetch(bot,url):errors.append([bot,url,'robots denied'])
+if 'https://letsum.app/sitemap-fonts.xml' not in (robots.site_maps() or []):errors.append(['missing font sitemap in robots'])
+d={'fontPages' :len(fonturls),'directoryPages':len(docs)-len(fonturls),'sitemapUrls':len(urls),'maxDirectoryLinkDepth':max(seen.get(u,999) for u in fonturls),'errors':errors}
+print(json.dumps(d,ensure_ascii=False));assert not errors
