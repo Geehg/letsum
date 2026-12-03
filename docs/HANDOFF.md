@@ -838,3 +838,18 @@ collection_blocks.json + collection_policy.py를 수집 병합/후보 내보내�
 - 공식 원본 TTF 11개 무변환 미러링, KERIS 저작권 및 OFL 전문 함께 보존. KERIS 공식 상세 페이지로 다운로드 연결, 파일 판매·수정/편집/복사/배포 대가 청구 금지 안내. 파일 빌드일을 출시일로 사용하지 않음.
 - 실제 지원 한글: 소우주 2,780자, 더하기펜·가지롱히 2,792자. 원본 OTF·TTF 이름을 검색·문서 스캐너 별칭으로 연결하고 이미지 스캐너 윤곽 인덱스도 추가.
 - 검증 자료: `/Volumes/AI_dev/web/output/school-fonts-three-20261203/`.
+
+
+## 2026-12-03 신규 무료 폰트 집중 수집 (codex-font-hour-20261203)
+- 사용자 요청: 약 1시간 동안 한글·영문 신규 무료 폰트 조사, 기존 등록분과 중복 대조, 원본·라이선스·브라우저 검증 후 등록.
+- 추가 86종 = 한글 9종 + 영문 77종. 한글 목록 1,358→1,367, 영문 968→1,045. 기존 항목 데이터 변경 없음.
+- 한글: Sunghyun Sans KR / KR Hanja / Disambiguated, PlemolKR Console, GLG-Mono / 35, 단풍샘물, JBD2, 고창판소리체.
+- 영문: Google Fonts 공식 원본 76종 + Sunghyun Sans 1종. 목록·원본 SHA256·공식 출처는 tools/state/font_hour_audit_20261203.json.
+- 85종은 원본 무변환 미러 미리보기, 고창판소리체는 소개 전용. 고창 공식 TTF/OTF와 가이드 확보, 원본으로 정적 견본 생성. 임의 수정·장평/형태/두께 변형·아웃라인/패턴 효과 금지 고지; 파일은 미러에 올리지 않음.
+- 단풍샘물은 한글 2,780자. GLG-Mono v1은 한국어 기호 163자 미지원. Manufacturing Consent는 별표(*) 미지원. 설명에 표시.
+- OFL 원문과 name 테이블 대조, 파일 구조·실제 윤곽·기존 PostScript 이름 중복 검사. Chrome 공개 미러 369/369 굵기 로딩 통과, 원본+라이선스 226개 HTTP/CORS/SHA256 통과. 컬러 글꼴도 브라우저에서 육안 확인.
+- 설치 이름·별칭·근거·상세 페이지·OG·사이트맵·문서 스캐너 동기화. 이미지 스캐너 자동 대조 1,279→1,287, 기기 원본 대조 79→80.
+- 필수 tools/run.sh all 실행 후 스캐너 동기화 오류를 생성기로 해결, 최종 validate 오류 0. 기존 Nanum Eco 일부 굵기의 윤곽 미검출 경고는 이전부터 존재함.
+- 고창판소리체 공식 페이지: https://www.gochang.go.kr/index.gochang?menuCd=DOM_000000105003003005
+- 보류: GitLab 429 후보, Feroniapi 조건 충돌, 델타 3종 라이선스 미확인, 제작자가 시험용으로 표시한 Jelly/Fusion Bold. 고창판소리체는 군청 통합검색에서 공식 배포처 발견 후 소개 전용 등록으로 전환.
+- 조사·브라우저 검증·원본 보관: /Volumes/AI_dev/web/output/font-hour-20261203/ . 요청받지 않은 색인 생성 재요청은 수행하지 않음.

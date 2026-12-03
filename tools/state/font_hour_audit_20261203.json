@@ -1,0 +1,1628 @@
+{
+ "date": "2026-12-03",
+ "families": 86,
+ "ko": 9,
+ "en": 77,
+ "weights": 369,
+ "files": [
+  {
+   "id": "e-bitcountgridsingleink",
+   "name": "Bitcount Grid Single Ink",
+   "intro": false,
+   "files": {
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountgridsingleink--BitcountGridSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountgridsingleink--BitcountGridSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountgridsingleink--BitcountGridSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountgridsingleink--BitcountGridSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountgridsingleink--BitcountGridSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountgridsingleink--BitcountGridSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountgridsingleink--BitcountGridSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountgridsingleink--BitcountGridSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountgridsingleink--BitcountGridSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf"
+   },
+   "sha256": {
+    "100": "278c3a8da7298e23b9e93289c6a4efa9d92797aeb7d18f445d93dc0f3c08bb82",
+    "200": "278c3a8da7298e23b9e93289c6a4efa9d92797aeb7d18f445d93dc0f3c08bb82",
+    "300": "278c3a8da7298e23b9e93289c6a4efa9d92797aeb7d18f445d93dc0f3c08bb82",
+    "400": "278c3a8da7298e23b9e93289c6a4efa9d92797aeb7d18f445d93dc0f3c08bb82",
+    "500": "278c3a8da7298e23b9e93289c6a4efa9d92797aeb7d18f445d93dc0f3c08bb82",
+    "600": "278c3a8da7298e23b9e93289c6a4efa9d92797aeb7d18f445d93dc0f3c08bb82",
+    "700": "278c3a8da7298e23b9e93289c6a4efa9d92797aeb7d18f445d93dc0f3c08bb82",
+    "800": "278c3a8da7298e23b9e93289c6a4efa9d92797aeb7d18f445d93dc0f3c08bb82",
+    "900": "278c3a8da7298e23b9e93289c6a4efa9d92797aeb7d18f445d93dc0f3c08bb82"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/bitcountgridsingleink"
+  },
+  {
+   "id": "e-bitcountpropsingleink",
+   "name": "Bitcount Prop Single Ink",
+   "intro": false,
+   "files": {
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountpropsingleink--BitcountPropSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountpropsingleink--BitcountPropSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountpropsingleink--BitcountPropSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountpropsingleink--BitcountPropSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountpropsingleink--BitcountPropSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountpropsingleink--BitcountPropSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountpropsingleink--BitcountPropSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountpropsingleink--BitcountPropSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountpropsingleink--BitcountPropSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf"
+   },
+   "sha256": {
+    "100": "eb6798670cd63a62e45bbae7de57e3ec2107b8b02482bdca7b01ad1a397d92ab",
+    "200": "eb6798670cd63a62e45bbae7de57e3ec2107b8b02482bdca7b01ad1a397d92ab",
+    "300": "eb6798670cd63a62e45bbae7de57e3ec2107b8b02482bdca7b01ad1a397d92ab",
+    "400": "eb6798670cd63a62e45bbae7de57e3ec2107b8b02482bdca7b01ad1a397d92ab",
+    "500": "eb6798670cd63a62e45bbae7de57e3ec2107b8b02482bdca7b01ad1a397d92ab",
+    "600": "eb6798670cd63a62e45bbae7de57e3ec2107b8b02482bdca7b01ad1a397d92ab",
+    "700": "eb6798670cd63a62e45bbae7de57e3ec2107b8b02482bdca7b01ad1a397d92ab",
+    "800": "eb6798670cd63a62e45bbae7de57e3ec2107b8b02482bdca7b01ad1a397d92ab",
+    "900": "eb6798670cd63a62e45bbae7de57e3ec2107b8b02482bdca7b01ad1a397d92ab"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/bitcountpropsingleink"
+  },
+  {
+   "id": "e-bitcountsingleink",
+   "name": "Bitcount Single Ink",
+   "intro": false,
+   "files": {
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountsingleink--BitcountSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountsingleink--BitcountSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountsingleink--BitcountSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountsingleink--BitcountSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountsingleink--BitcountSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountsingleink--BitcountSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountsingleink--BitcountSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountsingleink--BitcountSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf",
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountsingleink--BitcountSingleInk[CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght].ttf"
+   },
+   "sha256": {
+    "100": "3dc8184914b365b1b5d19533b416afa591cbe25fcd5cc7c5ecb33fe51d1ac4bb",
+    "200": "3dc8184914b365b1b5d19533b416afa591cbe25fcd5cc7c5ecb33fe51d1ac4bb",
+    "300": "3dc8184914b365b1b5d19533b416afa591cbe25fcd5cc7c5ecb33fe51d1ac4bb",
+    "400": "3dc8184914b365b1b5d19533b416afa591cbe25fcd5cc7c5ecb33fe51d1ac4bb",
+    "500": "3dc8184914b365b1b5d19533b416afa591cbe25fcd5cc7c5ecb33fe51d1ac4bb",
+    "600": "3dc8184914b365b1b5d19533b416afa591cbe25fcd5cc7c5ecb33fe51d1ac4bb",
+    "700": "3dc8184914b365b1b5d19533b416afa591cbe25fcd5cc7c5ecb33fe51d1ac4bb",
+    "800": "3dc8184914b365b1b5d19533b416afa591cbe25fcd5cc7c5ecb33fe51d1ac4bb",
+    "900": "3dc8184914b365b1b5d19533b416afa591cbe25fcd5cc7c5ecb33fe51d1ac4bb"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/bitcountsingleink"
+  },
+  {
+   "id": "e-libertinusserifdisplay",
+   "name": "Libertinus Serif Display",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/libertinusserifdisplay--LibertinusSerifDisplay-Regular.ttf"
+   },
+   "sha256": {
+    "400": "5d2b119fe718b6420953a8ca747cc2d83f42e8b5739798d3d6d27430dde75486"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/libertinusserifdisplay"
+  },
+  {
+   "id": "e-libertinusmono",
+   "name": "Libertinus Mono",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/libertinusmono--LibertinusMono-Regular.ttf"
+   },
+   "sha256": {
+    "400": "98e3326985108f7d427d1f447d4fa00c93f6787bc53b5c15150c115c5b9d9b9a"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/libertinusmono"
+  },
+  {
+   "id": "e-manufacturingconsent",
+   "name": "Manufacturing Consent",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/manufacturingconsent--ManufacturingConsent-Regular.ttf"
+   },
+   "sha256": {
+    "400": "5a965329cc99d7b8b22ddbdbf98ee3dfef111c68b5e7aba80128dbefb5427db3"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/manufacturingconsent"
+  },
+  {
+   "id": "e-savate",
+   "name": "Savate",
+   "intro": false,
+   "files": {
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/savate--Savate[wght].ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/savate--Savate[wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/savate--Savate[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/savate--Savate[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/savate--Savate[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/savate--Savate[wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/savate--Savate[wght].ttf",
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/savate--Savate[wght].ttf"
+   },
+   "sha256": {
+    "200": "b46894768402bd53cbc160ea888149c63c6d134a3e5650889e5154f49b479e80",
+    "300": "b46894768402bd53cbc160ea888149c63c6d134a3e5650889e5154f49b479e80",
+    "400": "b46894768402bd53cbc160ea888149c63c6d134a3e5650889e5154f49b479e80",
+    "500": "b46894768402bd53cbc160ea888149c63c6d134a3e5650889e5154f49b479e80",
+    "600": "b46894768402bd53cbc160ea888149c63c6d134a3e5650889e5154f49b479e80",
+    "700": "b46894768402bd53cbc160ea888149c63c6d134a3e5650889e5154f49b479e80",
+    "800": "b46894768402bd53cbc160ea888149c63c6d134a3e5650889e5154f49b479e80",
+    "900": "b46894768402bd53cbc160ea888149c63c6d134a3e5650889e5154f49b479e80"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/savate"
+  },
+  {
+   "id": "e-alumnisanssc",
+   "name": "Alumni Sans SC",
+   "intro": false,
+   "files": {
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/alumnisanssc--AlumniSansSC[wght].ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/alumnisanssc--AlumniSansSC[wght].ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/alumnisanssc--AlumniSansSC[wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/alumnisanssc--AlumniSansSC[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/alumnisanssc--AlumniSansSC[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/alumnisanssc--AlumniSansSC[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/alumnisanssc--AlumniSansSC[wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/alumnisanssc--AlumniSansSC[wght].ttf",
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/alumnisanssc--AlumniSansSC[wght].ttf"
+   },
+   "sha256": {
+    "100": "41a67970fd2a6f6a806578451d7e9902b45008043de2d60bf47e005ec0dab922",
+    "200": "41a67970fd2a6f6a806578451d7e9902b45008043de2d60bf47e005ec0dab922",
+    "300": "41a67970fd2a6f6a806578451d7e9902b45008043de2d60bf47e005ec0dab922",
+    "400": "41a67970fd2a6f6a806578451d7e9902b45008043de2d60bf47e005ec0dab922",
+    "500": "41a67970fd2a6f6a806578451d7e9902b45008043de2d60bf47e005ec0dab922",
+    "600": "41a67970fd2a6f6a806578451d7e9902b45008043de2d60bf47e005ec0dab922",
+    "700": "41a67970fd2a6f6a806578451d7e9902b45008043de2d60bf47e005ec0dab922",
+    "800": "41a67970fd2a6f6a806578451d7e9902b45008043de2d60bf47e005ec0dab922",
+    "900": "41a67970fd2a6f6a806578451d7e9902b45008043de2d60bf47e005ec0dab922"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/alumnisanssc"
+  },
+  {
+   "id": "e-edunswactfoundation",
+   "name": "Edu NSW ACT Foundation",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/edunswactfoundation--EduNSWACTFoundation[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/edunswactfoundation--EduNSWACTFoundation[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/edunswactfoundation--EduNSWACTFoundation[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/edunswactfoundation--EduNSWACTFoundation[wght].ttf"
+   },
+   "sha256": {
+    "400": "5a4b22cc39c04d97472bbe705b9700e864492b853b4941645da60202b796146a",
+    "500": "5a4b22cc39c04d97472bbe705b9700e864492b853b4941645da60202b796146a",
+    "600": "5a4b22cc39c04d97472bbe705b9700e864492b853b4941645da60202b796146a",
+    "700": "5a4b22cc39c04d97472bbe705b9700e864492b853b4941645da60202b796146a"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/edunswactfoundation"
+  },
+  {
+   "id": "e-eduqldbeginner",
+   "name": "Edu QLD Beginner",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/eduqldbeginner--EduQLDBeginner[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/eduqldbeginner--EduQLDBeginner[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/eduqldbeginner--EduQLDBeginner[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/eduqldbeginner--EduQLDBeginner[wght].ttf"
+   },
+   "sha256": {
+    "400": "de937b07983c86f690a114d012c5d38cc607cb11cd75aa2cbfa638d5ae109c39",
+    "500": "de937b07983c86f690a114d012c5d38cc607cb11cd75aa2cbfa638d5ae109c39",
+    "600": "de937b07983c86f690a114d012c5d38cc607cb11cd75aa2cbfa638d5ae109c39",
+    "700": "de937b07983c86f690a114d012c5d38cc607cb11cd75aa2cbfa638d5ae109c39"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/eduqldbeginner"
+  },
+  {
+   "id": "e-edusabeginner",
+   "name": "Edu SA Beginner",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/edusabeginner--EduSABeginner[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/edusabeginner--EduSABeginner[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/edusabeginner--EduSABeginner[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/edusabeginner--EduSABeginner[wght].ttf"
+   },
+   "sha256": {
+    "400": "1ec0d8b4f3a6fda018079fa284570d2c4a3a514e3687d139b25b05dbb86c7ff4",
+    "500": "1ec0d8b4f3a6fda018079fa284570d2c4a3a514e3687d139b25b05dbb86c7ff4",
+    "600": "1ec0d8b4f3a6fda018079fa284570d2c4a3a514e3687d139b25b05dbb86c7ff4",
+    "700": "1ec0d8b4f3a6fda018079fa284570d2c4a3a514e3687d139b25b05dbb86c7ff4"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/edusabeginner"
+  },
+  {
+   "id": "e-eduauvicwanthand",
+   "name": "Edu AU VIC WA NT Hand",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/eduauvicwanthand--EduAUVICWANTHand[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/eduauvicwanthand--EduAUVICWANTHand[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/eduauvicwanthand--EduAUVICWANTHand[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/eduauvicwanthand--EduAUVICWANTHand[wght].ttf"
+   },
+   "sha256": {
+    "400": "973361e9e538dda39584b3c259e50b1d511a7a9f2ebe46c85b40066126ee6ebc",
+    "500": "973361e9e538dda39584b3c259e50b1d511a7a9f2ebe46c85b40066126ee6ebc",
+    "600": "973361e9e538dda39584b3c259e50b1d511a7a9f2ebe46c85b40066126ee6ebc",
+    "700": "973361e9e538dda39584b3c259e50b1d511a7a9f2ebe46c85b40066126ee6ebc"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/eduauvicwanthand"
+  },
+  {
+   "id": "e-eduauvicwantpre",
+   "name": "Edu AU VIC WA NT Pre",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/eduauvicwantpre--EduAUVICWANTPre[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/eduauvicwantpre--EduAUVICWANTPre[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/eduauvicwantpre--EduAUVICWANTPre[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/eduauvicwantpre--EduAUVICWANTPre[wght].ttf"
+   },
+   "sha256": {
+    "400": "973adafba66b6df689ba134e53715ae1cb97b74a6b8f9c1bc58394052a415f52",
+    "500": "973adafba66b6df689ba134e53715ae1cb97b74a6b8f9c1bc58394052a415f52",
+    "600": "973adafba66b6df689ba134e53715ae1cb97b74a6b8f9c1bc58394052a415f52",
+    "700": "973adafba66b6df689ba134e53715ae1cb97b74a6b8f9c1bc58394052a415f52"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/eduauvicwantpre"
+  },
+  {
+   "id": "e-exile",
+   "name": "Exile",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/exile--Exile-Regular.ttf"
+   },
+   "sha256": {
+    "400": "b8a059a844d6269e9136bec589d79455d0568eadd347e8769a46b1cd9babc6a2"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/exile"
+  },
+  {
+   "id": "e-ancizarserif",
+   "name": "Ancizar Serif",
+   "intro": false,
+   "files": {
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ancizarserif--AncizarSerif[wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ancizarserif--AncizarSerif[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ancizarserif--AncizarSerif[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ancizarserif--AncizarSerif[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ancizarserif--AncizarSerif[wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ancizarserif--AncizarSerif[wght].ttf",
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ancizarserif--AncizarSerif[wght].ttf"
+   },
+   "sha256": {
+    "300": "fcc35d7fe2780846344d7187515d483bb69f3d9bcc49c4833a219e4d9109db98",
+    "400": "fcc35d7fe2780846344d7187515d483bb69f3d9bcc49c4833a219e4d9109db98",
+    "500": "fcc35d7fe2780846344d7187515d483bb69f3d9bcc49c4833a219e4d9109db98",
+    "600": "fcc35d7fe2780846344d7187515d483bb69f3d9bcc49c4833a219e4d9109db98",
+    "700": "fcc35d7fe2780846344d7187515d483bb69f3d9bcc49c4833a219e4d9109db98",
+    "800": "fcc35d7fe2780846344d7187515d483bb69f3d9bcc49c4833a219e4d9109db98",
+    "900": "fcc35d7fe2780846344d7187515d483bb69f3d9bcc49c4833a219e4d9109db98"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/ancizarserif"
+  },
+  {
+   "id": "e-coralpixels",
+   "name": "Coral Pixels",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/coralpixels--CoralPixels-Regular.ttf"
+   },
+   "sha256": {
+    "400": "c42dc4b002d50e1948beb761103631bf90a61878fa3e560699734091ad561540"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/coralpixels"
+  },
+  {
+   "id": "e-winkyrough",
+   "name": "Winky Rough",
+   "intro": false,
+   "files": {
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/winkyrough--WinkyRough[wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/winkyrough--WinkyRough[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/winkyrough--WinkyRough[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/winkyrough--WinkyRough[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/winkyrough--WinkyRough[wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/winkyrough--WinkyRough[wght].ttf",
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/winkyrough--WinkyRough[wght].ttf"
+   },
+   "sha256": {
+    "300": "5f23615b697b7a440794fb11c85ab7735fe815f600ce15c981986936bba2e152",
+    "400": "5f23615b697b7a440794fb11c85ab7735fe815f600ce15c981986936bba2e152",
+    "500": "5f23615b697b7a440794fb11c85ab7735fe815f600ce15c981986936bba2e152",
+    "600": "5f23615b697b7a440794fb11c85ab7735fe815f600ce15c981986936bba2e152",
+    "700": "5f23615b697b7a440794fb11c85ab7735fe815f600ce15c981986936bba2e152",
+    "800": "5f23615b697b7a440794fb11c85ab7735fe815f600ce15c981986936bba2e152",
+    "900": "5f23615b697b7a440794fb11c85ab7735fe815f600ce15c981986936bba2e152"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/winkyrough"
+  },
+  {
+   "id": "e-boldonse",
+   "name": "Boldonse",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/boldonse--Boldonse-Regular.ttf"
+   },
+   "sha256": {
+    "400": "f566c572a85fee25b41ccab1a8d18ef8039a30e3ca44f310ee162899ea6d5fc7"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/boldonse"
+  },
+  {
+   "id": "e-gidole",
+   "name": "Gidole",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/gidole--Gidole-Regular.ttf"
+   },
+   "sha256": {
+    "400": "7a9b54e2ce1f582cfcd1aa39ca025cd125084f4fb2ea35969d21f6544aa05f23"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/gidole"
+  },
+  {
+   "id": "e-winkysans",
+   "name": "Winky Sans",
+   "intro": false,
+   "files": {
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/winkysans--WinkySans[wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/winkysans--WinkySans[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/winkysans--WinkySans[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/winkysans--WinkySans[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/winkysans--WinkySans[wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/winkysans--WinkySans[wght].ttf",
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/winkysans--WinkySans[wght].ttf"
+   },
+   "sha256": {
+    "300": "0df4bec6a75fc35f363d0163edd0e660365301dbc0d4bcd71cd916d38ea96135",
+    "400": "0df4bec6a75fc35f363d0163edd0e660365301dbc0d4bcd71cd916d38ea96135",
+    "500": "0df4bec6a75fc35f363d0163edd0e660365301dbc0d4bcd71cd916d38ea96135",
+    "600": "0df4bec6a75fc35f363d0163edd0e660365301dbc0d4bcd71cd916d38ea96135",
+    "700": "0df4bec6a75fc35f363d0163edd0e660365301dbc0d4bcd71cd916d38ea96135",
+    "800": "0df4bec6a75fc35f363d0163edd0e660365301dbc0d4bcd71cd916d38ea96135",
+    "900": "0df4bec6a75fc35f363d0163edd0e660365301dbc0d4bcd71cd916d38ea96135"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/winkysans"
+  },
+  {
+   "id": "e-ponomar",
+   "name": "Ponomar",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ponomar--Ponomar-Regular.ttf"
+   },
+   "sha256": {
+    "400": "c3f7aa32d64fa80e3b53357f057ca31ced4249fae3ba5fcab8cddb39b64c68a0"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/ponomar"
+  },
+  {
+   "id": "e-monomakh",
+   "name": "Monomakh",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/monomakh--Monomakh-Regular.ttf"
+   },
+   "sha256": {
+    "400": "c0d38d79252b758a61adb31101f202450ff11305a675481525ecdcc294b800bf"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/monomakh"
+  },
+  {
+   "id": "e-bigshouldersinline",
+   "name": "Big Shoulders Inline",
+   "intro": false,
+   "files": {
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bigshouldersinline--BigShouldersInline[opsz,wght].ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bigshouldersinline--BigShouldersInline[opsz,wght].ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bigshouldersinline--BigShouldersInline[opsz,wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bigshouldersinline--BigShouldersInline[opsz,wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bigshouldersinline--BigShouldersInline[opsz,wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bigshouldersinline--BigShouldersInline[opsz,wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bigshouldersinline--BigShouldersInline[opsz,wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bigshouldersinline--BigShouldersInline[opsz,wght].ttf",
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bigshouldersinline--BigShouldersInline[opsz,wght].ttf"
+   },
+   "sha256": {
+    "100": "417c1d07898a6648faa9e3a95d7302aa44ee614e2236a2b336e16922569d1fa3",
+    "200": "417c1d07898a6648faa9e3a95d7302aa44ee614e2236a2b336e16922569d1fa3",
+    "300": "417c1d07898a6648faa9e3a95d7302aa44ee614e2236a2b336e16922569d1fa3",
+    "400": "417c1d07898a6648faa9e3a95d7302aa44ee614e2236a2b336e16922569d1fa3",
+    "500": "417c1d07898a6648faa9e3a95d7302aa44ee614e2236a2b336e16922569d1fa3",
+    "600": "417c1d07898a6648faa9e3a95d7302aa44ee614e2236a2b336e16922569d1fa3",
+    "700": "417c1d07898a6648faa9e3a95d7302aa44ee614e2236a2b336e16922569d1fa3",
+    "800": "417c1d07898a6648faa9e3a95d7302aa44ee614e2236a2b336e16922569d1fa3",
+    "900": "417c1d07898a6648faa9e3a95d7302aa44ee614e2236a2b336e16922569d1fa3"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/bigshouldersinline"
+  },
+  {
+   "id": "e-bigshouldersstencil",
+   "name": "Big Shoulders Stencil",
+   "intro": false,
+   "files": {
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bigshouldersstencil--BigShouldersStencil[opsz,wght].ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bigshouldersstencil--BigShouldersStencil[opsz,wght].ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bigshouldersstencil--BigShouldersStencil[opsz,wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bigshouldersstencil--BigShouldersStencil[opsz,wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bigshouldersstencil--BigShouldersStencil[opsz,wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bigshouldersstencil--BigShouldersStencil[opsz,wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bigshouldersstencil--BigShouldersStencil[opsz,wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bigshouldersstencil--BigShouldersStencil[opsz,wght].ttf",
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bigshouldersstencil--BigShouldersStencil[opsz,wght].ttf"
+   },
+   "sha256": {
+    "100": "758ec880296a8bdaf736a31fc57e90fa16673d8c357efc3c36bdb6582d625f0a",
+    "200": "758ec880296a8bdaf736a31fc57e90fa16673d8c357efc3c36bdb6582d625f0a",
+    "300": "758ec880296a8bdaf736a31fc57e90fa16673d8c357efc3c36bdb6582d625f0a",
+    "400": "758ec880296a8bdaf736a31fc57e90fa16673d8c357efc3c36bdb6582d625f0a",
+    "500": "758ec880296a8bdaf736a31fc57e90fa16673d8c357efc3c36bdb6582d625f0a",
+    "600": "758ec880296a8bdaf736a31fc57e90fa16673d8c357efc3c36bdb6582d625f0a",
+    "700": "758ec880296a8bdaf736a31fc57e90fa16673d8c357efc3c36bdb6582d625f0a",
+    "800": "758ec880296a8bdaf736a31fc57e90fa16673d8c357efc3c36bdb6582d625f0a",
+    "900": "758ec880296a8bdaf736a31fc57e90fa16673d8c357efc3c36bdb6582d625f0a"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/bigshouldersstencil"
+  },
+  {
+   "id": "e-bitcount",
+   "name": "Bitcount",
+   "intro": false,
+   "files": {
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcount--Bitcount[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcount--Bitcount[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcount--Bitcount[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcount--Bitcount[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcount--Bitcount[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcount--Bitcount[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcount--Bitcount[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcount--Bitcount[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcount--Bitcount[CRSV,ELSH,ELXP,slnt,wght].ttf"
+   },
+   "sha256": {
+    "100": "c7931919e67faa0e9cea2118f47d8f96383c580cc5cb6a3cef9aa1233ba3923e",
+    "200": "c7931919e67faa0e9cea2118f47d8f96383c580cc5cb6a3cef9aa1233ba3923e",
+    "300": "c7931919e67faa0e9cea2118f47d8f96383c580cc5cb6a3cef9aa1233ba3923e",
+    "400": "c7931919e67faa0e9cea2118f47d8f96383c580cc5cb6a3cef9aa1233ba3923e",
+    "500": "c7931919e67faa0e9cea2118f47d8f96383c580cc5cb6a3cef9aa1233ba3923e",
+    "600": "c7931919e67faa0e9cea2118f47d8f96383c580cc5cb6a3cef9aa1233ba3923e",
+    "700": "c7931919e67faa0e9cea2118f47d8f96383c580cc5cb6a3cef9aa1233ba3923e",
+    "800": "c7931919e67faa0e9cea2118f47d8f96383c580cc5cb6a3cef9aa1233ba3923e",
+    "900": "c7931919e67faa0e9cea2118f47d8f96383c580cc5cb6a3cef9aa1233ba3923e"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/bitcount"
+  },
+  {
+   "id": "e-bitcountgriddouble",
+   "name": "Bitcount Grid Double",
+   "intro": false,
+   "files": {
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountgriddouble--BitcountGridDouble[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountgriddouble--BitcountGridDouble[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountgriddouble--BitcountGridDouble[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountgriddouble--BitcountGridDouble[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountgriddouble--BitcountGridDouble[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountgriddouble--BitcountGridDouble[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountgriddouble--BitcountGridDouble[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountgriddouble--BitcountGridDouble[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountgriddouble--BitcountGridDouble[CRSV,ELSH,ELXP,slnt,wght].ttf"
+   },
+   "sha256": {
+    "100": "8827445e53172735959d8ba11db8442ec5ffc8d8dc1b778781e9b5be5e20ffb2",
+    "200": "8827445e53172735959d8ba11db8442ec5ffc8d8dc1b778781e9b5be5e20ffb2",
+    "300": "8827445e53172735959d8ba11db8442ec5ffc8d8dc1b778781e9b5be5e20ffb2",
+    "400": "8827445e53172735959d8ba11db8442ec5ffc8d8dc1b778781e9b5be5e20ffb2",
+    "500": "8827445e53172735959d8ba11db8442ec5ffc8d8dc1b778781e9b5be5e20ffb2",
+    "600": "8827445e53172735959d8ba11db8442ec5ffc8d8dc1b778781e9b5be5e20ffb2",
+    "700": "8827445e53172735959d8ba11db8442ec5ffc8d8dc1b778781e9b5be5e20ffb2",
+    "800": "8827445e53172735959d8ba11db8442ec5ffc8d8dc1b778781e9b5be5e20ffb2",
+    "900": "8827445e53172735959d8ba11db8442ec5ffc8d8dc1b778781e9b5be5e20ffb2"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/bitcountgriddouble"
+  },
+  {
+   "id": "e-bitcountpropsingle",
+   "name": "Bitcount Prop Single",
+   "intro": false,
+   "files": {
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountpropsingle--BitcountPropSingle[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountpropsingle--BitcountPropSingle[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountpropsingle--BitcountPropSingle[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountpropsingle--BitcountPropSingle[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountpropsingle--BitcountPropSingle[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountpropsingle--BitcountPropSingle[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountpropsingle--BitcountPropSingle[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountpropsingle--BitcountPropSingle[CRSV,ELSH,ELXP,slnt,wght].ttf",
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bitcountpropsingle--BitcountPropSingle[CRSV,ELSH,ELXP,slnt,wght].ttf"
+   },
+   "sha256": {
+    "100": "e6f39bb11077484a1becaf94b712331b5c2d169a27b4a4591f6ab70c901a8405",
+    "200": "e6f39bb11077484a1becaf94b712331b5c2d169a27b4a4591f6ab70c901a8405",
+    "300": "e6f39bb11077484a1becaf94b712331b5c2d169a27b4a4591f6ab70c901a8405",
+    "400": "e6f39bb11077484a1becaf94b712331b5c2d169a27b4a4591f6ab70c901a8405",
+    "500": "e6f39bb11077484a1becaf94b712331b5c2d169a27b4a4591f6ab70c901a8405",
+    "600": "e6f39bb11077484a1becaf94b712331b5c2d169a27b4a4591f6ab70c901a8405",
+    "700": "e6f39bb11077484a1becaf94b712331b5c2d169a27b4a4591f6ab70c901a8405",
+    "800": "e6f39bb11077484a1becaf94b712331b5c2d169a27b4a4591f6ab70c901a8405",
+    "900": "e6f39bb11077484a1becaf94b712331b5c2d169a27b4a4591f6ab70c901a8405"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/bitcountpropsingle"
+  },
+  {
+   "id": "e-liter",
+   "name": "Liter",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/liter--Liter-Regular.ttf"
+   },
+   "sha256": {
+    "400": "379fe197584f098a0318278c5e1b453a1ef8f017925041e3e51e18efb025822d"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/liter"
+  },
+  {
+   "id": "e-cascadiacode",
+   "name": "Cascadia Code",
+   "intro": false,
+   "files": {
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/cascadiacode--CascadiaCode[wght].ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/cascadiacode--CascadiaCode[wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/cascadiacode--CascadiaCode[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/cascadiacode--CascadiaCode[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/cascadiacode--CascadiaCode[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/cascadiacode--CascadiaCode[wght].ttf"
+   },
+   "sha256": {
+    "200": "30f2e14a5c389b346b1fce110c4ddcf0dc5ce8265faf5eca2ab7323f49dba590",
+    "300": "30f2e14a5c389b346b1fce110c4ddcf0dc5ce8265faf5eca2ab7323f49dba590",
+    "400": "30f2e14a5c389b346b1fce110c4ddcf0dc5ce8265faf5eca2ab7323f49dba590",
+    "500": "30f2e14a5c389b346b1fce110c4ddcf0dc5ce8265faf5eca2ab7323f49dba590",
+    "600": "30f2e14a5c389b346b1fce110c4ddcf0dc5ce8265faf5eca2ab7323f49dba590",
+    "700": "30f2e14a5c389b346b1fce110c4ddcf0dc5ce8265faf5eca2ab7323f49dba590"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/cascadiacode"
+  },
+  {
+   "id": "e-cascadiamono",
+   "name": "Cascadia Mono",
+   "intro": false,
+   "files": {
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/cascadiamono--CascadiaMono[wght].ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/cascadiamono--CascadiaMono[wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/cascadiamono--CascadiaMono[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/cascadiamono--CascadiaMono[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/cascadiamono--CascadiaMono[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/cascadiamono--CascadiaMono[wght].ttf"
+   },
+   "sha256": {
+    "200": "78864a1b4d03767a44731454a6f24c6b7d6e93fb5f62932860eb02e409cd50cb",
+    "300": "78864a1b4d03767a44731454a6f24c6b7d6e93fb5f62932860eb02e409cd50cb",
+    "400": "78864a1b4d03767a44731454a6f24c6b7d6e93fb5f62932860eb02e409cd50cb",
+    "500": "78864a1b4d03767a44731454a6f24c6b7d6e93fb5f62932860eb02e409cd50cb",
+    "600": "78864a1b4d03767a44731454a6f24c6b7d6e93fb5f62932860eb02e409cd50cb",
+    "700": "78864a1b4d03767a44731454a6f24c6b7d6e93fb5f62932860eb02e409cd50cb"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/cascadiamono"
+  },
+  {
+   "id": "e-tuffy",
+   "name": "Tuffy",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/tuffy--Tuffy-Regular.ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/tuffy--Tuffy-Bold.ttf"
+   },
+   "sha256": {
+    "400": "e73b3cbc76289a89720fb42c8fe10b37aa164f8e813c1b7347d0ef3815ca7ed7",
+    "700": "b7327bb4d996039fb42e7d3cb885bc851cc7683521f1c08b485086cb39aedb5f"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/tuffy"
+  },
+  {
+   "id": "e-agudisplay",
+   "name": "Agu Display",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/agudisplay--AguDisplay[MORF].ttf"
+   },
+   "sha256": {
+    "400": "27ed259a81a476a354abc4cf5b31717241a57db1e6bce24453729214930c96ee"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/agudisplay"
+  },
+  {
+   "id": "e-badeendisplay",
+   "name": "Badeen Display",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/badeendisplay--BadeenDisplay-Regular.ttf"
+   },
+   "sha256": {
+    "400": "274805b3ee44f9b45a99bdcecf25cd44944c0a81f6cf8086b5cf30d00e860537"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/badeendisplay"
+  },
+  {
+   "id": "e-pochaevsk",
+   "name": "Pochaevsk",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/pochaevsk--Pochaevsk-Regular.ttf"
+   },
+   "sha256": {
+    "400": "1c424dbaad55832f4067c631c89ecae1c917f23f8c33323987ea4a99f97012a8"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/pochaevsk"
+  },
+  {
+   "id": "e-triodion",
+   "name": "Triodion",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/triodion--Triodion-Regular.ttf"
+   },
+   "sha256": {
+    "400": "fc93ae1a214a8dbb0746ee5afa705042b4d65430327c648eeafe15ff5f53bfe3"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/triodion"
+  },
+  {
+   "id": "e-montserratunderline",
+   "name": "Montserrat Underline",
+   "intro": false,
+   "files": {
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/montserratunderline--MontserratUnderline[wght].ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/montserratunderline--MontserratUnderline[wght].ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/montserratunderline--MontserratUnderline[wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/montserratunderline--MontserratUnderline[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/montserratunderline--MontserratUnderline[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/montserratunderline--MontserratUnderline[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/montserratunderline--MontserratUnderline[wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/montserratunderline--MontserratUnderline[wght].ttf",
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/montserratunderline--MontserratUnderline[wght].ttf"
+   },
+   "sha256": {
+    "100": "b77c3c339f0a793692f32d53b0cf631a426f6deec94e53e013cb612f87370fcc",
+    "200": "b77c3c339f0a793692f32d53b0cf631a426f6deec94e53e013cb612f87370fcc",
+    "300": "b77c3c339f0a793692f32d53b0cf631a426f6deec94e53e013cb612f87370fcc",
+    "400": "b77c3c339f0a793692f32d53b0cf631a426f6deec94e53e013cb612f87370fcc",
+    "500": "b77c3c339f0a793692f32d53b0cf631a426f6deec94e53e013cb612f87370fcc",
+    "600": "b77c3c339f0a793692f32d53b0cf631a426f6deec94e53e013cb612f87370fcc",
+    "700": "b77c3c339f0a793692f32d53b0cf631a426f6deec94e53e013cb612f87370fcc",
+    "800": "b77c3c339f0a793692f32d53b0cf631a426f6deec94e53e013cb612f87370fcc",
+    "900": "b77c3c339f0a793692f32d53b0cf631a426f6deec94e53e013cb612f87370fcc"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/montserratunderline"
+  },
+  {
+   "id": "e-atkinsonhyperlegiblemono",
+   "name": "Atkinson Hyperlegible Mono",
+   "intro": false,
+   "files": {
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/atkinsonhyperlegiblemono--AtkinsonHyperlegibleMono[wght].ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/atkinsonhyperlegiblemono--AtkinsonHyperlegibleMono[wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/atkinsonhyperlegiblemono--AtkinsonHyperlegibleMono[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/atkinsonhyperlegiblemono--AtkinsonHyperlegibleMono[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/atkinsonhyperlegiblemono--AtkinsonHyperlegibleMono[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/atkinsonhyperlegiblemono--AtkinsonHyperlegibleMono[wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/atkinsonhyperlegiblemono--AtkinsonHyperlegibleMono[wght].ttf"
+   },
+   "sha256": {
+    "200": "5ce8b1698d1ded7dff2178c1a3ad159470085a58ea239e8b2cb88f4fb4a6f646",
+    "300": "5ce8b1698d1ded7dff2178c1a3ad159470085a58ea239e8b2cb88f4fb4a6f646",
+    "400": "5ce8b1698d1ded7dff2178c1a3ad159470085a58ea239e8b2cb88f4fb4a6f646",
+    "500": "5ce8b1698d1ded7dff2178c1a3ad159470085a58ea239e8b2cb88f4fb4a6f646",
+    "600": "5ce8b1698d1ded7dff2178c1a3ad159470085a58ea239e8b2cb88f4fb4a6f646",
+    "700": "5ce8b1698d1ded7dff2178c1a3ad159470085a58ea239e8b2cb88f4fb4a6f646",
+    "800": "5ce8b1698d1ded7dff2178c1a3ad159470085a58ea239e8b2cb88f4fb4a6f646"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/atkinsonhyperlegiblemono"
+  },
+  {
+   "id": "e-facultyglyphic",
+   "name": "Faculty Glyphic",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/facultyglyphic--FacultyGlyphic-Regular.ttf"
+   },
+   "sha256": {
+    "400": "27010aebf4430da073b75b8877bc3d3e35bd24d2e4f9403d34418abe94c3d31f"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/facultyglyphic"
+  },
+  {
+   "id": "e-sourgummy",
+   "name": "Sour Gummy",
+   "intro": false,
+   "files": {
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/sourgummy--SourGummy[wdth,wght].ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/sourgummy--SourGummy[wdth,wght].ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/sourgummy--SourGummy[wdth,wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/sourgummy--SourGummy[wdth,wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/sourgummy--SourGummy[wdth,wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/sourgummy--SourGummy[wdth,wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/sourgummy--SourGummy[wdth,wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/sourgummy--SourGummy[wdth,wght].ttf",
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/sourgummy--SourGummy[wdth,wght].ttf"
+   },
+   "sha256": {
+    "100": "a9a710e4a90795f006b83fcf2ff3e036fc851d32c3c65762228df3c825675fd6",
+    "200": "a9a710e4a90795f006b83fcf2ff3e036fc851d32c3c65762228df3c825675fd6",
+    "300": "a9a710e4a90795f006b83fcf2ff3e036fc851d32c3c65762228df3c825675fd6",
+    "400": "a9a710e4a90795f006b83fcf2ff3e036fc851d32c3c65762228df3c825675fd6",
+    "500": "a9a710e4a90795f006b83fcf2ff3e036fc851d32c3c65762228df3c825675fd6",
+    "600": "a9a710e4a90795f006b83fcf2ff3e036fc851d32c3c65762228df3c825675fd6",
+    "700": "a9a710e4a90795f006b83fcf2ff3e036fc851d32c3c65762228df3c825675fd6",
+    "800": "a9a710e4a90795f006b83fcf2ff3e036fc851d32c3c65762228df3c825675fd6",
+    "900": "a9a710e4a90795f006b83fcf2ff3e036fc851d32c3c65762228df3c825675fd6"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/sourgummy"
+  },
+  {
+   "id": "e-newamsterdam",
+   "name": "New Amsterdam",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/newamsterdam--NewAmsterdam-Regular.ttf"
+   },
+   "sha256": {
+    "400": "f52d8430042c0c09fe3080eb9a7d8d3f8f5f7f18879474d3837ff7a43c07e219"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/newamsterdam"
+  },
+  {
+   "id": "e-sankofadisplay",
+   "name": "Sankofa Display",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/sankofadisplay--SankofaDisplay-Regular.ttf"
+   },
+   "sha256": {
+    "400": "747b51b50660960d481505bf10354d68df79e6aea97fcac3faa8252dfb757429"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/sankofadisplay"
+  },
+  {
+   "id": "e-gamaamli",
+   "name": "Ga Maamli",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/gamaamli--GaMaamli-Regular.ttf"
+   },
+   "sha256": {
+    "400": "68466b07730b44635898ee56c5bac8d89903b62df2d93ef16e7d4120a00a6638"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/gamaamli"
+  },
+  {
+   "id": "e-wittgenstein",
+   "name": "Wittgenstein",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/wittgenstein--Wittgenstein[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/wittgenstein--Wittgenstein[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/wittgenstein--Wittgenstein[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/wittgenstein--Wittgenstein[wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/wittgenstein--Wittgenstein[wght].ttf",
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/wittgenstein--Wittgenstein[wght].ttf"
+   },
+   "sha256": {
+    "400": "773d52be838aabb9a1912909a9c2af5ac6c54939443433b648c51b039e987e3a",
+    "500": "773d52be838aabb9a1912909a9c2af5ac6c54939443433b648c51b039e987e3a",
+    "600": "773d52be838aabb9a1912909a9c2af5ac6c54939443433b648c51b039e987e3a",
+    "700": "773d52be838aabb9a1912909a9c2af5ac6c54939443433b648c51b039e987e3a",
+    "800": "773d52be838aabb9a1912909a9c2af5ac6c54939443433b648c51b039e987e3a",
+    "900": "773d52be838aabb9a1912909a9c2af5ac6c54939443433b648c51b039e987e3a"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/wittgenstein"
+  },
+  {
+   "id": "e-teachers",
+   "name": "Teachers",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/teachers--Teachers[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/teachers--Teachers[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/teachers--Teachers[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/teachers--Teachers[wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/teachers--Teachers[wght].ttf"
+   },
+   "sha256": {
+    "400": "b59c8c0c5b1990935916d3fc414f87d0116f1bc0be355382968454e5d4b8e015",
+    "500": "b59c8c0c5b1990935916d3fc414f87d0116f1bc0be355382968454e5d4b8e015",
+    "600": "b59c8c0c5b1990935916d3fc414f87d0116f1bc0be355382968454e5d4b8e015",
+    "700": "b59c8c0c5b1990935916d3fc414f87d0116f1bc0be355382968454e5d4b8e015",
+    "800": "b59c8c0c5b1990935916d3fc414f87d0116f1bc0be355382968454e5d4b8e015"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/teachers"
+  },
+  {
+   "id": "e-redditmono",
+   "name": "Reddit Mono",
+   "intro": false,
+   "files": {
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/redditmono--RedditMono[wght].ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/redditmono--RedditMono[wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/redditmono--RedditMono[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/redditmono--RedditMono[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/redditmono--RedditMono[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/redditmono--RedditMono[wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/redditmono--RedditMono[wght].ttf",
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/redditmono--RedditMono[wght].ttf"
+   },
+   "sha256": {
+    "200": "5b092e066eb178a4450a5cb53469015468ec33e19716a4cbf9257eaf1e5a10c2",
+    "300": "5b092e066eb178a4450a5cb53469015468ec33e19716a4cbf9257eaf1e5a10c2",
+    "400": "5b092e066eb178a4450a5cb53469015468ec33e19716a4cbf9257eaf1e5a10c2",
+    "500": "5b092e066eb178a4450a5cb53469015468ec33e19716a4cbf9257eaf1e5a10c2",
+    "600": "5b092e066eb178a4450a5cb53469015468ec33e19716a4cbf9257eaf1e5a10c2",
+    "700": "5b092e066eb178a4450a5cb53469015468ec33e19716a4cbf9257eaf1e5a10c2",
+    "800": "5b092e066eb178a4450a5cb53469015468ec33e19716a4cbf9257eaf1e5a10c2",
+    "900": "5b092e066eb178a4450a5cb53469015468ec33e19716a4cbf9257eaf1e5a10c2"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/redditmono"
+  },
+  {
+   "id": "e-jaro",
+   "name": "Jaro",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/jaro--Jaro[opsz].ttf"
+   },
+   "sha256": {
+    "400": "38d50e38a6fb082069984b363eb0a9280fc6a5e7f8a69fce2afce52bb6bc9670"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/jaro"
+  },
+  {
+   "id": "e-micro5",
+   "name": "Micro 5",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/micro5--Micro5-Regular.ttf"
+   },
+   "sha256": {
+    "400": "08a08c0d10129d2ecd869ff2f8914fcbf32487d3cbee3568b2a2957866dfdac8"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/micro5"
+  },
+  {
+   "id": "e-protestguerrilla",
+   "name": "Protest Guerrilla",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/protestguerrilla--ProtestGuerrilla-Regular.ttf"
+   },
+   "sha256": {
+    "400": "f163ab212c3310173fc3807a7ec309b188c3f9a845b543af8c80d6fceb8b1df6"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/protestguerrilla"
+  },
+  {
+   "id": "e-protestrevolution",
+   "name": "Protest Revolution",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/protestrevolution--ProtestRevolution-Regular.ttf"
+   },
+   "sha256": {
+    "400": "5e65722475fe7ea43ce8de724e01767b34edc8362b6738f54d720950fa2bffaa"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/protestrevolution"
+  },
+  {
+   "id": "e-jacquardabastarda9",
+   "name": "Jacquarda Bastarda 9",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/jacquardabastarda9--JacquardaBastarda9-Regular.ttf"
+   },
+   "sha256": {
+    "400": "7d8e5c30bd58598913fc5fd297bc875d1fab1c05fc407c2dfc406a0be9c5a22c"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/jacquardabastarda9"
+  },
+  {
+   "id": "e-sixtyfour",
+   "name": "Sixtyfour",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/sixtyfour--Sixtyfour[BLED,SCAN].ttf"
+   },
+   "sha256": {
+    "400": "3d5a3bb3257a491124347bac83ca7f0c8c77a9961270f353b498f3153e751c68"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/sixtyfour"
+  },
+  {
+   "id": "e-workbench",
+   "name": "Workbench",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/workbench--Workbench[BLED,SCAN].ttf"
+   },
+   "sha256": {
+    "400": "027940fb7aea63f260fb367957e419c08f904f357b384c819f99eb06e7af17d6"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/workbench"
+  },
+  {
+   "id": "e-kalnia",
+   "name": "Kalnia",
+   "intro": false,
+   "files": {
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/kalnia--Kalnia[wdth,wght].ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/kalnia--Kalnia[wdth,wght].ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/kalnia--Kalnia[wdth,wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/kalnia--Kalnia[wdth,wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/kalnia--Kalnia[wdth,wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/kalnia--Kalnia[wdth,wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/kalnia--Kalnia[wdth,wght].ttf"
+   },
+   "sha256": {
+    "100": "33685d0ec4abcca2736a51a10a6d4ee1aab2e608e6598c6926af9550b86731a4",
+    "200": "33685d0ec4abcca2736a51a10a6d4ee1aab2e608e6598c6926af9550b86731a4",
+    "300": "33685d0ec4abcca2736a51a10a6d4ee1aab2e608e6598c6926af9550b86731a4",
+    "400": "33685d0ec4abcca2736a51a10a6d4ee1aab2e608e6598c6926af9550b86731a4",
+    "500": "33685d0ec4abcca2736a51a10a6d4ee1aab2e608e6598c6926af9550b86731a4",
+    "600": "33685d0ec4abcca2736a51a10a6d4ee1aab2e608e6598c6926af9550b86731a4",
+    "700": "33685d0ec4abcca2736a51a10a6d4ee1aab2e608e6598c6926af9550b86731a4"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/kalnia"
+  },
+  {
+   "id": "e-hedvigletterssans",
+   "name": "Hedvig Letters Sans",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/hedvigletterssans--HedvigLettersSans-Regular.ttf"
+   },
+   "sha256": {
+    "400": "d4f20dfa9c65f2ed46af3ec66e055aaa56c30abf1d587ed2dd23f38146647df1"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/hedvigletterssans"
+  },
+  {
+   "id": "e-mooli",
+   "name": "Mooli",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/mooli--Mooli-Regular.ttf"
+   },
+   "sha256": {
+    "400": "1ab6e242c359f16f2a30741c21634c9f4a4183426730928f9545a2aeeb14078a"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/mooli"
+  },
+  {
+   "id": "e-inclusivesans",
+   "name": "Inclusive Sans",
+   "intro": false,
+   "files": {
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/inclusivesans--InclusiveSans[wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/inclusivesans--InclusiveSans[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/inclusivesans--InclusiveSans[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/inclusivesans--InclusiveSans[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/inclusivesans--InclusiveSans[wght].ttf"
+   },
+   "sha256": {
+    "300": "52ae5fdb8eda45633f1e9817ebdb07d8075c89081d51204f16f78394608a5c4e",
+    "400": "52ae5fdb8eda45633f1e9817ebdb07d8075c89081d51204f16f78394608a5c4e",
+    "500": "52ae5fdb8eda45633f1e9817ebdb07d8075c89081d51204f16f78394608a5c4e",
+    "600": "52ae5fdb8eda45633f1e9817ebdb07d8075c89081d51204f16f78394608a5c4e",
+    "700": "52ae5fdb8eda45633f1e9817ebdb07d8075c89081d51204f16f78394608a5c4e"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/inclusivesans"
+  },
+  {
+   "id": "e-lunasima",
+   "name": "Lunasima",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/lunasima--Lunasima-Regular.ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/lunasima--Lunasima-Bold.ttf"
+   },
+   "sha256": {
+    "400": "833ded9502e6553eece11f587f27640cab1ef44900785abe8c3b09ba11690b62",
+    "700": "6e5b8c0227c163d22de73ae127cf99f65b33bfd767aa294989f514dd294fe0bf"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/lunasima"
+  },
+  {
+   "id": "e-bacasimeantique",
+   "name": "Bacasime Antique",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/bacasimeantique--BacasimeAntique-Regular.ttf"
+   },
+   "sha256": {
+    "400": "7dac1e5f979df3deb933453ed8584a39099a38889d109c1384db1b8bab5f7d28"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/bacasimeantique"
+  },
+  {
+   "id": "e-ysabeauinfant",
+   "name": "Ysabeau Infant",
+   "intro": false,
+   "files": {
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ysabeauinfant--YsabeauInfant[wght].ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ysabeauinfant--YsabeauInfant[wght].ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ysabeauinfant--YsabeauInfant[wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ysabeauinfant--YsabeauInfant[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ysabeauinfant--YsabeauInfant[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ysabeauinfant--YsabeauInfant[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ysabeauinfant--YsabeauInfant[wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ysabeauinfant--YsabeauInfant[wght].ttf",
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ysabeauinfant--YsabeauInfant[wght].ttf"
+   },
+   "sha256": {
+    "100": "3c0cfd9022bc445d9234a6dd697134476a86dfdd00e6ad58078c17b65587f984",
+    "200": "3c0cfd9022bc445d9234a6dd697134476a86dfdd00e6ad58078c17b65587f984",
+    "300": "3c0cfd9022bc445d9234a6dd697134476a86dfdd00e6ad58078c17b65587f984",
+    "400": "3c0cfd9022bc445d9234a6dd697134476a86dfdd00e6ad58078c17b65587f984",
+    "500": "3c0cfd9022bc445d9234a6dd697134476a86dfdd00e6ad58078c17b65587f984",
+    "600": "3c0cfd9022bc445d9234a6dd697134476a86dfdd00e6ad58078c17b65587f984",
+    "700": "3c0cfd9022bc445d9234a6dd697134476a86dfdd00e6ad58078c17b65587f984",
+    "800": "3c0cfd9022bc445d9234a6dd697134476a86dfdd00e6ad58078c17b65587f984",
+    "900": "3c0cfd9022bc445d9234a6dd697134476a86dfdd00e6ad58078c17b65587f984"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/ysabeauinfant"
+  },
+  {
+   "id": "e-ysabeausc",
+   "name": "Ysabeau SC",
+   "intro": false,
+   "files": {
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ysabeausc--YsabeauSC[wght].ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ysabeausc--YsabeauSC[wght].ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ysabeausc--YsabeauSC[wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ysabeausc--YsabeauSC[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ysabeausc--YsabeauSC[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ysabeausc--YsabeauSC[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ysabeausc--YsabeauSC[wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ysabeausc--YsabeauSC[wght].ttf",
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/ysabeausc--YsabeauSC[wght].ttf"
+   },
+   "sha256": {
+    "100": "be5128bbae3feaf10b2766724c42b2cb21ccb968ae943688e61ed048d59762b8",
+    "200": "be5128bbae3feaf10b2766724c42b2cb21ccb968ae943688e61ed048d59762b8",
+    "300": "be5128bbae3feaf10b2766724c42b2cb21ccb968ae943688e61ed048d59762b8",
+    "400": "be5128bbae3feaf10b2766724c42b2cb21ccb968ae943688e61ed048d59762b8",
+    "500": "be5128bbae3feaf10b2766724c42b2cb21ccb968ae943688e61ed048d59762b8",
+    "600": "be5128bbae3feaf10b2766724c42b2cb21ccb968ae943688e61ed048d59762b8",
+    "700": "be5128bbae3feaf10b2766724c42b2cb21ccb968ae943688e61ed048d59762b8",
+    "800": "be5128bbae3feaf10b2766724c42b2cb21ccb968ae943688e61ed048d59762b8",
+    "900": "be5128bbae3feaf10b2766724c42b2cb21ccb968ae943688e61ed048d59762b8"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/ysabeausc"
+  },
+  {
+   "id": "e-victormono",
+   "name": "Victor Mono",
+   "intro": false,
+   "files": {
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/victormono--VictorMono[wght].ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/victormono--VictorMono[wght].ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/victormono--VictorMono[wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/victormono--VictorMono[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/victormono--VictorMono[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/victormono--VictorMono[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/victormono--VictorMono[wght].ttf"
+   },
+   "sha256": {
+    "100": "6fab3abe37b456f56d180987e04a3a0c326bace2cb825bc638b6be1eb03edf8f",
+    "200": "6fab3abe37b456f56d180987e04a3a0c326bace2cb825bc638b6be1eb03edf8f",
+    "300": "6fab3abe37b456f56d180987e04a3a0c326bace2cb825bc638b6be1eb03edf8f",
+    "400": "6fab3abe37b456f56d180987e04a3a0c326bace2cb825bc638b6be1eb03edf8f",
+    "500": "6fab3abe37b456f56d180987e04a3a0c326bace2cb825bc638b6be1eb03edf8f",
+    "600": "6fab3abe37b456f56d180987e04a3a0c326bace2cb825bc638b6be1eb03edf8f",
+    "700": "6fab3abe37b456f56d180987e04a3a0c326bace2cb825bc638b6be1eb03edf8f"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/victormono"
+  },
+  {
+   "id": "e-kodemono",
+   "name": "Kode Mono",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/kodemono--KodeMono[ROND,wdth,wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/kodemono--KodeMono[ROND,wdth,wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/kodemono--KodeMono[ROND,wdth,wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/kodemono--KodeMono[ROND,wdth,wght].ttf"
+   },
+   "sha256": {
+    "400": "bd7b11b37524e03e270c7a1726f08cc52cb17e8ebc3f664f9d323dfd9277b311",
+    "500": "bd7b11b37524e03e270c7a1726f08cc52cb17e8ebc3f664f9d323dfd9277b311",
+    "600": "bd7b11b37524e03e270c7a1726f08cc52cb17e8ebc3f664f9d323dfd9277b311",
+    "700": "bd7b11b37524e03e270c7a1726f08cc52cb17e8ebc3f664f9d323dfd9277b311"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/kodemono"
+  },
+  {
+   "id": "e-poltawskinowy",
+   "name": "Poltawski Nowy",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/poltawskinowy--PoltawskiNowy[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/poltawskinowy--PoltawskiNowy[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/poltawskinowy--PoltawskiNowy[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/poltawskinowy--PoltawskiNowy[wght].ttf"
+   },
+   "sha256": {
+    "400": "7fd9a33287fa563c2c6d2c2ffb8d9750b453f301c07c9f5077dbf3567aaf024e",
+    "500": "7fd9a33287fa563c2c6d2c2ffb8d9750b453f301c07c9f5077dbf3567aaf024e",
+    "600": "7fd9a33287fa563c2c6d2c2ffb8d9750b453f301c07c9f5077dbf3567aaf024e",
+    "700": "7fd9a33287fa563c2c6d2c2ffb8d9750b453f301c07c9f5077dbf3567aaf024e"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/poltawskinowy"
+  },
+  {
+   "id": "e-lugrasimo",
+   "name": "Lugrasimo",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/lugrasimo--Lugrasimo-Regular.ttf"
+   },
+   "sha256": {
+    "400": "5a8a7b736bfb38c4fa32b0dc82591e5cddc46a52905866d79a4f8050fe40d0c6"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/lugrasimo"
+  },
+  {
+   "id": "e-lumanosimo",
+   "name": "Lumanosimo",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/lumanosimo--Lumanosimo-Regular.ttf"
+   },
+   "sha256": {
+    "400": "768d2bbe3b9dcfe5cdd89a01cf4f90b9729b58ae565233a2fab0f7f48b42f662"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/lumanosimo"
+  },
+  {
+   "id": "e-agdasima",
+   "name": "Agdasima",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/agdasima--Agdasima-Regular.ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/agdasima--Agdasima-Bold.ttf"
+   },
+   "sha256": {
+    "400": "512b6ec7aa802bb92cf3b816644ca11facf630b087d6e3ab3cd4b8d4eae77896",
+    "700": "d75fd96cf62e06d172484ad158614546437a2a988b16feed8b751f9838447ec5"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/agdasima"
+  },
+  {
+   "id": "e-comme",
+   "name": "Comme",
+   "intro": false,
+   "files": {
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/comme--Comme[wght].ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/comme--Comme[wght].ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/comme--Comme[wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/comme--Comme[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/comme--Comme[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/comme--Comme[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/comme--Comme[wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/comme--Comme[wght].ttf",
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/comme--Comme[wght].ttf"
+   },
+   "sha256": {
+    "100": "c368b2b9152d7c1e7d52f9dd058c2b01bab4dfb30c4b55097787083ef61f82e9",
+    "200": "c368b2b9152d7c1e7d52f9dd058c2b01bab4dfb30c4b55097787083ef61f82e9",
+    "300": "c368b2b9152d7c1e7d52f9dd058c2b01bab4dfb30c4b55097787083ef61f82e9",
+    "400": "c368b2b9152d7c1e7d52f9dd058c2b01bab4dfb30c4b55097787083ef61f82e9",
+    "500": "c368b2b9152d7c1e7d52f9dd058c2b01bab4dfb30c4b55097787083ef61f82e9",
+    "600": "c368b2b9152d7c1e7d52f9dd058c2b01bab4dfb30c4b55097787083ef61f82e9",
+    "700": "c368b2b9152d7c1e7d52f9dd058c2b01bab4dfb30c4b55097787083ef61f82e9",
+    "800": "c368b2b9152d7c1e7d52f9dd058c2b01bab4dfb30c4b55097787083ef61f82e9",
+    "900": "c368b2b9152d7c1e7d52f9dd058c2b01bab4dfb30c4b55097787083ef61f82e9"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/comme"
+  },
+  {
+   "id": "e-braahone",
+   "name": "Braah One",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/braahone--BraahOne-Regular.ttf"
+   },
+   "sha256": {
+    "400": "b571d948a89980dfed4e69170c852311989ce2807ec486572d6106049ffc9521"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/braahone"
+  },
+  {
+   "id": "e-castorotitling",
+   "name": "Castoro Titling",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/castorotitling--CastoroTitling-Regular.ttf"
+   },
+   "sha256": {
+    "400": "7426c0a1db078a15efa65d7d32cb688606918f165e81d6cdbe9477d44db55719"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/castorotitling"
+  },
+  {
+   "id": "e-phudu",
+   "name": "Phudu",
+   "intro": false,
+   "files": {
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/phudu--Phudu[wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/phudu--Phudu[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/phudu--Phudu[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/phudu--Phudu[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/phudu--Phudu[wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/phudu--Phudu[wght].ttf",
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/phudu--Phudu[wght].ttf"
+   },
+   "sha256": {
+    "300": "56dfb12f5f7b6a851f3638cf975d7733fbcaba0a8f81865513f025730e3536a0",
+    "400": "56dfb12f5f7b6a851f3638cf975d7733fbcaba0a8f81865513f025730e3536a0",
+    "500": "56dfb12f5f7b6a851f3638cf975d7733fbcaba0a8f81865513f025730e3536a0",
+    "600": "56dfb12f5f7b6a851f3638cf975d7733fbcaba0a8f81865513f025730e3536a0",
+    "700": "56dfb12f5f7b6a851f3638cf975d7733fbcaba0a8f81865513f025730e3536a0",
+    "800": "56dfb12f5f7b6a851f3638cf975d7733fbcaba0a8f81865513f025730e3536a0",
+    "900": "56dfb12f5f7b6a851f3638cf975d7733fbcaba0a8f81865513f025730e3536a0"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/phudu"
+  },
+  {
+   "id": "e-mynerve",
+   "name": "Mynerve",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/mynerve--Mynerve-Regular.ttf"
+   },
+   "sha256": {
+    "400": "1844706b0020e74f1cc38810266f8c45741bd0d9b7beeb05a584caee11dbc63e"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/mynerve"
+  },
+  {
+   "id": "e-solitreo",
+   "name": "Solitreo",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/solitreo--Solitreo-Regular.ttf"
+   },
+   "sha256": {
+    "400": "0b6df66f2145e8fd013d7324b6a55c6bc0c83c4786a6c7dce7505fdbeb65295b"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/solitreo"
+  },
+  {
+   "id": "e-tiltprism",
+   "name": "Tilt Prism",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/tiltprism--TiltPrism[XROT,YROT].ttf"
+   },
+   "sha256": {
+    "400": "28e96351753e177dc6e097f7f089c6942cdf26416e861f4ab9d6ee0bc57c7515"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/tiltprism"
+  },
+  {
+   "id": "e-alexandria",
+   "name": "Alexandria",
+   "intro": false,
+   "files": {
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/alexandria--Alexandria[wght].ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/alexandria--Alexandria[wght].ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/alexandria--Alexandria[wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/alexandria--Alexandria[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/alexandria--Alexandria[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/alexandria--Alexandria[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/alexandria--Alexandria[wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/alexandria--Alexandria[wght].ttf",
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/alexandria--Alexandria[wght].ttf"
+   },
+   "sha256": {
+    "100": "db8ae03b62d55a65aa4e04307878df8c00d6e5388e4800635cbe0e22b6411b64",
+    "200": "db8ae03b62d55a65aa4e04307878df8c00d6e5388e4800635cbe0e22b6411b64",
+    "300": "db8ae03b62d55a65aa4e04307878df8c00d6e5388e4800635cbe0e22b6411b64",
+    "400": "db8ae03b62d55a65aa4e04307878df8c00d6e5388e4800635cbe0e22b6411b64",
+    "500": "db8ae03b62d55a65aa4e04307878df8c00d6e5388e4800635cbe0e22b6411b64",
+    "600": "db8ae03b62d55a65aa4e04307878df8c00d6e5388e4800635cbe0e22b6411b64",
+    "700": "db8ae03b62d55a65aa4e04307878df8c00d6e5388e4800635cbe0e22b6411b64",
+    "800": "db8ae03b62d55a65aa4e04307878df8c00d6e5388e4800635cbe0e22b6411b64",
+    "900": "db8ae03b62d55a65aa4e04307878df8c00d6e5388e4800635cbe0e22b6411b64"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/alexandria"
+  },
+  {
+   "id": "e-foldit",
+   "name": "Foldit",
+   "intro": false,
+   "files": {
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/foldit--Foldit[wght].ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/foldit--Foldit[wght].ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/foldit--Foldit[wght].ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/foldit--Foldit[wght].ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/foldit--Foldit[wght].ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/foldit--Foldit[wght].ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/foldit--Foldit[wght].ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/foldit--Foldit[wght].ttf",
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/foldit--Foldit[wght].ttf"
+   },
+   "sha256": {
+    "100": "cd0f1932ed7762ce679b4f39dafc181660883b14d97a1260c074a88d3915212e",
+    "200": "cd0f1932ed7762ce679b4f39dafc181660883b14d97a1260c074a88d3915212e",
+    "300": "cd0f1932ed7762ce679b4f39dafc181660883b14d97a1260c074a88d3915212e",
+    "400": "cd0f1932ed7762ce679b4f39dafc181660883b14d97a1260c074a88d3915212e",
+    "500": "cd0f1932ed7762ce679b4f39dafc181660883b14d97a1260c074a88d3915212e",
+    "600": "cd0f1932ed7762ce679b4f39dafc181660883b14d97a1260c074a88d3915212e",
+    "700": "cd0f1932ed7762ce679b4f39dafc181660883b14d97a1260c074a88d3915212e",
+    "800": "cd0f1932ed7762ce679b4f39dafc181660883b14d97a1260c074a88d3915212e",
+    "900": "cd0f1932ed7762ce679b4f39dafc181660883b14d97a1260c074a88d3915212e"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/foldit"
+  },
+  {
+   "id": "e-climatecrisis",
+   "name": "Climate Crisis",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/google/climatecrisis--ClimateCrisis[YEAR].ttf"
+   },
+   "sha256": {
+    "400": "4b25279f80e420f9f09dbba13eb14d0beabfa013d17f74bad19cc9fdf4d55523"
+   },
+   "official": "https://github.com/google/fonts/tree/main/ofl/climatecrisis"
+  },
+  {
+   "id": "e-sunghyun-sans",
+   "name": "Sunghyun Sans",
+   "intro": false,
+   "files": {
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSans-TTF/SunghyunSans-Black.ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSans-TTF/SunghyunSans-Bold.ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSans-TTF/SunghyunSans-ExtraBold.ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSans-TTF/SunghyunSans-ExtraLight.ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSans-TTF/SunghyunSans-Light.ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSans-TTF/SunghyunSans-Medium.ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSans-TTF/SunghyunSans-Regular.ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSans-TTF/SunghyunSans-SemiBold.ttf",
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSans-TTF/SunghyunSans-Thin.ttf"
+   },
+   "sha256": {
+    "900": "81902d58bac54cbfa268a4d34989dc58b199349570eba616c59a9e408d36d3dc",
+    "700": "dad32d3fa5c166e1f07adef67ed61d868186ccd8db26130fada77cda7d18e593",
+    "800": "862e4084e14306ea6e95c29b99d6e6f16a44d0bdec99b2979018c681f949f05b",
+    "200": "2d9b74d536219d02ca4a3fbfc3b087474e4043e47c8aeb6c86c8da07f1b2905c",
+    "300": "2eee773257f51ae323d46955aca9d77b6130982fc5930fac4ffb57a275cdf38d",
+    "500": "20fec09cbb23e6d13a8dd311d20650c1c4d3910425bbd4618d6ce3d8b480cd42",
+    "400": "72824609f3606df4ec5c3e5aa1c9e03ca6e91616cf007d9a5a9252fc220ea7e4",
+    "600": "2de44316428a0285af34efa8a012e8c915ec6b892558f41ba0bbd68ea93af1e6",
+    "100": "e9e871a37683aa052037e273239b933748bb210ef9cd191a33b2a78c4c39f601"
+   },
+   "official": "https://github.com/anaclumos/sunghyun-sans/releases/tag/v1.1.0"
+  },
+  {
+   "id": "k-sunghyun-sans-kr",
+   "name": "Sunghyun Sans KR",
+   "intro": false,
+   "files": {
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansKR-TTF/SunghyunSansKR-Black.ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansKR-TTF/SunghyunSansKR-Bold.ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansKR-TTF/SunghyunSansKR-ExtraBold.ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansKR-TTF/SunghyunSansKR-ExtraLight.ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansKR-TTF/SunghyunSansKR-Light.ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansKR-TTF/SunghyunSansKR-Medium.ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansKR-TTF/SunghyunSansKR-Regular.ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansKR-TTF/SunghyunSansKR-SemiBold.ttf",
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansKR-TTF/SunghyunSansKR-Thin.ttf"
+   },
+   "sha256": {
+    "900": "b854537bac92b808d735040ddc83bb71ff6fe477dd226d8118ad6a3501f045ad",
+    "700": "751efd99d0d1d9cf1b5e76e3a4c3034e41cac3be1808ec00920437f29f2779df",
+    "800": "2ed77fcb219cd350a94a41a3829d859d1caff1e86ab7eb68b80523de8c801cf7",
+    "200": "b77c67fdceb5b64f8663f539308cfb715be4417e3527e5dc360c1fea23961ebd",
+    "300": "1ff92c244a87d5b3c5f4c2b882796b2c3e8c1ce0ac8ffbe254dc38091df09812",
+    "500": "6eecbac98a58dc985ce200c2034e9ad4aae34e1be68fc055bcfa5aa0f53ea5bd",
+    "400": "b4ecf1c8d063accff571f86c342b6c445f559ca060acbbe26967ecae02a22333",
+    "600": "44882825e5dccf06adcfc5bf46c2248c4ba650228c2ce7354e4fa154c428157d",
+    "100": "2d8a0c4f67a4ce7245399e33c6405ec261a9f3a3c654c885f197fdb3c0bc34d5"
+   },
+   "official": "https://github.com/anaclumos/sunghyun-sans/releases/tag/v1.1.0"
+  },
+  {
+   "id": "k-sunghyun-sans-kr-hanja",
+   "name": "Sunghyun Sans KR Hanja",
+   "intro": false,
+   "files": {
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansKRHanja-TTF/SunghyunSansKRHanja-Black.ttf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansKRHanja-TTF/SunghyunSansKRHanja-Bold.ttf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansKRHanja-TTF/SunghyunSansKRHanja-ExtraBold.ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansKRHanja-TTF/SunghyunSansKRHanja-ExtraLight.ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansKRHanja-TTF/SunghyunSansKRHanja-Light.ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansKRHanja-TTF/SunghyunSansKRHanja-Medium.ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansKRHanja-TTF/SunghyunSansKRHanja-Regular.ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansKRHanja-TTF/SunghyunSansKRHanja-SemiBold.ttf",
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansKRHanja-TTF/SunghyunSansKRHanja-Thin.ttf"
+   },
+   "sha256": {
+    "900": "50befc72a78e33ba51f62fe78dfcf193010b2341d0783f02d94d92c45c672fc0",
+    "700": "f7e51dba64c044081047064d63a84537688be02982dee694df004a3debb76e77",
+    "800": "ab5fe454640ff17b0038461897ba5b3858583168fd020149125708c7aea4fc84",
+    "200": "74408ea932d39de96bf6fb9cc065862e7559a7125734b5dfd4b3f0559f0b7264",
+    "300": "ee8c05de00f2e114571292280c637e6f854630f0525810dc15a9c53993dda555",
+    "500": "f5b5a107ae18477a47446642a9b015c48d541de0bd8b34eb0d4546a6b1c572c9",
+    "400": "61333e08e2045c8af10b08ac0a4fd2eaeeab4591c4431bd9635614e383a0eb7d",
+    "600": "7753e67e2668c91d188bdc98d97d3d836f7822785fda80a92ceb572364ea155f",
+    "100": "d9629b323744d4e77e36b0aa256174d45e0fe3182f09a01bb845e8ab6ea2148c"
+   },
+   "official": "https://github.com/anaclumos/sunghyun-sans/releases/tag/v1.1.0"
+  },
+  {
+   "id": "k-sunghyun-sans-disambiguated",
+   "name": "Sunghyun Sans Disambiguated",
+   "intro": false,
+   "files": {
+    "900": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansDisambiguated-OTF/SunghyunSansDisambiguated-Black.otf",
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansDisambiguated-OTF/SunghyunSansDisambiguated-Bold.otf",
+    "800": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansDisambiguated-OTF/SunghyunSansDisambiguated-ExtraBold.otf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansDisambiguated-OTF/SunghyunSansDisambiguated-ExtraLight.otf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansDisambiguated-OTF/SunghyunSansDisambiguated-Light.otf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansDisambiguated-OTF/SunghyunSansDisambiguated-Medium.otf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansDisambiguated-OTF/SunghyunSansDisambiguated-Regular.otf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansDisambiguated-OTF/SunghyunSansDisambiguated-SemiBold.otf",
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/sunghyun/SunghyunSansDisambiguated-OTF/SunghyunSansDisambiguated-Thin.otf"
+   },
+   "sha256": {
+    "900": "3c01e6be52c2844b1dbc74ef1b87ed3462a5e0fedda66bb46b521cacbaca62fb",
+    "700": "e771744a6a18cf77932526b853b58f2f8aa73c29728ec88537d9b3de84280778",
+    "800": "d2d76dcbb5e616a2ba88733ea449413517a29f91a14d15f0df84aff4c9a60489",
+    "200": "eb1ef89f5d2548f64f141b2812fbe1a80f8f00279c379a186eddfd8dcb345da2",
+    "300": "a19e194ecb25c617322d333548ff812dd4a887919607fb303ffc8cf45c66364a",
+    "500": "0fc361b88e07e41d21de14015ef67d4f0187e1a9fbe6e51720d4bd6ff7010e7c",
+    "400": "fe94b5940768e755b4e55d4e7473490664445818d6fea53f9396cf56d40e2679",
+    "600": "752e97cec24ce0b1195e7143b60f2e0bd71d167e3a11025499175bc9ecbeab7b",
+    "100": "ff47313f047d3fb844b4e7690a4ad8bb30100f9fa0e4bc9b4f9f551349a0ad07"
+   },
+   "official": "https://github.com/anaclumos/sunghyun-sans/releases/tag/v1.1.0"
+  },
+  {
+   "id": "k-plemolkr-console",
+   "name": "PlemolKR Console",
+   "intro": false,
+   "files": {
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/PlemolKRConsole/PlemolKRConsole-Bold.ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/PlemolKRConsole/PlemolKRConsole-ExtraLight.ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/PlemolKRConsole/PlemolKRConsole-Light.ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/PlemolKRConsole/PlemolKRConsole-Medium.ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/PlemolKRConsole/PlemolKRConsole-Regular.ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/PlemolKRConsole/PlemolKRConsole-SemiBold.ttf",
+    "450": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/PlemolKRConsole/PlemolKRConsole-Text.ttf",
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/PlemolKRConsole/PlemolKRConsole-Thin.ttf"
+   },
+   "sha256": {
+    "700": "76e664708dd2b5c7ab154297157cf76e3bd2d377c1bfb7ef8d249b7cc205002f",
+    "200": "910321d557e1cf6ea379583e0c49188ec130e312088a50dcdbdd2e41faa9a4f9",
+    "300": "6d8b2b7175566145d152010b06b994c523d1b25c66550982cb65ba3bf2f866b0",
+    "500": "cfde66f846c6606af8312633ce9fe9d0f91b0a664557314bd6d4abb33d50eccd",
+    "400": "1e8fa8b9a134445c8e270bc895ca19e816e2f5a9cced83d613b29596cfc052fc",
+    "600": "d35a552364226cea460018b0eecd541cd7f904d12a99844d889e51af8d416373",
+    "450": "f25c2ff30ee94d14325adace4b704efd4ddc3be3f2b3c094537e8ec8b3db1dca",
+    "100": "da7e951da86465c198c7e0b2b9d13ea593b4805c4e2a57b51c68398b70e0b7b0"
+   },
+   "official": "https://github.com/soomtong/PlemolKR/releases/latest"
+  },
+  {
+   "id": "k-glg-mono",
+   "name": "GLG-Mono",
+   "intro": false,
+   "files": {
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/GLG-Mono_v1.0.0/GLG-Mono-Bold.ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/GLG-Mono_v1.0.0/GLG-Mono-ExtraLight.ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/GLG-Mono_v1.0.0/GLG-Mono-Light.ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/GLG-Mono_v1.0.0/GLG-Mono-Medium.ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/GLG-Mono_v1.0.0/GLG-Mono-Regular.ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/GLG-Mono_v1.0.0/GLG-Mono-SemiBold.ttf",
+    "450": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/GLG-Mono_v1.0.0/GLG-Mono-Text.ttf",
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/GLG-Mono_v1.0.0/GLG-Mono-Thin.ttf"
+   },
+   "sha256": {
+    "700": "60c3857ee7e87aa5ed8818b12dc3ad7d3e366b9c14736355791622903faccb33",
+    "200": "e3c6cda1828f72df2eedc103731eb3544ab063e32b639e1ca72653d6944b9077",
+    "300": "5a1ee70e63dcea27bc89f62e9201e37b79b6df242aad75fe79120a627a264669",
+    "500": "97023e89e5f8d732e05e5eaf17b23dd235504fafe9e11e5c5b771acaef803629",
+    "400": "867a1e53cadb4ef8163aeeb17928024e9f390d3f02d666842f30e9f94843c6f6",
+    "600": "3265e760e25c7f3e4cc60986630c3288428c03c8a709423d00645fb25faf5619",
+    "450": "bd22f3f8c0cf004ba3339a5be109f2ebbac827bc65417ecb29fbb439b1cdff8a",
+    "100": "01e1905dd0588bcb924bf0177d28f2023318c156812b416cc302484e1e1d9841"
+   },
+   "official": "https://github.com/junghan0611/GLG-Mono/releases/latest"
+  },
+  {
+   "id": "k-glg-mono-35",
+   "name": "GLG-Mono 35",
+   "intro": false,
+   "files": {
+    "700": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/GLG-Mono_v1.0.0/GLG-Mono35-Bold.ttf",
+    "200": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/GLG-Mono_v1.0.0/GLG-Mono35-ExtraLight.ttf",
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/GLG-Mono_v1.0.0/GLG-Mono35-Light.ttf",
+    "500": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/GLG-Mono_v1.0.0/GLG-Mono35-Medium.ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/GLG-Mono_v1.0.0/GLG-Mono35-Regular.ttf",
+    "600": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/GLG-Mono_v1.0.0/GLG-Mono35-SemiBold.ttf",
+    "450": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/GLG-Mono_v1.0.0/GLG-Mono35-Text.ttf",
+    "100": "/Volumes/AI_dev/web/output/font-hour-20261203/files/coding/GLG-Mono_v1.0.0/GLG-Mono35-Thin.ttf"
+   },
+   "sha256": {
+    "700": "fd3efa8d4db2254563ede94e229d810fde1ca4f6f78de20a903ab731692acaae",
+    "200": "ffb74d86945b3b73799aa4ae1ab180a27300e4f63f455db5f6b982d57e1b4b9a",
+    "300": "56de10e0465b5f552d53b89eb76e8ef69a09449f91f2e864ac00b0b12f58c894",
+    "500": "122c06a834ac6641baec337fb697bf1a9ab8ded26fc0c0d6abcb5012fd33a7e5",
+    "400": "b8c00a02770e6b85a59497f0a1c86d85537f60033d70edd27e8e918059ef644f",
+    "600": "503dc4c8e0c41984a75e84b590cc9420149ea5c735fb12aa7eeb8afa17cb5617",
+    "450": "ac1326b873f1443cd9113910c18a79e5308d499e868198f47ab9de6a5f5170c1",
+    "100": "898d7f971e276564a58d85676d1371a99aa4402122fb637f25d4e48166b91504"
+   },
+   "official": "https://github.com/junghan0611/GLG-Mono/releases/latest"
+  },
+  {
+   "id": "k-maplesaemmul",
+   "name": "단풍샘물",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/extra/maple.ttf"
+   },
+   "sha256": {
+    "400": "a6ac7fe901a3cc1b65742164b1f78fd9dcdcc19b1fad1a9f23ef8a76d61851de"
+   },
+   "official": "https://github.com/sawalk/MapleSaemmul"
+  },
+  {
+   "id": "k-jbd2",
+   "name": "JBD2",
+   "intro": false,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/extra/JBD2-Regular.ttf"
+   },
+   "sha256": {
+    "400": "96d152d158c2981735623a32c12b03733c7892e6cf30bd4a938fe4b28398416d"
+   },
+   "official": "https://github.com/partrita/JBD2/releases/tag/v1.0.11"
+  },
+  {
+   "id": "k-gochang-pansori",
+   "name": "고창판소리체",
+   "intro": true,
+   "files": {
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/gochang/GochangPansori_ttf/GochangPansori_ttf/GochangPansori.ttf"
+   },
+   "sha256": {
+    "400": "02aa61c4d4d80eca650cc0ff1539ccb3dcf797f32187faf1f99fa5a16284dab6"
+   },
+   "official": "https://www.gochang.go.kr/index.gochang?menuCd=DOM_000000105003003005"
+  }
+ ],
+ "validation": "Original binary structure, names/PostScript duplicate checks, Hangul outlines, Chrome FontFace 369/369 pass, 226 public mirror hashes/CORS pass; specimens visually reviewed; existing catalog entries unchanged",
+ "holds": [
+  "Interlope, Letters, Lineal, Façade, Grotesk, Jgs, Pilowlava: official license located, GitLab original-file download blocked by HTTP 429; not registered",
+  "Feroniapi: OFL file and README CUTE conditions conflict; held",
+  "델타돋움·델타글라스·드림흐물: official font files available but no explicit license in repository/font metadata; held",
+  "Jelly Pixel Font, Fusion Bold Pixel Font: creators mark as unfinished/proof-of-concept; excluded",
+  "Edu NSW ACT Hand Pre / Ubuntu Sans Mono: inspected path unavailable; held",
+  "Libertinus Keyboard: symbol-only; excluded from general English fonts"
+ ],
+ "limitations": [
+  "No release date invented; missing dates retained blank",
+  "GLG-Mono variants lack 163 Korean symbols in v1",
+  "단풍샘물: 2,780 supported Hangul syllables",
+  "Manufacturing Consent: asterisk U+002A absent",
+  "고창판소리체: introduction-only, official downloads and specimen; arbitrary changes prohibited per official guide pp17–19,31",
+  "Original binaries unmodified; OFL copyright/license notices retained; standalone font sale prohibited"
+ ],
+ "previewFamilies": 85,
+ "introFamilies": 1
+}
