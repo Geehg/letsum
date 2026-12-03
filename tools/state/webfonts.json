@@ -13256,5 +13256,24 @@
   "sha256": {
    "400": "96d152d158c2981735623a32c12b03733c7892e6cf30bd4a938fe4b28398416d"
   }
+ },
+ "k-avocadong": {
+  "name": "아보카동",
+  "en": "Avocadong",
+  "page": "https://peartype.kr/#font-avocado",
+  "license": "공식 원본 OFL 1.1",
+  "weights": {
+   "300": "https://geehg.github.io/letsum-mirror/webfonts/k-avocadong/300.ttf",
+   "400": "https://geehg.github.io/letsum-mirror/webfonts/k-avocadong/400.ttf"
+  },
+  "source_files": [
+   "Avocadong-Light.ttf",
+   "Avocadong-Regular.ttf"
+  ],
+  "originalUnmodified": true,
+  "sha256": {
+   "300": "567e836349929002611d19343975d469098377ba2e11f91b7f4305013508b9e7",
+   "400": "cac9c2ec969addce81fe88f970f1c53266752e91e7a5fa29f3a02cb7768ebdbf"
+  }
  }
 }

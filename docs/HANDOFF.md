@@ -853,3 +853,8 @@ collection_blocks.json + collection_policy.py를 수집 병합/후보 내보내�
 - 고창판소리체 공식 페이지: https://www.gochang.go.kr/index.gochang?menuCd=DOM_000000105003003005
 - 보류: GitLab 429 후보, Feroniapi 조건 충돌, 델타 3종 라이선스 미확인, 제작자가 시험용으로 표시한 Jelly/Fusion Bold. 고창판소리체는 군청 통합검색에서 공식 배포처 발견 후 소개 전용 등록으로 전환.
 - 조사·브라우저 검증·원본 보관: /Volumes/AI_dev/web/output/font-hour-20261203/ . 요청받지 않은 색인 생성 재요청은 수행하지 않음.
+
+### 같은 조사 마지막 추가: 아보카동
+- 공식 https://peartype.kr/#font-avocado 의 이메일 없는 다운로드로 ZIP 확보. OFL 1.1, RFN Avocadong/아보카동. 원본 Light/Regular 두 굵기 각각 한글 11,172자와 중복 이름 검사 통과. 공개 미러 Chrome 2/2 굵기 및 4개 원본·고지 파일 HTTP/CORS/hash 확인. 제작자 홍보 활용 안내도 desc에 표시.
+- 최종 합계 87종(한글10·영문77), 미리보기86·소개전용1, 검증 굵기371. 한글 총1,368, 영문1,045.
+- 첫 86종의 tools/run.sh all 완료 후 마지막 추가 중 컴퓨터 재시작으로 임시 환경 복구. 중복 전체 watch/verify 원격 수집은 중단하고 공식 원문 직접 대조, coverage/OG/evidence/icons/extractor/image-index/pages/validate 생성기로 마무리. 기존 카탈로그 보존.

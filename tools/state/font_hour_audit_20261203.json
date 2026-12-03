@@ -1,9 +1,9 @@
 {
  "date": "2026-12-03",
- "families": 86,
- "ko": 9,
+ "families": 87,
+ "ko": 10,
  "en": 77,
- "weights": 369,
+ "weights": 371,
  "files": [
   {
    "id": "e-bitcountgridsingleink",
@@ -1604,16 +1604,33 @@
     "400": "02aa61c4d4d80eca650cc0ff1539ccb3dcf797f32187faf1f99fa5a16284dab6"
    },
    "official": "https://www.gochang.go.kr/index.gochang?menuCd=DOM_000000105003003005"
+  },
+  {
+   "id": "k-avocadong",
+   "name": "아보카동",
+   "intro": false,
+   "files": {
+    "300": "/Volumes/AI_dev/web/output/font-hour-20261203/files/avocadong/TTF/Avocadong-Light.ttf",
+    "400": "/Volumes/AI_dev/web/output/font-hour-20261203/files/avocadong/TTF/Avocadong-Regular.ttf"
+   },
+   "sha256": {
+    "300": "567e836349929002611d19343975d469098377ba2e11f91b7f4305013508b9e7",
+    "400": "cac9c2ec969addce81fe88f970f1c53266752e91e7a5fa29f3a02cb7768ebdbf"
+   },
+   "official": "https://peartype.kr/#font-avocado"
   }
  ],
- "validation": "Original binary structure, names/PostScript duplicate checks, Hangul outlines, Chrome FontFace 369/369 pass, 226 public mirror hashes/CORS pass; specimens visually reviewed; existing catalog entries unchanged",
+ "validation": "Original binary structure, names/PostScript duplicate checks, Hangul outlines, Chrome FontFace 369/369 pass, 226 public mirror hashes/CORS pass; specimens visually reviewed; existing catalog entries unchanged; Avocadong: official ZIP OFL/RFN checked, Light and Regular each 11172 actual Hangul outlines, Chrome public FontFace 2/2 pass, 4 original/license files HTTP200+CORS+hash match",
  "holds": [
   "Interlope, Letters, Lineal, Façade, Grotesk, Jgs, Pilowlava: official license located, GitLab original-file download blocked by HTTP 429; not registered",
   "Feroniapi: OFL file and README CUTE conditions conflict; held",
   "델타돋움·델타글라스·드림흐물: official font files available but no explicit license in repository/font metadata; held",
   "Jelly Pixel Font, Fusion Bold Pixel Font: creators mark as unfinished/proof-of-concept; excluded",
   "Edu NSW ACT Hand Pre / Ubuntu Sans Mono: inspected path unavailable; held",
-  "Libertinus Keyboard: symbol-only; excluded from general English fonts"
+  "Libertinus Keyboard: symbol-only; excluded from general English fonts",
+  "엘점선체: 제작자 OFL 안내는 확인했으나 MYBOX 원본 수신 미완료, 내부 이름 검증 필요",
+  "결고딕·순금체: 공식 원문 미확보",
+  "Pear Type 일부 서체: 영상·웹·로고 유료 범위 확인, 이번 무료 등록 대상에서 제외"
  ],
  "limitations": [
   "No release date invented; missing dates retained blank",
@@ -1621,8 +1638,9 @@
   "단풍샘물: 2,780 supported Hangul syllables",
   "Manufacturing Consent: asterisk U+002A absent",
   "고창판소리체: introduction-only, official downloads and specimen; arbitrary changes prohibited per official guide pp17–19,31",
-  "Original binaries unmodified; OFL copyright/license notices retained; standalone font sale prohibited"
+  "Original binaries unmodified; OFL copyright/license notices retained; standalone font sale prohibited",
+  "아보카동: RFN Avocadong/아보카동, 원본 무변환; 제작자 홍보 활용 안내 및 제외 요청 가능 고지"
  ],
- "previewFamilies": 85,
+ "previewFamilies": 86,
  "introFamilies": 1
 }
