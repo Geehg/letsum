@@ -2535,3 +2535,26 @@ html:lang(en) .hw-en { display: inline; }
 @media (hover:hover) and (pointer:fine){.dlm:hover .dlm-list[hidden],.dlm:focus-within .dlm-list[hidden]{display:flex}}
 .ig:has(.dlm),.feed-mode .ig:has(.dlm){overflow:visible}
 .ig:has(.dlm:hover),.ig:has(.dlm:focus-within),.ig:has(.dlm-list:not([hidden])){position:relative;z-index:30}
+
+/* 폰트 상세: 본문을 내려도 받기·닫기는 팝업 우상단에 유지한다. */
+.modal.font-detail,.ml-feed-dialog.font-detail{padding:0;min-width:0}
+.modal.font-detail{max-height:calc(100dvh - 60px);overflow-y:auto;overscroll-behavior:contain}
+.font-modal-toolbar{position:sticky;top:0;z-index:70;display:flex;align-items:center;gap:16px;padding:12px 20px;background:var(--paper);color:var(--ink);border-bottom:1px solid var(--rule2)}
+.font-modal-name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px;font-weight:700}
+.font-modal-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.font-modal-actions .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;white-space:nowrap;font-size:14px}
+.font-modal-toolbar .x,.font-modal-toolbar .ml-dialog-close{position:static;float:none;display:grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid var(--rule2);color:var(--ink);font-size:24px;line-height:1;flex-shrink:0}
+.font-modal-toolbar .dlm-list{left:auto;right:0;max-width:min(360px,calc(100vw - 72px));max-height:min(50vh,320px)}
+.font-modal-body{padding:24px 32px 28px;min-width:0;overflow-wrap:anywhere}
+.font-detail .m-head{padding-right:0}
+.font-detail :is(a,button,input,select,textarea,summary,.m-sec){scroll-margin-top:84px}
+.font-modal-toolbar :is(a,button):focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.ml-feed-dialog.font-detail{width:min(900px,calc(100vw - 32px));max-width:calc(100vw - 32px);margin:auto}
+.font-modal-body #ml-dialog-title{margin-top:0;font-size:26px}
+@media(max-width:760px){
+  .font-modal-toolbar{gap:8px;padding:10px 12px}
+  .font-modal-name{font-size:12px}
+  .font-modal-actions{gap:6px}
+  .font-modal-actions .btn{font-size:13px;padding:10px 12px}
+  .font-modal-body{padding:20px 16px 24px}
+}

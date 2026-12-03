@@ -12,6 +12,7 @@ const version = crypto.createHash("sha256").update(runtime).update(fs.readFileSy
 const files = ["multilingual/index.html", "mascots/index.html", "pairing.html", "submit.html", "contact.html", "about.html", "index.html", "en/index.html", "dingbat/index.html", "guide.html", "font-extractor.html", "subset.html", "symbols.html", "typing.html", "notice.html", "privacy.html", "terms.html", "404.html"];
 for (const directory of ["font", "fonts", "topics"]) for (const name of fs.readdirSync(path.join(root, directory))) if (!name.startsWith(".") && name.endsWith(".html")) files.push(directory + "/" + name);
 const hook = `<!--UI_LANGUAGE--><link rel="stylesheet" href="/css/ui-language.css?v=${version}"><script src="/js/ui-language.js?v=${version}"></script><!--/UI_LANGUAGE-->`;
+const styleVersion = crypto.createHash("sha256").update(fs.readFileSync(path.join(root, "css/style.css"))).digest("hex").slice(0, 10);
 const scriptVersions = Object.fromEntries(["main", "common", "reviews", "subset", "symbols", "shot", "data", "data_en", "data_db"].map(name => [name,
   crypto.createHash("sha256").update(fs.readFileSync(path.join(root, "js", name + ".js"))).digest("hex").slice(0, 10)]));
 for (const name of files) {
@@ -31,6 +32,7 @@ for (const name of files) {
     source = source.replace('</head>', `<!--PREVIEW_RENDERING--><link rel="stylesheet" href="/css/preview-rendering.css?v=${renderHash}"><script src="/js/preview-rendering.js?v=${renderHash}" defer></script><!--/PREVIEW_RENDERING-->\n</head>`);
   }
   source = source.replace('</head>', hook + '\n</head>');
+  source = source.replace(/css\/style\.css\?v=[\w]+/g, `css/style.css?v=${styleVersion}`);
   for (const [script, hash] of Object.entries(scriptVersions)) source = source.replace(new RegExp(`js/${script}\\.js\\?v=[\\w]+`, "g"), `js/${script}.js?v=${hash}`);
   source = source.replace(/<!--FAMILY_SITES-->[\s\S]*?<!--\/FAMILY_SITES-->/g, "");
   if (source.includes("</footer>")) {

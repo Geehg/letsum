@@ -1408,10 +1408,10 @@
   // ---------- 다운로드 경로 (3단계: 자체 미러 → 원 배포처 직링크 → 배포처 페이지) ----------
   // links.json은 tools/watch_sources.py가 매주 직링크 응답을 점검해 쓴다. 없으면 링크가 살아 있다고 본다.
   let links = {};
-  fetch("data/links.json").then((r) => (r.ok ? r.json() : {})).then((j) => { links = j || {}; }).catch(() => {});
+  fetch("data/links.json").then((r) => (r.ok ? r.json() : {})).then((j) => { links = j || {}; refreshDetailDownload(); }).catch(() => {});
   // 배포처가 형식별(TTF·OTF·WOFF2·ZIP)로 따로 주는 직링크 — tools/collect_dl_files.py가 만든다. 2개 이상이면 다운로드 버튼이 '골라 받기' 메뉴가 된다.
   let dlFiles = {};
-  fetch("data/dl_files.json").then((r) => (r.ok ? r.json() : {})).then((j) => { dlFiles = j || {}; if (Object.keys(dlFiles).length) render(); }).catch(() => {});
+  fetch("data/dl_files.json").then((r) => (r.ok ? r.json() : {})).then((j) => { dlFiles = j || {}; if (Object.keys(dlFiles).length) render(); refreshDetailDownload(); }).catch(() => {});
   // 형식 골라 받기 메뉴(.dlm): 누르면 열고 닫기, 밖을 누르거나 Esc면 닫기. 마우스를 올리면 CSS가 연다.
   document.addEventListener("click", (e) => {
     const b = e.target.closest(".dlm-btn");
@@ -1436,6 +1436,17 @@
     const t = title ? ` title="${esc(title)}"` : "";
     if (fs.length < 2) return `<a class="${cls}" data-dl="zip" data-fid="${f.id}" href="${esc(dl.zip)}" target="_blank" rel="noopener"${t}>${inner}</a>`;
     return `<span class="dlm"><button type="button" class="${cls} dlm-btn" aria-haspopup="true" aria-expanded="false"${t}>${inner}<span class="dlm-car" aria-hidden="true">▾</span></button><span class="dlm-list" role="menu" hidden><span class="dlm-h">${esc(dl.srcName)} · 형식 골라 받기</span>${fs.map((x) => `<a role="menuitem" data-dl="zip" data-fid="${f.id}" href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.fmt)}${x.w ? ` · ${esc(x.w)}` : ""}</b><small>${esc(x.file || "")}</small></a>`).join("")}</span></span>`;
+  }
+  // 상세 창의 주 받기 동작은 다운로드 방식과 관계없이 항상 우상단에 둔다.
+  function detailDownload(f, dl) {
+    return dl.ok
+      ? dlBtn(f, dl, "btn", "↓ 받기", dl.srcName)
+      : `<a class="btn" data-dl="page" data-fid="${f.id}" href="${esc(dl.page)}" target="_blank" rel="noopener">배포처에서 받기 ↗</a>`;
+  }
+  function refreshDetailDownload() {
+    const slot = document.getElementById("fontDownload");
+    const f = slot && FONTS.find((x) => x.id === slot.dataset.fid);
+    if (f) slot.innerHTML = detailDownload(f, dlFor(f));
   }
   // 사용 조건 확인 기록: 이 폰트를 고를 때 LETSUM에서 확인한 조건·출처·확인일을 텍스트로 남긴다.
   // 사용 권리를 보증하는 문서가 아니라 '언제 무엇을 확인했는지'의 메모다.
@@ -1559,12 +1570,16 @@
     const miss = coverage[f.id] || [];
     const dl = dlFor(f);
     try { history.replaceState(null, "", location.pathname + location.search + "#f=" + f.id); } catch (e) {}
-    modal.className = "modal";
+    modal.className = "modal font-detail";
     modal.innerHTML = `
-      <button class="x" id="mx" aria-label="닫기">×</button>
+      <div class="font-modal-toolbar">
+        <span class="font-modal-name" translate="no">${esc(f.name)}</span>
+        <div class="font-modal-actions"><div id="fontDownload" data-fid="${f.id}">${detailDownload(f, dl)}</div><button type="button" class="x" id="mx" aria-label="닫기">×</button></div>
+      </div>
+      <div class="font-modal-body">
       <div class="m-head"><h2>${esc(f.name)}</h2><span class="en">${esc(f.en)}</span><span class="badge">${f.category}</span>${(f.matrix || {}).print === "ok" || (f.matrix || {}).web === "ok" ? `<span class="badge free">상업용 무료 · ${esc(licInfo(f).short)}</span>` : `<span class="badge check">무료 배포 · 상업 이용은 원문 확인 필요</span>`}${f.status !== "verified" ? '<span class="badge check">확인 중</span>' : ""}</div>
       <p class="m-sub">저작권자 ${esc(f.holder)} · 제작 <button class="linklike" id="dsgBtn">${esc(f.designer)}</button> · ${f.mood.join(" · ")}</p>
-      ${f.intro ? `${introBox(f, "big")}<div class="intro-why"><b>소개 전용 폰트</b> — ${esc(f.introReason || "")} 아래 원 배포처 페이지에서 받을 수 있습니다.</div>` : `<div class="pv-big" id="pvBig" style="font-family:${f.family};font-size:44px;font-weight:${wOf(f)}${f.previewLineHeight ? `;line-height:${f.previewLineHeight}` : ""}">${pvText(f)}</div>
+      ${f.intro ? `${introBox(f, "big")}<div class="intro-why"><b>소개 전용 폰트</b> — ${esc(f.introReason || "")} 우상단 받기 버튼으로 원 배포처에서 받을 수 있습니다.</div>` : `<div class="pv-big" id="pvBig" style="font-family:${f.family};font-size:44px;font-weight:${wOf(f)}${f.previewLineHeight ? `;line-height:${f.previewLineHeight}` : ""}">${pvText(f)}</div>
       <div class="tester">
         <div class="t-row"><span>크기</span><input type="range" id="tSize" min="12" max="110" value="44"><b id="tSizeV">44px</b>
           <span>굵기</span><select id="tW">${f.weights.map((w) => `<option value="${w}"${w === wOf(f) ? " selected" : ""}>${w}</option>`).join("")}</select></div>
@@ -1620,7 +1635,6 @@
 
       <div class="m-sec"><h3>받기</h3>
         <div class="dlrow">
-          ${dl.ok ? dlBtn(f, dl, "btn", dl.files.length > 1 ? `⬇ 원 배포처에서 받기 <small>${esc(dl.srcName)} · ${esc([...new Set(dl.files.map((x) => x.fmt.replace(/\(.*\)/, "")))].join("·"))} 중 골라 받기</small>` : `⬇ 원 배포처에서 받기 <small>${esc(dl.srcName)} · 자동 다운로드 시작 · TTF/OTF 설치용</small>`) : ""}
           <a class="btn ghost" data-dl="page" data-fid="${f.id}" href="${esc(dl.page)}" target="_blank" rel="noopener">원 배포처 페이지 ↗</a>
           ${!dl.ok && dl.mirror ? `<a class="btn ghost" href="${esc(dl.mirror)}" rel="noopener">보관본 받기 <small>배포처 링크 끊김 시 대체 · 원본 그대로</small></a>` : ""}
           <button class="btn ghost" id="proofBtn" title="이 폰트의 라이선스·사용 범위·출처·LETSUM 확인일을 A4 확인서(PDF)로 받습니다">📑 라이선스 확인서 (PDF)</button>
@@ -1663,8 +1677,9 @@ import "@fontsource/${f.id}/400.css";</pre>
       <div class="m-sec" id="cmtSec"><h3>리뷰 <span class="note" id="cmtCount"></span></h3>
         <p class="note rv-side-note" id="rvSideNote">리뷰는 오른쪽 창에서 보고 남길 수 있어요.</p>
         <div class="rv-inline" id="rvInline"></div></div>
-      <p class="disclaimer">※ 위 사용 범위는 참고용으로, 정확한 사용 범위는 이용 전 폰트 저작권자에게 확인하시기 바랍니다. 사용 범위는 저작권자의 규정에 따라 달라질 수 있습니다.</p>`;
+      <p class="disclaimer">※ 위 사용 범위는 참고용으로, 정확한 사용 범위는 이용 전 폰트 저작권자에게 확인하시기 바랍니다. 사용 범위는 저작권자의 규정에 따라 달라질 수 있습니다.</p></div>`;
     overlay.classList.add("open");
+    modal.scrollTop = 0; overlay.scrollTop = 0;
     $("#mx").addEventListener("click", closeModal);
     const pv = $("#pvBig"); const base = state.text || f.name;
     const metricCell = $('#fontMetrics');

@@ -870,3 +870,10 @@ collection_blocks.json + collection_policy.py를 수집 병합/후보 내보내�
 - 필수 run.sh all 완료. 파이프라인이 자동 변경한 1,190종 verified 날짜 및 무관한 외부 링크/수집 상태는 별도 보관 후 원복, 폰트 카탈로그 원본 보존. 최종 build_pages 생성 후 test_font_seo.py로 제목 중복·canonical·h1·JSON-LD·내부 링크 도달·사이트맵 범위·robots 검증.
 - 원인 한계: NAS active nginx 설정은 저장소와 일치, 검색봇 차단 정규식 없음. 최근 로그의 Googlebot 성공은 이미지/robots 중심이라 전체 HTML 차단 해소 증거로 삼지 않음. Cloudflare 현재 로그인 계정에는 letsum 도메인이 없어 해당 보안 이벤트 미확인. 방화벽 완화 변경 없음.
 - 조사/콘솔/검증 기록: /Volumes/AI_dev/web/output/font-seo-20261203/. 제출 후 실제 재수집·색인 완료 여부는 Search Console 후속 집계로 확인해야 함.
+
+## 2026-12-04 — 폰트 상세 팝업 받기 버튼 고정
+- 한글·영문·딩벳 상세 창과 다국어 상세 dialog에 공통 `.font-modal-toolbar`를 적용. 받기와 닫기를 우상단에 두고 본문 스크롤 중에도 유지.
+- 직접 파일/형식 선택은 기존 `dlFor`/`dlBtn` 경로, 파일이 없거나 배포처 방문이 필요한 폰트는 공식 페이지로 연결. 다운로드 조건·미러 대체·이용조건은 변경하지 않음.
+- 형식 목록은 오른쪽 정렬, 모바일 44px 터치 영역과 긴 이름 말줄임. 비동기 링크 상태/형식 목록 수신 시 열린 팝업의 받기 버튼도 갱신.
+- 화면 검증: 수트(형식 선택), 참약사체(공식 배포처), Redaction 20(영문), Linefont(딩벳), Noto Sans JP(다국어). 390px 및 320px 화면·본문 끝까지 스크롤·영문 UI 확인. 팝업 내부 스크롤로 상단을 고정하고 CSS 해시를 공통 생성 과정에서 갱신.
+- 필수 run.sh all 및 최종 페이지 재생성/검증 완료(오류 0). 자동 변경된 1,204종 검토일·외부 수집 상태는 별도 보관 후 원복. 로그·보관본: /Volumes/AI_dev/web/output/modal-download-20261204/.
