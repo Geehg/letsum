@@ -1,7 +1,7 @@
 {
  "_": "배포처가 직접 운영하는 공식 웹폰트(CDN) — LETSUM은 변환·재배포하지 않고 이 주소를 그대로 미리보기에 쓴다. 사람이 확인해 추가. tools/build_coverage.py·build_evidence.py가 읽는다.",
  "k-nanum-square": {
-  "page": "https://hangeul.naver.com/font",
+  "page": "https://hangeul.naver.com/fonts/search?f=nanum",
   "css": "https://hangeul.pstatic.net/hangeul_static/css/nanum-square.css",
   "files": {
    "300": "https://hangeul.pstatic.net/hangeul_static/webfont/NanumSquare/NanumSquareL.woff",
@@ -11,7 +11,7 @@
   }
  },
  "k-nanum-square-round": {
-  "page": "https://hangeul.naver.com/font",
+  "page": "https://hangeul.naver.com/fonts/search?f=nanum",
   "css": "https://hangeul.pstatic.net/hangeul_static/css/nanum-square-round.css",
   "files": {
    "300": "https://hangeul.pstatic.net/hangeul_static/webfont/NanumSquareRound/NanumSquareRoundL.woff",
@@ -21,7 +21,7 @@
   }
  },
  "k-nanum-barun-gothic": {
-  "page": "https://hangeul.naver.com/font",
+  "page": "https://hangeul.naver.com/fonts/search?f=nanum",
   "css": "https://hangeul.pstatic.net/hangeul_static/css/nanum-barun-gothic.css",
   "files": {
    "200": "https://hangeul.pstatic.net/hangeul_static/webfont/NanumBarunGothicL/NanumBarunGothicWebUltraLight.woff",
@@ -31,7 +31,7 @@
   }
  },
  "k-nanum-barun-pen": {
-  "page": "https://hangeul.naver.com/font",
+  "page": "https://hangeul.naver.com/fonts/search?f=nanum",
   "css": "https://hangeul.pstatic.net/hangeul_static/css/nanum-barun-pen.css",
   "files": {
    "400": "https://hangeul.pstatic.net/hangeul_static/webfont/NanumBarunpen/NanumBarunpenR.woff",
@@ -39,7 +39,7 @@
   }
  },
  "k-nanum-gothic-eco": {
-  "page": "https://hangeul.naver.com/font",
+  "page": "https://hangeul.naver.com/fonts/search?f=nanum",
   "css": "https://hangeul.pstatic.net/hangeul_static/css/nanum-gothic-eco.css",
   "files": {
    "400": "https://hangeul.pstatic.net/hangeul_static/webfont/NanumEco/NanumGothicEco/NanumGothicEco.woff",
@@ -48,7 +48,7 @@
   }
  },
  "k-nanum-myeongjo-eco": {
-  "page": "https://hangeul.naver.com/font",
+  "page": "https://hangeul.naver.com/fonts/search?f=nanum",
   "css": "https://hangeul.pstatic.net/hangeul_static/css/nanum-myeongjo-eco.css",
   "files": {
    "400": "https://hangeul.pstatic.net/hangeul_static/webfont/NanumEco/NanumMyeongjoEco/NanumMyeongjoEco.woff",
@@ -147,7 +147,7 @@
   }
  },
  "k-nanum-square-neo": {
-  "page": "https://hangeul.naver.com/font",
+  "page": "https://hangeul.naver.com/fonts/search?f=nanum",
   "css": "https://hangeul.pstatic.net/hangeul_static/css/nanum-square-neo.css",
   "files": {
    "300": "https://hangeul.pstatic.net/hangeul_static/webfont/NanumSquareNeo/NanumSquareNeoTTF-aLt.woff",
@@ -169,7 +169,7 @@
   }
  },
  "k-nanum-human": {
-  "page": "https://hangeul.naver.com/font",
+  "page": "https://hangeul.naver.com/fonts/search?f=nanum",
   "css": "https://hangeul.naver.com/css/fonts.css",
   "files": {
    "200": "https://hangeul.pstatic.net/hangeul_static/webfont/NanumHuman/NanumHumanEL.woff",
@@ -181,14 +181,14 @@
   }
  },
  "k-nanum-barun-gothic-yethangul": {
-  "page": "https://hangeul.naver.com/font",
+  "page": "https://hangeul.naver.com/fonts/search?f=nanum",
   "css": "https://hangeul.naver.com/css/fonts.css",
   "files": {
    "400": "https://hangeul.pstatic.net/hangeul_static/webfont/NanumBarunGothicYetHangul/NanumBarunGothic-YetHangul.woff2"
   }
  },
  "k-nanum-myeongjo-yethangul": {
-  "page": "https://hangeul.naver.com/font",
+  "page": "https://hangeul.naver.com/fonts/search?f=nanum",
   "css": "https://hangeul.naver.com/css/fonts.css",
   "files": {
    "400": "https://hangeul.pstatic.net/hangeul_static/webfont/NanumMyeongjoYetHangul/NanumMyeongjo-YetHangul.ttf"
