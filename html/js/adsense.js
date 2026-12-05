@@ -1,8 +1,10 @@
-import {normalize, eligible, layoutCSS, PAGE_GROUPS, LISTING_GROUPS, LISTING_ANCHORS, sideSettings} from './ad-settings.js?v=3';
+import {normalize, eligible, layoutCSS, PAGE_GROUPS, LISTING_GROUPS, LISTING_ANCHORS, sideSettings, readAdPreference, adPrivacy} from './ad-settings.js?v=4';
 
 // Only explicit, build-approved pages contain these inert placements.
 export async function initAds({document=globalThis.document, window=globalThis.window, location=globalThis.location, navigator=globalThis.navigator, fetch=globalThis.fetch}={}) {
-  if (!document || location.hostname !== 'letsum.app' || location.search || location.hash || navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
+  if (!document || location.hostname !== 'letsum.app' || location.search || location.hash) return;
+  const privacy=adPrivacy(navigator,readAdPreference(window));
+  if(privacy.blocked) return;
   const placements=Array.from(document.querySelectorAll('.ls-ad[data-page-group]'));
   if (!placements.length) return;
   let config;
@@ -62,6 +64,7 @@ export async function initAds({document=globalThis.document, window=globalThis.w
     template.replaceWith(unit);started.add(p);
     if(!scriptStarted) {
       scriptStarted=true;
+      if(privacy.nonPersonalized) (window.adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=1;
       const script=document.createElement('script');script.async=true;script.crossOrigin='anonymous';
       script.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+config.publisher;
       // Google's published CMP handles applicable consent. No homemade consent bypass.

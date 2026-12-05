@@ -1,5 +1,5 @@
 import {mountReports} from './admin-ad-reports.js?v=7394384eaa';
-import {PUBLISHER, GROUPS, LISTING_GROUPS, LABELS, SIZES, copyDefaults, normalize, servingReason, eligible, sideMinWidth, dimensions, CONTENT_WIDTH, sideSettings} from './ad-settings.js?v=3';
+import {PUBLISHER, GROUPS, LISTING_GROUPS, LABELS, SIZES, copyDefaults, normalize, servingReason, eligible, sideMinWidth, dimensions, CONTENT_WIDTH, sideSettings, sideContentWidth, readAdPreference, adPrivacy, AD_PREFERENCE_KEY} from './ad-settings.js?v=4';
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const date=ms=>ms?new Intl.DateTimeFormat('ko-KR',{dateStyle:'medium',timeStyle:'medium',timeZone:'Asia/Seoul'}).format(ms)+' KST':'초기 배포 설정';
@@ -20,6 +20,12 @@ export async function mount(root, call) {
     <p class="aa-intro">저장한 설정은 방문자가 페이지를 새로 열거나 새로고침할 때 적용됩니다. 이미 열린 페이지의 광고는 자동으로 새로고침하지 않습니다.</p>
     <div class="aa-toolbar"><button type="button" class="btn sm" id="aaReload">저장 설정 불러오기</button><button type="button" class="btn sm aa-danger" id="aaStop" disabled>광고 전체 즉시 중지</button><span id="aaUpdated" class="note"></span></div>
     <p id="aaMessage" class="aa-message" role="status" aria-live="polite"></p>
+    <section class="aa-card"><h3>이 브라우저의 광고 표시 조건</h3>
+      <p id="aaBrowserStatus" class="aa-hint" role="status"></p>
+      <label class="aa-check"><input id="aaLocalAdConsent" type="checkbox"><span>이 브라우저에서 렛섬 비개인화 광고 허용</span></label>
+      <p class="note">브라우저 전체의 추적 방지 설정은 바꾸지 않습니다. 켜면 이 기기의 렛섬에서만 DNT 신호에 따른 광고 중지를 해제하고 Google에 비개인화 광고를 요청합니다. 비개인화 광고도 광고 제공·횟수 제한·측정·부정 사용 방지를 위해 쿠키와 기기 정보를 사용할 수 있습니다. GPC 신호와 Google 동의 메시지는 그대로 적용됩니다.</p>
+      <p class="note">선택은 이 브라우저에만 저장되며 다른 방문자에게 적용되지 않습니다. 해제하거나 렛섬 사이트 데이터를 지우면 기본 상태로 돌아갑니다. 선택 변경 후 공개 페이지를 새로고침하세요.</p>
+    </section>
     <section id="adReportsPanel" class="aa-card"></section>
     <form id="aaForm"><fieldset id="aaFields" disabled>
       <section class="aa-card"><h3>전체 운영</h3><div class="aa-checks">${check('enabled','광고 사용')}${check('siteApproved','AdSense 사이트 승인 확인')}${check('cmpPublished','Google 동의 메시지 게시 확인')}</div>
@@ -37,16 +43,32 @@ export async function mount(root, call) {
       ${LISTING_GROUPS.map(k=>`<section class="aa-card"><h3>${LABELS[k]}</h3><div class="aa-checks">${check('placements.'+k+'.enabled',LABELS[k]+' 사용')}</div>
         <div class="aa-grid aa-three">${field('placements.'+k+'.slot','광고 단위 ID','text','inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required')}<label class="aa-field"><span>위치</span><select name="placements.${k}.position"><option value="right">본문 오른쪽</option><option value="left">본문 왼쪽</option></select></label>${select('placements.'+k+'.size','배너 크기',SIZES.side)}
         ${field('placements.'+k+'.gap','본문과 간격 (px)','number','min="24" max="120" step="1" required')}${field('placements.'+k+'.top','목록 시작부터 위 여백 (px)','number','min="24" max="240" step="1" required')}${field('placements.'+k+'.minWidth','최소 화면 폭 (px)','number','min="1280" max="3000" step="1" required')}</div>
-        <p class="note">이 페이지의 폰트 목록 바깥 여백에만 표시합니다. 기본은 왼쪽이며 기존 도서 안내와 겹치면 자동으로 숨깁니다. 본문 폭을 유지하고 모바일·좁은 화면에서는 요청하지 않습니다. 검색·URL 필터·상세·비교·보관함 팝업 사용 중에는 숨기며, 본문과 함께 스크롤됩니다.</p>
+        <p class="note">이 페이지의 폰트 목록 바깥 여백에만 표시합니다. 기본은 왼쪽이며 기존 도서 안내와 겹치면 자동으로 숨깁니다. 글자 크기는 유지하며 광고 공간이 필요할 때 목록 폭을 조정합니다(최소 960px). 모바일·좁은 화면에서는 요청하지 않습니다. 검색·URL 필터·상세·비교·보관함 팝업 사용 중에는 숨기며, 본문과 함께 스크롤됩니다.</p>
       </section>`).join('')}
       <section class="aa-card"><h3>하단 배너 크기와 간격</h3><div class="aa-grid aa-three">${select('bottom.mobile','모바일 (500px 미만)',SIZES.mobile)}${select('bottom.tablet','태블릿 (500~799px)',SIZES.tablet)}${select('bottom.desktop','PC (800px 이상)',SIZES.desktop)}${field('bottom.marginDesktop','PC 본문과 간격 (px)','number','min="32" max="160" step="1" required')}${field('bottom.marginMobile','모바일 본문과 간격 (px)','number','min="32" max="160" step="1" required')}</div></section>
       <details class="aa-card"><summary>광고 제외 페이지</summary><p class="note">한 줄에 주소 하나씩, 최대 200개. 입력한 페이지는 하단·측면 광고를 모두 중지합니다. 한글 홈은 /, 영문은 /en/, 다국어는 /multilingual/을 입력하세요. 각 경로의 index.html도 같은 페이지로 처리합니다.</p><label class="aa-field"><span>제외할 페이지 주소</span><textarea name="excludedPaths" rows="5" placeholder="/font/noto-serif-kr.html&#10;/topics/commercial-free-korean-fonts.html"></textarea></label></details>
-      <section class="aa-card"><div class="aa-preview-heading"><h3>배치 미리보기</h3><span class="note">현재 편집값 · 실제 광고 요청 없음</span></div><div class="aa-checks"><label>페이지 <select id="aaPreviewGroup"><option value="home">메인 홈</option><option value="english">영문 폰트</option><option value="multilingual">다국어 폰트</option><option value="guide">가이드</option><option value="topics">주제 모음</option><option value="fonts">폰트 상세</option></select></label><label>화면 폭 <select id="aaPreviewWidth"><option value="390">모바일 390px</option><option value="1280">PC 1280px</option><option value="1366">PC 1366px</option><option value="1920" selected>PC 1920px</option><option value="2560">PC 2560px</option></select></label></div><p class="note" id="aaPreviewText"></p><div class="aa-preview" id="aaPreview" role="img" aria-label="광고 배치 미리보기"></div></section>
+      <section class="aa-card"><div class="aa-preview-heading"><h3>배치 미리보기</h3><span class="note">현재 편집값 · 실제 광고 요청 없음</span></div><div class="aa-checks"><label>페이지 <select id="aaPreviewGroup"><option value="home">메인 홈</option><option value="english">영문 폰트</option><option value="multilingual">다국어 폰트</option><option value="guide">가이드</option><option value="topics">주제 모음</option><option value="fonts">폰트 상세</option></select></label><label>화면 폭 <select id="aaPreviewWidth"><option value="390">모바일 390px</option><option value="1280">PC 1280px</option><option value="1366">PC 1366px</option><option value="1440">PC 1440px</option><option value="1600">PC 1600px</option><option value="1920" selected>PC 1920px</option><option value="2560">PC 2560px</option></select></label></div><p class="note" id="aaPreviewText"></p><div class="aa-preview" id="aaPreview" role="img" aria-label="광고 배치 미리보기"></div></section>
       <div class="aa-savebar"><span id="aaDirty">저장된 설정</span><button type="submit" class="btn blue" id="aaSave">저장 — 사이트에 반영</button></div>
     </fieldset></form>
     <details class="aa-card aa-management"><summary>백업·복원·변경 이력</summary><p class="note">가져오기·기본값·이력 복원은 편집값만 바꿉니다. 확인 후 저장해야 운영에 반영됩니다. 이전 설정 10개를 보관합니다.</p><div class="aa-toolbar"><button class="btn sm" type="button" id="aaExport" disabled>편집 설정 내보내기</button><label class="btn sm aa-import">JSON 가져오기<input id="aaImport" type="file" accept=".json,application/json" disabled></label><button class="btn sm" type="button" id="aaDefaults" disabled>초기 배치 불러오기</button></div><div id="aaHistory"></div></details>
     <section class="aa-card aa-links"><h3>연결된 AdSense 계정</h3><p>게시자 <code>${PUBLISHER}</code></p><div class="aa-toolbar"><a class="btn sm" target="_blank" rel="noopener noreferrer" href="${account}sites">사이트 승인·ads.txt 상태</a><a class="btn sm" target="_blank" rel="noopener noreferrer" href="${account}myads/units">광고 단위 관리</a><a class="btn sm" target="_blank" rel="noopener noreferrer" href="${account}reports">수익·노출 보고서</a><a class="btn sm" target="_blank" rel="noopener noreferrer" href="/ads.txt">게시된 ads.txt</a></div><p class="note">광고 단위 생성, 자동 광고, 동의 메시지, 차단 설정은 Google AdSense에서 관리합니다. 성과 보고서는 위의 광고 성과에서도 조회할 수 있습니다. 자동 광고는 꺼진 상태로 유지하세요. 본 화면은 사이트의 수동 배너를 제어합니다.</p></section>`;
   const $=s=>root.querySelector(s), form=$('#aaForm'), controls=[...form.querySelectorAll('[name]')];
+  const consent=$('#aaLocalAdConsent');
+  function browserStatus() {
+    consent.checked=readAdPreference(window);
+    const p=adPrivacy(navigator,consent.checked);
+    $('#aaBrowserStatus').textContent=`페이지 표시 폭 ${document.documentElement.clientWidth}px · DNT ${navigator.doNotTrack==='1'?'켜짐':'없음'} · GPC ${navigator.globalPrivacyControl?'켜짐':'없음'} · ${p.reason}`;
+  }
+  consent.addEventListener('change',()=>{
+    try {
+      if(consent.checked) window.localStorage.setItem(AD_PREFERENCE_KEY,'allowed');
+      else window.localStorage.removeItem(AD_PREFERENCE_KEY);
+      browserStatus();
+    } catch (_) {browserStatus();$('#aaBrowserStatus').textContent+=' · 브라우저 저장이 차단되어 선택을 저장하지 못했습니다.';}
+  });
+  window.addEventListener('resize',browserStatus,{passive:true});
+  window.addEventListener('storage',e=>{if(e.key===AD_PREFERENCE_KEY||e.key===null)browserStatus();});
+  browserStatus();
   let saved=null,revision=null,history=[],busy=false;
   const message=(text,error=false)=>{$('#aaMessage').textContent=text;$('#aaMessage').classList.toggle('error',error);};
   function readForm() {
@@ -81,7 +103,7 @@ export async function mount(root, call) {
       const example={home:'/',english:'/en/',multilingual:'/multilingual/',guide:'/guide.html',topics:'/topics/commercial-free-korean-fonts.html',fonts:'/font/noto-serif-kr.html'}[group];
       const side=eligible(c,group,'side',example,width),bottom=eligible(c,group,'bottom',example,width),reason=servingReason(c);
       $('#aaPreviewText').textContent=(reason?reason+' · ':'')+`${width}px 화면: 하단 ${bottom?'표시':'숨김'} · 측면 ${side?'표시':'숨김'} · 대표 페이지 ${example}`;
-      const content=Math.min(CONTENT_WIDTH[group],width-32),left=(width-content)/2;
+      const content=side?sideContentWidth(c,group,width):Math.min(CONTENT_WIDTH[group],width-32),left=(width-content)/2;
       const sideConfig=sideSettings(c,group),[sw,sh]=dimensions(sideConfig.size);
       const sideX=sideConfig.position==='right'?left+content+sideConfig.gap:left-sideConfig.gap-sw;
       const [bw,bh]=dimensions(c.bottom[width>=800?'desktop':width>=500?'tablet':'mobile']);

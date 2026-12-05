@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {initAds} from '../html/js/adsense.js';
-import {copyDefaults} from '../html/js/ad-settings.js';
+import {copyDefaults, AD_PREFERENCE_KEY} from '../html/js/ad-settings.js';
 
 async function harness(options={}) {
   const scripts=[],styles=[],callbacks={},units=[],observed=[];
@@ -29,7 +29,7 @@ async function harness(options={}) {
   class MutationObserver{constructor(fn){mutation=fn;}observe(){}}
   const document={documentElement:{get clientWidth(){return viewport.width;},classList:{contains:()=>overlay.open}},querySelector:s=>({'#qTop':options.group==='multilingual'?null:search,'#ml-search':options.group==='multilingual'?search:null,'#ml-count':{},'dialog[open]':dialog.open?dialog:null,'#overlay':overlay,'#overlay.open':overlay.open?overlay:null,'#results':{},'.wrap.body':{getBoundingClientRect:()=>rail.article},'.ml-directory':{getBoundingClientRect:()=>rail.article},'#bookRail':options.bookRail?{getBoundingClientRect:()=>({width:136,height:530,left:1620,right:1756})}:null}[s]),querySelectorAll:s=>s==='dialog'?[dialog]:units,
     createElement:tag=>({tag}),head:{appendChild:item=>(item.tag==='script'?scripts:styles).push(item)}};
-  const window={innerHeight:900,IntersectionObserver,MutationObserver,addEventListener:(event,fn)=>callbacks[event]=fn};
+  const window={localStorage:{getItem:key=>{assert.equal(key,AD_PREFERENCE_KEY);if(options.storageBlocked)throw new Error('blocked');return options.allowNonPersonalized?'allowed':null;}},innerHeight:900,IntersectionObserver,MutationObserver,addEventListener:(event,fn)=>callbacks[event]=fn};
   const config=options.config||copyDefaults();
   await initAds({document,window,location,navigator:options.navigator||{},fetch:async()=>{requests++;if(options.offline)throw new Error('offline');return{ok:!options.httpError,json:async()=>({config})};}});
   return {rail,bottom,scripts,styles,callbacks,window,viewport,observed,requests,search,overlay,dialog,location,mutate:()=>mutation?.(),notify:p=>notify?.([{target:p,isIntersecting:true}])};
@@ -70,7 +70,7 @@ test('actual geometry prevents content/viewport collisions on both sides',async(
 
 test('home requests only its own side unit; narrow screens and busy interfaces stay inert',async()=>{
   const config=copyDefaults();config.placements.home.enabled=true;config.placements.side.enabled=false;
-  for(const options of [{width:390},{width:1759},{search:'나눔'},{modal:true}]){
+  for(const options of [{width:390},{width:1415},{search:'나눔'},{modal:true}]){
     const h=await harness({config,group:'home',...options});h.notify(h.rail);
     assert(h.rail.hidden);assert(h.rail.template);assert.equal(h.scripts.length,0);
   }
@@ -108,7 +108,7 @@ test('home reserves the existing book widget corridor instead of covering it',as
 test('English and multilingual rails remain independent and suppress searches and native dialogs',async()=>{
   for(const group of ['english','multilingual']) {
     const config=copyDefaults();config.placements[group].enabled=true;config.placements.home.enabled=false;config.placements.side.enabled=false;
-    for(const options of [{width:390},{width:1759},{search:'font search'},{modal:true},{dialog:true}]) {
+    for(const options of [{width:390},{width:1415},{search:'font search'},{modal:true},{dialog:true}]) {
       const h=await harness({config,group,...options});h.notify(h.rail);assert(h.rail.hidden);assert.equal(h.rail.inserted,0);assert.equal(h.scripts.length,0);
     }
     const h=await harness({config,group});h.notify(h.rail);assert.equal(h.rail.unit.dataset.adSlot,config.placements[group].slot);
@@ -119,4 +119,16 @@ test('English and multilingual rails remain independent and suppress searches an
     assert.equal(h.rail.inserted,1);assert.equal(h.window.adsbygoogle.length,1);assert.equal(h.bottom.inserted,0);
     config.placements[group].position='right';const busy=await harness({config,group,bookRail:true});busy.notify(busy.rail);assert(busy.rail.hidden);assert.equal(busy.scripts.length,0);
   }
+});
+
+test('DNT requires an explicit local choice, requests NPA before Google loads, and never overrides GPC',async()=>{
+  const h=await harness({navigator:{doNotTrack:'1'},allowNonPersonalized:true});
+  h.notify(h.rail);assert.equal(h.scripts.length,1);assert.equal(h.window.adsbygoogle.requestNonPersonalizedAds,1);
+  h.callbacks.resize();assert.equal(h.window.adsbygoogle.length,1);
+  for(const options of [
+    {navigator:{doNotTrack:'1'},allowNonPersonalized:false},
+    {navigator:{doNotTrack:'1'},allowNonPersonalized:true,storageBlocked:true},
+    {navigator:{doNotTrack:'1',globalPrivacyControl:true},allowNonPersonalized:true}
+  ]){const blocked=await harness(options);assert.equal(blocked.requests,0);assert.equal(blocked.scripts.length,0);}
+  const plain=await harness();plain.notify(plain.rail);assert.equal(plain.window.adsbygoogle.requestNonPersonalizedAds,undefined);
 });

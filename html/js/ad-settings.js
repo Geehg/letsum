@@ -16,9 +16,9 @@ export const DEFAULTS = {
     topics:{enabled:true,slot:'9159031954',desktop:true,mobile:true},
     fonts:{enabled:true,slot:'4846262752',desktop:true,mobile:true},
     side:{enabled:true,slot:'5771110425',guide:true,topics:true,fonts:true,position:'right',size:'160x600',gap:32,top:44,minArticle:1360,minTopics:1760},
-    home:{enabled:false,slot:'1031974978',position:'left',size:'160x600',gap:32,top:44,minWidth:1760},
-    english:{enabled:false,slot:'3038804174',position:'left',size:'160x600',gap:32,top:44,minWidth:1760},
-    multilingual:{enabled:false,slot:'6885890708',position:'left',size:'160x600',gap:32,top:44,minWidth:1760}
+    home:{enabled:false,slot:'1031974978',position:'left',size:'160x600',gap:32,top:44,minWidth:1400},
+    english:{enabled:false,slot:'3038804174',position:'left',size:'160x600',gap:32,top:44,minWidth:1400},
+    multilingual:{enabled:false,slot:'6885890708',position:'left',size:'160x600',gap:32,top:44,minWidth:1400}
   },
   bottom:{mobile:'320x100',tablet:'468x60',desktop:'728x90',marginDesktop:64,marginMobile:48},
   excludedPaths:[]
@@ -94,9 +94,25 @@ export function servingReason(c, now=Date.now()) {
 }
 export const dimensions = size => size.split('x').map(Number);
 export const sideSettings = (c,group) => c.placements[LISTING_GROUPS.includes(group)?group:'side'];
+// A minimum readable listing width plus dedicated ad gutters, without scaling text.
+export const LISTING_MIN_CONTENT = 960;
+export const AD_PREFERENCE_KEY = 'letsum.ads.nonPersonalized.v1';
+export function readAdPreference(browser) {
+  try { return browser?.localStorage?.getItem(AD_PREFERENCE_KEY)==='allowed'; }
+  catch (_) { return false; }
+}
+export function adPrivacy(navigator={},allowNonPersonalized=false) {
+  if(navigator.globalPrivacyControl) return {blocked:true,reason:'GPC 신호로 광고 중지',nonPersonalized:false};
+  if(navigator.doNotTrack==='1'&&!allowNonPersonalized) return {blocked:true,reason:'추적 안 함(DNT) 신호로 광고 중지',nonPersonalized:false};
+  return {blocked:false,reason:allowNonPersonalized?'이 브라우저에서 비개인화 광고 허용':'브라우저 신호에 의한 광고 중지 없음',nonPersonalized:allowNonPersonalized};
+}
+export function sideContentWidth(c,group,width) {
+  const s=sideSettings(c,group);
+  return Math.min(CONTENT_WIDTH[group],width-(LISTING_GROUPS.includes(group)?2*(dimensions(s.size)[0]+s.gap+24):32));
+}
 export function sideMinWidth(c,group) {
   const s=sideSettings(c,group);
-  return Math.max(LISTING_GROUPS.includes(group)?s.minWidth:group==='topics'?s.minTopics:s.minArticle,CONTENT_WIDTH[group]+2*(dimensions(s.size)[0]+s.gap+24)+24);
+  return Math.max(LISTING_GROUPS.includes(group)?s.minWidth:group==='topics'?s.minTopics:s.minArticle,(LISTING_GROUPS.includes(group)?LISTING_MIN_CONTENT:CONTENT_WIDTH[group])+2*(dimensions(s.size)[0]+s.gap+24)+24);
 }
 export function eligible(c,group,type,pathname,width,now=Date.now()) {
   const canonical=Object.values(LISTING_PATHS).find(p=>pathname===p+'index.html')||pathname;
@@ -112,7 +128,7 @@ export function layoutCSS(c,group) {
   return size('bottom',c.bottom.mobile)+`@media(min-width:500px){${size('bottom',c.bottom.tablet)}}@media(min-width:800px){${size('bottom',c.bottom.desktop)}}`+
     size('side',s.size)+`${anchor}{position:relative}.ls-ad--rail{display:none;${pos};top:${s.top}px;width:${sw}px}.ls-ad--bottom{margin-top:${c.bottom.marginDesktop}px}`+
     `@media(max-width:600px){.ls-ad--bottom{margin-top:${c.bottom.marginMobile}px}}`+
-    `@media(min-width:${sideMinWidth(c,group)}px){.ls-ad--rail{display:block}${anchor}:has(>.ls-ad--rail:not([hidden])){min-height:${sh+s.top+56}px}}`+
+    `@media(min-width:${sideMinWidth(c,group)}px){.ls-ad--rail{display:block}${anchor}:has(>.ls-ad--rail:not([hidden])){min-height:${sh+s.top+56}px;${LISTING_GROUPS.includes(group)?`width:min(${CONTENT_WIDTH[group]}px,calc(100% - ${2*(sw+s.gap+24)}px))`:''}}`+
     `@media(max-width:799px){.ls-ad--bottom[data-mobile="false"]{display:none}}@media(min-width:800px){.ls-ad--bottom[data-desktop="false"]{display:none}}`+
     '.ls-ad[hidden]{display:none!important}.modal-open .ls-ad--rail{display:none!important}@media print{.ls-ad{display:none!important}}';
 }

@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {DatabaseSync} from 'node:sqlite';
 import worker from '../src/index.js';
-import {copyDefaults,normalize,eligible,sideMinWidth,layoutCSS} from '../../html/js/ad-settings.js';
+import {copyDefaults,normalize,eligible,sideMinWidth,layoutCSS,sideContentWidth} from '../../html/js/ad-settings.js';
 const origin='https://letsum.app',key='test-only-admin-credential';
 function setup(t) {
   const db=new DatabaseSync(':memory:');db.exec('CREATE TABLE settings (key TEXT PRIMARY KEY,data TEXT NOT NULL,updated INTEGER NOT NULL)');t.after(()=>db.close());
@@ -78,15 +78,15 @@ test('home is an independent, exact-path, PC-only side placement with safe geome
   assert(!eligible(c,'home','side','/',1920,now));
   c.placements.home.enabled=true;c.placements.side.enabled=false;
   for(const p of ['/','/index.html'])assert(eligible(c,'home','side',p,1760,now));
-  for(const w of [390,1280,1759])assert(!eligible(c,'home','side','/',w,now));
+  for(const w of [390,1280,1415])assert(!eligible(c,'home','side','/',w,now));
   for(const p of ['/en.html','/multilingual.html','/font/example.html','/admin.html'])assert(!eligible(c,'home','side',p,1920,now));
   assert(!eligible(c,'home','bottom','/',2560,now));
   for(const p of ['/','/index.html']){
     const excluded=normalize({...c,excludedPaths:[p]});
     for(const alias of ['/','/index.html'])assert(!eligible(excluded,'home','side',alias,2560,now));
   }
-  c.placements.home.size='300x600';assert.equal(sideMinWidth(c,'home'),2016);
-  assert(!eligible(c,'home','side','/',1920,now));assert(eligible(c,'home','side','/',2560,now));
+  c.placements.home.size='300x600';assert.equal(sideMinWidth(c,'home'),1696);
+  assert(!eligible(c,'home','side','/',1695,now));assert(eligible(c,'home','side','/',1920,now));
   assert(layoutCSS(c,'home').includes('.wrap.body{position:relative}'));
   assert(layoutCSS(c,'home').includes('min-height:700px'));
   for(const mutate of [h=>h.slot='x',h=>h.gap=0,h=>h.size='1x1',h=>h.minWidth=1279,h=>h.position='fixed']){
@@ -110,10 +110,25 @@ test('language rails accept only own canonical routes, never bottoms or narrow s
     const c=copyDefaults();assert(!eligible(c,group,'side',path,1920));c.placements[group].enabled=true;c.placements.side.enabled=false;
     for(const route of [path,path+'index.html'])assert(eligible(c,group,'side',route,1760));
     for(const route of ['/','/en.html','/multilingual.html','/admin.html'])assert(!eligible(c,group,'side',route,1920));
-    for(const width of [390,1280,1759])assert(!eligible(c,group,'side',path,width));
+    for(const width of [390,1280,1415])assert(!eligible(c,group,'side',path,width));
     assert(!eligible(c,group,'bottom',path,2560));
     for(const route of [path,path+'index.html']){const excluded=normalize({...c,excludedPaths:[route]});for(const alias of [path,path+'index.html'])assert(!eligible(excluded,group,'side',alias,2560));}
-    c.placements[group].size='300x600';assert.equal(sideMinWidth(c,group),2016);assert(!eligible(c,group,'side',path,1920));
+    c.placements[group].size='300x600';assert.equal(sideMinWidth(c,group),1696);assert(!eligible(c,group,'side',path,1695));
     for(const mutate of [p=>p.slot='x',p=>p.enabled='true',p=>p.gap=0,p=>p.minWidth=1]){const invalid=copyDefaults();mutate(invalid.placements[group]);assert.throws(()=>normalize(invalid));}
+  }
+});
+
+test('listing gutters preserve readable content, ad width and screen-edge clearance at normal desktop zoom',()=>{
+  for(const group of ['home','english','multilingual'])for(const size of ['160x600','300x250','300x600']) {
+    const c=copyDefaults(),s=c.placements[group];s.enabled=true;s.size=size;
+    const adWidth=Number(size.split('x')[0]);
+    for(const width of [390,1280,1366,1415,1425,1440,1595,1600,1920,2560]) {
+      const route={home:'/',english:'/en/',multilingual:'/multilingual/'}[group];
+      if(!eligible(c,group,'side',route,width))continue;
+      const content=sideContentWidth(c,group,width),left=(width-content)/2;
+      assert(content>=960);assert(content<=1280);
+      assert(left-s.gap-adWidth>=24);assert(left+content+s.gap+adWidth<=width-24);
+    }
+    s.minWidth=2100;assert.equal(sideMinWidth(c,group),2100);
   }
 });

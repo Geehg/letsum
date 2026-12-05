@@ -136,3 +136,11 @@
 - 기본 왼쪽 160×600, 본문 간격 32px, 최소 화면 폭 1760px. 실제 본문/화면 경계·도서 위젯과 겹치면 요청하지 않는다. 300px 배너는 최소 2016px이 필요하다.
 - 검색 입력, URL 검색 매개변수·해시, 상세·비교 팝업 중 숨김. 다국어의 native dialog 열기/닫기도 감지한다. 창 크기 변경이나 팝업 종료가 광고를 다시 요청하지 않는다. 자동 광고 설정은 변경하지 않는다.
 - 스키마 3은 기존 1·2 설정과 백업을 읽고 이전 위치 설정을 유지한다. 새 두 위치는 기본 OFF이고 관리자에서 운영자가 활성화한다. 구버전 관리자 저장은 새 필드 유실 방지를 위해 거부한다.
+
+## 2026-12-05 Chrome DNT diagnosis and normal-zoom listing rails
+
+- Native Chrome Network showed the loader (200) but no settings request. The browser's DNT signal was 1, which stopped the loader before any Google request. An automation-only ERR_BLOCKED_BY_CLIENT was not evidence of a normal-page extension block.
+- Default DNT/GPC behavior remains fail-closed. Admin advertising now exposes browser width and these signals, plus an explicit, local-only non-personalized advertising choice. GPC and Google's CMP are never bypassed. The choice can be revoked in the same UI; public pages apply changes on reload. NPA is set before loading Google's script.
+- Home/English/multilingual lists reserve symmetric ad gutters and adapt their container, keeping text sizes and a minimum 960px content width. 160px ads with a 32px gap require 1416px usable viewport; default admin minimum is 1400px. Larger ads and custom gaps automatically raise the safety threshold. Saved settings are not silently overwritten.
+- Search, URL filters, dialogs, book-widget collision checks, mobile hiding, and once-per-unit lazy requests remain in effect. Admin preview uses the same geometry as the public loader.
+- Verification: 29 automated checks passed; local 1440/1600/1920/390 layouts have no horizontal overflow, at least 24px screen clearance and a 32px content gap. Live browser evidence is recorded separately under /Volumes/AI_dev/web/output/ad-visibility-repair-20261205/.
