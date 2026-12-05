@@ -1,5 +1,5 @@
-import {mountReports} from './admin-ad-reports.js?v=e7f5c09166';
-import {PUBLISHER, GROUPS, LABELS, SIZES, copyDefaults, normalize, servingReason, eligible, sideMinWidth, dimensions, CONTENT_WIDTH} from './ad-settings.js?v=1';
+import {mountReports} from './admin-ad-reports.js?v=01a214065d';
+import {PUBLISHER, GROUPS, LABELS, SIZES, copyDefaults, normalize, servingReason, eligible, sideMinWidth, dimensions, CONTENT_WIDTH, sideSettings} from './ad-settings.js?v=2';
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const date=ms=>ms?new Intl.DateTimeFormat('ko-KR',{dateStyle:'medium',timeStyle:'medium',timeZone:'Asia/Seoul'}).format(ms)+' KST':'초기 배포 설정';
@@ -26,7 +26,7 @@ export async function mount(root, call) {
         <p class="note">승인·동의 메시지는 AdSense에서 확인한 사실을 기록하는 항목입니다. 여기서 체크해도 Google의 승인이나 동의 설정이 바뀌지는 않습니다.</p>
         <div class="aa-grid aa-three">${field('privacyEffectiveAt','개인정보 공지 시행 (한국 시간)','datetime-local','required')}${field('startsAt','시작 예약 (한국 시간, 비우면 즉시)','datetime-local')}${field('endsAt','종료 예약 (한국 시간, 비우면 계속)','datetime-local')}</div>
       </section>
-      <section class="aa-card"><h3>위치별 광고</h3><p class="note">가이드·주제별 모음·폰트 상세의 허용된 페이지에만 적용됩니다. 한 페이지에 하단 1개, 넓은 PC 옆 여백에 1개까지 표시합니다.</p>
+      <section class="aa-card"><h3>위치별 광고</h3><p class="note">가이드·주제별 모음·폰트 상세에는 하단 1개와 PC 측면 1개, 메인 홈에는 PC 측면 1개만 표시합니다. 검색·미리보기 영역과 분리됩니다.</p>
         <div class="aa-placement-grid">${GROUPS.map(k=>`<div class="aa-placement"><h4>${LABELS[k]}</h4><div class="aa-checks">${check('placements.'+k+'.enabled','사용')}</div>${field('placements.'+k+'.slot','광고 단위 ID','text','inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required')}<div class="aa-checks">${check('placements.'+k+'.desktop','PC (800px 이상)')}${check('placements.'+k+'.mobile','모바일·태블릿')}</div></div>`).join('')}</div>
       </section>
       <section class="aa-card"><h3>PC 옆 여백</h3><div class="aa-checks">${check('placements.side.enabled','측면 광고 사용')}${GROUPS.map(k=>check('placements.side.'+k,{guide:'가이드',topics:'주제 모음',fonts:'폰트 상세'}[k])).join('')}</div>
@@ -34,9 +34,14 @@ export async function mount(root, call) {
         ${field('placements.side.gap','본문과 간격 (px)','number','min="24" max="120" step="1" required')}${field('placements.side.top','본문 시작부터 위 여백 (px)','number','min="24" max="240" step="1" required')}${field('placements.side.minArticle','가이드·상세 최소 화면 폭 (px)','number','min="1024" max="3000" step="1" required')}${field('placements.side.minTopics','주제 모음 최소 화면 폭 (px)','number','min="1024" max="3000" step="1" required')}</div>
         <p id="aaSafeWidth" class="aa-hint"></p><p class="note">본문 폭을 줄이지 않습니다. 지정한 폭보다 여백이 부족하면 광고를 숨기고 요청하지 않습니다. 광고는 본문과 함께 스크롤됩니다.</p>
       </section>
+      <section class="aa-card"><h3>메인 홈 PC 옆 여백</h3><div class="aa-checks">${check('placements.home.enabled','홈 측면 광고 사용')}</div>
+        <div class="aa-grid aa-three">${field('placements.home.slot','홈 광고 단위 ID','text','inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required')}<label class="aa-field"><span>홈 광고 위치</span><select name="placements.home.position"><option value="right">본문 오른쪽</option><option value="left">본문 왼쪽</option></select></label>${select('placements.home.size','홈 배너 크기',SIZES.side)}
+        ${field('placements.home.gap','홈 본문과 간격 (px)','number','min="24" max="120" step="1" required')}${field('placements.home.top','홈 목록 시작부터 위 여백 (px)','number','min="24" max="240" step="1" required')}${field('placements.home.minWidth','홈 최소 화면 폭 (px)','number','min="1280" max="3000" step="1" required')}</div>
+        <p class="note">한글 메인 홈의 폰트 목록 바깥 여백에만 표시합니다. 기본은 왼쪽이며 기존 도서 안내와 겹치는 측면은 자동 숨김 처리합니다. 본문 폭은 유지하고 여유 공간이 없는 화면·모바일에서는 요청하지 않습니다. 검색 중이거나 상세·비교·보관함 팝업이 열리면 숨깁니다. 고정 광고가 아니며 본문과 함께 스크롤됩니다.</p>
+      </section>
       <section class="aa-card"><h3>하단 배너 크기와 간격</h3><div class="aa-grid aa-three">${select('bottom.mobile','모바일 (500px 미만)',SIZES.mobile)}${select('bottom.tablet','태블릿 (500~799px)',SIZES.tablet)}${select('bottom.desktop','PC (800px 이상)',SIZES.desktop)}${field('bottom.marginDesktop','PC 본문과 간격 (px)','number','min="32" max="160" step="1" required')}${field('bottom.marginMobile','모바일 본문과 간격 (px)','number','min="32" max="160" step="1" required')}</div></section>
-      <details class="aa-card"><summary>광고 제외 페이지</summary><p class="note">한 줄에 주소 하나씩, 최대 200개. 입력한 페이지는 하단·측면 광고를 모두 중지합니다.</p><label class="aa-field"><span>제외할 페이지 주소</span><textarea name="excludedPaths" rows="5" placeholder="/font/noto-serif-kr.html&#10;/topics/commercial-free-korean-fonts.html"></textarea></label></details>
-      <section class="aa-card"><div class="aa-preview-heading"><h3>배치 미리보기</h3><span class="note">현재 편집값 · 실제 광고 요청 없음</span></div><div class="aa-checks"><label>페이지 <select id="aaPreviewGroup"><option value="guide">가이드</option><option value="topics">주제 모음</option><option value="fonts">폰트 상세</option></select></label><label>화면 폭 <select id="aaPreviewWidth"><option value="390">모바일 390px</option><option value="1280">PC 1280px</option><option value="1366">PC 1366px</option><option value="1920" selected>PC 1920px</option><option value="2560">PC 2560px</option></select></label></div><p class="note" id="aaPreviewText"></p><div class="aa-preview" id="aaPreview" role="img" aria-label="광고 배치 미리보기"></div></section>
+      <details class="aa-card"><summary>광고 제외 페이지</summary><p class="note">한 줄에 주소 하나씩, 최대 200개. 입력한 페이지는 하단·측면 광고를 모두 중지합니다. 메인 홈은 / 또는 /index.html을 입력하세요(같은 페이지로 처리).</p><label class="aa-field"><span>제외할 페이지 주소</span><textarea name="excludedPaths" rows="5" placeholder="/font/noto-serif-kr.html&#10;/topics/commercial-free-korean-fonts.html"></textarea></label></details>
+      <section class="aa-card"><div class="aa-preview-heading"><h3>배치 미리보기</h3><span class="note">현재 편집값 · 실제 광고 요청 없음</span></div><div class="aa-checks"><label>페이지 <select id="aaPreviewGroup"><option value="home">메인 홈</option><option value="guide">가이드</option><option value="topics">주제 모음</option><option value="fonts">폰트 상세</option></select></label><label>화면 폭 <select id="aaPreviewWidth"><option value="390">모바일 390px</option><option value="1280">PC 1280px</option><option value="1366">PC 1366px</option><option value="1920" selected>PC 1920px</option><option value="2560">PC 2560px</option></select></label></div><p class="note" id="aaPreviewText"></p><div class="aa-preview" id="aaPreview" role="img" aria-label="광고 배치 미리보기"></div></section>
       <div class="aa-savebar"><span id="aaDirty">저장된 설정</span><button type="submit" class="btn blue" id="aaSave">저장 — 사이트에 반영</button></div>
     </fieldset></form>
     <details class="aa-card aa-management"><summary>백업·복원·변경 이력</summary><p class="note">가져오기·기본값·이력 복원은 편집값만 바꿉니다. 확인 후 저장해야 운영에 반영됩니다. 이전 설정 10개를 보관합니다.</p><div class="aa-toolbar"><button class="btn sm" type="button" id="aaExport" disabled>편집 설정 내보내기</button><label class="btn sm aa-import">JSON 가져오기<input id="aaImport" type="file" accept=".json,application/json" disabled></label><button class="btn sm" type="button" id="aaDefaults" disabled>초기 배치 불러오기</button></div><div id="aaHistory"></div></details>
@@ -72,13 +77,13 @@ export async function mount(root, call) {
     $('#aaDirty').textContent=differs()?'저장하지 않은 변경 있음':'저장된 설정';
     try {
       const c=readForm(),group=$('#aaPreviewGroup').value,width=Number($('#aaPreviewWidth').value);
-      $('#aaSafeWidth').textContent=`현재 크기에 필요한 최소 폭: 가이드 ${sideMinWidth(c,'guide')}px · 폰트 상세 ${sideMinWidth(c,'fonts')}px · 주제 모음 ${sideMinWidth(c,'topics')}px`;
-      const example={guide:'/guide.html',topics:'/topics/commercial-free-korean-fonts.html',fonts:'/font/noto-serif-kr.html'}[group];
+      $('#aaSafeWidth').textContent=`현재 크기에 필요한 최소 폭: 가이드 ${sideMinWidth(c,'guide')}px · 폰트 상세 ${sideMinWidth(c,'fonts')}px · 주제 모음 ${sideMinWidth(c,'topics')}px · 메인 홈 ${sideMinWidth(c,'home')}px`;
+      const example={home:'/',guide:'/guide.html',topics:'/topics/commercial-free-korean-fonts.html',fonts:'/font/noto-serif-kr.html'}[group];
       const side=eligible(c,group,'side',example,width),bottom=eligible(c,group,'bottom',example,width),reason=servingReason(c);
       $('#aaPreviewText').textContent=(reason?reason+' · ':'')+`${width}px 화면: 하단 ${bottom?'표시':'숨김'} · 측면 ${side?'표시':'숨김'} · 대표 페이지 ${example}`;
       const content=Math.min(CONTENT_WIDTH[group],width-32),left=(width-content)/2;
-      const [sw,sh]=dimensions(c.placements.side.size);
-      const sideX=c.placements.side.position==='right'?left+content+c.placements.side.gap:left-c.placements.side.gap-sw;
+      const sideConfig=sideSettings(c,group),[sw,sh]=dimensions(sideConfig.size);
+      const sideX=sideConfig.position==='right'?left+content+sideConfig.gap:left-sideConfig.gap-sw;
       const [bw,bh]=dimensions(c.bottom[width>=800?'desktop':width>=500?'tablet':'mobile']);
       const pane=$('#aaPreview');
       pane.innerHTML=`<div class="aa-preview-header">헤더</div><div class="aa-preview-body" style="left:${left/width*100}%;width:${content/width*100}%"><b>본문·폰트 미리보기</b><span></span><span></span><span></span></div>${side?`<div class="aa-preview-ad aa-preview-side" style="left:${sideX/width*100}%;width:${sw/width*100}%;height:${sh===250?65:145}px">광고<br>${sw}×${sh}</div>`:''}${bottom?`<div class="aa-preview-ad aa-preview-bottom" style="width:${Math.min(bw,content)/width*100}%">광고 ${bw}×${bh}</div>`:''}<div class="aa-preview-footer">푸터</div>`;

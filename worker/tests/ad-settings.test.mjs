@@ -11,7 +11,7 @@ function setup(t) {
   const request=(path,init={})=>worker.fetch(new Request(origin+path,init),env);
   const read=()=>request('/api/admin/ad-settings',{headers:{authorization:'Bearer '+key}});
   const post=(config,revision=0,extra={})=>request('/api/admin/ad-settings',{method:'POST',headers:{origin,'content-type':'application/json',authorization:'Bearer '+key,...extra},body:JSON.stringify({config,expectedRevision:revision})});
-  return {env,request,read,post};
+  return {env,request,read,post,db};
 }
 test('public defaults match existing placements; administrator history is private',async t=>{
   const {request,read,post}=setup(t);
@@ -56,4 +56,40 @@ test('eligibility honors gates, schedule, exact page exclusions and geometry',()
   assert.equal(sideMinWidth(custom,'fonts'),1636);assert(layoutCSS(custom,'fonts').includes('right:calc(100% + 32px);left:auto'));
   assert(!eligible(custom,'fonts','side','/font/x.html',1600,now));assert(eligible(custom,'fonts','side','/font/x.html',1700,now));
   custom.placements.fonts.mobile=false;assert(!eligible(custom,'fonts','bottom','/font/x.html',799,now));assert(eligible(custom,'fonts','bottom','/font/x.html',800,now));
+});
+
+test('legacy saved settings migrate without enabling home or resetting existing controls',async t=>{
+  const {db,request,post,read}=setup(t),legacy=copyDefaults();
+  legacy.schema=1;delete legacy.placements.home;legacy.placements.side.position='left';legacy.placements.guide.enabled=false;
+  legacy.excludedPaths=['/guide.html'];legacy.bottom.marginDesktop=96;
+  db.prepare('INSERT INTO settings VALUES (?,?,?)').run('ad_settings_v1',JSON.stringify({config:legacy,history:[]}),123);
+  const state=await(await request('/api/ad-settings')).json();
+  assert.equal(state.config.schema,2);assert.equal(state.config.placements.home.enabled,false);assert.equal(state.revision,123);
+  for(const k of ['guide','topics','fonts','side'])assert.deepEqual(state.config.placements[k],legacy.placements[k]);
+  assert.deepEqual(state.config.bottom,legacy.bottom);assert.deepEqual(state.config.excludedPaths,legacy.excludedPaths);
+  const stale=await post(legacy,123);assert.equal(stale.status,400);assert.match((await stale.json()).error,/새로고침/);
+  const next=state.config;next.placements.home.enabled=true;next.placements.home.position='left';
+  const saved=await(await post(next,123)).json();assert(saved.ok);assert.deepEqual(saved.config.placements.home,next.placements.home);
+  assert.equal(saved.history[0].config.placements.home.enabled,false);
+  assert.equal((await(await read()).json()).config.placements.side.position,'left');
+});
+test('home is an independent, exact-path, PC-only side placement with safe geometry',()=>{
+  const c=copyDefaults(),now=Date.parse('2026-12-05T06:00:00Z');
+  assert(!eligible(c,'home','side','/',1920,now));
+  c.placements.home.enabled=true;c.placements.side.enabled=false;
+  for(const p of ['/','/index.html'])assert(eligible(c,'home','side',p,1760,now));
+  for(const w of [390,1280,1759])assert(!eligible(c,'home','side','/',w,now));
+  for(const p of ['/en.html','/multilingual.html','/font/example.html','/admin.html'])assert(!eligible(c,'home','side',p,1920,now));
+  assert(!eligible(c,'home','bottom','/',2560,now));
+  for(const p of ['/','/index.html']){
+    const excluded=normalize({...c,excludedPaths:[p]});
+    for(const alias of ['/','/index.html'])assert(!eligible(excluded,'home','side',alias,2560,now));
+  }
+  c.placements.home.size='300x600';assert.equal(sideMinWidth(c,'home'),2016);
+  assert(!eligible(c,'home','side','/',1920,now));assert(eligible(c,'home','side','/',2560,now));
+  assert(layoutCSS(c,'home').includes('.wrap.body{position:relative}'));
+  assert(layoutCSS(c,'home').includes('min-height:700px'));
+  for(const mutate of [h=>h.slot='x',h=>h.gap=0,h=>h.size='1x1',h=>h.minWidth=1279,h=>h.position='fixed']){
+    const invalid=copyDefaults();mutate(invalid.placements.home);assert.throws(()=>normalize(invalid));
+  }
 });

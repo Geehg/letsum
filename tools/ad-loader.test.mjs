@@ -5,7 +5,9 @@ import {copyDefaults} from '../html/js/ad-settings.js';
 
 async function harness(options={}) {
   const scripts=[],styles=[],callbacks={},units=[],observed=[];
-  const viewport={width:options.width||1920};let requests=0,notify;
+  const viewport={width:options.width||1920};let requests=0,notify,mutation;
+  const search={value:options.search||'',addEventListener:(event,fn)=>callbacks.input=fn},overlay={open:!!options.modal};
+  const location={hostname:'letsum.app',search:'',hash:'',pathname:options.group==='home'?'/':'/font/noto-serif-kr.html',...options.location};
   function placement(type,rect,article) {
     const p={rect,article,inserted:0,template:true,hidden:true,dataset:{pageGroup:options.group||'fonts'}};
     p.classList={contains:name=>name==='ls-ad--rail'&&type==='side'};
@@ -21,12 +23,14 @@ async function harness(options={}) {
     observe(p){observed.push(p);}
     unobserve(){}
   }
-  const document={documentElement:{get clientWidth(){return viewport.width;}},querySelectorAll:()=>units,
+  if(options.group==='home'){units.pop();rail.article={left:320,right:1600};rail.rect={...rail.rect,left:128,right:288};}
+  class MutationObserver{constructor(fn){mutation=fn;}observe(){}}
+  const document={documentElement:{get clientWidth(){return viewport.width;},classList:{contains:()=>overlay.open}},querySelector:s=>({'#qTop':search,'#overlay':overlay,'#overlay.open':overlay.open?overlay:null,'#results':{},'.wrap.body':{getBoundingClientRect:()=>rail.article},'#bookRail':options.bookRail?{getBoundingClientRect:()=>({width:136,height:530,left:1620,right:1756})}:null}[s]),querySelectorAll:()=>units,
     createElement:tag=>({tag}),head:{appendChild:item=>(item.tag==='script'?scripts:styles).push(item)}};
-  const window={innerHeight:900,IntersectionObserver,addEventListener:(event,fn)=>callbacks[event]=fn};
+  const window={innerHeight:900,IntersectionObserver,MutationObserver,addEventListener:(event,fn)=>callbacks[event]=fn};
   const config=options.config||copyDefaults();
-  await initAds({document,window,location:{hostname:'letsum.app',search:'',hash:'',pathname:'/font/noto-serif-kr.html',...options.location},navigator:options.navigator||{},fetch:async()=>{requests++;if(options.offline)throw new Error('offline');return{ok:!options.httpError,json:async()=>({config})};}});
-  return {rail,bottom,scripts,styles,callbacks,window,viewport,observed,requests,notify:p=>notify?.([{target:p,isIntersecting:true}])};
+  await initAds({document,window,location,navigator:options.navigator||{},fetch:async()=>{requests++;if(options.offline)throw new Error('offline');return{ok:!options.httpError,json:async()=>({config})};}});
+  return {rail,bottom,scripts,styles,callbacks,window,viewport,observed,requests,search,overlay,location,mutate:()=>mutation?.(),notify:p=>notify?.([{target:p,isIntersecting:true}])};
 }
 test('privacy and unsupported URLs do not fetch settings or request ads',async()=>{
   for(const options of [{location:{hostname:'localhost'}},{location:{search:'?q=test'}},{location:{hash:'#test'}},{navigator:{doNotTrack:'1'}},{navigator:{globalPrivacyControl:true}}]) {
@@ -60,4 +64,41 @@ test('actual geometry prevents content/viewport collisions on both sides',async(
   left.notify(left.rail);assert.equal(left.rail.inserted,0);
   left.rail.rect={...left.rail.rect,left:318,right:478};left.notify(left.rail);assert.equal(left.rail.inserted,1);
   const edge=await harness({config});edge.rail.rect={...edge.rail.rect,left:12,right:172};edge.notify(edge.rail);assert.equal(edge.rail.inserted,0);
+});
+
+test('home requests only its own side unit; narrow screens and busy interfaces stay inert',async()=>{
+  const config=copyDefaults();config.placements.home.enabled=true;config.placements.side.enabled=false;
+  for(const options of [{width:390},{width:1759},{search:'나눔'},{modal:true}]){
+    const h=await harness({config,group:'home',...options});h.notify(h.rail);
+    assert(h.rail.hidden);assert(h.rail.template);assert.equal(h.scripts.length,0);
+  }
+  const h=await harness({config,group:'home'});h.notify(h.rail);
+  assert.equal(h.rail.unit.dataset.adSlot,'1031974978');assert.equal(h.bottom.inserted,0);assert.equal(h.window.adsbygoogle.length,1);
+  h.search.value='나눔';h.callbacks.input();assert(h.rail.hidden);
+  h.search.value='';h.callbacks.input();assert(!h.rail.hidden);
+  h.overlay.open=true;h.mutate();assert(h.rail.hidden);
+  h.overlay.open=false;h.mutate();assert(!h.rail.hidden);
+  h.location.search='?topic=book';h.mutate();assert(h.rail.hidden);
+  h.location.search='';h.mutate();assert(!h.rail.hidden);
+  h.viewport.width=390;h.callbacks.resize();assert(h.rail.hidden);
+  h.viewport.width=1920;h.callbacks.resize();assert(!h.rail.hidden);
+  assert.equal(h.window.adsbygoogle.length,1);assert.equal(h.rail.inserted,1);assert.equal(h.scripts.length,1);
+});
+test('home modal close can initialize once and geometry rejects either content collision',async()=>{
+  const config=copyDefaults();config.placements.home.enabled=true;
+  const h=await harness({config,group:'home',modal:true});h.notify(h.rail);assert.equal(h.rail.inserted,0);
+  h.overlay.open=false;h.mutate();assert.equal(h.rail.inserted,1);
+  config.placements.home.position='right';
+  const right=await harness({config,group:'home'});right.rail.rect={...right.rail.rect,left:1632,right:1792};right.rail.article.right=1620;right.notify(right.rail);assert.equal(right.rail.inserted,0);
+  config.placements.home.position='left';
+  const left=await harness({config,group:'home'});left.rail.rect={...left.rail.rect,left:1632,right:1792};left.notify(left.rail);assert.equal(left.rail.inserted,0);
+  left.rail.rect={...left.rail.rect,left:128,right:288};left.notify(left.rail);assert.equal(left.rail.inserted,1);
+});
+
+test('home reserves the existing book widget corridor instead of covering it',async()=>{
+  const config=copyDefaults();config.placements.home.enabled=true;
+  const left=await harness({config,group:'home',bookRail:true});left.notify(left.rail);assert.equal(left.rail.inserted,1);
+  config.placements.home.position='right';
+  const right=await harness({config,group:'home',bookRail:true});right.rail.rect={...right.rail.rect,left:1632,right:1792};right.mutate();right.notify(right.rail);
+  assert(right.rail.hidden);assert.equal(right.rail.inserted,0);assert.equal(right.scripts.length,0);
 });

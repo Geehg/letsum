@@ -23,39 +23,44 @@ function checkDir(dir) {
     const slots = [...source.matchAll(/data-ad-slot="(\d+)"/g)].map(m => m[1]);
     const expected = [config.sidePlacements?.[name], config.placements[name]].filter(Boolean);
     assert.deepEqual(slots, expected, name);
-    if (!expected.length) continue;
+    if (!expected.length) {assert(!/\/(?:js|css)\/adsense\.(?:js|css)/.test(source),name+' unexpected ad asset');continue;}
     active.push(name);
     const bottom = source.indexOf('class="ls-ad ls-ad--bottom"');
+    if(name!=='index.html'){
     assert(bottom > source.lastIndexOf('class="disclaimer"'), name);
     assert(bottom > source.lastIndexOf('data-dl='), name);
     assert(bottom < source.indexOf('</main>'), name);
+    } else {assert.equal(bottom,-1);assert(source.includes('<div class="wrap body"><!--ADSENSE-->'));}
     assert.equal((source.match(/<script type="module" src="\/js\/adsense.js/g) || []).length, 1, name);
     if (name === 'guide.html') assert.equal(config.placements[name], '1602264730');
     else if (name.startsWith('topics/')) assert.equal(config.placements[name], '9159031954');
     else if (name.startsWith('font/')) assert.equal(config.placements[name], '4846262752');
     if (config.sidePlacements?.[name]) {
-      assert.equal(config.sidePlacements[name], '5771110425');
+      assert.equal(config.sidePlacements[name],name==='index.html'?'1031974978':'5771110425');
       assert(source.includes(`<template><ins class="adsbygoogle LETSUM_side_banner"`), name);
-      assert.equal((source.match(/data-page-group="(guide|topics|fonts)" hidden/g)||[]).length, 2, name);
+      assert.equal((source.match(/data-page-group="(guide|topics|fonts|home)" hidden/g)||[]).length,name==='index.html'?1:2,name);
     }
   }
 }
 checkDir(html);
-assert.equal(active.length, Object.keys(config.placements).length);
-for (const name of Object.keys(config.sidePlacements || {})) assert(config.placements[name], name);
+assert.equal(active.length, Object.keys(config.placements).length+1);
+for (const name of Object.keys(config.sidePlacements || {})) assert(name==='index.html'||config.placements[name], name);
 
 // Real generator idempotency and negative scope in an isolated HTML fixture.
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'letsum-side-ad-'));
 try {
   for (const dir of ['js','css','font','topics']) fs.mkdirSync(path.join(tmp,dir));
   for (const file of ['js/adsense.js','js/ad-settings.js','css/adsense.css']) fs.copyFileSync(path.join(html,file),path.join(tmp,file));
-  const files = ['guide.html','font/noto-serif-kr.html','topics/commercial-free-korean-fonts.html','font/unlisted-font.html','index.html','admin.html'];
+  const files = ['guide.html','font/noto-serif-kr.html','topics/commercial-free-korean-fonts.html','font/unlisted-font.html','index.html','admin.html','en.html','multilingual.html','dingbat.html'];
   for (const file of files) fs.writeFileSync(path.join(tmp,file),'<html><head></head><body><main class="wrap"><p>Article</p></main><footer>Footer</footer></body></html>');
+  fs.writeFileSync(path.join(tmp,'index.html'),'<html><head></head><body><header>Search</header><div class="wrap body"><main>Fonts</main></div></body></html>');
   build(tmp,files);
   const first = files.map(file=>fs.readFileSync(path.join(tmp,file),'utf8'));
   build(tmp,files);
   files.forEach((file,i)=>assert.equal(fs.readFileSync(path.join(tmp,file),'utf8'),first[i],file));
-  first.slice(3).forEach(source=>assert(!source.includes('data-ad-slot=')));
+  first.forEach((source,i)=>{if(i>=3&&files[i]!=='index.html')assert(!source.includes('data-ad-slot='));});
+  assert.equal((first[4].match(/data-ad-slot=/g)||[]).length,1);
+  assert(first[4].includes('data-page-group="home"'));
 } finally { fs.rmSync(tmp,{recursive:true,force:true}); }
 
 // Runtime loader/config behavior is exercised by node --test tools/ad-loader.test.mjs.

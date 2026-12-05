@@ -20,12 +20,19 @@ function build(root, files) {
     let s = fs.readFileSync(file,'utf8').replace(/<!--ADSENSE-->[\s\S]*?<!--\/ADSENSE-->/g,'');
     if (c.verificationEnabled && name !== '404.html') s = s.replace('</head>', `<!--ADSENSE--><meta name="google-adsense-account" content="${c.publisher}"><!--/ADSENSE--></head>`);
     const slot = c.placements[name], sideSlot = (c.sidePlacements || {})[name];
-    if (sideSlot && (!slot || !(name === 'guide.html' || /^(font|topics)\/[a-z0-9-]+\.html$/.test(name)))) throw new Error('Side placement requires an approved editorial page: ' + name);
-    if (canServe(c) && slot) {
-      const group = name === 'guide.html' ? 'guide' : name.startsWith('topics/') ? 'topics' : 'fonts';
+    const home = name === 'index.html' && !!sideSlot;
+    if (sideSlot && !home && (!slot || !(name === 'guide.html' || /^(font|topics)\/[a-z0-9-]+\.html$/.test(name)))) throw new Error('Side placement requires an approved editorial page: ' + name);
+    if (canServe(c) && (slot || home)) {
+      const group = home ? 'home' : name === 'guide.html' ? 'guide' : name.startsWith('topics/') ? 'topics' : 'fonts';
       s = s.replace('</head>', `<!--ADSENSE--><link rel="stylesheet" href="/css/adsense.css?v=${hash}"><style>.ls-ad[hidden]{display:none!important}</style><script type="module" src="/js/adsense.js?v=${hash}"></script><!--/ADSENSE--></head>`);
-      if (sideSlot) s = s.replace(/<main\b[^>]*>/, opening => opening + placement(c.publisher, sideSlot, 'rail', group));
-      s = s.replace('</main>', placement(c.publisher, slot, 'bottom', group) + '</main>');
+      if (home) {
+        const anchor='<div class="wrap body">';
+        if(!s.includes(anchor)) throw new Error('Home ad requires the font-list wrapper');
+        s=s.replace(anchor,anchor+placement(c.publisher,sideSlot,'rail',group));
+      } else {
+        if (sideSlot) s = s.replace(/<main\b[^>]*>/, opening => opening + placement(c.publisher, sideSlot, 'rail', group));
+        s = s.replace('</main>', placement(c.publisher, slot, 'bottom', group) + '</main>');
+      }
     }
     fs.writeFileSync(file,s);
   }

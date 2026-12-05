@@ -1,17 +1,19 @@
 // Shared by the public loader, admin form and Worker validation. No credentials.
 export const PUBLISHER = 'ca-pub-7515626837780401';
 export const GROUPS = ['guide','topics','fonts'];
-export const LABELS = {guide:'가이드 하단',topics:'주제 모음 하단',fonts:'폰트 상세 하단',side:'PC 옆 여백'};
+export const PAGE_GROUPS = [...GROUPS,'home'];
+export const LABELS = {guide:'가이드 하단',topics:'주제 모음 하단',fonts:'폰트 상세 하단',side:'본문 PC 옆 여백',home:'메인 홈 PC 옆 여백'};
 export const SIZES = {mobile:['320x100','320x50'],tablet:['468x60','320x100'],desktop:['728x90','468x60'],side:['160x600','300x250','300x600']};
-export const CONTENT_WIDTH = {guide:860,topics:1280,fonts:900};
+export const CONTENT_WIDTH = {guide:860,topics:1280,fonts:900,home:1280};
 export const DEFAULTS = {
-  schema:1, publisher:PUBLISHER, enabled:true, siteApproved:true, cmpPublished:true,
+  schema:2, publisher:PUBLISHER, enabled:true, siteApproved:true, cmpPublished:true,
   privacyEffectiveAt:'2026-11-13T00:00:00+09:00', startsAt:null, endsAt:null,
   placements:{
     guide:{enabled:true,slot:'1602264730',desktop:true,mobile:true},
     topics:{enabled:true,slot:'9159031954',desktop:true,mobile:true},
     fonts:{enabled:true,slot:'4846262752',desktop:true,mobile:true},
-    side:{enabled:true,slot:'5771110425',guide:true,topics:true,fonts:true,position:'right',size:'160x600',gap:32,top:44,minArticle:1360,minTopics:1760}
+    side:{enabled:true,slot:'5771110425',guide:true,topics:true,fonts:true,position:'right',size:'160x600',gap:32,top:44,minArticle:1360,minTopics:1760},
+    home:{enabled:false,slot:'1031974978',position:'left',size:'160x600',gap:32,top:44,minWidth:1760}
   },
   bottom:{mobile:'320x100',tablet:'468x60',desktop:'728x90',marginDesktop:64,marginMobile:48},
   excludedPaths:[]
@@ -33,18 +35,19 @@ export function pagePath(value) {
   if(typeof value!=='string') throw new Error('제외할 페이지 주소를 확인해 주세요.');
   let p=value.trim();
   if(p.startsWith('https://letsum.app/')) p=p.slice('https://letsum.app'.length);
-  if(!/^\/(?:guide\.html|(?:font|topics)\/[a-z0-9-]+\.html)$/.test(p)) throw new Error('제외 주소는 렛섬 가이드·주제 모음·폰트 상세의 정확한 경로로 입력해 주세요.');
+  if(p==='/'||p==='/index.html') return '/';
+  if(!/^\/(?:guide\.html|(?:font|topics)\/[a-z0-9-]+\.html)$/.test(p)) throw new Error('제외 주소는 메인 홈(/)·가이드·주제 모음·폰트 상세의 정확한 경로로 입력해 주세요.');
   return p;
 }
 export function normalize(value) {
   exact(value,Object.keys(DEFAULTS),'광고 설정');
-  if(value.schema!==1||value.publisher!==PUBLISHER) throw new Error('현재 사이트에 등록된 광고 계정의 설정만 사용할 수 있습니다.');
+  if(![1,2].includes(value.schema)||value.publisher!==PUBLISHER) throw new Error('현재 사이트에 등록된 광고 계정의 설정만 사용할 수 있습니다.');
   const c=copyDefaults();
   for(const k of ['enabled','siteApproved','cmpPublished']) c[k]=bool(value[k],k);
   c.privacyEffectiveAt=timestamp(value.privacyEffectiveAt,'개인정보 공지 시행',false);
   c.startsAt=timestamp(value.startsAt,'시작');c.endsAt=timestamp(value.endsAt,'종료');
   if(c.startsAt&&c.endsAt&&Date.parse(c.endsAt)<=Date.parse(c.startsAt)) throw new Error('종료는 시작보다 늦어야 합니다.');
-  exact(value.placements,[...GROUPS,'side'],'광고 위치');
+  exact(value.placements,[...GROUPS,'side',...(value.schema===2?['home']:[])],'광고 위치');
   for(const k of [...GROUPS,'side']) {
     const p=value.placements[k];exact(p,Object.keys(DEFAULTS.placements[k]),LABELS[k]);
     c.placements[k].enabled=bool(p.enabled,LABELS[k]);
@@ -56,6 +59,17 @@ export function normalize(value) {
   s.position=choice(src.position,['left','right'],'측면 위치');s.size=choice(src.size,SIZES.side,'측면 크기');
   s.gap=integer(src.gap,24,120,'본문과의 간격');s.top=integer(src.top,24,240,'측면 시작 여백');
   s.minArticle=integer(src.minArticle,1024,3000,'가이드·상세 최소 화면 폭');s.minTopics=integer(src.minTopics,1024,3000,'주제 모음 최소 화면 폭');
+  // Old saved settings/backups keep every existing option and leave the new placement off.
+  if(value.schema===2) {
+    const h=value.placements.home,target=c.placements.home;
+    exact(h,Object.keys(DEFAULTS.placements.home),LABELS.home);
+    target.enabled=bool(h.enabled,LABELS.home);
+    if(typeof h.slot!=='string'||!/^\d{10}$/.test(h.slot)) throw new Error('홈 광고 단위 ID는 숫자 10자리입니다.');
+    target.slot=h.slot;target.position=choice(h.position,['left','right'],'홈 측면 위치');
+    target.size=choice(h.size,SIZES.side,'홈 배너 크기');
+    target.gap=integer(h.gap,24,120,'홈 본문과 간격');target.top=integer(h.top,24,240,'홈 목록 시작 여백');
+    target.minWidth=integer(h.minWidth,1280,3000,'홈 최소 화면 폭');
+  }
   exact(value.bottom,Object.keys(DEFAULTS.bottom),'하단 크기');
   for(const key of ['mobile','tablet','desktop']) c.bottom[key]=choice(value.bottom[key],SIZES[key],'하단 '+key+' 크기');
   c.bottom.marginDesktop=integer(value.bottom.marginDesktop,32,160,'PC 하단 여백');
@@ -74,23 +88,25 @@ export function servingReason(c, now=Date.now()) {
   return '';
 }
 export const dimensions = size => size.split('x').map(Number);
+export const sideSettings = (c,group) => c.placements[group==='home'?'home':'side'];
 export function sideMinWidth(c,group) {
-  const s=c.placements.side;
-  return Math.max(group==='topics'?s.minTopics:s.minArticle,CONTENT_WIDTH[group]+2*(dimensions(s.size)[0]+s.gap+24)+24);
+  const s=sideSettings(c,group);
+  return Math.max(group==='home'?s.minWidth:group==='topics'?s.minTopics:s.minArticle,CONTENT_WIDTH[group]+2*(dimensions(s.size)[0]+s.gap+24)+24);
 }
 export function eligible(c,group,type,pathname,width,now=Date.now()) {
-  if(!GROUPS.includes(group)||servingReason(c,now)||c.excludedPaths.includes(pathname)) return false;
+  if(!PAGE_GROUPS.includes(group)||servingReason(c,now)||c.excludedPaths.includes(pathname==='/index.html'?'/':pathname)) return false;
+  if(group==='home') return type==='side'&&['/','/index.html'].includes(pathname)&&c.placements.home.enabled&&width>=sideMinWidth(c,group);
   if(type==='side') {const s=c.placements.side;return s.enabled&&s[group]&&width>=sideMinWidth(c,group);}
   const p=c.placements[group];return p.enabled&&(width<800?p.mobile:p.desktop);
 }
 export function layoutCSS(c,group) {
-  const s=c.placements.side,[sw,sh]=dimensions(s.size);
+  const s=sideSettings(c,group),[sw,sh]=dimensions(s.size),anchor=group==='home'?'.wrap.body':'main.wrap';
   const size=(name,value)=>{const [w,h]=dimensions(value);return `.LETSUM_${name}_banner,.ls-ad--${name==='side'?'rail':'bottom'} .ls-ad-space{width:${w}px;max-width:100%;height:${h}px}`;};
   const pos=s.position==='right'?`left:calc(100% + ${s.gap}px);right:auto`:`right:calc(100% + ${s.gap}px);left:auto`;
   return size('bottom',c.bottom.mobile)+`@media(min-width:500px){${size('bottom',c.bottom.tablet)}}@media(min-width:800px){${size('bottom',c.bottom.desktop)}}`+
-    size('side',s.size)+`main.wrap{position:relative}.ls-ad--rail{display:none;${pos};top:${s.top}px;width:${sw}px}.ls-ad--bottom{margin-top:${c.bottom.marginDesktop}px}`+
+    size('side',s.size)+`${anchor}{position:relative}.ls-ad--rail{display:none;${pos};top:${s.top}px;width:${sw}px}.ls-ad--bottom{margin-top:${c.bottom.marginDesktop}px}`+
     `@media(max-width:600px){.ls-ad--bottom{margin-top:${c.bottom.marginMobile}px}}`+
-    `@media(min-width:${sideMinWidth(c,group)}px){.ls-ad--rail{display:block}main.wrap:has(>.ls-ad--rail:not([hidden])){min-height:${sh+s.top+56}px}}`+
+    `@media(min-width:${sideMinWidth(c,group)}px){.ls-ad--rail{display:block}${anchor}:has(>.ls-ad--rail:not([hidden])){min-height:${sh+s.top+56}px}}`+
     `@media(max-width:799px){.ls-ad--bottom[data-mobile="false"]{display:none}}@media(min-width:800px){.ls-ad--bottom[data-desktop="false"]{display:none}}`+
-    '.ls-ad[hidden]{display:none!important}@media print{.ls-ad{display:none!important}}';
+    '.ls-ad[hidden]{display:none!important}.modal-open .ls-ad[data-page-group="home"]{display:none!important}@media print{.ls-ad{display:none!important}}';
 }

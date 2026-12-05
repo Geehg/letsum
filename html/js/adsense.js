@@ -1,6 +1,6 @@
-import {normalize, eligible, layoutCSS} from './ad-settings.js?v=1';
+import {normalize, eligible, layoutCSS, PAGE_GROUPS, sideSettings} from './ad-settings.js?v=2';
 
-// Only explicit, build-approved editorial pages contain these inert placements.
+// Only explicit, build-approved pages contain these inert placements.
 export async function initAds({document=globalThis.document, window=globalThis.window, location=globalThis.location, navigator=globalThis.navigator, fetch=globalThis.fetch}={}) {
   if (!document || location.hostname !== 'letsum.app' || location.search || location.hash || navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
   const placements=Array.from(document.querySelectorAll('.ls-ad[data-page-group]'));
@@ -14,13 +14,24 @@ export async function initAds({document=globalThis.document, window=globalThis.w
   } catch (_) { return; } // Fail closed: an unavailable/invalid setting never enables an ad.
   finally { clearTimeout(timeout); }
   const group=placements[0].dataset.pageGroup;
-  if(!['guide','topics','fonts'].includes(group)) return;
+  if(!PAGE_GROUPS.includes(group)) return;
   const style=document.createElement('style');
   style.textContent=layoutCSS(config,group);document.head.appendChild(style);
   const started=new Set();let scriptStarted=false;
   const isSide=p=>p.classList.contains('ls-ad--rail');
+  function homeRailOccupied() {
+    if(group!=='home')return false;
+    const book=document.querySelector('#bookRail')?.getBoundingClientRect();
+    const content=document.querySelector('.wrap.body')?.getBoundingClientRect();
+    if(!book?.width||!book.height||!content)return false;
+    const s=config.placements.home,w=Number(s.size.split('x')[0]);
+    const left=s.position==='right'?content.right+s.gap:content.left-s.gap-w;
+    // Reserve the fixed book widget's horizontal corridor for the whole scroll.
+    return left<book.right+24&&left+w>book.left-24;
+  }
+  const homeBusy=()=>group==='home'&&(homeRailOccupied()||document.documentElement.classList.contains('modal-open')||document.querySelector('#overlay.open')||document.querySelector('#qTop')?.value.trim()||location.search||location.hash);
   function visible(p) {
-    return p.dataset.pageGroup===group && eligible(config,group,isSide(p)?'side':'bottom',location.pathname,document.documentElement.clientWidth);
+    return !homeBusy() && p.dataset.pageGroup===group && eligible(config,group,isSide(p)?'side':'bottom',location.pathname,document.documentElement.clientWidth);
   }
   function visibility() {
     for(const p of placements) {
@@ -34,9 +45,10 @@ export async function initAds({document=globalThis.document, window=globalThis.w
     const r=space.getBoundingClientRect(), width=document.documentElement.clientWidth;
     if(!r.width||!r.height||r.left<0||r.right>width) return false;
     if(isSide(p)) {
-      const article=p.closest('main').getBoundingClientRect();
+      const parent=p.closest(group==='home'?'.wrap.body':'main');if(!parent)return false;
+      const article=parent.getBoundingClientRect();
       if(r.left<24||r.right>width-24) return false;
-      if(config.placements.side.position==='right' ? r.left<article.right+24 : r.right>article.left-24) return false;
+      if(sideSettings(config,group).position==='right' ? r.left<article.right+24 : r.right>article.left-24) return false;
     }
     return r.bottom>-300 && r.top<window.innerHeight+300;
   }
@@ -45,7 +57,7 @@ export async function initAds({document=globalThis.document, window=globalThis.w
     const template=p.querySelector('template');if(!template)return;
     const unit=template.content.firstElementChild.cloneNode(true);
     unit.dataset.adClient=config.publisher;
-    unit.dataset.adSlot=config.placements[isSide(p)?'side':group].slot;
+    unit.dataset.adSlot=config.placements[group==='home'?'home':isSide(p)?'side':group].slot;
     template.replaceWith(unit);started.add(p);
     if(!scriptStarted) {
       scriptStarted=true;
@@ -70,6 +82,18 @@ export async function initAds({document=globalThis.document, window=globalThis.w
     window.addEventListener('scroll',()=>placements.forEach(start),{passive:true});
   }
   // Each unit is requested once; resizing never refreshes a previously requested ad.
-  window.addEventListener('resize',()=>{visibility();placements.forEach(start);},{passive:true});
+  const refresh=()=>{visibility();placements.forEach(start);};
+  window.addEventListener('resize',refresh,{passive:true});
+  if(group==='home') {
+    document.querySelector('#qTop')?.addEventListener('input',refresh);
+    window.addEventListener('hashchange',refresh);window.addEventListener('popstate',refresh);
+    if(window.MutationObserver) {
+      const observer=new window.MutationObserver(refresh);
+      const overlay=document.querySelector('#overlay'),results=document.querySelector('#results');
+      if(overlay)observer.observe(overlay,{attributes:true,attributeFilter:['class']});
+      if(results)observer.observe(results,{childList:true});
+      if(document.body)observer.observe(document.body,{childList:true});
+    }
+  }
 }
 if(typeof document!=='undefined') initAds();

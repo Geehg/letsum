@@ -1,4 +1,4 @@
-import {SCOPE,POSITIONS,dateRange,validateRange,previousRange,reportURL,googleJSON,loadMetadata,parseReport,positionMap,aggregate,toCSV} from './adsense-report.js?v=6d854aa6d6';
+import {SCOPE,POSITIONS,dateRange,validateRange,previousRange,reportURL,googleJSON,loadMetadata,parseReport,positionMap,aggregate,toCSV} from './adsense-report.js?v=6fcf4f02b7';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const count=n=>new Intl.NumberFormat('ko-KR').format(n);
 const percent=n=>n===null?'—':new Intl.NumberFormat('ko-KR',{style:'percent',maximumFractionDigits:2}).format(n);
