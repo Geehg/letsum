@@ -1,5 +1,5 @@
-import {mountReports} from './admin-ad-reports.js?v=715285eca0';
-import {PUBLISHER, GROUPS, LISTING_GROUPS, LABELS, SIZES, copyDefaults, normalize, servingReason, eligible, sideMinWidth, dimensions, CONTENT_WIDTH, sideSettings, sideContentWidth, readAdPreference, adPrivacy, AD_PREFERENCE_KEY} from './ad-settings.js?v=6';
+import {mountReports} from './admin-ad-reports.js?v=4732454dc3';
+import {PUBLISHER, GROUPS, LISTING_GROUPS, LABELS, SIZES, copyDefaults, normalize, servingReason, eligible, sideMinWidth, dimensions, CONTENT_WIDTH, sideSettings, sideContentWidth, sideContentLeft, readAdPreference, adPrivacy, AD_PREFERENCE_KEY} from './ad-settings.js?v=7';
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const date=ms=>ms?new Intl.DateTimeFormat('ko-KR',{dateStyle:'medium',timeStyle:'medium',timeZone:'Asia/Seoul'}).format(ms)+' KST':'초기 배포 설정';
@@ -21,6 +21,11 @@ export async function mount(root, call) {
     <div class="aa-toolbar"><button type="button" class="btn sm" id="aaReload">저장 설정 불러오기</button><button type="button" class="btn sm aa-danger" id="aaStop" disabled>광고 전체 즉시 중지</button><span id="aaUpdated" class="note"></span></div>
     <p id="aaMessage" class="aa-message" role="status" aria-live="polite"></p>
     <section id="adReportsPanel" class="aa-card"></section>
+    <details class="aa-card"><summary>광고가 보이지 않을 때</summary>
+      <p class="note">배치 미리보기의 ‘요청 가능’은 공간과 설정 조건을 뜻하며 실제 광고 노출을 보장하지 않습니다. 아래에서 이 브라우저의 표시 폭과 개인정보 신호를 먼저 확인하세요.</p>
+      <p class="note">공개 페이지의 광고 요소에 <code>data-ad-status="unfilled"</code>가 있으면 Google이 해당 요청에 광고를 배정하지 않은 상태입니다. <code>filled</code>는 광고가 채워진 상태이며, <code>data-adsbygoogle-status="done"</code>만으로 노출 성공을 판단하지 않습니다. 상태가 없으면 화면 폭·운영 설정·화면 밖 지연 로딩·브라우저 차단 등 요청 전 조건을 확인해야 합니다.</p>
+      <p class="note">미충전을 설정 오류로 간주해 반복 새로고침하거나 광고를 클릭하지 마세요. <a href="https://support.google.com/adsense/answer/10762946?hl=ko" target="_blank" rel="noopener noreferrer">Google 광고 상태 안내</a></p>
+    </details>
     <details class="aa-card"><summary>이 브라우저의 광고 표시 조건</summary>
       <p id="aaBrowserStatus" class="aa-hint" role="status"></p>
       <label class="aa-check"><input id="aaLocalAdConsent" type="checkbox"><span>이 브라우저에서 렛섬 비개인화 광고 허용</span></label>
@@ -38,7 +43,7 @@ export async function mount(root, call) {
       <section class="aa-card"><h3>PC 옆 여백</h3><div class="aa-checks">${check('placements.side.enabled','측면 광고 사용')}${GROUPS.map(k=>check('placements.side.'+k,{guide:'가이드',topics:'주제 모음',fonts:'폰트 상세',logos:'로고 상세',mascots:'캐릭터 상세'}[k])).join('')}</div>
         <div class="aa-grid aa-three">${field('placements.side.slot','광고 단위 ID','text','inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required')}<label class="aa-field"><span>가이드·주제 모음 위치</span><select name="placements.side.position"><option value="right">본문 오른쪽</option><option value="left">본문 왼쪽</option></select></label><label class="aa-field"><span>폰트 상세 위치</span><select name="placements.side.fontsPosition"><option value="left">본문 왼쪽</option><option value="right">본문 오른쪽</option></select></label>${['logos','mascots'].map(k=>`<label class="aa-field"><span>${k==='logos'?'로고':'캐릭터'} 상세 위치</span><select name="placements.side.${k}Position"><option value="left">본문 왼쪽</option><option value="right">본문 오른쪽</option></select></label>`).join('')}${select('placements.side.size','배너 크기',SIZES.side)}
         ${field('placements.side.gap','본문과 간격 (px)','number','min="24" max="120" step="1" required')}${field('placements.side.top','본문 시작부터 위 여백 (px)','number','min="24" max="240" step="1" required')}${field('placements.side.minArticle','가이드·상세 최소 화면 폭 (px)','number','min="1024" max="3000" step="1" required')}${field('placements.side.minTopics','주제 모음 최소 화면 폭 (px)','number','min="1024" max="3000" step="1" required')}</div>
-        <p id="aaSafeWidth" class="aa-hint"></p><p class="note">본문 폭을 줄이지 않습니다. 지정한 폭보다 여백이 부족하면 광고를 숨기고 요청하지 않습니다. 광고는 본문과 함께 스크롤됩니다.</p>
+        <p id="aaSafeWidth" class="aa-hint"></p><p class="note">본문 폭을 줄이지 않습니다. 로고·캐릭터 상세는 필요할 때 본문을 옆으로 조금 이동해 광고 쪽 여백을 확보합니다. 그래도 공간이 부족하면 요청하지 않습니다. 최소 폭은 스크롤바를 제외한 페이지 표시 폭 기준이며, 창 크기·화면 배율에 따라 달라집니다. 광고는 본문과 함께 스크롤됩니다.</p>
       </section>
       ${LISTING_GROUPS.map(k=>`<section class="aa-card"><h3>${LABELS[k]}</h3><div class="aa-checks">${check('placements.'+k+'.enabled',LABELS[k]+' 사용')}</div>
         <div class="aa-grid aa-three">${field('placements.'+k+'.slot','광고 단위 ID','text','inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required')}<label class="aa-field"><span>위치</span><select name="placements.${k}.position"><option value="right">본문 오른쪽</option><option value="left">본문 왼쪽</option></select></label>${select('placements.'+k+'.size','배너 크기',SIZES.side)}
@@ -99,16 +104,16 @@ export async function mount(root, call) {
     $('#aaDirty').textContent=differs()?'저장하지 않은 변경 있음':'저장된 설정';
     try {
       const c=readForm(),group=$('#aaPreviewGroup').value,width=Number($('#aaPreviewWidth').value);
-      $('#aaSafeWidth').textContent=`현재 크기에 필요한 최소 폭: 가이드 ${sideMinWidth(c,'guide')}px · 폰트 상세 ${sideMinWidth(c,'fonts')}px · 주제 모음 ${sideMinWidth(c,'topics')}px${LISTING_GROUPS.map(k=>' · '+LABELS[k]+' '+sideMinWidth(c,k)+'px').join('')}`;
+      $('#aaSafeWidth').textContent=`현재 크기에 필요한 최소 폭: 가이드 ${sideMinWidth(c,'guide')}px · 폰트 상세 ${sideMinWidth(c,'fonts')}px · 주제 모음 ${sideMinWidth(c,'topics')}px${['logos','mascots',...LISTING_GROUPS].map(k=>' · '+LABELS[k].replace(' 하단','')+' '+sideMinWidth(c,k)+'px').join('')}`;
       const example={home:'/',english:'/en/',multilingual:'/multilingual/',guide:'/guide.html',topics:'/topics/commercial-free-korean-fonts.html',fonts:'/font/noto-serif-kr.html',logos:'/logos/brands/adobe-brand/',mascots:'/mascots/brands/mm-linefriends/'}[group];
       const side=eligible(c,group,'side',example,width),bottom=eligible(c,group,'bottom',example,width),reason=servingReason(c);
-      $('#aaPreviewText').textContent=(reason?reason+' · ':'')+`${width}px 화면: 하단 ${bottom?'표시':'숨김'} · 측면 ${side?'표시':'숨김'} · 대표 페이지 ${example}`;
-      const content=side?sideContentWidth(c,group,width):Math.min(CONTENT_WIDTH[group],width-32),left=(width-content)/2;
+      $('#aaPreviewText').textContent=(reason?reason+' · ':'')+`${width}px 표시 폭: 하단 ${bottom?'요청 가능':'숨김'} · 측면 ${side?'요청 가능':width<sideMinWidth(c,group)?'숨김 (최소 '+sideMinWidth(c,group)+'px 필요)':'설정에 따라 숨김'} · 실제 노출은 Google 배정에 따릅니다 · 대표 페이지 ${example}`;
+      const content=side?sideContentWidth(c,group,width):Math.min(CONTENT_WIDTH[group],width-32),left=side?sideContentLeft(c,group,width):(width-content)/2;
       const sideConfig=sideSettings(c,group),[sw,sh]=dimensions(sideConfig.size);
       const sideX=sideConfig.position==='right'?left+content+sideConfig.gap:left-sideConfig.gap-sw;
       const [bw,bh]=dimensions(c.bottom[width>=800?'desktop':width>=500?'tablet':'mobile']);
       const pane=$('#aaPreview');
-      pane.innerHTML=`<div class="aa-preview-header">헤더</div><div class="aa-preview-body" style="left:${left/width*100}%;width:${content/width*100}%"><b>본문·폰트 미리보기</b><span></span><span></span><span></span></div>${side?`<div class="aa-preview-ad aa-preview-side" style="left:${sideX/width*100}%;width:${sw/width*100}%;height:${sh===250?65:145}px">광고<br>${sw}×${sh}</div>`:''}${bottom?`<div class="aa-preview-ad aa-preview-bottom" style="width:${Math.min(bw,content)/width*100}%">광고 ${bw}×${bh}</div>`:''}<div class="aa-preview-footer">푸터</div>`;
+      pane.innerHTML=`<div class="aa-preview-header">헤더</div><div class="aa-preview-body" style="left:${left/width*100}%;width:${content/width*100}%"><b>본문·폰트 미리보기</b><span></span><span></span><span></span></div>${side?`<div class="aa-preview-ad aa-preview-side" style="left:${sideX/width*100}%;width:${sw/width*100}%;height:${sh===250?65:145}px">광고<br>${sw}×${sh}</div>`:''}${bottom?`<div class="aa-preview-ad aa-preview-bottom" style="left:${(left+content/2)/width*100}%;width:${Math.min(bw,content)/width*100}%">광고 ${bw}×${bh}</div>`:''}<div class="aa-preview-footer">푸터</div>`;
       pane.setAttribute('aria-label',$('#aaPreviewText').textContent);
     }catch(e) {$('#aaPreviewText').textContent=e.message;}
   }

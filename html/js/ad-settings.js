@@ -116,9 +116,18 @@ export function sideContentWidth(c,group,width) {
   const s=sideSettings(c,group);
   return Math.min(CONTENT_WIDTH[group],width-(LISTING_GROUPS.includes(group)?2*(dimensions(s.size)[0]+s.gap+24):32));
 }
+const directoryGroup = group => ['logos','mascots'].includes(group);
 export function sideMinWidth(c,group) {
-  const s=sideSettings(c,group);
-  return Math.max(LISTING_GROUPS.includes(group)?s.minWidth:group==='topics'?s.minTopics:s.minArticle,(LISTING_GROUPS.includes(group)?LISTING_MIN_CONTENT:CONTENT_WIDTH[group])+2*(dimensions(s.size)[0]+s.gap+24)+24);
+  const s=sideSettings(c,group),sw=dimensions(s.size)[0];
+  // Ordinary directory details can use one gutter; keep 940px of content and edge clearance.
+  if(directoryGroup(group)) return Math.max(s.minArticle,1280,CONTENT_WIDTH[group]+sw+s.gap+72);
+  return Math.max(LISTING_GROUPS.includes(group)?s.minWidth:group==='topics'?s.minTopics:s.minArticle,(LISTING_GROUPS.includes(group)?LISTING_MIN_CONTENT:CONTENT_WIDTH[group])+2*(sw+s.gap+24)+24);
+}
+export function sideContentLeft(c,group,width) {
+  const s=sideSettings(c,group),content=sideContentWidth(c,group,width),center=(width-content)/2;
+  if(!directoryGroup(group)) return center;
+  const shift=Math.max(0,dimensions(s.size)[0]+s.gap+36-center);
+  return center+(s.position==='left'?shift:-shift);
 }
 export function eligible(c,group,type,pathname,width,now=Date.now()) {
   const canonical=Object.values(LISTING_PATHS).find(p=>pathname===p+'index.html')||pathname.replace(/(\/(?:logos|mascots)\/brands\/[a-z0-9-]+\/)index\.html$/, '$1');
@@ -131,11 +140,12 @@ export function eligible(c,group,type,pathname,width,now=Date.now()) {
 export function layoutCSS(c,group) {
   const s=sideSettings(c,group),[sw,sh]=dimensions(s.size),anchor=LISTING_ANCHORS[group]||'main.wrap';
   const size=(name,value)=>{const [w,h]=dimensions(value);return `.LETSUM_${name}_banner,.ls-ad--${name==='side'?'rail':'bottom'} .ls-ad-space{width:${w}px;max-width:100%;height:${h}px}`;};
+  const directoryMargin=directoryGroup(group)?`margin-${s.position}:max(calc((100% - ${CONTENT_WIDTH[group]}px) / 2),${sw+s.gap+36}px);margin-${s.position==='left'?'right':'left'}:auto;`:'';
   const pos=s.position==='right'?`left:calc(100% + ${s.gap}px);right:auto`:`right:calc(100% + ${s.gap}px);left:auto`;
   return size('bottom',c.bottom.mobile)+`@media(min-width:500px){${size('bottom',c.bottom.tablet)}}@media(min-width:800px){${size('bottom',c.bottom.desktop)}}`+
     size('side',s.size)+`${anchor}{position:relative}.ls-ad--rail{display:none;${pos};top:${s.top}px;width:${sw}px}.ls-ad--bottom{margin-top:${c.bottom.marginDesktop}px}`+
     `@media(max-width:600px){.ls-ad--bottom{margin-top:${c.bottom.marginMobile}px}}`+
-    `@media(min-width:${sideMinWidth(c,group)}px){.ls-ad--rail{display:block}${anchor}:has(>.ls-ad--rail:not([hidden])){min-height:${sh+s.top+56}px;${LISTING_GROUPS.includes(group)?`width:min(${CONTENT_WIDTH[group]}px,calc(100% - ${2*(sw+s.gap+24)}px))`:''}}`+
+    `@media(min-width:${sideMinWidth(c,group)}px){.ls-ad--rail{display:block}${anchor}:has(>.ls-ad--rail:not([hidden])){min-height:${sh+s.top+56}px;${directoryMargin}${LISTING_GROUPS.includes(group)?`width:min(${CONTENT_WIDTH[group]}px,calc(100% - ${2*(sw+s.gap+24)}px))`:''}}`+
     `@media(max-width:799px){.ls-ad--bottom[data-mobile="false"]{display:none}}@media(min-width:800px){.ls-ad--bottom[data-desktop="false"]{display:none}}`+
     '.ls-ad[hidden]{display:none!important}.modal-open .ls-ad{display:none!important}@media print{.ls-ad{display:none!important}}';
 }

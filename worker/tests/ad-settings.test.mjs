@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {DatabaseSync} from 'node:sqlite';
 import worker from '../src/index.js';
-import {copyDefaults,normalize,eligible,sideMinWidth,layoutCSS,sideContentWidth} from '../../html/js/ad-settings.js';
+import {copyDefaults,normalize,eligible,sideMinWidth,layoutCSS,sideContentWidth,sideContentLeft} from '../../html/js/ad-settings.js';
 function legacyDirectory(c){for(const k of ['logos','mascots']){delete c.placements[k];delete c.placements.side[k];delete c.placements.side[k+'Position'];}return c;}
 const origin='https://letsum.app',key='test-only-admin-credential';
 function setup(t) {
@@ -156,5 +156,24 @@ test('schema 4 preserves existing settings and new directory ads require explici
   assert(!eligible(c,g,'bottom','/'+g+'/',1920));assert.match(layoutCSS(c,g),/right:calc/);
   const excluded=normalize({...c,excludedPaths:[p+'index.html']});assert(!eligible(excluded,g,'bottom',p,390));
   assert(!eligible(excluded,g,'bottom',p+'index.html',1920));
+ }
+});
+
+
+test('directory rails use one safe gutter without narrowing content, on either side',()=>{
+ for(const group of ['logos','mascots'])for(const size of ['160x600','300x250','300x600'])for(const position of ['left','right']){
+  const c=copyDefaults(),s=c.placements.side;s[group]=true;s.size=size;s[group+'Position']=position;s.minArticle=1280;
+  const route='/'+group+'/brands/example/',adWidth=Number(size.split('x')[0]);
+  for(const width of [390,1024,1265,1279,1280,1343,1344,1351,1366,1395,1396,1425,1920]){
+   if(!eligible(c,group,'side',route,width))continue;
+   const content=sideContentWidth(c,group,width),left=sideContentLeft(c,group,width);
+   const adLeft=position==='left'?left-s.gap-adWidth:left+content+s.gap;
+   assert.equal(content,940);assert(left>=24);assert(left+content<=width-24);
+   assert(adLeft>=24);assert(adLeft+adWidth<=width-24);
+   assert.equal(position==='left'?left-adLeft-adWidth:adLeft-left-content,32);
+  }
+  assert(!eligible(c,group,'side',route,1279));
+  if(adWidth===160){assert(eligible(c,group,'side',route,1351));assert.equal(sideContentLeft(c,group,1920),490);}
+  s.minArticle=2100;assert.equal(sideMinWidth(c,group),2100);
  }
 });
