@@ -144,3 +144,14 @@
 - Home/English/multilingual lists reserve symmetric ad gutters and adapt their container, keeping text sizes and a minimum 960px content width. 160px ads with a 32px gap require 1416px usable viewport; default admin minimum is 1400px. Larger ads and custom gaps automatically raise the safety threshold. Saved settings are not silently overwritten.
 - Search, URL filters, dialogs, book-widget collision checks, mobile hiding, and once-per-unit lazy requests remain in effect. Admin preview uses the same geometry as the public loader.
 - Verification: 29 automated checks passed; local 1440/1600/1920/390 layouts have no horizontal overflow, at least 24px screen clearance and a 32px content gap. Live browser evidence is recorded separately under /Volumes/AI_dev/web/output/ad-visibility-repair-20261205/.
+
+
+## 2026-12-05 관리자 2주 광고 관찰 대시보드
+
+- 광고 배너의 성과 영역 상단에서 2026-12-06~12-19 KST 관찰 진행률, 실제 Google 집계 일수, 노출·클릭·예상 수익, 점검할 위치·판단 보류 위치를 함께 표시한다. 12/14 중간 점검, 12/21 비교 보고 일정을 표시한다. 12/05는 설정·검증 참고값이며 관찰 일수와 주간 비교에서 제외한다.
+- 일반 기간별 보고서와 별도로 고정된 관찰 기간 중 완료된 날짜만 조회한다. 2주 종료 후에도 같은 두 주를 유지한다. 당일만 있는 시작 전에는 참고 표시, 첫 관찰일에는 완료일 없음으로 표시하며 가짜 0 집계를 만들지 않는다.
+- 각 위치의 첫째·둘째 주 노출 및 RPM, 상태와 다음 조치를 표시한다. 기본은 점검 우선 정렬, 위치 순서·노출순 전환 가능. 각 주 1,000회 이상 노출과 집계 행 5일 이상, 두 주 완료, 양수 기준 RPM을 충족할 때만 같은 위치의 RPM 증감을 계산한다. 20% 이상 하락은 검토 대상으로 표시한다. 이는 운영 점검 기준이며 통계적 유의성·실험 승자 기준이 아니다.
+- 3일 이상 완료 후에도 행이 없는 위치는 노출 확인 필요로 분류하지만 장애나 0회로 단정하지 않는다. 설정 변경 이력, 공유·미연결 광고 단위, Google 경고·기간 불일치가 있으면 자동 판단을 보류한다. 수익이 반올림으로 0에 보이는 혼동을 줄이기 위해 관찰 표는 비KRW 통화 최대 소수 4자리로 표시한다.
+- 기존 읽기 전용 권한·탭 메모리만 사용한다. 서버/브라우저 저장소에 수익이나 토큰을 추가 저장하지 않는다. 관찰 데이터는 최대 5분 메모리 캐시, 로그아웃이 아닌 이 화면 연결 해제·pagehide 시 함께 제거. 연결 오류·만료에는 기존 수치를 성공 상태로 남기지 않는다. 광고 설정을 저장하면 조회 자료를 무효화한다.
+- 자동 광고·자동 최적화·배치·광고 요청 동작은 변경하지 않는다. 외부 유료 서비스·서버 작업·DB 변경 없음. 브라우저 표시 조건 안내는 성과 아래 접힌 영역으로 옮긴다.
+- 검증: tools/ad-observation.test.mjs (한국 시간 날짜 경계·미집계·부분 주·적은 표본·RPM 감소·설정 변경·공유 단위·API 경고) 및 기존 광고 검사.

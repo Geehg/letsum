@@ -1,4 +1,4 @@
-import {mountReports} from './admin-ad-reports.js?v=7394384eaa';
+import {mountReports} from './admin-ad-reports.js?v=5abaaf487d';
 import {PUBLISHER, GROUPS, LISTING_GROUPS, LABELS, SIZES, copyDefaults, normalize, servingReason, eligible, sideMinWidth, dimensions, CONTENT_WIDTH, sideSettings, sideContentWidth, readAdPreference, adPrivacy, AD_PREFERENCE_KEY} from './ad-settings.js?v=4';
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -20,13 +20,13 @@ export async function mount(root, call) {
     <p class="aa-intro">저장한 설정은 방문자가 페이지를 새로 열거나 새로고침할 때 적용됩니다. 이미 열린 페이지의 광고는 자동으로 새로고침하지 않습니다.</p>
     <div class="aa-toolbar"><button type="button" class="btn sm" id="aaReload">저장 설정 불러오기</button><button type="button" class="btn sm aa-danger" id="aaStop" disabled>광고 전체 즉시 중지</button><span id="aaUpdated" class="note"></span></div>
     <p id="aaMessage" class="aa-message" role="status" aria-live="polite"></p>
-    <section class="aa-card"><h3>이 브라우저의 광고 표시 조건</h3>
+    <section id="adReportsPanel" class="aa-card"></section>
+    <details class="aa-card"><summary>이 브라우저의 광고 표시 조건</summary>
       <p id="aaBrowserStatus" class="aa-hint" role="status"></p>
       <label class="aa-check"><input id="aaLocalAdConsent" type="checkbox"><span>이 브라우저에서 렛섬 비개인화 광고 허용</span></label>
       <p class="note">브라우저 전체의 추적 방지 설정은 바꾸지 않습니다. 켜면 이 기기의 렛섬에서만 DNT 신호에 따른 광고 중지를 해제하고 Google에 비개인화 광고를 요청합니다. 비개인화 광고도 광고 제공·횟수 제한·측정·부정 사용 방지를 위해 쿠키와 기기 정보를 사용할 수 있습니다. GPC 신호와 Google 동의 메시지는 그대로 적용됩니다.</p>
       <p class="note">선택은 이 브라우저에만 저장되며 다른 방문자에게 적용되지 않습니다. 해제하거나 렛섬 사이트 데이터를 지우면 기본 상태로 돌아갑니다. 선택 변경 후 공개 페이지를 새로고침하세요.</p>
-    </section>
-    <section id="adReportsPanel" class="aa-card"></section>
+    </details>
     <form id="aaForm"><fieldset id="aaFields" disabled>
       <section class="aa-card"><h3>전체 운영</h3><div class="aa-checks">${check('enabled','광고 사용')}${check('siteApproved','AdSense 사이트 승인 확인')}${check('cmpPublished','Google 동의 메시지 게시 확인')}</div>
         <p class="note">승인·동의 메시지는 AdSense에서 확인한 사실을 기록하는 항목입니다. 여기서 체크해도 Google의 승인이나 동의 설정이 바뀌지는 않습니다.</p>
@@ -131,6 +131,7 @@ export async function mount(root, call) {
     try {
       const data=await call('ad-settings',{config:c,expectedRevision:revision});
       accept(data);message(stop?'전체 중지를 저장했습니다. 새로 열거나 새로고침한 페이지부터 광고 요청을 중지합니다.':'저장 완료. 새로 열거나 새로고침한 페이지부터 적용됩니다.');
+      root.dispatchEvent(new CustomEvent('letsum:ad-settings-saved'));
     }catch(e){message('저장 확인 실패: '+e.message+' 저장 설정을 다시 불러와 반영 여부를 확인해 주세요.',true);}finally{lock(false);}
   }
   form.addEventListener('submit',e=>{e.preventDefault();try{save(readForm());}catch(x){message(x.message,true);}});
