@@ -60,11 +60,11 @@ test('eligibility honors gates, schedule, exact page exclusions and geometry',()
 
 test('legacy saved settings migrate without enabling home or resetting existing controls',async t=>{
   const {db,request,post,read}=setup(t),legacy=copyDefaults();
-  legacy.schema=1;delete legacy.placements.home;legacy.placements.side.position='left';legacy.placements.guide.enabled=false;
+  legacy.schema=1;for(const k of ['home','english','multilingual'])delete legacy.placements[k];legacy.placements.side.position='left';legacy.placements.guide.enabled=false;
   legacy.excludedPaths=['/guide.html'];legacy.bottom.marginDesktop=96;
   db.prepare('INSERT INTO settings VALUES (?,?,?)').run('ad_settings_v1',JSON.stringify({config:legacy,history:[]}),123);
   const state=await(await request('/api/ad-settings')).json();
-  assert.equal(state.config.schema,2);assert.equal(state.config.placements.home.enabled,false);assert.equal(state.revision,123);
+  assert.equal(state.config.schema,3);assert.equal(state.config.placements.home.enabled,false);assert.equal(state.revision,123);
   for(const k of ['guide','topics','fonts','side'])assert.deepEqual(state.config.placements[k],legacy.placements[k]);
   assert.deepEqual(state.config.bottom,legacy.bottom);assert.deepEqual(state.config.excludedPaths,legacy.excludedPaths);
   const stale=await post(legacy,123);assert.equal(stale.status,400);assert.match((await stale.json()).error,/새로고침/);
@@ -91,5 +91,29 @@ test('home is an independent, exact-path, PC-only side placement with safe geome
   assert(layoutCSS(c,'home').includes('min-height:700px'));
   for(const mutate of [h=>h.slot='x',h=>h.gap=0,h=>h.size='1x1',h=>h.minWidth=1279,h=>h.position='fixed']){
     const invalid=copyDefaults();mutate(invalid.placements.home);assert.throws(()=>normalize(invalid));
+  }
+});
+
+test('schema 2 migrates home settings; old saves cannot erase language settings',async t=>{
+  const {db,request,post}=setup(t),legacy=copyDefaults();legacy.schema=2;delete legacy.placements.english;delete legacy.placements.multilingual;
+  legacy.placements.home.enabled=true;legacy.placements.home.gap=60;
+  db.prepare('INSERT INTO settings VALUES (?,?,?)').run('ad_settings_v1',JSON.stringify({config:legacy,history:[]}),123);
+  const state=await(await request('/api/ad-settings')).json();
+  assert.equal(state.config.schema,3);assert.deepEqual(state.config.placements.home,legacy.placements.home);
+  for(const g of ['english','multilingual'])assert.equal(state.config.placements[g].enabled,false);
+  assert.equal((await post(legacy,123)).status,400);
+  state.config.placements.english.enabled=true;
+  const saved=await(await post(state.config,123)).json();assert(saved.ok);assert(saved.config.placements.english.enabled);assert(!saved.config.placements.multilingual.enabled);assert(saved.config.placements.home.enabled);
+});
+test('language rails accept only own canonical routes, never bottoms or narrow screens',()=>{
+  for(const [group,path] of [['english','/en/'],['multilingual','/multilingual/']]) {
+    const c=copyDefaults();assert(!eligible(c,group,'side',path,1920));c.placements[group].enabled=true;c.placements.side.enabled=false;
+    for(const route of [path,path+'index.html'])assert(eligible(c,group,'side',route,1760));
+    for(const route of ['/','/en.html','/multilingual.html','/admin.html'])assert(!eligible(c,group,'side',route,1920));
+    for(const width of [390,1280,1759])assert(!eligible(c,group,'side',path,width));
+    assert(!eligible(c,group,'bottom',path,2560));
+    for(const route of [path,path+'index.html']){const excluded=normalize({...c,excludedPaths:[route]});for(const alias of [path,path+'index.html'])assert(!eligible(excluded,group,'side',alias,2560));}
+    c.placements[group].size='300x600';assert.equal(sideMinWidth(c,group),2016);assert(!eligible(c,group,'side',path,1920));
+    for(const mutate of [p=>p.slot='x',p=>p.enabled='true',p=>p.gap=0,p=>p.minWidth=1]){const invalid=copyDefaults();mutate(invalid.placements[group]);assert.throws(()=>normalize(invalid));}
   }
 });

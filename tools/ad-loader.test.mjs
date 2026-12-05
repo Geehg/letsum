@@ -6,8 +6,10 @@ import {copyDefaults} from '../html/js/ad-settings.js';
 async function harness(options={}) {
   const scripts=[],styles=[],callbacks={},units=[],observed=[];
   const viewport={width:options.width||1920};let requests=0,notify,mutation;
+  const listing=['home','english','multilingual'].includes(options.group);
+  const dialog={open:!!options.dialog};
   const search={value:options.search||'',addEventListener:(event,fn)=>callbacks.input=fn},overlay={open:!!options.modal};
-  const location={hostname:'letsum.app',search:'',hash:'',pathname:options.group==='home'?'/':'/font/noto-serif-kr.html',...options.location};
+  const location={hostname:'letsum.app',search:'',hash:'',pathname:({home:'/',english:'/en/',multilingual:'/multilingual/'})[options.group]||'/font/noto-serif-kr.html',...options.location};
   function placement(type,rect,article) {
     const p={rect,article,inserted:0,template:true,hidden:true,dataset:{pageGroup:options.group||'fonts'}};
     p.classList={contains:name=>name==='ls-ad--rail'&&type==='side'};
@@ -23,14 +25,14 @@ async function harness(options={}) {
     observe(p){observed.push(p);}
     unobserve(){}
   }
-  if(options.group==='home'){units.pop();rail.article={left:320,right:1600};rail.rect={...rail.rect,left:128,right:288};}
+  if(listing){units.pop();rail.article={left:320,right:1600};rail.rect={...rail.rect,left:128,right:288};}
   class MutationObserver{constructor(fn){mutation=fn;}observe(){}}
-  const document={documentElement:{get clientWidth(){return viewport.width;},classList:{contains:()=>overlay.open}},querySelector:s=>({'#qTop':search,'#overlay':overlay,'#overlay.open':overlay.open?overlay:null,'#results':{},'.wrap.body':{getBoundingClientRect:()=>rail.article},'#bookRail':options.bookRail?{getBoundingClientRect:()=>({width:136,height:530,left:1620,right:1756})}:null}[s]),querySelectorAll:()=>units,
+  const document={documentElement:{get clientWidth(){return viewport.width;},classList:{contains:()=>overlay.open}},querySelector:s=>({'#qTop':options.group==='multilingual'?null:search,'#ml-search':options.group==='multilingual'?search:null,'#ml-count':{},'dialog[open]':dialog.open?dialog:null,'#overlay':overlay,'#overlay.open':overlay.open?overlay:null,'#results':{},'.wrap.body':{getBoundingClientRect:()=>rail.article},'.ml-directory':{getBoundingClientRect:()=>rail.article},'#bookRail':options.bookRail?{getBoundingClientRect:()=>({width:136,height:530,left:1620,right:1756})}:null}[s]),querySelectorAll:s=>s==='dialog'?[dialog]:units,
     createElement:tag=>({tag}),head:{appendChild:item=>(item.tag==='script'?scripts:styles).push(item)}};
   const window={innerHeight:900,IntersectionObserver,MutationObserver,addEventListener:(event,fn)=>callbacks[event]=fn};
   const config=options.config||copyDefaults();
   await initAds({document,window,location,navigator:options.navigator||{},fetch:async()=>{requests++;if(options.offline)throw new Error('offline');return{ok:!options.httpError,json:async()=>({config})};}});
-  return {rail,bottom,scripts,styles,callbacks,window,viewport,observed,requests,search,overlay,location,mutate:()=>mutation?.(),notify:p=>notify?.([{target:p,isIntersecting:true}])};
+  return {rail,bottom,scripts,styles,callbacks,window,viewport,observed,requests,search,overlay,dialog,location,mutate:()=>mutation?.(),notify:p=>notify?.([{target:p,isIntersecting:true}])};
 }
 test('privacy and unsupported URLs do not fetch settings or request ads',async()=>{
   for(const options of [{location:{hostname:'localhost'}},{location:{search:'?q=test'}},{location:{hash:'#test'}},{navigator:{doNotTrack:'1'}},{navigator:{globalPrivacyControl:true}}]) {
@@ -101,4 +103,20 @@ test('home reserves the existing book widget corridor instead of covering it',as
   config.placements.home.position='right';
   const right=await harness({config,group:'home',bookRail:true});right.rail.rect={...right.rail.rect,left:1632,right:1792};right.mutate();right.notify(right.rail);
   assert(right.rail.hidden);assert.equal(right.rail.inserted,0);assert.equal(right.scripts.length,0);
+});
+
+test('English and multilingual rails remain independent and suppress searches and native dialogs',async()=>{
+  for(const group of ['english','multilingual']) {
+    const config=copyDefaults();config.placements[group].enabled=true;config.placements.home.enabled=false;config.placements.side.enabled=false;
+    for(const options of [{width:390},{width:1759},{search:'font search'},{modal:true},{dialog:true}]) {
+      const h=await harness({config,group,...options});h.notify(h.rail);assert(h.rail.hidden);assert.equal(h.rail.inserted,0);assert.equal(h.scripts.length,0);
+    }
+    const h=await harness({config,group});h.notify(h.rail);assert.equal(h.rail.unit.dataset.adSlot,config.placements[group].slot);
+    h.search.value='Noto';h.callbacks.input();assert(h.rail.hidden);
+    h.search.value='';h.callbacks.input();assert(!h.rail.hidden);
+    h.dialog.open=true;h.mutate();assert(h.rail.hidden);h.dialog.open=false;h.mutate();assert(!h.rail.hidden);
+    h.location.search='?lang=ja';h.mutate();assert(h.rail.hidden);h.location.search='';h.mutate();assert(!h.rail.hidden);
+    assert.equal(h.rail.inserted,1);assert.equal(h.window.adsbygoogle.length,1);assert.equal(h.bottom.inserted,0);
+    config.placements[group].position='right';const busy=await harness({config,group,bookRail:true});busy.notify(busy.rail);assert(busy.rail.hidden);assert.equal(busy.scripts.length,0);
+  }
 });

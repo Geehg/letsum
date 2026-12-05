@@ -1,4 +1,4 @@
-import {normalize, eligible, layoutCSS, PAGE_GROUPS, sideSettings} from './ad-settings.js?v=2';
+import {normalize, eligible, layoutCSS, PAGE_GROUPS, LISTING_GROUPS, LISTING_ANCHORS, sideSettings} from './ad-settings.js?v=3';
 
 // Only explicit, build-approved pages contain these inert placements.
 export async function initAds({document=globalThis.document, window=globalThis.window, location=globalThis.location, navigator=globalThis.navigator, fetch=globalThis.fetch}={}) {
@@ -19,19 +19,20 @@ export async function initAds({document=globalThis.document, window=globalThis.w
   style.textContent=layoutCSS(config,group);document.head.appendChild(style);
   const started=new Set();let scriptStarted=false;
   const isSide=p=>p.classList.contains('ls-ad--rail');
-  function homeRailOccupied() {
-    if(group!=='home')return false;
+  const listing=LISTING_GROUPS.includes(group);
+  function listingRailOccupied() {
+    if(!listing)return false;
     const book=document.querySelector('#bookRail')?.getBoundingClientRect();
-    const content=document.querySelector('.wrap.body')?.getBoundingClientRect();
+    const content=document.querySelector(LISTING_ANCHORS[group])?.getBoundingClientRect();
     if(!book?.width||!book.height||!content)return false;
-    const s=config.placements.home,w=Number(s.size.split('x')[0]);
+    const s=sideSettings(config,group),w=Number(s.size.split('x')[0]);
     const left=s.position==='right'?content.right+s.gap:content.left-s.gap-w;
     // Reserve the fixed book widget's horizontal corridor for the whole scroll.
     return left<book.right+24&&left+w>book.left-24;
   }
-  const homeBusy=()=>group==='home'&&(homeRailOccupied()||document.documentElement.classList.contains('modal-open')||document.querySelector('#overlay.open')||document.querySelector('#qTop')?.value.trim()||location.search||location.hash);
+  const listingBusy=()=>listing&&(listingRailOccupied()||document.documentElement.classList.contains('modal-open')||document.querySelector('#overlay.open')||document.querySelector('#qTop')?.value.trim()||document.querySelector('#ml-search')?.value.trim()||document.querySelector('dialog[open]')||location.search||location.hash);
   function visible(p) {
-    return !homeBusy() && p.dataset.pageGroup===group && eligible(config,group,isSide(p)?'side':'bottom',location.pathname,document.documentElement.clientWidth);
+    return !listingBusy() && p.dataset.pageGroup===group && eligible(config,group,isSide(p)?'side':'bottom',location.pathname,document.documentElement.clientWidth);
   }
   function visibility() {
     for(const p of placements) {
@@ -45,7 +46,7 @@ export async function initAds({document=globalThis.document, window=globalThis.w
     const r=space.getBoundingClientRect(), width=document.documentElement.clientWidth;
     if(!r.width||!r.height||r.left<0||r.right>width) return false;
     if(isSide(p)) {
-      const parent=p.closest(group==='home'?'.wrap.body':'main');if(!parent)return false;
+      const parent=p.closest(LISTING_ANCHORS[group]||'main');if(!parent)return false;
       const article=parent.getBoundingClientRect();
       if(r.left<24||r.right>width-24) return false;
       if(sideSettings(config,group).position==='right' ? r.left<article.right+24 : r.right>article.left-24) return false;
@@ -57,7 +58,7 @@ export async function initAds({document=globalThis.document, window=globalThis.w
     const template=p.querySelector('template');if(!template)return;
     const unit=template.content.firstElementChild.cloneNode(true);
     unit.dataset.adClient=config.publisher;
-    unit.dataset.adSlot=config.placements[group==='home'?'home':isSide(p)?'side':group].slot;
+    unit.dataset.adSlot=config.placements[listing?group:isSide(p)?'side':group].slot;
     template.replaceWith(unit);started.add(p);
     if(!scriptStarted) {
       scriptStarted=true;
@@ -84,14 +85,18 @@ export async function initAds({document=globalThis.document, window=globalThis.w
   // Each unit is requested once; resizing never refreshes a previously requested ad.
   const refresh=()=>{visibility();placements.forEach(start);};
   window.addEventListener('resize',refresh,{passive:true});
-  if(group==='home') {
-    document.querySelector('#qTop')?.addEventListener('input',refresh);
+  if(listing) {
+    for(const selector of ['#qTop','#ml-search']) document.querySelector(selector)?.addEventListener('input',refresh);
     window.addEventListener('hashchange',refresh);window.addEventListener('popstate',refresh);
     if(window.MutationObserver) {
-      const observer=new window.MutationObserver(refresh);
+      const dialogs=new WeakSet();
+      const observer=new window.MutationObserver(()=>{observeDialogs();refresh();});
+      function observeDialogs(){for(const dialog of document.querySelectorAll('dialog')) if(!dialogs.has(dialog)){dialogs.add(dialog);observer.observe(dialog,{attributes:true,attributeFilter:['open']});}}
+      observeDialogs();
       const overlay=document.querySelector('#overlay'),results=document.querySelector('#results');
       if(overlay)observer.observe(overlay,{attributes:true,attributeFilter:['class']});
       if(results)observer.observe(results,{childList:true});
+      const count=document.querySelector('#ml-count');if(count)observer.observe(count,{childList:true});
       if(document.body)observer.observe(document.body,{childList:true});
     }
   }

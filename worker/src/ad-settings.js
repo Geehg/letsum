@@ -19,7 +19,7 @@ export async function adSettingsSave(req,env) {
   try {
     b=JSON.parse(source);
     if(!b||Object.keys(b).length!==2||!Object.hasOwn(b,'config')||!Number.isSafeInteger(b.expectedRevision)||b.expectedRevision<0) throw new Error('저장할 설정과 버전을 확인해 주세요.');
-    if(b.config?.schema!==2) throw new Error('관리자 화면을 새로고침해 최신 광고 설정을 불러와 주세요.');
+    if(b.config?.schema!==3) throw new Error('관리자 화면을 새로고침해 최신 광고 설정을 불러와 주세요.');
     c=normalize(b.config);
   } catch(e) {return json({error:e.message||'설정 형식을 확인해 주세요.'},400);}
   const old=await read(env);

@@ -13,6 +13,7 @@ assert(!canServe({...config, privacyEffectiveAt:'2099-01-01T00:00:00Z'}, now));
 assert(!canServe({...config, privacyEffectiveAt:'unknown'}, now));
 
 // Validate every emitted placement, including all unrelated pages, and keep the three bottom slots intact.
+const listing={'index.html':['home','1031974978'],'en/index.html':['english','3038804174'],'multilingual/index.html':['multilingual','6885890708']};
 const active = [];
 function checkDir(dir) {
   for (const entry of fs.readdirSync(dir, {withFileTypes:true})) {
@@ -26,41 +27,43 @@ function checkDir(dir) {
     if (!expected.length) {assert(!/\/(?:js|css)\/adsense\.(?:js|css)/.test(source),name+' unexpected ad asset');continue;}
     active.push(name);
     const bottom = source.indexOf('class="ls-ad ls-ad--bottom"');
-    if(name!=='index.html'){
+    if(!listing[name]){
     assert(bottom > source.lastIndexOf('class="disclaimer"'), name);
     assert(bottom > source.lastIndexOf('data-dl='), name);
     assert(bottom < source.indexOf('</main>'), name);
-    } else {assert.equal(bottom,-1);assert(source.includes('<div class="wrap body"><!--ADSENSE-->'));}
+    } else {assert.equal(bottom,-1);assert(source.includes(name==='multilingual/index.html'?'<section class="wrap ml-directory" aria-label="다국어 폰트 찾기"><!--ADSENSE-->':'<div class="wrap body"><!--ADSENSE-->')); }
     assert.equal((source.match(/<script type="module" src="\/js\/adsense.js/g) || []).length, 1, name);
     if (name === 'guide.html') assert.equal(config.placements[name], '1602264730');
     else if (name.startsWith('topics/')) assert.equal(config.placements[name], '9159031954');
     else if (name.startsWith('font/')) assert.equal(config.placements[name], '4846262752');
     if (config.sidePlacements?.[name]) {
-      assert.equal(config.sidePlacements[name],name==='index.html'?'1031974978':'5771110425');
+      assert.equal(config.sidePlacements[name],listing[name]?.[1]||'5771110425');
       assert(source.includes(`<template><ins class="adsbygoogle LETSUM_side_banner"`), name);
-      assert.equal((source.match(/data-page-group="(guide|topics|fonts|home)" hidden/g)||[]).length,name==='index.html'?1:2,name);
+      assert.equal((source.match(/data-page-group="(guide|topics|fonts|home|english|multilingual)" hidden/g)||[]).length,listing[name]?1:2,name);
     }
   }
 }
 checkDir(html);
-assert.equal(active.length, Object.keys(config.placements).length+1);
-for (const name of Object.keys(config.sidePlacements || {})) assert(name==='index.html'||config.placements[name], name);
+assert.equal(active.length, Object.keys(config.placements).length+3);
+for (const name of Object.keys(config.sidePlacements || {})) assert(listing[name]||config.placements[name], name);
 
 // Real generator idempotency and negative scope in an isolated HTML fixture.
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'letsum-side-ad-'));
 try {
-  for (const dir of ['js','css','font','topics']) fs.mkdirSync(path.join(tmp,dir));
+  for (const dir of ['js','css','font','topics','en','multilingual']) fs.mkdirSync(path.join(tmp,dir));
   for (const file of ['js/adsense.js','js/ad-settings.js','css/adsense.css']) fs.copyFileSync(path.join(html,file),path.join(tmp,file));
-  const files = ['guide.html','font/noto-serif-kr.html','topics/commercial-free-korean-fonts.html','font/unlisted-font.html','index.html','admin.html','en.html','multilingual.html','dingbat.html'];
+  const files = ['guide.html','font/noto-serif-kr.html','topics/commercial-free-korean-fonts.html','font/unlisted-font.html','index.html','admin.html','en.html','multilingual.html','dingbat.html','en/index.html','multilingual/index.html'];
   for (const file of files) fs.writeFileSync(path.join(tmp,file),'<html><head></head><body><main class="wrap"><p>Article</p></main><footer>Footer</footer></body></html>');
   fs.writeFileSync(path.join(tmp,'index.html'),'<html><head></head><body><header>Search</header><div class="wrap body"><main>Fonts</main></div></body></html>');
+  fs.writeFileSync(path.join(tmp,'en/index.html'),'<html><head></head><body><div class="wrap body"><main>English</main></div></body></html>');
+  fs.writeFileSync(path.join(tmp,'multilingual/index.html'),'<html><head></head><body><main><section class="wrap ml-directory" aria-label="다국어 폰트 찾기">Fonts</section></main></body></html>');
   build(tmp,files);
   const first = files.map(file=>fs.readFileSync(path.join(tmp,file),'utf8'));
   build(tmp,files);
   files.forEach((file,i)=>assert.equal(fs.readFileSync(path.join(tmp,file),'utf8'),first[i],file));
-  first.forEach((source,i)=>{if(i>=3&&files[i]!=='index.html')assert(!source.includes('data-ad-slot='));});
+  first.forEach((source,i)=>{if(i>=3&&!listing[files[i]])assert(!source.includes('data-ad-slot='));});
   assert.equal((first[4].match(/data-ad-slot=/g)||[]).length,1);
-  assert(first[4].includes('data-page-group="home"'));
+  for(const [file,[group]] of Object.entries(listing)){const source=first[files.indexOf(file)];assert.equal((source.match(/data-ad-slot=/g)||[]).length,1);assert(source.includes('data-page-group="'+group+'"'));}
 } finally { fs.rmSync(tmp,{recursive:true,force:true}); }
 
 // Runtime loader/config behavior is exercised by node --test tools/ad-loader.test.mjs.

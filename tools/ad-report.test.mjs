@@ -76,10 +76,12 @@ test('CSV neutralizes spreadsheet formulas and UI keeps authorization in memory 
 });
 
 test('home and editorial side units stay separate in official reporting',()=>{
-  const c=copyDefaults(),units=[makeUnit(c.placements.home.slot),makeUnit(c.placements.side.slot)];
+  const c=copyDefaults(),units=['home','side','english','multilingual'].map(k=>makeUnit(c.placements[k].slot));
   const map=positionMap({config:c,history:[]},units);
   const a=aggregate(parseReport(fixture(units.map((u,i)=>['2026-12-01',u.reportingDimensionId,'same name',(i+1)*10,i,'0.05']))),map);
   assert.equal(a.groups.find(g=>g.key==='home').impressions,10);
   assert.equal(a.groups.find(g=>g.key==='side').impressions,20);
-  assert.equal(a.total.impressions,30);
+  assert.equal(a.groups.find(g=>g.key==='english').impressions,30);
+  assert.equal(a.groups.find(g=>g.key==='multilingual').impressions,40);
+  assert.equal(a.total.impressions,100);
 });
