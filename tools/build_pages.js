@@ -24,6 +24,9 @@ fs.writeFileSync(path.join(ROOT, "data", "reasons.json"), JSON.stringify(REASONS
 const taxonomy = require("../html/js/font-taxonomy.js");
 const coverageData = JSON.parse(fs.readFileSync(path.join(ROOT,"data/coverage.json"),"utf8"));
 const SITE = "https://letsum.app";
+const DETAIL_ASSETS = ['js/main.js','js/data.js','js/data_en.js','js/data_db.js','js/reviews.js','js/shot.js','css/font-detail-page.css'];
+const assetHashes = Object.fromEntries(DETAIL_ASSETS.map(f => [f,require('crypto').createHash('sha256').update(fs.readFileSync(path.join(ROOT,f))).digest('hex').slice(0,10)]));
+const assetURLs = h => h.replace(/((?:src|href)="(?:\.\.\/|\/)?)([^"?]+)\?v=[^" ]+/g,(all,prefix,file) => assetHashes[file] ? prefix+file+'?v='+assetHashes[file] : all);
 // 주제별 소개 페이지(검색어 맞춤 목록) — tools/seo_topics.js. 3종 미만인 주제는 만들지 않는다.
 const { TOPICS, TOPICS_EN, Q } = require("./seo_topics");
 const byPop = (a, b) => (b.pop || 0) - (a.pop || 0) || String(a.name).localeCompare(String(b.name), "ko");
@@ -55,7 +58,7 @@ const missingNote = (f) => { const c = coverageData[f.id]; if (!c || f.intro || 
 
 function page(f, en, db) {
   const gfam = f.en.replace(/ /g, "+");
-  const home = db ? "../dingbat/" : en ? "../en/" : "../index.html", kind = db ? "딩벳" : en ? "영문" : "한글";
+  const home = db ? "/dingbat/" : en ? "/en/" : "/index.html", kind = db ? "딩벳" : en ? "영문" : "한글";
   const gf = !f.webfont && !f.intro; // Google Fonts 폰트인지, LETSUM 미리보기 웹폰트(공공 안심글꼴)인지
   const dl = Object.assign(gf ? { zip: `https://fonts.google.com/download?family=${gfam}`, page: `https://fonts.google.com/specimen/${gfam}`, srcName: "Google Fonts" } : { zip: null, srcName: "공유마당" }, f.dl || {}); // 원 배포처 링크 우선
   const famName = f.family.split(",")[0].replace(/['"]/g, "").trim();
@@ -67,10 +70,11 @@ function page(f, en, db) {
   const ld = { "@context": "https://schema.org", "@type": "WebPage", name: title, description: desc, url: `${SITE}/font/${f.id}.html`,
     mainEntity: { "@type": "CreativeWork", name: f.name, alternateName: [...new Set([f.en, NAMES[f.id]?.fam, NAMES[f.id]?.famEn].filter(n => n && n !== f.name))], author: { "@type": "Organization", name: f.designer }, copyrightHolder: { "@type": "Organization", name: f.holder },
       license: (LICENSE_INFO[f.license] || {}).url || dl.page, isAccessibleForFree: true, inLanguage: en || db ? "en" : "ko", keywords: [f.category, ...f.tags, ...f.mood].join(", ") } };
-  return `<!DOCTYPE html>
+  return assetURLs(`<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
+<base href="/">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
@@ -79,29 +83,33 @@ function page(f, en, db) {
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 <script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "LETSUM", item: SITE + "/" + (db ? "dingbat/" : en ? "en/" : "") }, ...(topicsOf(f)[0] ? [{ "@type": "ListItem", position: 2, name: topicsOf(f)[0].short, item: `${SITE}/topics/${topicsOf(f)[0].slug}.html` }] : []), { "@type": "ListItem", position: topicsOf(f)[0] ? 3 : 2, name: f.name, item: `${SITE}/font/${f.id}.html` }] })}</script>
 <script>try{var t=localStorage.getItem("ls_theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
-<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png?v=20261028"><link rel="icon" type="image/svg+xml" href="../favicon.svg?v=20261028"><link rel="apple-touch-icon" href="../img/apple-touch-icon.png?v=20261028">
-<link rel="stylesheet" href="../css/style.css?v=98">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=20261028"><link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20261028"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png?v=20261028">
+<link rel="stylesheet" href="/css/style.css?v=98">
+<link rel="stylesheet" href="/css/font-detail-page.css?v=1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?${gf ? `family=${gfam}:wght@${f.weights.join(";")}&` : ""}family=Hahmlet:wght@700;800&display=swap" rel="stylesheet">${faceCss ? `\n<style>${faceCss}</style>` : ""}
 </head>
-<body>
+<body class="font-detail-page" data-font-detail="${esc(f.id)}">
 <header>
   <div class="wrap hd">
-    <a class="logo" href="../index.html"><img src="../img/logo-retro-v1.svg" alt="렛섬 LETSUM" width="652" height="252" style="height:44px;width:auto"></a>
-    <nav class="main"><a href="../index.html">한글 폰트</a><a href="../en/">영문 폰트</a><a href="../dingbat/">딩벳 폰트</a><a href="../symbols.html">특수기호</a><a href="../typing.html">필사독서</a><a href="../subset.html">웹폰트 코드</a><button class="nav-proj" id="projBtn" type="button" title="작업별 폴더로 폰트를 모아 두고, 라이선스가 바뀌면 알려 드려요">폰트 보관함</button></nav>
+    <a class="logo" href="/index.html"><img src="/img/logo-retro-v1.svg" alt="렛섬 LETSUM" width="652" height="252" style="height:44px;width:auto"></a>
+    <nav class="main"><a href="/index.html">한글 폰트</a><a href="/en/">영문 폰트</a><a href="/dingbat/">딩벳 폰트</a><a href="/symbols.html">특수기호</a><a href="/typing.html">필사독서</a><a href="/subset.html">웹폰트 코드</a><button class="nav-proj" id="projBtn" type="button" title="작업별 폴더로 폰트를 모아 두고, 라이선스가 바뀌면 알려 드려요">폰트 보관함</button></nav>
     <div class="sp"></div>
-    <form class="hd-search" role="search" action="../index.html"><span aria-hidden="true">⌕</span><input id="qTop" name="q" type="search" placeholder="폰트명 · 포토샵·윈도우에 보이는 이름도 OK" aria-label="폰트 검색 — LETSUM 이름, 설치 후 이름, 포토샵 글꼴 누락 이름, 초성으로 찾기" aria-describedby="qHint" autocomplete="off">
+    <form class="hd-search" role="search" action="/index.html"><span aria-hidden="true">⌕</span><input id="qTop" name="q" type="search" placeholder="폰트명 · 포토샵·윈도우에 보이는 이름도 OK" aria-label="폰트 검색 — LETSUM 이름, 설치 후 이름, 포토샵 글꼴 누락 이름, 초성으로 찾기" aria-describedby="qHint" autocomplete="off">
       <span class="q-hint" id="qHint" role="note"><b>프로그램에 보이는 이름으로도 찾아요</b>포토샵 '글꼴 누락' 창 이름 <code>GSHYEJAROUNTTF-Bold</code> · 윈도우 목록 이름 <code>나눔스퀘어 Light</code> · 영문 <code>NanumSquare</code> · 초성 <code>ㄴㄴㅅ</code></span></form>
     <button class="icon-btn" id="themeBtn" type="button" aria-label="밝기 전환" title="밝기 전환">◐</button>
   </div>
 </header>
-<main class="wrap fp">
-  <nav class="crumb" aria-label="현재 위치"><a href="${home}">홈</a>${topicsOf(f)[0] ? ` › <a href="../topics/${topicsOf(f)[0].slug}.html">${esc(topicsOf(f)[0].short)}</a>` : ""} › <span>${esc(f.name)}</span></nav>
+<main class="wrap fp font-detail-layout">
+  <nav class="crumb" aria-label="현재 위치"><a href="${home}">홈</a>${topicsOf(f)[0] ? ` › <a href="/topics/${topicsOf(f)[0].slug}.html">${esc(topicsOf(f)[0].short)}</a>` : ""} › <span>${esc(f.name)}</span></nav>
+  <div class="detail-preview-editor" hidden><label for="previewText">내 문장으로 미리보기</label><input id="previewText" type="text" maxlength="200" placeholder="문장을 입력해 보세요" autocomplete="off"></div>
+  <article id="fontDetail" class="font-detail" hidden aria-label="${esc(f.name)} 상세"></article>
+  <section id="fontFallback">
   <p class="k">${esc(f.category)} · ${esc(f.designer)} · ${f.weightsUnknown ? "굵기 배포처 확인" : `굵기 ${f.weights.length}종`} · ${esc(f.glyphs)}</p>
   <h1>${esc(f.name)} <span style="font-family:var(--mono);font-size:16px;font-weight:500;color:var(--ink3)">${esc(f.en)}</span></h1>
   <p class="sub" data-ui-editorial>${esc(f.desc)}</p>
   ${REASONS[f.id] ? `<div class="why-box"><b>추천 이유</b><p>${esc(REASONS[f.id].why)}</p><p class="note">잘 맞는 곳: ${REASONS[f.id].good.map(esc).join(" · ")}${REASONS[f.id].caution ? `<br>주의: ${esc(REASONS[f.id].caution)}` : ""}</p></div>` : ""}
-  ${f.intro ? `${f.outline ? `<div class="intro-pv big ol" data-ol-url="${esc(f.outline[Object.keys(f.outline).map(Number).includes(400) ? 400 : Object.keys(f.outline)[0]])}" data-ol-text="책을 읽는 시간은 언제나 옳다\n다람쥐 헌 쳇바퀴에 타고파\n한글 Hangul 2026" data-ol-size="44" data-ol-lines="4">${f.specimen ? `<img src="../${esc(f.specimen)}" alt="${esc(f.name)} 견본">` : ""}<span class="i-cap">원본 폰트 파일로 그린 미리보기(파일 수정 없음)</span></div>` : f.specimen ? `<div class="intro-pv big"><img src="../${esc(f.specimen)}" alt="${esc(f.name)} 견본"><span class="i-cap">원본 폰트 견본 이미지</span></div>` : ""}<div class="intro-why"><b>소개 전용 폰트</b> — ${esc(f.introReason || "")} 아래 원 배포처에서 받을 수 있습니다.</div>` : db ? (f.typeable ? `<div class="sample" style="font-family:${esc(f.family)}"><span class="l">미리보기</span>${esc(f.sample)}</div>` : `<div class="sample db-sample" style="font-family:${esc(f.family)}"><span class="l">견본 기호 · ${esc(f.glyphs)}</span>${(f.icons || []).map((x) => `<i title="${esc(x[1])}">${esc(x[0])}</i>`).join("")}</div>`)
+  ${f.intro ? `${f.outline ? `<div class="intro-pv big ol" data-ol-url="${esc(f.outline[Object.keys(f.outline).map(Number).includes(400) ? 400 : Object.keys(f.outline)[0]])}" data-ol-text="책을 읽는 시간은 언제나 옳다\n다람쥐 헌 쳇바퀴에 타고파\n한글 Hangul 2026" data-ol-size="44" data-ol-lines="4">${f.specimen ? `<img src="/${esc(f.specimen)}" alt="${esc(f.name)} 견본">` : ""}<span class="i-cap">원본 폰트 파일로 그린 미리보기(파일 수정 없음)</span></div>` : f.specimen ? `<div class="intro-pv big"><img src="/${esc(f.specimen)}" alt="${esc(f.name)} 견본"><span class="i-cap">원본 폰트 견본 이미지</span></div>` : ""}<div class="intro-why"><b>소개 전용 폰트</b> — ${esc(f.introReason || "")} 아래 원 배포처에서 받을 수 있습니다.</div>` : db ? (f.typeable ? `<div class="sample" style="font-family:${esc(f.family)}"><span class="l">미리보기</span>${esc(f.sample)}</div>` : `<div class="sample db-sample" style="font-family:${esc(f.family)}"><span class="l">견본 기호 · ${esc(f.glyphs)}</span>${(f.icons || []).map((x) => `<i title="${esc(x[1])}">${esc(x[0])}</i>`).join("")}</div>`)
     : en ? `<div class="sample" style="font-family:${esc(f.family)}${Number.isFinite(f.previewLineHeight) ? `;line-height:${Math.max(1.1, Math.min(2.4, f.previewLineHeight))}` : ""}"><span class="l">미리보기</span>The quick brown fox jumps over the lazy dog<br>Reading is always time well spent<br><span style="font-size:28px">ABC abc 0123456789 · $4.50</span></div>`
     : `<div class="sample" style="font-family:${esc(f.family)}"><span class="l">미리보기</span>책을 읽는 시간은 언제나 옳다<br>다람쥐 헌 쳇바퀴에 타고파<br><span style="font-size:28px">한글 Hangul 2026 · ₩4,500</span></div>`}
   <div class="dlrow">
@@ -130,16 +138,24 @@ ${!en && !db ? `<tr><th>한자 지원 여부</th><td>${taxonomy.hanja(f, coverag
   ${f.intro ? "" : gf || (en && f.dl && f.dl.srcName === "Google Fonts") ? `<h2>웹폰트</h2>
   <pre class="code">&lt;link href="https://fonts.googleapis.com/css2?family=${gfam}:wght@${f.weights.join(";")}&amp;display=swap" rel="stylesheet"&gt;
 font-family: ${esc(f.family)};</pre>` : `<h2>웹사이트·앱에 쓸 때</h2><p>${f.matrix.embed === "ok" ? "원 배포처에서 받은 파일을 직접 호스팅하세요(라이선스상 웹 임베딩 허용)." : f.matrix.embed === "no" ? "<b>이 폰트는 웹폰트·앱 임베딩이 허용되지 않습니다.</b> 이미지·인쇄물·영상 등 위 표에서 허용된 방식으로만 쓰세요." : "<b>웹폰트·앱 임베딩은 조건부입니다.</b> " + esc((LICENSE_INFO[f.license] || {}).note || "") + " — 직접 호스팅하기 전에 라이선스 원문을 확인하세요."} 이 페이지의 미리보기 웹폰트는 LETSUM 미리보기 전용입니다.</p>`}
-  ${(() => { const rel = relatedOf(f, db ? FONTS_DB : en ? FONTS_EN : FONTS); return rel.length ? `<h2>비슷한 폰트</h2>\n  <p class="tp-links rel-links">${rel.map((g) => `<a href="${g.id}.html">${esc(g.name)} <span>${esc(g.category)}</span></a>`).join("")}</p>\n  ` : ""; })()}${topicsOf(f).length ? `<h2>이 폰트가 포함된 목록</h2>\n  <p class="tp-links">${topicsOf(f).map((t) => `<a href="../topics/${t.slug}.html">${esc(t.short)}</a>`).join("")}</p>` : ""}
+  ${(() => { const rel = relatedOf(f, db ? FONTS_DB : en ? FONTS_EN : FONTS); return rel.length ? `<h2>비슷한 폰트</h2>\n  <p class="tp-links rel-links">${rel.map((g) => `<a href="/font/${g.id}.html">${esc(g.name)} <span>${esc(g.category)}</span></a>`).join("")}</p>\n  ` : ""; })()}${topicsOf(f).length ? `<h2>이 폰트가 포함된 목록</h2>\n  <p class="tp-links">${topicsOf(f).map((t) => `<a href="/topics/${t.slug}.html">${esc(t.short)}</a>`).join("")}</p>` : ""}
   <p class="disclaimer">※ 위 사용 범위는 참고용으로, 정확한 사용 범위는 이용 전 폰트 저작권자에게 확인하시기 바랍니다. 모든 폰트의 저작권은 각 저작권자에게 있으며, 다운로드는 원 배포처로 연결합니다.</p>
+</section>
 </main>
-<footer><div class="wrap"><p class="fine">LETSUM(렛섬) — 상업용 무료 ${kind} 폰트 · <a href="${home}">전체 폰트 보기</a> · <a href="../guide.html">라이선스 가이드</a> · <a href="../notice.html">저작권·라이선스 고지</a></p></div></footer>
+<footer><div class="wrap"><p class="fine">LETSUM(렛섬) — 상업용 무료 ${kind} 폰트 · <a href="${home}">전체 폰트 보기</a> · <a href="/guide.html">라이선스 가이드</a> · <a href="/notice.html">저작권·라이선스 고지</a></p></div></footer>
 <script type="application/json" id="instData">${JSON.stringify((() => { const n = NAMES[f.id] || {}; const w = (n.w || {})[400] || Object.values(n.w || {})[0] || {}; return { name: f.name, fam: n.fam || "", win: w.win || "", ps: w.ps || "", gf: /fonts\.google\.com/.test(dl.page || "") }; })()).replace(/</g, "\\u003c")}</script>
-<script src="../js/common.js?v=2" data-base="../"></script>${f.outline ? `\n<script src="../js/outline-preview.js?v=42ed738f7f" data-lib="../js/vendor/opentype-1.3.4.min.js" defer></script>` : ""}
-<script src="../js/pv.js?v=2" defer></script>
+<div class="tray" id="tray"><div class="wrap"><b>비교할 폰트</b><div id="trayNames"></div><button class="btn sm" id="cmpOpen" type="button">비교 보기</button><button class="tbtn" id="trayProj" type="button">보관함에 추가</button><button class="tbtn" id="trayClear" type="button">비우기</button></div></div>
+<div class="overlay" id="overlay"><div class="modal" id="modalBox" role="dialog" aria-label="폰트 도구" aria-modal="true"></div></div>
+<script>window.LS_LANG=${JSON.stringify(db ? "db" : en ? "en" : "ko")};</script>
+<script src="/js/data.js?v=1"></script>
+${en || db ? `<script src="/js/data_${db ? "db" : "en"}.js?v=1"></script>` : ""}
+<script src="/js/report.js?v=6" defer></script>
+<script src="/js/reviews.js?v=1"></script><script src="/js/shot.js?v=1"></script><script src="/js/font-taxonomy.js?v=3"></script>
+<script src="/js/main.js?v=1" defer></script>${f.outline ? `\n<script src="/js/outline-preview.js?v=42ed738f7f" data-lib="/js/vendor/opentype-1.3.4.min.js" defer></script>` : ""}
+<script src="/js/pv.js?v=2" defer></script>
 </body>
 </html>
-`;
+`);
 }
 
 const out = path.join(ROOT, "font"); fs.mkdirSync(out, { recursive: true });
@@ -176,7 +192,7 @@ function seoDir(kind) {
 const fillSeo = (h, kind) => h.replace(/<!--SEO:INTRO-->[\s\S]*?<!--\/SEO:INTRO-->/, `<!--SEO:INTRO-->${seoIntro(kind)}<!--/SEO:INTRO-->`).replace(/<!--SEO:DIR-->[\s\S]*?<!--\/SEO:DIR-->/, `<!--SEO:DIR-->${seoDir(kind)}<!--/SEO:DIR-->`);
 {
   const ip = path.join(ROOT, "index.html"); let h = fs.readFileSync(ip, "utf8");
-  h = fillSeo(h, "ko");
+  h = assetURLs(fillSeo(h, "ko"));
   fs.writeFileSync(ip, h);
 }
 // 영문 폰트 홈(/en/index.html) — 한글 홈(index.html)을 바탕으로 만든다(손으로 고치지 말 것).

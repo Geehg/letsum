@@ -1,4 +1,4 @@
-import {normalize, eligible, layoutCSS, PAGE_GROUPS, LISTING_GROUPS, LISTING_ANCHORS, sideSettings, readAdPreference, adPrivacy} from './ad-settings.js?v=4';
+import {normalize, eligible, layoutCSS, PAGE_GROUPS, LISTING_GROUPS, LISTING_ANCHORS, sideSettings, readAdPreference, adPrivacy} from './ad-settings.js?v=5';
 
 // Only explicit, build-approved pages contain these inert placements.
 export async function initAds({document=globalThis.document, window=globalThis.window, location=globalThis.location, navigator=globalThis.navigator, fetch=globalThis.fetch}={}) {
@@ -32,7 +32,7 @@ export async function initAds({document=globalThis.document, window=globalThis.w
     // Reserve the fixed book widget's horizontal corridor for the whole scroll.
     return left<book.right+24&&left+w>book.left-24;
   }
-  const listingBusy=()=>listing&&(listingRailOccupied()||document.documentElement.classList.contains('modal-open')||document.querySelector('#overlay.open')||document.querySelector('#qTop')?.value.trim()||document.querySelector('#ml-search')?.value.trim()||document.querySelector('dialog[open]')||location.search||location.hash);
+  const listingBusy=()=>document.documentElement.classList.contains('modal-open')||!!document.querySelector('dialog[open]')||listing&&(listingRailOccupied()||document.documentElement.classList.contains('modal-open')||document.querySelector('#overlay.open')||document.querySelector('#qTop')?.value.trim()||document.querySelector('#ml-search')?.value.trim()||document.querySelector('dialog[open]')||location.search||location.hash);
   function visible(p) {
     return !listingBusy() && p.dataset.pageGroup===group && eligible(config,group,isSide(p)?'side':'bottom',location.pathname,document.documentElement.clientWidth);
   }
@@ -50,6 +50,8 @@ export async function initAds({document=globalThis.document, window=globalThis.w
     if(isSide(p)) {
       const parent=p.closest(LISTING_ANCHORS[group]||'main');if(!parent)return false;
       const article=parent.getBoundingClientRect();
+      const review=document.querySelector('#rvSide');
+      if(review && !review.hidden) { const box=review.getBoundingClientRect(); if(box.width && r.left<box.right+24 && r.right>box.left-24) return false; }
       if(r.left<24||r.right>width-24) return false;
       if(sideSettings(config,group).position==='right' ? r.left<article.right+24 : r.right>article.left-24) return false;
     }
@@ -88,7 +90,7 @@ export async function initAds({document=globalThis.document, window=globalThis.w
   // Each unit is requested once; resizing never refreshes a previously requested ad.
   const refresh=()=>{visibility();placements.forEach(start);};
   window.addEventListener('resize',refresh,{passive:true});
-  if(listing) {
+  if(listing || group==='fonts') {
     for(const selector of ['#qTop','#ml-search']) document.querySelector(selector)?.addEventListener('input',refresh);
     window.addEventListener('hashchange',refresh);window.addEventListener('popstate',refresh);
     if(window.MutationObserver) {
@@ -97,6 +99,7 @@ export async function initAds({document=globalThis.document, window=globalThis.w
       function observeDialogs(){for(const dialog of document.querySelectorAll('dialog')) if(!dialogs.has(dialog)){dialogs.add(dialog);observer.observe(dialog,{attributes:true,attributeFilter:['open']});}}
       observeDialogs();
       const overlay=document.querySelector('#overlay'),results=document.querySelector('#results');
+      if(document.documentElement)observer.observe(document.documentElement,{attributes:true,attributeFilter:['class']});
       if(overlay)observer.observe(overlay,{attributes:true,attributeFilter:['class']});
       if(results)observer.observe(results,{childList:true});
       const count=document.querySelector('#ml-count');if(count)observer.observe(count,{childList:true});

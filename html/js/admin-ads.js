@@ -1,5 +1,5 @@
 import {mountReports} from './admin-ad-reports.js?v=5abaaf487d';
-import {PUBLISHER, GROUPS, LISTING_GROUPS, LABELS, SIZES, copyDefaults, normalize, servingReason, eligible, sideMinWidth, dimensions, CONTENT_WIDTH, sideSettings, sideContentWidth, readAdPreference, adPrivacy, AD_PREFERENCE_KEY} from './ad-settings.js?v=4';
+import {PUBLISHER, GROUPS, LISTING_GROUPS, LABELS, SIZES, copyDefaults, normalize, servingReason, eligible, sideMinWidth, dimensions, CONTENT_WIDTH, sideSettings, sideContentWidth, readAdPreference, adPrivacy, AD_PREFERENCE_KEY} from './ad-settings.js?v=5';
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const date=ms=>ms?new Intl.DateTimeFormat('ko-KR',{dateStyle:'medium',timeStyle:'medium',timeZone:'Asia/Seoul'}).format(ms)+' KST':'초기 배포 설정';
@@ -36,7 +36,7 @@ export async function mount(root, call) {
         <div class="aa-placement-grid">${GROUPS.map(k=>`<div class="aa-placement"><h4>${LABELS[k]}</h4><div class="aa-checks">${check('placements.'+k+'.enabled','사용')}</div>${field('placements.'+k+'.slot','광고 단위 ID','text','inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required')}<div class="aa-checks">${check('placements.'+k+'.desktop','PC (800px 이상)')}${check('placements.'+k+'.mobile','모바일·태블릿')}</div></div>`).join('')}</div>
       </section>
       <section class="aa-card"><h3>PC 옆 여백</h3><div class="aa-checks">${check('placements.side.enabled','측면 광고 사용')}${GROUPS.map(k=>check('placements.side.'+k,{guide:'가이드',topics:'주제 모음',fonts:'폰트 상세'}[k])).join('')}</div>
-        <div class="aa-grid aa-three">${field('placements.side.slot','광고 단위 ID','text','inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required')}<label class="aa-field"><span>위치</span><select name="placements.side.position"><option value="right">본문 오른쪽</option><option value="left">본문 왼쪽</option></select></label>${select('placements.side.size','배너 크기',SIZES.side)}
+        <div class="aa-grid aa-three">${field('placements.side.slot','광고 단위 ID','text','inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required')}<label class="aa-field"><span>가이드·주제 모음 위치</span><select name="placements.side.position"><option value="right">본문 오른쪽</option><option value="left">본문 왼쪽</option></select></label><label class="aa-field"><span>폰트 상세 위치</span><select name="placements.side.fontsPosition"><option value="left">본문 왼쪽</option><option value="right">본문 오른쪽</option></select></label>${select('placements.side.size','배너 크기',SIZES.side)}
         ${field('placements.side.gap','본문과 간격 (px)','number','min="24" max="120" step="1" required')}${field('placements.side.top','본문 시작부터 위 여백 (px)','number','min="24" max="240" step="1" required')}${field('placements.side.minArticle','가이드·상세 최소 화면 폭 (px)','number','min="1024" max="3000" step="1" required')}${field('placements.side.minTopics','주제 모음 최소 화면 폭 (px)','number','min="1024" max="3000" step="1" required')}</div>
         <p id="aaSafeWidth" class="aa-hint"></p><p class="note">본문 폭을 줄이지 않습니다. 지정한 폭보다 여백이 부족하면 광고를 숨기고 요청하지 않습니다. 광고는 본문과 함께 스크롤됩니다.</p>
       </section>

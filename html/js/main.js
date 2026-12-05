@@ -7,6 +7,7 @@
   const prompt = (message, value) => window.prompt(window.LSUI ? LSUI.t(message) : message, value);
   const $ = (s) => document.querySelector(s);
   const $$ = (s) => [...document.querySelectorAll(s)];
+  const DETAIL_ID = document.body.dataset.fontDetail || "";
   const LS = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } };
   const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
   const EN = window.LS_LANG === "en"; if (EN) document.documentElement.classList.add("lang-en"); const G1 = EN ? "Aa" : "가"; // /en/ — 영문 폰트 모드(한글 전용 기능: 한글 글자 검사·옛한글·한자 끔)
@@ -58,6 +59,7 @@
       const id = location.hash.match(/^#f=([\w-]+)/); if (id) ids.add(id[1]);
       document.querySelectorAll('#modalBox [data-open],#modalBox [data-cid],#modalBox [data-did]').forEach(el => ids.add(el.dataset.open || el.dataset.cid || el.dataset.did));
     }
+    if (DETAIL_ID) ids.add(DETAIL_ID);
     return ids;
   }
   function trimFaces() {
@@ -204,7 +206,7 @@
     if (LAT) { resolve(); return; }
     // 글자 지원·옛한글·한자 검사용 — 굵기는 하나(400에 가장 가까운 것)만. 전 굵기를 한 번에 부르면 CSS가 5MB를 넘는다.
     const oneW = (f) => f.weights.reduce((a, w) => (Math.abs(w - 400) < Math.abs(a - 400) ? w : a), f.weights[0]);
-    const fam = FONTS.filter(isGF).map((f) => "family=" + f.en.replace(/ /g, "+") + ":wght@" + oneW(f)).join("&");
+    const fam = FONTS.filter(f => isGF(f) && (!DETAIL_ID || f.id === DETAIL_ID)).map((f) => "family=" + f.en.replace(/ /g, "+") + ":wght@" + oneW(f)).join("&");
     if (!fam) { resolve(); return; }
     const link = document.createElement("link");
     link.rel = "stylesheet";
@@ -231,7 +233,8 @@
     view: "feed", ctx: "thumb",
   };
   const favs = new Set(LS("fm_favs", []));
-  const cmp = new Set();
+  const CMP_KEY = 'ls_compare_' + (DB ? 'db' : EN ? 'en' : 'ko');
+  const cmp = new Set((() => { try { return JSON.parse(sessionStorage.getItem(CMP_KEY) || '[]').filter(id => FONTS.some(f => f.id === id)).slice(0,4); } catch (_) { return []; } })());
   const detect = {}; // id → { old: bool, hanja: bool } 자동 검출 결과
   const coverage = {}; // id → 누락 글자 배열 (현재 문장 기준)
 
@@ -327,14 +330,15 @@
   // 실제 글자 데이터가 오면 옛한글·한자 표시와 '완성형 11,172자' 필터를 그 기준으로 다시 그린다
   covLoad.then(() => { Object.entries(covData).forEach(([id, c]) => { if (detect[id] || FONTS.some((x) => x.id === id)) detect[id] = { old: c.old, hanja: c.hanja }; }); render(); });
   async function runCoverage() {
-    if (LAT) { FONTS.forEach((f) => { coverage[f.id] = []; covState[f.id] = "ok"; }); return; }
+    const fonts = DETAIL_ID ? FONTS.filter(f => f.id === DETAIL_ID) : FONTS;
+    if (LAT) { fonts.forEach((f) => { coverage[f.id] = []; covState[f.id] = "ok"; }); return; }
     const chars = covChars = [...new Set([...state.text])].filter(isCJK).slice(0, 80);
     const scope = "검사 범위: 한글·한자·옛한글(영문·숫자·기호 제외)";
-    if (!chars.length) { FONTS.forEach((f) => { coverage[f.id] = []; covState[f.id] = f.intro ? "na" : "ok"; }); $("#coverNote").textContent = "· 문장에 검사할 한글·한자가 없습니다"; render(); return; }
-    FONTS.forEach((f) => { covState[f.id] = f.intro ? "na" : "pending"; coverage[f.id] = []; });
-    $("#coverNote").textContent = `· 확인 중… (${scope})`; render();
+    if (!chars.length) { fonts.forEach((f) => { coverage[f.id] = []; covState[f.id] = f.intro ? "na" : "ok"; }); ($("#coverNote") || {}).textContent = "· 문장에 검사할 한글·한자가 없습니다"; render(); return; }
+    fonts.forEach((f) => { covState[f.id] = f.intro ? "na" : "pending"; coverage[f.id] = []; });
+    ($("#coverNote") || {}).textContent = `· 확인 중… (${scope})`; render();
     await covLoad;
-    FONTS.filter((f) => f.webfont).forEach((f) => {
+    fonts.filter((f) => f.webfont).forEach((f) => {
       const rec = covData[f.id]; if (!rec) return; // 목록이 없으면 확인 중으로 둔다
       coverage[f.id] = chars.filter((ch) => {
         if (ch >= "가" && ch <= "힣") return !covHas(rec, ch);
@@ -346,14 +350,14 @@
       covState[f.id] = coverage[f.id].length ? "miss" : "ok";
     });
     await fontsCssReady();
-    const txt = chars.join(""); const gf = FONTS.filter(isGF);
+    const txt = chars.join(""); const gf = fonts.filter(isGF);
     await Promise.all(gf.map((f) => document.fonts.load(`400 44px "${f.en}"`, txt).catch(() => {})));
     gf.forEach((f) => {
       if (!document.fonts.check(`400 44px "${f.en}"`, "가")) return; // 폰트를 못 받았으면 판정 보류
       coverage[f.id] = chars.filter((ch) => !probe(f.en, ch)); covState[f.id] = coverage[f.id].length ? "miss" : "ok";
     });
-    const n = (st) => FONTS.filter((f) => covState[f.id] === st).length;
-    $("#coverNote").textContent = `· 누락 ${n("miss")}종${n("pending") ? ` · 확인 중 ${n("pending")}종` : ""}${n("na") ? ` · 확인 불가 ${n("na")}종` : ""} (${scope})`;
+    const n = (st) => fonts.filter((f) => covState[f.id] === st).length;
+    ($("#coverNote") || {}).textContent = `· 누락 ${n("miss")}종${n("pending") ? ` · 확인 중 ${n("pending")}종` : ""}${n("na") ? ` · 확인 불가 ${n("na")}종` : ""} (${scope})`;
     render();
   }
 
@@ -521,8 +525,8 @@
   }
 
   // ---------- 컨트롤 구성 ----------
-  $("#presetSel").innerHTML = `<option value="">프리셋</option><option value="rnd">다른 예시 문장 ↻</option>` + TEXT_PRESETS.map((p) => `<option value="${p.id}">${p.label}</option>`).join("");
-  $("#presetSel").addEventListener("change", (e) => {
+  if ($("#presetSel")) $("#presetSel").innerHTML = `<option value="">프리셋</option><option value="rnd">다른 예시 문장 ↻</option>` + TEXT_PRESETS.map((p) => `<option value="${p.id}">${p.label}</option>`).join("");
+  $("#presetSel")?.addEventListener("change", (e) => {
     if (e.target.value === "rnd") { if (topicLines) { const L = topicLines.lines.filter((x) => x !== state.text); setText(L[Math.floor(Math.random() * L.length)] || topicLines.lines[0]); } else { curSample = pickSample(state.text); setText(curSample.t); } e.target.value = ""; return; }
     const p = TEXT_PRESETS.find((x) => x.id === e.target.value); if (!p) return;
     setText(p.t); e.target.value = "";
@@ -558,8 +562,8 @@
     if (fromInput && !evTyped && t.trim().length >= 2) { evTyped = true; ev("text_custom"); } // 직접 문장을 입력한 방문 수(내용은 보내지 않음)
     renderPreviews(); scheduleCoverage();
   }
-  if (LAT) { const r = $("#sizeRange"); r.max = 200; r.value = state.size; $("#sizeV").textContent = state.size + "px"; }
-  $("#sizeRange").addEventListener("input", (e) => { state.size = +e.target.value; $("#sizeV").textContent = state.size + "px"; renderPreviews(); });
+  if (LAT && !DETAIL_ID) { const r = $("#sizeRange"); r.max = 200; r.value = state.size; $("#sizeV").textContent = state.size + "px"; }
+  $("#sizeRange")?.addEventListener("input", (e) => { state.size = +e.target.value; $("#sizeV").textContent = state.size + "px"; renderPreviews(); });
   $$("#weightSeg button").forEach((b) => b.addEventListener("click", () => { state.weight = +b.dataset.w; $$("#weightSeg button").forEach((x) => x.classList.toggle("on", x === b)); renderPreviews();
     $$("[data-id]").forEach((el) => { const r = el.getBoundingClientRect(); if (r.bottom > 0 && r.top < innerHeight * 2) ensureFace(idOf(el)); }); })); // 화면 근처 카드의 새 굵기를 바로 받기
   // 기울임: 미리보기 글자만 기울여 본다(폰트 파일은 그대로, 이탤릭 글꼴이 없으면 브라우저가 기울여 그림)
@@ -575,7 +579,7 @@
   }
   $$("#colSeg button").forEach((b) => b.addEventListener("click", () => setCols(b.dataset.c)));
   let c0 = null; try { c0 = localStorage.getItem("ls_cols"); } catch (e) {}
-  setCols(c0 === null ? 4 : c0, true); // 기본 4열(직접 고른 값이 있으면 그 값)
+  if (!DETAIL_ID) setCols(c0 === null ? 4 : c0, true); // 기본 4열(직접 고른 값이 있으면 그 값)
   function setView(v) {
     if (v !== state.view) ev("view", v);
     state.view = v; $$("#viewSeg button").forEach((x) => x.classList.toggle("on", x.dataset.v === v));
@@ -585,6 +589,7 @@
     document.body.classList.toggle("feed-mode", v === "feed"); document.body.classList.toggle("show-cols", v === "feed" || v === "grid"); state.feedN = 24; render();
   }
   // 보기 방식 안내: 기본으로는 숨기고, ? 버튼에 마우스를 올리거나 누를 때만 버튼 아래에 띄움
+  if (!DETAIL_ID) {
   let tourPinned = false, tourT = 0;
   const tourEl = $("#vtour"), helpBtn = $("#viewHelp");
   function placeTour() {
@@ -614,16 +619,17 @@
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !tourEl.hidden) showTour(false); });
   addEventListener("scroll", () => { if (!tourEl.hidden) placeTour(); }, { passive: true });
   addEventListener("resize", () => { if (!tourEl.hidden) placeTour(); });
+  }
   const CTX = [["thumb", "유튜브 썸네일"], ["book", "책 본문"], ["sub", "영상 자막"], ["menu", "카페 메뉴판"], ["card", "카드뉴스"], ["ui", "문서·UI"]];
-  $("#ctxChips").innerHTML = CTX.map(([k, l]) => `<button class="tbtn${k === state.ctx ? " on" : ""}" data-ctx="${k}">${l}</button>`).join("");
+  if ($("#ctxChips")) $("#ctxChips").innerHTML = CTX.map(([k, l]) => `<button class="tbtn${k === state.ctx ? " on" : ""}" data-ctx="${k}">${l}</button>`).join("");
   $$("[data-ctx]").forEach((b) => b.addEventListener("click", () => { state.ctx = b.dataset.ctx; $$("[data-ctx]").forEach((x) => x.classList.toggle("on", x === b)); syncBodyPanel(); render(); }));
   // 책 본문 맥락: 내 원고를 붙여 넣어 긴 글로 비교(이 브라우저에만 저장, 서버로 보내지 않음)
   function syncBodyPanel() { $("#bodyPanel").hidden = !(state.view === "ctx" && state.ctx === "book"); }
-  $("#bodyText").value = state.body;
+  if ($("#bodyText")) $("#bodyText").value = state.body;
   let bodyT = null;
-  $("#bodyText").addEventListener("input", (e) => { state.body = e.target.value; clearTimeout(bodyT); bodyT = setTimeout(() => { try { localStorage.setItem("ls_body", state.body); } catch (x) {} render(); }, 250); });
-  [["bodySize", "px"], ["bodyLh", "%"], ["bodyLs", ""]].forEach(([k, u]) => $("#" + k).addEventListener("input", (e) => { state[k] = +e.target.value; $("#" + k + "V").textContent = e.target.value + u; render(); }));
-  $("#bodyReset").addEventListener("click", () => { state.body = ""; $("#bodyText").value = ""; try { localStorage.removeItem("ls_body"); } catch (x) {} render(); });
+  $("#bodyText")?.addEventListener("input", (e) => { state.body = e.target.value; clearTimeout(bodyT); bodyT = setTimeout(() => { try { localStorage.setItem("ls_body", state.body); } catch (x) {} render(); }, 250); });
+  [["bodySize", "px"], ["bodyLh", "%"], ["bodyLs", ""]].forEach(([k, u]) => $("#" + k)?.addEventListener("input", (e) => { state[k] = +e.target.value; $("#" + k + "V").textContent = e.target.value + u; render(); }));
+  $("#bodyReset")?.addEventListener("click", () => { state.body = ""; $("#bodyText").value = ""; try { localStorage.removeItem("ls_body"); } catch (x) {} render(); });
   // 휴대폰: '조절'로 크기·굵기·반전 펼치기 / 1060px 이하: '필터' 시트
   $("#deckMore")?.addEventListener("click", (e) => { const on = $(".deck").classList.toggle("more"); e.currentTarget.setAttribute("aria-expanded", on); e.currentTarget.textContent = on ? "조절 ▴" : "조절 ▾"; });
   const sideOpen = (on) => { document.body.classList.toggle("side-open", on); $("#filterBtn")?.setAttribute("aria-expanded", on); $("#sideBackdrop").hidden = !on; };
@@ -633,7 +639,7 @@
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && document.body.classList.contains("side-open")) sideOpen(false); });
   // 상황별 시작·용도 추천을 누르면 시트를 닫고 결과로
   document.addEventListener("click", (e) => { if (document.body.classList.contains("side-open") && e.target.closest("#side [data-coll], #side .wiz-cta")) sideOpen(false); });
-  $("#liveOnly").addEventListener("change", (e) => { state.liveOnly = e.target.checked; render(); });
+  $("#liveOnly")?.addEventListener("change", (e) => { state.liveOnly = e.target.checked; render(); });
   // 정렬: 용도 추천을 적용하면 '추천 순'이 생기고, 다른 정렬을 고르면 그 정렬이 그대로 적용된다
   function setSort(v) {
     const sel = $("#sort"); let opt = sel.querySelector('option[value="rec"]');
@@ -641,9 +647,9 @@
     if (v !== "rec" && opt && !state.rank) opt.remove();
     state.sort = v; sel.value = v;
   }
-  $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
+  $("#sort")?.addEventListener("change", (e) => { state.sort = e.target.value; render(); });
   let sqT = null, sqLast = "";
-  $("#qTop").addEventListener("input", (e) => {
+  if (!DETAIL_ID) $("#qTop").addEventListener("input", (e) => {
     state.q = e.target.value.trim(); render();
     // 방문 통계: 입력을 1.5초 멈춘 검색어만(합계). 결과 수가 0이면 '찾는데 없는 폰트'로도 집계
     clearTimeout(sqT); sqT = setTimeout(() => { const v = state.q; if (v && v !== sqLast && window.lsSearch) { sqLast = v; window.lsSearch(v, filtered().length); } }, 1500);
@@ -655,13 +661,13 @@
 
   // ---------- 필터 구성 ----------
   const cats = ["전체", ...new Set(FONTS.map((f) => f.category))];
-  $("#catGrp").innerHTML = cats.map((c) => `<button class="fbtn${c === "전체" ? " on" : ""}" data-cat="${c}">${c}<span class="n">${c === "전체" ? FONTS.length : FONTS.filter((f) => f.category === c).length}</span></button>`).join("");
+  if ($("#catGrp")) $("#catGrp").innerHTML = cats.map((c) => `<button class="fbtn${c === "전체" ? " on" : ""}" data-cat="${c}">${c}<span class="n">${c === "전체" ? FONTS.length : FONTS.filter((f) => f.category === c).length}</span></button>`).join("");
   $$("[data-cat]").forEach((b) => b.addEventListener("click", () => { state.cat = b.dataset.cat; $$("[data-cat]").forEach((x) => x.classList.toggle("on", x === b)); render(); }));
-  $("#moodGrp").innerHTML = MOODS.map((m) => `<button class="fbtn" data-mood="${m}">${m}</button>`).join("");
+  if ($("#moodGrp")) $("#moodGrp").innerHTML = MOODS.map((m) => `<button class="fbtn" data-mood="${m}">${m}</button>`).join("");
   $$("[data-mood]").forEach((b) => b.addEventListener("click", () => { toggleSet(state.mood, b.dataset.mood); b.classList.toggle("on"); render(); }));
-  $("#moodClear").addEventListener("click", () => { state.mood.clear(); $$("[data-mood]").forEach((x) => x.classList.remove("on")); render(); });
+  $("#moodClear")?.addEventListener("click", () => { state.mood.clear(); $$("[data-mood]").forEach((x) => x.classList.remove("on")); render(); });
   const LIC_FILTERS = [{ key: "commercial", label: "상업용 OK", keys: ["print", "web", "video", "bici", "package"] }, ...LICENSE_CATS.filter((c) => c.key !== "ofl").map((c) => ({ key: c.key, label: c.label, keys: [c.key] }))];
-  $("#licGrp").innerHTML = LIC_FILTERS.map((p) => `<button class="fbtn ok" data-lic="${p.key}">${p.label}</button>`).join("");
+  if ($("#licGrp")) $("#licGrp").innerHTML = LIC_FILTERS.map((p) => `<button class="fbtn ok" data-lic="${p.key}">${p.label}</button>`).join("");
   $$("[data-lic]").forEach((b) => b.addEventListener("click", () => {
     const p = LIC_FILTERS.find((x) => x.key === b.dataset.lic);
     const on = p.keys.every((k) => state.lic.has(k));
@@ -669,14 +675,14 @@
     syncLic(); render();
   }));
   function syncLic() { $$("[data-lic]").forEach((b) => { const p = LIC_FILTERS.find((x) => x.key === b.dataset.lic); b.classList.toggle("on", p.keys.every((k) => state.lic.has(k))); }); }
-  $("#licClear").addEventListener("click", () => { state.lic.clear(); syncLic(); render(); });
+  $("#licClear")?.addEventListener("click", () => { state.lic.clear(); syncLic(); render(); });
   $$("[data-cov]").forEach((b) => b.addEventListener("click", () => { toggleSet(state.cov, b.dataset.cov); b.classList.toggle("on"); render(); }));
-  $("#coverOnly").addEventListener("change", (e) => { state.coverOnly = e.target.checked; if (e.target.checked) ev("cover_only"); render(); });
-  $("#favOnly").addEventListener("change", (e) => { state.favOnly = e.target.checked; render(); });
+  $("#coverOnly")?.addEventListener("change", (e) => { state.coverOnly = e.target.checked; if (e.target.checked) ev("cover_only"); render(); });
+  $("#favOnly")?.addEventListener("change", (e) => { state.favOnly = e.target.checked; render(); });
   function toggleSet(set, k) { set.has(k) ? set.delete(k) : set.add(k); }
 
   // 상황별 큐레이션: 분류 + 맥락 + 문장을 한 번에
-  $("#collList").innerHTML = COLLECTIONS.map((c) => `<button data-coll="${c.id}"><b>${c.title}</b><span>${c.desc}</span></button>`).join("");
+  if ($("#collList")) $("#collList").innerHTML = COLLECTIONS.map((c) => `<button data-coll="${c.id}"><b>${c.title}</b><span>${c.desc}</span></button>`).join("");
   $$("[data-coll]").forEach((b) => b.addEventListener("click", () => {
     const c = COLLECTIONS.find((x) => x.id === b.dataset.coll);
     if (state.coll === c.id) { state.coll = null; state.cat = "전체"; setView("list"); }
@@ -690,7 +696,7 @@
     window.scrollTo({ top: $(".deck").offsetTop - 56, behavior: "smooth" });
   }));
   // 유료 폰트 대안
-  $("#altList").innerHTML = ALTERNATIVES.map((a, i) => `<button data-alt="${i}">${a.for}</button>`).join("");
+  if ($("#altList")) $("#altList").innerHTML = ALTERNATIVES.map((a, i) => `<button data-alt="${i}">${a.for}</button>`).join("");
   $$("[data-alt]").forEach((b) => b.addEventListener("click", () => {
     const a = ALTERNATIVES[+b.dataset.alt];
     if (state.onlyLabel === a.for) { state.only = null; state.onlyLabel = ""; }
@@ -1150,9 +1156,10 @@
   const AUTO_MAX = 120, STEP = 60;
   // 다른 페이지에 갔다가 돌아오면 불러온 개수·위치를 되살림(이 탭에서만)
   let restore = null; try { restore = JSON.parse(sessionStorage.getItem("ls_listpos") || "null"); } catch (e) {}
-  const savePos = () => { try { sessionStorage.setItem("ls_listpos", JSON.stringify({ sig: renderSig, n: shownN, y: scrollY })); } catch (e) {} };
+  const savePos = () => { if (DETAIL_ID) return; try { sessionStorage.setItem("ls_listpos", JSON.stringify({ sig: renderSig, n: shownN, y: scrollY })); } catch (e) {} };
   addEventListener("pagehide", savePos); document.addEventListener("visibilitychange", () => { if (document.hidden) savePos(); });
   function render(append = false) {
+    if (DETAIL_ID) { updateDetailCoverage(); return; }
     const list = filtered();
     $("#count").innerHTML = `<b>${list.length}</b> / ${FONTS.length}종`;
     const host = $("#results");
@@ -1283,6 +1290,16 @@
   }
   // 문장·크기·굵기 변경은 전체 재렌더 없이 미리보기만 갱신
   function renderPreviews() {
+    if (DETAIL_ID) {
+      const f = FONTS.find(f => f.id === DETAIL_ID), pv = $('#pvBig');
+      if (pv) pv.innerHTML = pvText(f);
+      if (window.LSOutline) $$('#fontDetail [data-ol-url]').forEach(el => LSOutline.setText(el, state.text || f.name));
+      const mock = $('#fontDetail .m-ctx'), fx = $('#fontDetail .m-fx');
+      if (mock) mock.innerHTML = ['thumb','book','sub'].map(c => mockHTML(f,c)).join('');
+      if (fx && !DB) fx.innerHTML = fxTiles(f,state.text || f.name,5);
+      if (!DB) $$('#fontDetail .simcard .r-pv').forEach(el => { el.textContent = state.text; });
+      return;
+    }
     if (state.view === "ctx" || state.view === "feed") { render(); return; }
     if (window.LSOutline) $$("[data-ol-url]").forEach((el) => LSOutline.setText(el, state.text || el.dataset.olName));
     $$("[data-id]").forEach((el) => {
@@ -1296,7 +1313,7 @@
   function bind(host) {
     host.querySelectorAll("[data-id]").forEach((el) => {
       const preview = el.querySelector('.ig-track, .r-pv, .intro-pv, .mock');
-      if (preview) { preview.tabIndex = 0; preview.setAttribute('role', 'button'); preview.setAttribute('aria-haspopup', 'dialog'); preview.setAttribute('aria-label', (FONTS.find(f => f.id === el.dataset.id)?.name || '폰트') + ' 상세 보기'); preview.style.cursor = 'pointer'; }
+      if (preview) { preview.tabIndex = 0; preview.setAttribute('role', 'button'); preview.removeAttribute('aria-haspopup'); preview.setAttribute('aria-label', (FONTS.find(f => f.id === el.dataset.id)?.name || '폰트') + ' 상세 보기'); preview.style.cursor = 'pointer'; }
       let gesture = null;
       el.addEventListener('pointerdown', e => { gesture = {x:e.clientX,y:e.clientY,moved:false}; }, {passive:true});
       el.addEventListener('pointermove', e => { if (gesture && e.buttons && Math.hypot(e.clientX-gesture.x,e.clientY-gesture.y)>8) gesture.moved=true; }, {passive:true});
@@ -1316,6 +1333,7 @@
     renderTray(); render();
   }
   function renderTray() {
+    try { sessionStorage.setItem(CMP_KEY, JSON.stringify([...cmp])); } catch (_) {}
     $("#tray").classList.toggle("open", cmp.size > 0);
     $("#trayNames").innerHTML = [...cmp].map((id) => { const f = FONTS.find((x) => x.id === id); return `<button data-untray="${id}" title="빼기">${esc(f.name)} ×</button>`; }).join("");
     $$("[data-untray]").forEach((b) => b.addEventListener("click", () => toggleCmp(b.dataset.untray)));
@@ -1558,9 +1576,18 @@
       <p class="note" style="margin-top:8px">${f.liga ? "이 글꼴을 적용한 뒤 아이콘 이름(예: home)을 입력하면 아이콘으로 바뀝니다." : "칸을 누르면 그 기호가 복사됩니다. 이 글꼴을 적용한 곳에 붙여 넣으면 아이콘으로 보입니다."} 전체 목록은 원 배포처에서 확인하세요.</p></div>`;
   }
   document.addEventListener("click", async (e) => { const b = e.target.closest("[data-copy]"); if (!b) return; try { await navigator.clipboard.writeText(b.dataset.copy); b.classList.add("done"); setTimeout(() => b.classList.remove("done"), 1200); } catch (x) {} });
+  // The same renderer now lives in document flow; dialogs remain only for tools.
   function openDetail(id, focus) {
+    if (!DETAIL_ID || id !== DETAIL_ID) {
+      if (!FONTS.some(f => f.id === id)) return;
+      try { sessionStorage.setItem('ls_detail_context', JSON.stringify({id, text:typedOwn ? state.text : '', weight:state.weight, focus, from:location.pathname + location.search, at:Date.now()})); } catch (_) {}
+      const url = '/font/' + encodeURIComponent(id) + '.html';
+      if (location.hash.startsWith('#f=')) location.replace(url); else location.assign(url);
+      return;
+    }
+    if (overlay.classList.contains("open")) closeModal();
     const f = FONTS.find((x) => x.id === id); if (!f) return;
-    if (evDetail !== id || !overlay.classList.contains("open")) { ev("detail", id); evDetail = id; }
+    if (evDetail !== id) { ev("detail", id); evDetail = id; }
     ensureFace(f, true, f.weights);
     const measurement = !f.intro && !metrics[f.id] && !DB ? measureLazy(f) : null;
     const gfam = f.en.replace(/ /g, "+");
@@ -1569,15 +1596,14 @@
     const d = detect[f.id] || {};
     const miss = coverage[f.id] || [];
     const dl = dlFor(f);
-    try { history.replaceState(null, "", location.pathname + location.search + "#f=" + f.id); } catch (e) {}
-    modal.className = "modal font-detail";
-    modal.innerHTML = `
+    const detailHost = $("#fontDetail");
+    detailHost.innerHTML = `
       <div class="font-modal-toolbar">
         <span class="font-modal-name" translate="no">${esc(f.name)}</span>
-        <div class="font-modal-actions"><div id="fontDownload" data-fid="${f.id}">${detailDownload(f, dl)}</div><button type="button" class="x" id="mx" aria-label="닫기">×</button></div>
+        <div class="font-modal-actions"><div id="fontDownload" data-fid="${f.id}">${detailDownload(f, dl)}</div><a class="detail-back" href="${detailBackURL()}" aria-label="폰트 목록으로 돌아가기">목록으로</a></div>
       </div>
       <div class="font-modal-body">
-      <div class="m-head"><h2>${esc(f.name)}</h2><span class="en">${esc(f.en)}</span><span class="badge">${f.category}</span>${(f.matrix || {}).print === "ok" || (f.matrix || {}).web === "ok" ? `<span class="badge free">상업용 무료 · ${esc(licInfo(f).short)}</span>` : `<span class="badge check">무료 배포 · 상업 이용은 원문 확인 필요</span>`}${f.status !== "verified" ? '<span class="badge check">확인 중</span>' : ""}</div>
+      <div class="m-head"><h1>${esc(f.name)}</h1><span class="en">${esc(f.en)}</span><span class="badge">${f.category}</span>${(f.matrix || {}).print === "ok" || (f.matrix || {}).web === "ok" ? `<span class="badge free">상업용 무료 · ${esc(licInfo(f).short)}</span>` : `<span class="badge check">무료 배포 · 상업 이용은 원문 확인 필요</span>`}${f.status !== "verified" ? '<span class="badge check">확인 중</span>' : ""}</div>
       <p class="m-sub">저작권자 ${esc(f.holder)} · 제작 <button class="linklike" id="dsgBtn">${esc(f.designer)}</button> · ${f.mood.join(" · ")}</p>
       ${f.intro ? `${introBox(f, "big")}<div class="intro-why"><b>소개 전용 폰트</b> — ${esc(f.introReason || "")} 우상단 받기 버튼으로 원 배포처에서 받을 수 있습니다.</div>` : `<div class="pv-big" id="pvBig" style="font-family:${f.family};font-size:44px;font-weight:${wOf(f)}${f.previewLineHeight ? `;line-height:${f.previewLineHeight}` : ""}">${pvText(f)}</div>
       <div class="tester">
@@ -1592,8 +1618,8 @@
           ${DB ? "" : TEXT_PRESETS.filter((p) => ["pang", "batchim", "mixed", "old", "hanja"].includes(p.id)).map((p) => `<button class="tbtn" data-tp="${p.id}">${p.label}</button>`).join("")}
         </div>
         <div class="t-row" style="margin-bottom:0"><span class="k">글자 범위</span>${covTags(f)}
-          ${LAT ? "" : ({ miss: `<span class="pill miss">현재 문장에서 누락 ${miss.length}자: ${esc(miss.join(" "))}</span>`, pending: `<span class="pill chk">글자 지원 확인 중</span>`, na: `<span class="pill">소개 전용 · 글자 지원 미확인</span>` }[covState[f.id]] || (covChars.length ? `<span class="pill ok">현재 문장의 한글·한자 모두 지원</span>` : `<span class="note">문장에 검사할 한글·한자가 없습니다</span>`))}
-          ${LAT ? "" : '<span class="note">한자는 파일 검사 기준 · 문장 누락은 브라우저 검출(참고용)</span>'}</div>
+          ${LAT || DETAIL_ID ? "" : ({ miss: `<span class="pill miss">현재 문장에서 누락 ${miss.length}자: ${esc(miss.join(" "))}</span>`, pending: `<span class="pill chk">글자 지원 확인 중</span>`, na: `<span class="pill">소개 전용 · 글자 지원 미확인</span>` }[covState[f.id]] || (covChars.length ? `<span class="pill ok">현재 문장의 한글·한자 모두 지원</span>` : `<span class="note">문장에 검사할 한글·한자가 없습니다</span>`))}
+          ${LAT ? "" : '<span id="detailCoverage" class="note" role="status"></span><span class="note">한자는 파일 검사 기준 · 문장 누락은 브라우저 검출(참고용)</span>'}</div>
       </div>`}
       <p data-ui-editorial style="margin-top:16px;color:var(--ink2)">${esc(f.desc)}</p>
       ${f.intro ? "" : `<button class="tbtn" id="shotBtn" type="button" title="이 폰트 견본을 이미지로 — 카톡·메신저로 보내 의견 묻기">이미지로 저장·공유</button>`}
@@ -1678,10 +1704,17 @@ import "@fontsource/${f.id}/400.css";</pre>
         <p class="note rv-side-note" id="rvSideNote">리뷰는 오른쪽 창에서 보고 남길 수 있어요.</p>
         <div class="rv-inline" id="rvInline"></div></div>
       <p class="disclaimer">※ 위 사용 범위는 참고용으로, 정확한 사용 범위는 이용 전 폰트 저작권자에게 확인하시기 바랍니다. 사용 범위는 저작권자의 규정에 따라 달라질 수 있습니다.</p></div>`;
-    overlay.classList.add("open");
-    modal.scrollTop = 0; overlay.scrollTop = 0;
-    $("#mx").addEventListener("click", closeModal);
-    const pv = $("#pvBig"); const base = state.text || f.name;
+    // Returning to the catalog uses its history entry, retaining filters and scroll.
+    detailHost.querySelector('.detail-back').addEventListener('click', e => {
+      try { const ref = new URL(document.referrer);
+        if (!e.metaKey && !e.ctrlKey && !e.shiftKey && ref.origin === location.origin && /^\/(?:index\.html|en\/|dingbat\/)?$/.test(ref.pathname) && history.length > 1) { e.preventDefault(); history.back(); }
+      } catch (_) {}
+    });
+    $('#fontFallback').hidden = true;
+    detailHost.hidden = false;
+    $('.detail-preview-editor').hidden = !!f.intro && !f.outline;
+    updateDetailCoverage();
+    const pv = $("#pvBig"); const base = () => state.text || f.name;
     const metricCell = $('#fontMetrics');
     if (measurement) measurement.then(() => {
       const m = metrics[f.id]; if (!m || !metricCell?.isConnected) return;
@@ -1709,11 +1742,11 @@ import "@fontsource/${f.id}/400.css";</pre>
     const tgl = (id, fn) => $(id).addEventListener("click", (e) => { e.currentTarget.classList.toggle("on"); fn(e.currentTarget.classList.contains("on")); });
     tgl("#tDark", (on) => pv.classList.toggle("dark", on));
     tgl("#tVert", (on) => pv.classList.toggle("vert", on));
-    tgl("#tLong", (on) => { pv.textContent = on ? LONG : base; });
-    modal.querySelectorAll("[data-tp]").forEach((b) => b.addEventListener("click", () => { pv.textContent = TEXT_PRESETS.find((p) => p.id === b.dataset.tp).t; }));
-    modal.querySelectorAll("[data-copy]").forEach((b) => b.addEventListener("click", async () => { try { await navigator.clipboard.writeText($("#" + b.dataset.copy).textContent); } catch (e) {} b.textContent = "복사됨 ✓"; setTimeout(() => (b.textContent = "복사"), 1500); }));
-    modal.querySelectorAll(".simcard[data-open]").forEach((b) => b.addEventListener("click", () => openDetail(b.dataset.open)));
-    modal.querySelectorAll("[data-cp]").forEach((b) => b.addEventListener("click", async () => { try { await navigator.clipboard.writeText(b.dataset.cp); b.classList.add("done"); setTimeout(() => b.classList.remove("done"), 1200); } catch (e) {} }));
+    tgl("#tLong", (on) => { pv.textContent = on ? LONG : base(); });
+    detailHost.querySelectorAll("[data-tp]").forEach((b) => b.addEventListener("click", () => { pv.textContent = TEXT_PRESETS.find((p) => p.id === b.dataset.tp).t; }));
+    detailHost.querySelectorAll("[data-copy]").forEach((b) => b.addEventListener("click", async () => { try { await navigator.clipboard.writeText($("#" + b.dataset.copy).textContent); } catch (e) {} b.textContent = "복사됨 ✓"; setTimeout(() => (b.textContent = "복사"), 1500); }));
+    detailHost.querySelectorAll(".simcard[data-open]").forEach((b) => b.addEventListener("click", () => openDetail(b.dataset.open)));
+    detailHost.querySelectorAll("[data-cp]").forEach((b) => b.addEventListener("click", async () => { try { await navigator.clipboard.writeText(b.dataset.cp); b.classList.add("done"); setTimeout(() => b.classList.remove("done"), 1200); } catch (e) {} }));
     commonBind();
     $("#cmpBtn").addEventListener("click", () => { toggleCmp(f.id); openDetail(f.id); });
   }
@@ -1758,17 +1791,18 @@ import "@fontsource/${f.id}/400.css";</pre>
   // 리뷰: 넓은 화면(상세 창 + 360px가 들어가면)은 상세 창 오른쪽 고정 패널, 아니면 상세 창 안
   const RV_W = 360, RV_GAP = 16;
   let rvMounted = null, rvFont = null, rvMode = "", rvHost = null;
-  const rvSide = (() => { const el = document.createElement("aside"); el.className = "rv-side"; el.id = "rvSide"; el.hidden = true; el.setAttribute("aria-label", "폰트 리뷰"); overlay.appendChild(el); return el; })();
-  const rvWide = () => innerWidth >= 900 + RV_W + RV_GAP * 3 + 32; // 상세 창(900) + 패널 + 여백
+  const rvSide = (() => { const el = document.createElement("aside"); el.className = "rv-side"; el.id = "rvSide"; el.hidden = true; el.setAttribute("aria-label", "폰트 리뷰"); (DETAIL_ID ? $(".font-detail-layout") : overlay).appendChild(el); return el; })();
+  const rvWide = () => innerWidth >= (DETAIL_ID ? 900 + 2 * (RV_W + RV_GAP + 24) : 900 + RV_W + RV_GAP * 3 + 32); // 상세 창(900) + 패널 + 여백
   function rvPlace() {
     if (rvMode !== "side") return;
+    if (DETAIL_ID) return;
     const r = modal.getBoundingClientRect();
     rvSide.style.left = Math.round(r.right + RV_GAP) + "px";
   }
   function rvMount(f) {
     const wide = rvWide(); const mode = wide ? "side" : "inline";
     const host = wide ? rvSide : $("#rvInline");
-    overlay.classList.toggle("has-rv", wide); rvSide.hidden = !wide;
+    if (!DETAIL_ID) overlay.classList.toggle("has-rv", wide); rvSide.hidden = !wide;
     const note = $("#rvSideNote"); if (note) note.hidden = !wide;
     // 같은 폰트면 다시 만들지 않고 옮기기만 함(상세 창이 다시 그려지거나 화면 폭이 바뀌어도 쓰던 글 유지)
     if (rvMounted && rvFont === f.id) { rvMounted.moveTo(host); rvHost = host; rvMode = mode; rvPlace(); return; }
@@ -1792,7 +1826,7 @@ import "@fontsource/${f.id}/400.css";</pre>
   new MutationObserver(() => { if (!$("#cmtSec") && rvFont) rvUnmount(); }).observe(modal, { childList: true });
   async function bindComments(f, focus) {
     if (focus === "license") setTimeout(() => $("#licSec")?.scrollIntoView({ behavior: "smooth", block: "start" }), 60);
-    if (!apiOk) { $("#cmtSec").style.display = "none"; return; }
+    if (!apiOk) { rvUnmount(); $("#cmtSec").style.display = "none"; return; }
     rvMounted && rvFont !== f.id && rvUnmount();
     rvMount(f);
     if (focus === "comments") setTimeout(() => { if (rvMode === "side") rvSide.querySelector("textarea")?.focus(); else $("#cmtSec")?.scrollIntoView({ behavior: "smooth", block: "start" }); }, 80);
@@ -1815,7 +1849,7 @@ import "@fontsource/${f.id}/400.css";</pre>
     if (on && !html.classList.contains("modal-open")) { html.style.setProperty("--sbw", (innerWidth - html.clientWidth) + "px"); html.classList.add("modal-open"); }
     else if (!on && html.classList.contains("modal-open")) html.classList.remove("modal-open");
   }).observe(overlay, { attributes: true, attributeFilter: ["class"] });
-  function closeModal() { rvUnmount && rvUnmount(); overlay.classList.remove("open"); modal.replaceChildren(); trimFaces(); try { if (location.hash.startsWith("#f=")) history.replaceState(null, "", location.pathname); } catch (e) {} }
+  function closeModal() { if (!DETAIL_ID) rvUnmount && rvUnmount(); overlay.classList.remove("open"); modal.replaceChildren(); trimFaces(); try { if (location.hash.startsWith("#f=")) history.replaceState(null, "", location.pathname); } catch (e) {} }
   // 폰트별 정적 페이지(font/<id>.html)와 공유 링크에서 #f=<id>로 들어오면 바로 상세를 연다
   function openFromHash() { const m = location.hash.match(/^#f=([\w-]+)/); if (m && FONTS.some((x) => x.id === m[1])) openDetail(m[1]); }
   window.addEventListener("hashchange", openFromHash);
@@ -2288,6 +2322,36 @@ import "@fontsource/${f.id}/400.css";</pre>
   $("#projBtn")?.addEventListener("click", () => openProjects());
   $("#trayProj")?.addEventListener("click", () => cmp.size && openProjects({ addIds: [...cmp] }));
   updateProjBtn();
+
+  function detailBackURL() {
+    const fallback = DB ? '/dingbat/' : EN ? '/en/' : '/';
+    try { const c = JSON.parse(sessionStorage.getItem('ls_detail_context') || 'null');
+      if (c?.id === DETAIL_ID && /^\/(?:index\.html|en\/|dingbat\/)?(?:\?[^#]*)?$/.test(c.from)) return c.from;
+    } catch (_) {}
+    return fallback;
+  }
+  function updateDetailCoverage() {
+    const el = $('#detailCoverage'); if (!el) return;
+    const st = covState[DETAIL_ID], miss = coverage[DETAIL_ID] || [];
+    el.textContent = st === 'miss' ? `현재 문장에서 누락 ${miss.length}자: ${miss.join(' ')}` : st === 'ok' ? (covChars.length ? '현재 문장의 한글·한자 모두 지원' : '문장에 검사할 한글·한자가 없습니다') : '글자 지원 확인 중';
+  }
+  if (DETAIL_ID) {
+    let focus;
+    try { const c = JSON.parse(sessionStorage.getItem('ls_detail_context') || 'null');
+      if (c?.id === DETAIL_ID && Date.now() - c.at < 60000) {
+        state.weight = Number(c.weight) || 400; focus = c.focus;
+        if (c.text) { previewInput.value = c.text; state.text = c.text; typedOwn = true; }
+        c.text = ''; c.focus = ''; c.at = 0; sessionStorage.setItem('ls_detail_context',JSON.stringify(c));
+      }
+    } catch (_) {}
+    previewInput.placeholder = sampleText || emptyHint;
+    const updateHeader = () => document.documentElement.style.setProperty('--detail-header-height', Math.ceil(document.querySelector('body > header').getBoundingClientRect().height) + 'px');
+    new ResizeObserver(updateHeader).observe(document.querySelector('body > header')); updateHeader();
+    Promise.allSettled([namesLoad,covLoad]).then(async () => {
+      openDetail(DETAIL_ID,focus); renderTray(); await runCoverage(); updateDetailCoverage();
+    }).catch(error => { console.error('Font detail enhancement failed',error); });
+    return;
+  }
 
   // ---------- 시작 ----------
   // 브랜드 테마를 먼저 받아(최대 0.8초) 히어로를 그린다 — 늦거나 실패하면 기본 색으로

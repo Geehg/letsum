@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {initAds} from '../html/js/adsense.js';
 import {copyDefaults, AD_PREFERENCE_KEY} from '../html/js/ad-settings.js';
 
+function rightSideConfig(){const c=copyDefaults();c.placements.side.fontsPosition='right';return c;}
 async function harness(options={}) {
   const scripts=[],styles=[],callbacks={},units=[],observed=[];
   const viewport={width:options.width||1920};let requests=0,notify,mutation;
@@ -30,7 +31,7 @@ async function harness(options={}) {
   const document={documentElement:{get clientWidth(){return viewport.width;},classList:{contains:()=>overlay.open}},querySelector:s=>({'#qTop':options.group==='multilingual'?null:search,'#ml-search':options.group==='multilingual'?search:null,'#ml-count':{},'dialog[open]':dialog.open?dialog:null,'#overlay':overlay,'#overlay.open':overlay.open?overlay:null,'#results':{},'.wrap.body':{getBoundingClientRect:()=>rail.article},'.ml-directory':{getBoundingClientRect:()=>rail.article},'#bookRail':options.bookRail?{getBoundingClientRect:()=>({width:136,height:530,left:1620,right:1756})}:null}[s]),querySelectorAll:s=>s==='dialog'?[dialog]:units,
     createElement:tag=>({tag}),head:{appendChild:item=>(item.tag==='script'?scripts:styles).push(item)}};
   const window={localStorage:{getItem:key=>{assert.equal(key,AD_PREFERENCE_KEY);if(options.storageBlocked)throw new Error('blocked');return options.allowNonPersonalized?'allowed':null;}},innerHeight:900,IntersectionObserver,MutationObserver,addEventListener:(event,fn)=>callbacks[event]=fn};
-  const config=options.config||copyDefaults();
+  const config=options.config||rightSideConfig();
   await initAds({document,window,location,navigator:options.navigator||{},fetch:async()=>{requests++;if(options.offline)throw new Error('offline');return{ok:!options.httpError,json:async()=>({config})};}});
   return {rail,bottom,scripts,styles,callbacks,window,viewport,observed,requests,search,overlay,dialog,location,mutate:()=>mutation?.(),notify:p=>notify?.([{target:p,isIntersecting:true}])};
 }
@@ -40,12 +41,12 @@ test('privacy and unsupported URLs do not fetch settings or request ads',async()
   }
 });
 test('unavailable, corrupt and disabled server settings leave all ads hidden',async()=>{
-  for(const options of [{offline:true},{httpError:true},{config:{}},{config:{...copyDefaults(),enabled:false}},{config:{...copyDefaults(),excludedPaths:['/font/noto-serif-kr.html']}}]) {
+  for(const options of [{offline:true},{httpError:true},{config:{}},{config:{...rightSideConfig(),enabled:false}},{config:{...rightSideConfig(),excludedPaths:['/font/noto-serif-kr.html']}}]) {
     const h=await harness(options);h.notify(h.rail);h.notify(h.bottom);assert.equal(h.scripts.length,0);assert(h.rail.hidden);assert(h.bottom.hidden);
   }
 });
 test('lazy placements use configured slot IDs, one shared script, and never refresh',async()=>{
-  const config=copyDefaults();config.placements.fonts.slot='1234567890';const h=await harness({config});
+  const config=rightSideConfig();config.placements.fonts.slot='1234567890';const h=await harness({config});
   assert.equal(h.requests,1);assert.equal(h.styles.length,1);h.notify(h.rail);
   assert.equal(h.rail.inserted,1);assert.equal(h.bottom.inserted,0);assert.equal(h.scripts.length,1);
   h.bottom.rect={...h.bottom.rect,top:500,bottom:590};h.notify(h.bottom);
@@ -62,14 +63,14 @@ test('mobile rail stays inert; resizing may request it once',async()=>{
 test('actual geometry prevents content/viewport collisions on both sides',async()=>{
   const right=await harness();right.rail.article.right=1430;right.notify(right.rail);assert.equal(right.rail.inserted,0);
   right.rail.article.right=1410;right.viewport.width=1610;right.notify(right.rail);assert.equal(right.rail.inserted,0);
-  const config=copyDefaults();config.placements.side.position='left';const left=await harness({config});
+  const config=rightSideConfig();config.placements.side.fontsPosition='left';const left=await harness({config});
   left.notify(left.rail);assert.equal(left.rail.inserted,0);
   left.rail.rect={...left.rail.rect,left:318,right:478};left.notify(left.rail);assert.equal(left.rail.inserted,1);
   const edge=await harness({config});edge.rail.rect={...edge.rail.rect,left:12,right:172};edge.notify(edge.rail);assert.equal(edge.rail.inserted,0);
 });
 
 test('home requests only its own side unit; narrow screens and busy interfaces stay inert',async()=>{
-  const config=copyDefaults();config.placements.home.enabled=true;config.placements.side.enabled=false;
+  const config=rightSideConfig();config.placements.home.enabled=true;config.placements.side.enabled=false;
   for(const options of [{width:390},{width:1415},{search:'나눔'},{modal:true}]){
     const h=await harness({config,group:'home',...options});h.notify(h.rail);
     assert(h.rail.hidden);assert(h.rail.template);assert.equal(h.scripts.length,0);
@@ -87,7 +88,7 @@ test('home requests only its own side unit; narrow screens and busy interfaces s
   assert.equal(h.window.adsbygoogle.length,1);assert.equal(h.rail.inserted,1);assert.equal(h.scripts.length,1);
 });
 test('home modal close can initialize once and geometry rejects either content collision',async()=>{
-  const config=copyDefaults();config.placements.home.enabled=true;
+  const config=rightSideConfig();config.placements.home.enabled=true;
   const h=await harness({config,group:'home',modal:true});h.notify(h.rail);assert.equal(h.rail.inserted,0);
   h.overlay.open=false;h.mutate();assert.equal(h.rail.inserted,1);
   config.placements.home.position='right';
@@ -98,7 +99,7 @@ test('home modal close can initialize once and geometry rejects either content c
 });
 
 test('home reserves the existing book widget corridor instead of covering it',async()=>{
-  const config=copyDefaults();config.placements.home.enabled=true;
+  const config=rightSideConfig();config.placements.home.enabled=true;
   const left=await harness({config,group:'home',bookRail:true});left.notify(left.rail);assert.equal(left.rail.inserted,1);
   config.placements.home.position='right';
   const right=await harness({config,group:'home',bookRail:true});right.rail.rect={...right.rail.rect,left:1632,right:1792};right.mutate();right.notify(right.rail);
@@ -107,7 +108,7 @@ test('home reserves the existing book widget corridor instead of covering it',as
 
 test('English and multilingual rails remain independent and suppress searches and native dialogs',async()=>{
   for(const group of ['english','multilingual']) {
-    const config=copyDefaults();config.placements[group].enabled=true;config.placements.home.enabled=false;config.placements.side.enabled=false;
+    const config=rightSideConfig();config.placements[group].enabled=true;config.placements.home.enabled=false;config.placements.side.enabled=false;
     for(const options of [{width:390},{width:1415},{search:'font search'},{modal:true},{dialog:true}]) {
       const h=await harness({config,group,...options});h.notify(h.rail);assert(h.rail.hidden);assert.equal(h.rail.inserted,0);assert.equal(h.scripts.length,0);
     }
@@ -131,4 +132,11 @@ test('DNT requires an explicit local choice, requests NPA before Google loads, a
     {navigator:{doNotTrack:'1',globalPrivacyControl:true},allowNonPersonalized:true}
   ]){const blocked=await harness(options);assert.equal(blocked.requests,0);assert.equal(blocked.scripts.length,0);}
   const plain=await harness();plain.notify(plain.rail);assert.equal(plain.window.adsbygoogle.requestNonPersonalizedAds,undefined);
+});
+
+test('ordinary detail ads disappear during auxiliary tools and resume without refreshing',async()=>{
+ const h=await harness();h.notify(h.rail);assert.equal(h.rail.inserted,1);
+ h.overlay.open=true;h.mutate();assert(h.rail.hidden);assert(h.bottom.hidden);
+ h.bottom.rect={...h.bottom.rect,top:300,bottom:390};h.notify(h.bottom);assert.equal(h.bottom.inserted,0);
+ h.overlay.open=false;h.mutate();assert.equal(h.rail.inserted,1);assert.equal(h.bottom.inserted,1);
 });

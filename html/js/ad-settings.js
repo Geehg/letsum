@@ -9,13 +9,13 @@ export const LABELS = {guide:'가이드 하단',topics:'주제 모음 하단',fo
 export const SIZES = {mobile:['320x100','320x50'],tablet:['468x60','320x100'],desktop:['728x90','468x60'],side:['160x600','300x250','300x600']};
 export const CONTENT_WIDTH = {guide:860,topics:1280,fonts:900,home:1280,english:1280,multilingual:1280};
 export const DEFAULTS = {
-  schema:3, publisher:PUBLISHER, enabled:true, siteApproved:true, cmpPublished:true,
+  schema:4, publisher:PUBLISHER, enabled:true, siteApproved:true, cmpPublished:true,
   privacyEffectiveAt:'2026-11-13T00:00:00+09:00', startsAt:null, endsAt:null,
   placements:{
     guide:{enabled:true,slot:'1602264730',desktop:true,mobile:true},
     topics:{enabled:true,slot:'9159031954',desktop:true,mobile:true},
     fonts:{enabled:true,slot:'4846262752',desktop:true,mobile:true},
-    side:{enabled:true,slot:'5771110425',guide:true,topics:true,fonts:true,position:'right',size:'160x600',gap:32,top:44,minArticle:1360,minTopics:1760},
+    side:{enabled:true,slot:'5771110425',guide:true,topics:true,fonts:true,fontsPosition:'left',position:'right',size:'160x600',gap:32,top:44,minArticle:1360,minTopics:1760},
     home:{enabled:false,slot:'1031974978',position:'left',size:'160x600',gap:32,top:44,minWidth:1400},
     english:{enabled:false,slot:'3038804174',position:'left',size:'160x600',gap:32,top:44,minWidth:1400},
     multilingual:{enabled:false,slot:'6885890708',position:'left',size:'160x600',gap:32,top:44,minWidth:1400}
@@ -46,26 +46,27 @@ export function pagePath(value) {
 }
 export function normalize(value) {
   exact(value,Object.keys(DEFAULTS),'광고 설정');
-  if(![1,2,3].includes(value.schema)||value.publisher!==PUBLISHER) throw new Error('현재 사이트에 등록된 광고 계정의 설정만 사용할 수 있습니다.');
+  if(![1,2,3,4].includes(value.schema)||value.publisher!==PUBLISHER) throw new Error('현재 사이트에 등록된 광고 계정의 설정만 사용할 수 있습니다.');
   const c=copyDefaults();
   for(const k of ['enabled','siteApproved','cmpPublished']) c[k]=bool(value[k],k);
   c.privacyEffectiveAt=timestamp(value.privacyEffectiveAt,'개인정보 공지 시행',false);
   c.startsAt=timestamp(value.startsAt,'시작');c.endsAt=timestamp(value.endsAt,'종료');
   if(c.startsAt&&c.endsAt&&Date.parse(c.endsAt)<=Date.parse(c.startsAt)) throw new Error('종료는 시작보다 늦어야 합니다.');
-  exact(value.placements,[...GROUPS,'side',...(value.schema===3?LISTING_GROUPS:value.schema===2?['home']:[])],'광고 위치');
+  exact(value.placements,[...GROUPS,'side',...(value.schema>=3?LISTING_GROUPS:value.schema===2?['home']:[])],'광고 위치');
   for(const k of [...GROUPS,'side']) {
-    const p=value.placements[k];exact(p,Object.keys(DEFAULTS.placements[k]),LABELS[k]);
+    const p=value.placements[k];exact(p,Object.keys(DEFAULTS.placements[k]).filter(key=>!(key==='fontsPosition'&&value.schema<4)),LABELS[k]);
     c.placements[k].enabled=bool(p.enabled,LABELS[k]);
     if(typeof p.slot!=='string'||!/^\d{10}$/.test(p.slot)) throw new Error(LABELS[k]+': 광고 단위 ID는 숫자 10자리입니다.');
     c.placements[k].slot=p.slot;
     for(const key of k==='side'?GROUPS:['desktop','mobile']) c.placements[k][key]=bool(p[key],LABELS[k]+' '+key);
   }
   const src=value.placements.side,s=c.placements.side;
+  if(value.schema>=4) s.fontsPosition=choice(src.fontsPosition,['left','right'],'폰트 상세 측면 위치');
   s.position=choice(src.position,['left','right'],'측면 위치');s.size=choice(src.size,SIZES.side,'측면 크기');
   s.gap=integer(src.gap,24,120,'본문과의 간격');s.top=integer(src.top,24,240,'측면 시작 여백');
   s.minArticle=integer(src.minArticle,1024,3000,'가이드·상세 최소 화면 폭');s.minTopics=integer(src.minTopics,1024,3000,'주제 모음 최소 화면 폭');
   // Migrate prior schemas without resetting existing controls or enabling new pages.
-  for(const k of value.schema===3?LISTING_GROUPS:value.schema===2?['home']:[]) {
+  for(const k of value.schema>=3?LISTING_GROUPS:value.schema===2?['home']:[]) {
     const h=value.placements[k],target=c.placements[k],label=LABELS[k];
     exact(h,Object.keys(DEFAULTS.placements[k]),label);
     target.enabled=bool(h.enabled,label);
@@ -93,7 +94,7 @@ export function servingReason(c, now=Date.now()) {
   return '';
 }
 export const dimensions = size => size.split('x').map(Number);
-export const sideSettings = (c,group) => c.placements[LISTING_GROUPS.includes(group)?group:'side'];
+export const sideSettings = (c,group) => group==='fonts'?{...c.placements.side,position:c.placements.side.fontsPosition}:c.placements[LISTING_GROUPS.includes(group)?group:'side'];
 // A minimum readable listing width plus dedicated ad gutters, without scaling text.
 export const LISTING_MIN_CONTENT = 960;
 export const AD_PREFERENCE_KEY = 'letsum.ads.nonPersonalized.v1';
@@ -130,5 +131,5 @@ export function layoutCSS(c,group) {
     `@media(max-width:600px){.ls-ad--bottom{margin-top:${c.bottom.marginMobile}px}}`+
     `@media(min-width:${sideMinWidth(c,group)}px){.ls-ad--rail{display:block}${anchor}:has(>.ls-ad--rail:not([hidden])){min-height:${sh+s.top+56}px;${LISTING_GROUPS.includes(group)?`width:min(${CONTENT_WIDTH[group]}px,calc(100% - ${2*(sw+s.gap+24)}px))`:''}}`+
     `@media(max-width:799px){.ls-ad--bottom[data-mobile="false"]{display:none}}@media(min-width:800px){.ls-ad--bottom[data-desktop="false"]{display:none}}`+
-    '.ls-ad[hidden]{display:none!important}.modal-open .ls-ad--rail{display:none!important}@media print{.ls-ad{display:none!important}}';
+    '.ls-ad[hidden]{display:none!important}.modal-open .ls-ad{display:none!important}@media print{.ls-ad{display:none!important}}';
 }

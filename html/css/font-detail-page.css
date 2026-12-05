@@ -1,0 +1,29 @@
+/* Ordinary document layout: shared detail controls, no fixed overlay or nested page scrolling. */
+.font-detail-layout{position:relative;max-width:900px;padding:24px 0 48px}
+.font-detail-page #fontDetail{border:1px solid var(--ink);background:var(--paper);min-width:0}
+.font-detail-page [hidden]{display:none!important}
+.detail-preview-editor{display:flex;align-items:center;gap:16px;margin:20px 0}
+.detail-preview-editor label{font-size:13px;color:var(--ink2);white-space:nowrap}
+.detail-preview-editor input{width:100%;min-width:0;padding:14px 16px;border:1px solid var(--rule2);background:var(--paper);color:var(--ink);font:inherit}
+.font-detail-page .font-modal-toolbar{top:var(--detail-header-height,0px);padding:12px 20px}
+.font-detail-page .m-head h1{font-family:var(--sans);font-size:30px;line-height:1.35;margin:0}
+.detail-back{font-size:12px;white-space:nowrap;padding:12px 8px;color:var(--ink2)}
+.font-detail-page .rv-side{position:absolute;left:calc(100% + 16px);top:72px;bottom:auto;height:calc(100dvh - 150px);max-height:900px;min-height:480px;z-index:1}
+.font-detail-page .font-modal-body{overflow-wrap:anywhere}
+.font-detail-page .code{max-width:100%;overflow:auto}
+.font-detail-page .spec{table-layout:fixed;width:100%}
+.font-detail-page #fontDetail .t-row input[type=range]{min-width:40px}
+.font-detail-page #fontDetail .m-sec{scroll-margin-top:calc(var(--detail-header-height,0px) + 90px)}
+.font-detail-page .rv-inline{min-width:0}
+.modal-open .font-detail-page .rv-side{visibility:hidden}
+@media(max-width:960px){.font-detail-page main.wrap{width:calc(100% - 32px)}}
+@media(max-width:600px){
+ .font-detail-layout{padding-top:16px}.detail-preview-editor{display:block;margin:16px 0}.detail-preview-editor label{display:block;margin-bottom:6px}
+ .font-detail-page .font-modal-toolbar{padding:10px 12px;gap:8px}.font-detail-page .font-modal-name{font-size:14px}
+ .font-detail-page .font-modal-body{padding:20px 16px}.font-detail-page .m-head h1{font-size:26px}
+ .font-detail-page .m-ctx{grid-template-columns:1fr}.font-detail-page .m-fx{grid-template-columns:1fr}
+ .font-detail-page .spec th{width:75px}.font-detail-page .tester .t-row{flex-wrap:wrap}.font-detail-page .pv-big{overflow-wrap:anywhere}
+ .font-detail-page .detail-back{font-size:11px;padding:8px 0}.font-detail-page .simrow{grid-template-columns:1fr}
+}
+
+@media(max-width:1699px){.font-detail-page .rv-side{display:none!important}}
