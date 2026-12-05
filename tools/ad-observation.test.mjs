@@ -6,6 +6,7 @@ import {copyDefaults} from '../html/js/ad-settings.js';
 const at=d=>Date.parse(d+'T09:00:00+09:00');
 const config=copyDefaults();config.enabled=true;
 for(const p of Object.values(config.placements)){p.enabled=true;p.desktop=true;p.mobile=true;}
+config.placements.logos.slot='2222222222';config.placements.mascots.slot='3333333333';
 const settings={config,history:[],updated:Date.parse('2026-12-05T19:45:06+09:00')};
 const units=Object.entries(config.placements).map(([key,p])=>({name:ACCOUNT+'/adclients/'+CLIENT+'/adunits/'+p.slot,reportingDimensionId:key,displayName:key}));
 const row=(date,impressions=200,earnings=1)=>({date,unitId:'home',name:'home',impressions,clicks:0,earnings});

@@ -1,6 +1,6 @@
-import {SCOPE,POSITIONS,dateRange,validateRange,previousRange,reportURL,googleJSON,loadMetadata,parseReport,positionMap,aggregate,toCSV} from './adsense-report.js?v=86714c470f';
+import {SCOPE,POSITIONS,dateRange,validateRange,previousRange,reportURL,googleJSON,loadMetadata,parseReport,positionMap,aggregate,toCSV} from './adsense-report.js?v=99349bb370';
 import {observationRequest,buildObservation} from './ad-observation.js?v=b39a1d273b';
-import {mountObservation} from './admin-ad-observation.js?v=8977f5ff4c';
+import {mountObservation} from './admin-ad-observation.js?v=41aa148c9c';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const count=n=>new Intl.NumberFormat('ko-KR').format(n);
 const percent=n=>n===null?'—':new Intl.NumberFormat('ko-KR',{style:'percent',maximumFractionDigits:2}).format(n);

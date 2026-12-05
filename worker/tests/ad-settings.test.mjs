@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {DatabaseSync} from 'node:sqlite';
 import worker from '../src/index.js';
 import {copyDefaults,normalize,eligible,sideMinWidth,layoutCSS,sideContentWidth} from '../../html/js/ad-settings.js';
+function legacyDirectory(c){for(const k of ['logos','mascots']){delete c.placements[k];delete c.placements.side[k];delete c.placements.side[k+'Position'];}return c;}
 const origin='https://letsum.app',key='test-only-admin-credential';
 function setup(t) {
   const db=new DatabaseSync(':memory:');db.exec('CREATE TABLE settings (key TEXT PRIMARY KEY,data TEXT NOT NULL,updated INTEGER NOT NULL)');t.after(()=>db.close());
@@ -60,12 +61,12 @@ test('eligibility honors gates, schedule, exact page exclusions and geometry',()
 
 test('legacy saved settings migrate without enabling home or resetting existing controls',async t=>{
   const {db,request,post,read}=setup(t),legacy=copyDefaults();
-  legacy.schema=1;delete legacy.placements.side.fontsPosition;for(const k of ['home','english','multilingual'])delete legacy.placements[k];legacy.placements.side.position='left';legacy.placements.guide.enabled=false;
+  legacyDirectory(legacy);legacy.schema=1;delete legacy.placements.side.fontsPosition;for(const k of ['home','english','multilingual'])delete legacy.placements[k];legacy.placements.side.position='left';legacy.placements.guide.enabled=false;
   legacy.excludedPaths=['/guide.html'];legacy.bottom.marginDesktop=96;
   db.prepare('INSERT INTO settings VALUES (?,?,?)').run('ad_settings_v1',JSON.stringify({config:legacy,history:[]}),123);
   const state=await(await request('/api/ad-settings')).json();
-  assert.equal(state.config.schema,4);assert.equal(state.config.placements.home.enabled,false);assert.equal(state.revision,123);
-  for(const k of ['guide','topics','fonts','side'])assert.deepEqual(state.config.placements[k],k==='side'?{...legacy.placements[k],fontsPosition:'left'}:legacy.placements[k]);
+  assert.equal(state.config.schema,5);assert.equal(state.config.placements.home.enabled,false);assert.equal(state.revision,123);
+  for(const k of ['guide','topics','fonts','side'])assert.deepEqual(state.config.placements[k],k==='side'?{...legacy.placements[k],fontsPosition:'left',logos:false,mascots:false,logosPosition:'left',mascotsPosition:'left'}:legacy.placements[k]);
   assert.deepEqual(state.config.bottom,legacy.bottom);assert.deepEqual(state.config.excludedPaths,legacy.excludedPaths);
   const stale=await post(legacy,123);assert.equal(stale.status,400);assert.match((await stale.json()).error,/새로고침/);
   const next=state.config;next.placements.home.enabled=true;next.placements.home.position='left';
@@ -95,11 +96,11 @@ test('home is an independent, exact-path, PC-only side placement with safe geome
 });
 
 test('schema 2 migrates home settings; old saves cannot erase language settings',async t=>{
-  const {db,request,post}=setup(t),legacy=copyDefaults();legacy.schema=2;delete legacy.placements.side.fontsPosition;delete legacy.placements.english;delete legacy.placements.multilingual;
+  const {db,request,post}=setup(t),legacy=copyDefaults();legacyDirectory(legacy);legacy.schema=2;delete legacy.placements.side.fontsPosition;delete legacy.placements.english;delete legacy.placements.multilingual;
   legacy.placements.home.enabled=true;legacy.placements.home.gap=60;
   db.prepare('INSERT INTO settings VALUES (?,?,?)').run('ad_settings_v1',JSON.stringify({config:legacy,history:[]}),123);
   const state=await(await request('/api/ad-settings')).json();
-  assert.equal(state.config.schema,4);assert.deepEqual(state.config.placements.home,legacy.placements.home);
+  assert.equal(state.config.schema,5);assert.deepEqual(state.config.placements.home,legacy.placements.home);
   for(const g of ['english','multilingual'])assert.equal(state.config.placements[g].enabled,false);
   assert.equal((await post(legacy,123)).status,400);
   state.config.placements.english.enabled=true;
@@ -134,13 +135,26 @@ test('listing gutters preserve readable content, ad width and screen-edge cleara
 });
 
 test('schema 3 preserves all live placements while giving ordinary font pages a left rail',()=>{
-  const old=copyDefaults();old.schema=3;delete old.placements.side.fontsPosition;
+  const old=copyDefaults();legacyDirectory(old);old.schema=3;delete old.placements.side.fontsPosition;
   old.placements.home.enabled=true;old.placements.home.position='right';old.placements.fonts.mobile=false;
   const next=normalize(old);
-  assert.equal(next.schema,4);assert.equal(next.placements.side.fontsPosition,'left');
+  assert.equal(next.schema,5);assert.equal(next.placements.side.fontsPosition,'left');
   assert.deepEqual(next.placements.home,old.placements.home);assert.equal(next.placements.fonts.mobile,false);
   assert.match(layoutCSS(next,'fonts'),/right:calc\(100% \+ 32px\);left:auto/);
   assert.match(layoutCSS(next,'guide'),/left:calc\(100% \+ 32px\);right:auto/);
   next.placements.side.fontsPosition='right';assert.match(layoutCSS(normalize(next),'fonts'),/left:calc/);
   next.placements.side.fontsPosition='floating';assert.throws(()=>normalize(next));
+});
+
+test('schema 4 preserves existing settings and new directory ads require explicit enablement',()=>{
+ const old=legacyDirectory(copyDefaults());old.schema=4;old.placements.side.fontsPosition='right';
+ const c=normalize(old);assert.equal(c.schema,5);assert.equal(c.placements.side.fontsPosition,'right');
+ for(const g of ['logos','mascots']){
+  const p='/'+g+'/brands/test-record/';assert(!eligible(c,g,'bottom',p,390));assert(!eligible(c,g,'side',p,1920));
+  c.placements[g].enabled=true;c.placements.side[g]=true;
+  assert(eligible(c,g,'bottom',p,390));assert(!eligible(c,g,'side',p,390));assert(eligible(c,g,'side',p,1920));
+  assert(!eligible(c,g,'bottom','/'+g+'/',1920));assert.match(layoutCSS(c,g),/right:calc/);
+  const excluded=normalize({...c,excludedPaths:[p+'index.html']});assert(!eligible(excluded,g,'bottom',p,390));
+  assert(!eligible(excluded,g,'bottom',p+'index.html',1920));
+ }
 });

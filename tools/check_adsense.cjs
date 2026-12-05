@@ -15,6 +15,7 @@ assert(!canServe({...config, privacyEffectiveAt:'unknown'}, now));
 // Validate every emitted placement, including all unrelated pages, and keep the three bottom slots intact.
 const listing={'index.html':['home','1031974978'],'en/index.html':['english','3038804174'],'multilingual/index.html':['multilingual','6885890708']};
 const active = [];
+const directoryFiles=new Set(['logos','mascots'].flatMap(k=>JSON.parse(fs.readFileSync(path.join(root,'tools',k==='logos'?'logo-app':'mascot-app','dist/build-report.json'))).html_pages.filter(p=>p.route.startsWith('/brand/')).map(p=>k+'/'+p.file)));
 function checkDir(dir) {
   for (const entry of fs.readdirSync(dir, {withFileTypes:true})) {
     const file = path.join(dir, entry.name);
@@ -22,7 +23,8 @@ function checkDir(dir) {
     if (!entry.name.endsWith('.html')) continue;
     const name = path.relative(html, file), source = fs.readFileSync(file, 'utf8');
     const slots = [...source.matchAll(/data-ad-slot="(\d+)"/g)].map(m => m[1]);
-    const expected = [config.sidePlacements?.[name], config.placements[name]].filter(Boolean);
+    const directory=directoryFiles.has(name);
+    const expected = directory?['5771110425','4846262752']:[config.sidePlacements?.[name], config.placements[name]].filter(Boolean);
     assert.deepEqual(slots, expected, name);
     if (!expected.length) {assert(!/\/(?:js|css)\/adsense\.(?:js|css)/.test(source),name+' unexpected ad asset');continue;}
     active.push(name);
@@ -39,12 +41,12 @@ function checkDir(dir) {
     if (config.sidePlacements?.[name]) {
       assert.equal(config.sidePlacements[name],listing[name]?.[1]||'5771110425');
       assert(source.includes(`<template><ins class="adsbygoogle LETSUM_side_banner"`), name);
-      assert.equal((source.match(/data-page-group="(guide|topics|fonts|home|english|multilingual)" hidden/g)||[]).length,listing[name]?1:2,name);
+      assert.equal((source.match(/data-page-group="(guide|topics|fonts|logos|mascots|home|english|multilingual)" hidden/g)||[]).length,listing[name]?1:2,name);
     }
   }
 }
 checkDir(html);
-assert.equal(active.length, Object.keys(config.placements).length+3);
+assert.equal(active.filter(n=>! /^(logos|mascots)\//.test(n)).length, Object.keys(config.placements).length+3);
 for (const name of Object.keys(config.sidePlacements || {})) assert(listing[name]||config.placements[name], name);
 
 // Real generator idempotency and negative scope in an isolated HTML fixture.

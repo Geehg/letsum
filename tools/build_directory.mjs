@@ -5,6 +5,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
+import adBuilder from './build_adsense.js';
 import {buildSite} from './logo-app/scripts/build.mjs';
 const root=path.dirname(fileURLToPath(import.meta.url));
 export async function buildDirectory(cfg){
@@ -115,12 +116,14 @@ for(const page of result.html_pages){
  html=applySwaps(html,'page',true);
  html=html.replace('\u0000HEADER\u0000',siteHeader).replace('\u0000FOOTER\u0000',siteFooter);
  html=html.replace('</body>','<script src="/js/common.js" data-base="/"></script><script src="/js/pv.js?v=2" defer></script></body>');
+ if(page.route.startsWith('/brand/')) html=html.replace('<main id="app">','<main class="wrap directory-detail-shell"><div id="app">').replace('</main>','</div></main>');
  const dest=path.join(out,page.file);await fs.mkdir(path.dirname(dest),{recursive:true});await fs.writeFile(dest,html);
 }
 const unused=swaps.filter((_,i)=>!used.has(i)).map(([from])=>from);if(unused.length)throw new Error(`build_directory(${base}): swap text not found: ${unused.join(' | ')}`);
 for(const [name,text] of shared)await fs.writeFile(path.join(out,name),text);
 // Retain previously published hashed assets for cached HTML during subsequent deployments.
 await fs.rm(path.join(out,'review.html'),{force:true});
+adBuilder.build(path.join(root,'../html'),result.html_pages.filter(p=>p.route.startsWith('/brand/')).map(p=>base.slice(1)+p.file));
 console.log(`${label}: ${result.public_records} records, ${shared.size} shared assets`);
 return result;
 }

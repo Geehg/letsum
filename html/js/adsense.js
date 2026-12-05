@@ -1,4 +1,4 @@
-import {normalize, eligible, layoutCSS, PAGE_GROUPS, LISTING_GROUPS, LISTING_ANCHORS, sideSettings, readAdPreference, adPrivacy} from './ad-settings.js?v=5';
+import {normalize, eligible, layoutCSS, PAGE_GROUPS, LISTING_GROUPS, LISTING_ANCHORS, sideSettings, readAdPreference, adPrivacy} from './ad-settings.js?v=6';
 
 // Only explicit, build-approved pages contain these inert placements.
 export async function initAds({document=globalThis.document, window=globalThis.window, location=globalThis.location, navigator=globalThis.navigator, fetch=globalThis.fetch}={}) {
@@ -90,7 +90,7 @@ export async function initAds({document=globalThis.document, window=globalThis.w
   // Each unit is requested once; resizing never refreshes a previously requested ad.
   const refresh=()=>{visibility();placements.forEach(start);};
   window.addEventListener('resize',refresh,{passive:true});
-  if(listing || group==='fonts') {
+  if(listing || ['fonts','logos','mascots'].includes(group)) {
     for(const selector of ['#qTop','#ml-search']) document.querySelector(selector)?.addEventListener('input',refresh);
     window.addEventListener('hashchange',refresh);window.addEventListener('popstate',refresh);
     if(window.MutationObserver) {

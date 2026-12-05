@@ -230,7 +230,7 @@ import { renderReview, bindReview } from './review.js';
   function renderTile(record) {
     const { mark, size, latin, width } = cardMark(record);
     const thumb = thumbnails[record.id];
-    return `<a class="icon-tile tone-${h(record.category)}" href="${h(detailHref(record.id))}" data-record="${h(record.id)}" aria-haspopup="dialog" aria-label="${h(record.name)} 상세 보기"${thumbAttrs(thumb)}><span class="tile-face size-${size}" style="--w:${width}" aria-hidden="true">${thumbImg(thumb, 'front', record)}<b${latin.test(mark) ? ' lang="en"' : ''}>${h(mark)}</b></span><span class="tile-name">${h(record.name)}</span><span class="tile-kind">${h((browse && subLabel(...groupOf(record.id))) || label(categoryLabels, record.category))}</span></a>`;
+    return `<a class="icon-tile tone-${h(record.category)}" href="${h(detailHref(record.id))}" data-record="${h(record.id)}" aria-label="${h(record.name)} 상세 보기"${thumbAttrs(thumb)}><span class="tile-face size-${size}" style="--w:${width}" aria-hidden="true">${thumbImg(thumb, 'front', record)}<b${latin.test(mark) ? ' lang="en"' : ''}>${h(mark)}</b></span><span class="tile-name">${h(record.name)}</span><span class="tile-kind">${h((browse && subLabel(...groupOf(record.id))) || label(categoryLabels, record.category))}</span></a>`;
   }
 
   function renderCard(record) {
@@ -239,7 +239,7 @@ import { renderReview, bindReview } from './review.js';
     const kicker = mark === record.organization_name ? categoryAbbreviations[record.category] : record.organization_name;
     const thumb = thumbnails[record.id];
     return `<article class="brand-card" data-record="${h(record.id)}">
-      <div class="identity-cover biz tone-${h(record.category)}" role="button" tabindex="0" aria-haspopup="dialog" aria-label="${h(record.name)} 상세 보기"${thumbAttrs(thumb)}><div class="biz-front">${thumbImg(thumb, 'front', record)}<div class="cover-kicker"><span>${h(kicker)}</span><a class="bookmark-button source-icon" href="${h(safeUrl(record.source_url) || '#')}" target="_blank" rel="noopener noreferrer" title="공식 출처 (새 창)" aria-label="${h(record.name)} 공식 출처 새 창으로 열기">${icon('arrow', 18)}</a></div>
+      <div class="identity-cover biz tone-${h(record.category)}" role="button" tabindex="0" aria-label="${h(record.name)} 상세 보기"${thumbAttrs(thumb)}><div class="biz-front">${thumbImg(thumb, 'front', record)}<div class="cover-kicker"><span>${h(kicker)}</span><a class="bookmark-button source-icon" href="${h(safeUrl(record.source_url) || '#')}" target="_blank" rel="noopener noreferrer" title="공식 출처 (새 창)" aria-label="${h(record.name)} 공식 출처 새 창으로 열기">${icon('arrow', 18)}</a></div>
       <div class="identity-name size-${size}" style="--w:${width}"${latin.test(mark) ? ' lang="en"' : ''}>${h(mark)}</div></div>
       <div class="biz-back" aria-hidden="true"><div class="biz-head">${thumbImg(thumb, 'back', record)}<span class="biz-mark size-${size}">${h(mark)}</span><span class="biz-role"><em>${h(label(kindLabels, record.kind))}</em><b>${h(record.name)}</b></span></div>
       ${colorDots(record)}</div></div>
@@ -333,7 +333,7 @@ import { renderReview, bindReview } from './review.js';
     const thumb = thumbnails[record.id];
     if (!thumb) return '';
     const credit = [thumbSourceLabels[thumb.source] || thumb.source, thumb.license, thumb.author].filter(Boolean).map(h).join(' · ');
-    return `<figure class="detail-thumb" data-thumb="${h(thumb.mode)}"${thumb.tone === 'light' ? ' data-tone="light"' : ''}${brandStyle(thumb)}><div class="detail-thumb-frame">${thumbImg(thumb, 'detail', record)}</div><figcaption>식별용 미리보기 · 이미지 ${credit}${thumb.page_url ? ` · <a href="${h(safeUrl(thumb.page_url) || '#')}" target="_blank" rel="noopener noreferrer">이미지 출처</a>` : ''}<br>상표권은 각 권리자에게 있으며, 실제 사용은 공식 출처의 파일과 규정을 따르세요.</figcaption></figure>`;
+    return `<figure class="detail-thumb detail-image-credit" data-thumb="${h(thumb.mode)}"${thumb.tone === 'light' ? ' data-tone="light"' : ''}${brandStyle(thumb)}><figcaption>식별용 미리보기 · 이미지 ${credit}${thumb.page_url ? ` · <a href="${h(safeUrl(thumb.page_url) || '#')}" target="_blank" rel="noopener noreferrer">이미지 출처</a>` : ''}<br>상표권은 각 권리자에게 있으며, 실제 사용은 공식 출처의 파일과 규정을 따르세요.</figcaption></figure>`;
   }
 
   // Files first when the official site offers direct downloads; otherwise the same section follows the description.
@@ -355,14 +355,18 @@ import { renderReview, bindReview } from './review.js';
     const historical = record.version.status === 'historical';
     const related = visibleRecords.filter(row => row.id !== record.id && row.organization_id === record.organization_id);
     app.innerHTML = `<div class="page-container detail-page" id="main-content" tabindex="-1"><nav class="breadcrumbs" aria-label="현재 위치"><a href="/logos/#/">로고·CI</a><span>/</span>${browse ? `<a href="/logos/#/?group=${h(groupOf(record.id)[0])}">${h(groupLabel(groupOf(record.id)[0]))}</a><span>/</span><a href="/logos/#/?group=${h(groupOf(record.id)[0])}&amp;sub=${h(groupOf(record.id)[1])}">${h(subLabel(...groupOf(record.id)))}</a>` : `<a href="/logos/#/?category=${h(record.category)}">${h(label(categoryLabels, record.category))}</a>`}<span>/</span><span aria-current="page">${h(record.organization_name)}</span></nav>
-    ${detailThumb(record)}<section class="detail-heading"><div><p class="eyebrow">${h(categoryAbbreviations[record.category])}</p><h1 id="page-heading">${h(record.name)}</h1>${record.name_en ? `<p class="english-name">${h(record.name_en)}</p>` : ''}<p class="detail-lead">${h(descriptions[record.id]?.lead || record.summary)}</p><div class="detail-tags"><span class="tag">${h(label(kindLabels, record.kind))}</span>${record.sectors.map(sector => `<span class="tag">${h(label(sectorLabels, sector))}</span>`).join('')}${record.region ? `<span class="tag">${h(record.region)}</span>` : ''}${reviewBadge(record)}</div></div><div class="detail-actions">${external(record.source_url, '공식 출처에서 확인', 'button dark')}<button id="copy-source" type="button" class="text-button" data-copy-source="${h(record.source_url)}">${icon('link', 16)} 공식 링크 복사</button></div></section>
-    ${historical ? '<div class="notice warning">이전 버전 자료입니다. 실제 제작물에 적용하기 전에 현재 버전을 확인해 주세요.</div>' : ''}${record.review.status === 'needs-review' ? `<div class="notice warning">${surveyed(record) ? '공식 홈페이지를 자동 수집해 만든 정보입니다. 로고·색상·이용 조건은 공식 출처에서 최신 내용을 확인해 주세요.' : '수정 후 재검수가 필요한 정보입니다. 확인일과 이용 조건은 공식 출처에서 다시 확인해 주세요.'}</div>` : ''}
+    <div class="record-preview-intro"><div class="record-preview-art"${thumbAttrs(thumbnails[record.id])}>${thumbImg(thumbnails[record.id], 'detail', record) || `<strong>${h(record.name)}</strong>`}</div><section class="detail-heading"><div><p class="eyebrow">${h(categoryAbbreviations[record.category])}</p><h1 id="page-heading">${h(record.name)}</h1>${record.name_en ? `<p class="english-name">${h(record.name_en)}</p>` : ''}<p class="detail-lead">${h(descriptions[record.id]?.lead || record.summary)}</p><div class="detail-tags"><span class="tag">${h(label(kindLabels, record.kind))}</span>${record.sectors.map(sector => `<span class="tag">${h(label(sectorLabels, sector))}</span>`).join('')}${record.region ? `<span class="tag">${h(record.region)}</span>` : ''}${reviewBadge(record)}</div></div><div class="detail-actions">${external(record.source_url, '공식 출처에서 확인', 'button dark')}<button id="copy-source" type="button" class="text-button" data-copy-source="${h(record.source_url)}">${icon('link', 16)} 공식 링크 복사</button></div></section></div>
+    ${detailThumb(record)}${historical ? '<div class="notice warning">이전 버전 자료입니다. 실제 제작물에 적용하기 전에 현재 버전을 확인해 주세요.</div>' : ''}${record.review.status === 'needs-review' ? `<div class="notice warning">${surveyed(record) ? '공식 홈페이지를 자동 수집해 만든 정보입니다. 로고·색상·이용 조건은 공식 출처에서 최신 내용을 확인해 주세요.' : '수정 후 재검수가 필요한 정보입니다. 확인일과 이용 조건은 공식 출처에서 다시 확인해 주세요.'}</div>` : ''}
     <div class="detail-layout"><div class="detail-main">${hasFiles ? assetSection(record) : ''}${describeMark(record)}${colorGuide(record)}${hasFiles ? '' : assetSection(record)}${policySection(record)}
     <section class="detail-section"><div class="section-heading"><h2>확인한 공식 출처</h2><span>${recordSources.length}개</span></div><ul class="source-list">${recordSources.map(source => `<li><div class="source-title">${external(source.url, source.title, 'text-link')}<span>${h(source.publisher)} · ${h(source.language === 'ko' ? '한국어' : source.language === 'en' ? '영어' : source.language)}</span></div><p>${h(source.observation)}</p><div class="source-foot"><span>${h(fmtDate(source.checked_at))} ${source.scope === 'page' ? '페이지 확인' : '검색 결과 확인'}</span><span>${h(domain(source.url))}</span></div>${source.note ? `<details><summary>확인 범위 메모</summary><p>${h(source.note)}</p></details>` : ''}</li>`).join('')}</ul></section>
     ${record.related_fonts.length ? `<section class="detail-section"><div class="section-heading"><h2>관련 공식 서체</h2></div><p class="section-intro">해당 기관이 공식적으로 제공하는 서체입니다. 로고에 사용된 서체라는 뜻은 아닙니다.</p><div class="related-fonts">${record.related_fonts.map(font => external(font.source_url, font.name, 'font-tile')).join('')}</div></section>` : ''}</div>
     <aside class="detail-sidebar" aria-label="등록 정보"><div class="info-panel"><span class="eyebrow">DIRECTORY NOTE</span><h2>정보 요약</h2><dl class="info-list"><div><dt>기관·기업</dt><dd>${h(record.organization_name)}</dd></div><div><dt>분류</dt><dd>${h(label(categoryLabels, record.category))}</dd></div><div><dt>출처 확인일</dt><dd>${h(fmtDate(record.review.checked_at))}</dd></div><div><dt>버전 상태</dt><dd>${h({ current: '현행 근거 확인', historical: '이전 버전', unconfirmed: '현행 여부 미확인' }[record.version.status])}</dd></div>${record.version.label ? `<div><dt>버전 근거</dt><dd>${h(record.version.label)}</dd></div>` : ''}${record.version.introduced_at ? `<div><dt>도입일</dt><dd>${h(fmtDate(record.version.introduced_at))}</dd></div>` : ''}</dl><a href="/logos/#/guide" class="text-link">확인 상태 읽는 방법 ${icon('right', 16)}</a></div><div class="sidebar-note"><h3>정보가 달라졌나요?</h3><p>새 공식 링크나 변경 내용을 문의 폼으로 알려 주세요.</p><a class="text-link" href="/logos/#/suggest?id=${h(record.id)}">수정 제보 작성 ${icon('right', 16)}</a></div></aside></div>
     ${related.length ? `<section class="related-section"><div class="section-heading"><h2>같은 기관의 다른 아이덴티티</h2></div><div class="brand-grid">${related.map(renderCard).join('')}</div></section>` : ''}<a href="/logos/#/" class="back-link">${icon('back', 17)} 전체 로고·CI 보기</a></div>`;
     document.title = `${record.name} · 공식 출처와 사용 안내 | LETSUM 로고`;
+    app.querySelector('.back-link')?.addEventListener('click', event => {
+      if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      try { const ref = new URL(document.referrer); if (ref.origin === location.origin && ref.pathname === '/logos/') { event.preventDefault(); history.back(); } } catch (_) {}
+    });
     app.querySelector('[data-copy-source]')?.addEventListener('click', event => copyText(event.currentTarget.dataset.copySource, '공식 출처 링크를 복사했습니다.'));
     app.querySelectorAll('[data-copy-code]').forEach(button => button.addEventListener('click', () => copyText(button.dataset.copyCode, `${button.dataset.copyCode} 복사했습니다.`, '색상 코드 복사', '복사할 색상 코드')));
   }
@@ -446,7 +450,9 @@ import { renderReview, bindReview } from './review.js';
     if (path === '/' || path === '/saved') renderDirectory(params); // /saved: the former bookmarks page now shows the directory
     else if (path.startsWith('/brand/')) {
       let id = ''; try { id = decodeURIComponent(path.slice('/brand/'.length)); } catch { /* invalid path */ }
-      const record = publicRecord(id); if (record) renderDetail(record); else renderNotFound();
+      const record = publicRecord(id);
+      if (boot.production && record && location.hash.startsWith('#/brand/')) { location.replace(detailHref(id)); return; }
+      if (record) renderDetail(record); else renderNotFound();
     } else if (path === '/guide') renderGuide();
     else if (path === '/suggest') { if (boot.production) location.replace('/contact.html'); else renderSuggest(params); }
     else if (path === '/review' && !boot.production) {
@@ -465,22 +471,9 @@ import { renderReview, bindReview } from './review.js';
     lastPath = path;
   }
 
-  // Thumbnail previews keep the current directory, filters and scroll position in place.
-  let previewDialog = null;
-  function openRecordPreview(id, opener) {
-    const record = publicRecord(id); if (!record) return;
-    if (previewDialog?.open) previewDialog.close();
-    const dialog = document.createElement('dialog');
-    previewDialog = dialog; dialog.className = 'record-preview'; dialog.setAttribute('aria-labelledby', 'record-preview-title');
-    const thumb = thumbnails[id];
-    dialog.innerHTML = `<div class="record-preview-bar"><span>상세 미리보기</span><button type="button" class="button light" data-preview-close aria-label="상세 팝업 닫기">닫기 ×</button></div><div class="record-preview-intro"><div class="record-preview-art"${thumbAttrs(thumb)}>${thumbImg(thumb, 'detail', record) || `<strong>${h(record.name)}</strong>`}</div><div><p class="eyebrow">${h(record.organization_name)}</p><h2 id="record-preview-title">${h(record.name)}</h2><p>${h(descriptions[id]?.lead || record.summary)}</p><div class="record-preview-links"><a class="button dark" href="${h(detailHref(id))}">전체 상세 보기 ↗</a>${external(record.source_url, '공식 출처 ↗', 'button light')}</div></div></div>${policySection(record)}${assetSection(record)}<p class="small-copy">식별용 미리보기입니다. 실제 사용 전 공식 출처의 이용 조건을 확인해 주세요.</p>`;
-    (app.closest('.logo-app') || document.body).append(dialog);
-    const previousOverflow = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
-    dialog.addEventListener('close', () => { document.body.style.overflow = previousOverflow; dialog.remove(); if (previewDialog === dialog) previewDialog = null; if (opener?.isConnected) opener.focus({preventScroll:true}); }, {once:true});
-    dialog.querySelector('[data-preview-close]').onclick = () => dialog.close();
-    dialog.addEventListener('click', event => { if (event.target !== dialog) return; const b = dialog.getBoundingClientRect(); if (event.clientX < b.left || event.clientX > b.right || event.clientY < b.top || event.clientY > b.bottom) dialog.close(); });
-    dialog.showModal();
+  // Thumbnails and keyboard activation use the same canonical detail page.
+  function openRecordPreview(id) {
+    if (publicRecord(id)) location.assign(detailHref(id));
   }
   app.addEventListener('click', event => {
     if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
@@ -494,7 +487,6 @@ import { renderReview, bindReview } from './review.js';
     if (!trigger || event.target !== trigger || !['Enter', ' '].includes(event.key)) return;
     event.preventDefault(); openRecordPreview(trigger.dataset.previewRecord || trigger.closest('[data-record]')?.dataset.record, trigger);
   });
-  window.addEventListener('hashchange', () => previewDialog?.close());
 
   window.addEventListener('hashchange', renderRoute);
   document.addEventListener('keydown', event => {

@@ -1,21 +1,23 @@
 // Shared by the public loader, admin form and Worker validation. No credentials.
 export const PUBLISHER = 'ca-pub-7515626837780401';
-export const GROUPS = ['guide','topics','fonts'];
+export const GROUPS = ['guide','topics','fonts','logos','mascots'];
 export const LISTING_GROUPS = ['home','english','multilingual'];
 export const LISTING_PATHS = {home:'/',english:'/en/',multilingual:'/multilingual/'};
 export const LISTING_ANCHORS = {home:'.wrap.body',english:'.wrap.body',multilingual:'.ml-directory'};
 export const PAGE_GROUPS = [...GROUPS,...LISTING_GROUPS];
-export const LABELS = {guide:'가이드 하단',topics:'주제 모음 하단',fonts:'폰트 상세 하단',side:'본문 PC 옆 여백',home:'메인 홈 PC 옆 여백',english:'영문 폰트 PC 옆 여백',multilingual:'다국어 폰트 PC 옆 여백'};
+export const LABELS = {guide:'가이드 하단',topics:'주제 모음 하단',fonts:'폰트 상세 하단',logos:'로고 상세 하단',mascots:'캐릭터 상세 하단',side:'본문 PC 옆 여백',home:'메인 홈 PC 옆 여백',english:'영문 폰트 PC 옆 여백',multilingual:'다국어 폰트 PC 옆 여백'};
 export const SIZES = {mobile:['320x100','320x50'],tablet:['468x60','320x100'],desktop:['728x90','468x60'],side:['160x600','300x250','300x600']};
-export const CONTENT_WIDTH = {guide:860,topics:1280,fonts:900,home:1280,english:1280,multilingual:1280};
+export const CONTENT_WIDTH = {guide:860,topics:1280,fonts:900,logos:940,mascots:940,home:1280,english:1280,multilingual:1280};
 export const DEFAULTS = {
-  schema:4, publisher:PUBLISHER, enabled:true, siteApproved:true, cmpPublished:true,
+  schema:5, publisher:PUBLISHER, enabled:true, siteApproved:true, cmpPublished:true,
   privacyEffectiveAt:'2026-11-13T00:00:00+09:00', startsAt:null, endsAt:null,
   placements:{
     guide:{enabled:true,slot:'1602264730',desktop:true,mobile:true},
     topics:{enabled:true,slot:'9159031954',desktop:true,mobile:true},
     fonts:{enabled:true,slot:'4846262752',desktop:true,mobile:true},
-    side:{enabled:true,slot:'5771110425',guide:true,topics:true,fonts:true,fontsPosition:'left',position:'right',size:'160x600',gap:32,top:44,minArticle:1360,minTopics:1760},
+    logos:{enabled:false,slot:'4846262752',desktop:true,mobile:true},
+    mascots:{enabled:false,slot:'4846262752',desktop:true,mobile:true},
+    side:{logos:false,mascots:false,logosPosition:'left',mascotsPosition:'left',enabled:true,slot:'5771110425',guide:true,topics:true,fonts:true,fontsPosition:'left',position:'right',size:'160x600',gap:32,top:44,minArticle:1360,minTopics:1760},
     home:{enabled:false,slot:'1031974978',position:'left',size:'160x600',gap:32,top:44,minWidth:1400},
     english:{enabled:false,slot:'3038804174',position:'left',size:'160x600',gap:32,top:44,minWidth:1400},
     multilingual:{enabled:false,slot:'6885890708',position:'left',size:'160x600',gap:32,top:44,minWidth:1400}
@@ -41,26 +43,29 @@ export function pagePath(value) {
   let p=value.trim();
   if(p.startsWith('https://letsum.app/')) p=p.slice('https://letsum.app'.length);
   for(const path of Object.values(LISTING_PATHS)) if(p===path||p===path+'index.html') return path;
-  if(!/^\/(?:guide\.html|(?:font|topics)\/[a-z0-9-]+\.html)$/.test(p)) throw new Error('제외 주소는 메인 홈(/)·영문(/en/)·다국어(/multilingual/)·가이드·주제 모음·폰트 상세의 정확한 경로로 입력해 주세요.');
+  if(/^\/(?:logos|mascots)\/brands\/[a-z0-9-]+\/(?:index\.html)?$/.test(p)) return p.replace(/index\.html$/, '');
+  if(!/^\/(?:guide\.html|(?:font|topics)\/[a-z0-9-]+\.html)$/.test(p)) throw new Error('제외 주소는 메인 홈(/)·영문(/en/)·다국어(/multilingual/)·가이드·주제 모음·폰트·로고·캐릭터 상세의 정확한 경로로 입력해 주세요.');
   return p;
 }
 export function normalize(value) {
   exact(value,Object.keys(DEFAULTS),'광고 설정');
-  if(![1,2,3,4].includes(value.schema)||value.publisher!==PUBLISHER) throw new Error('현재 사이트에 등록된 광고 계정의 설정만 사용할 수 있습니다.');
+  if(![1,2,3,4,5].includes(value.schema)||value.publisher!==PUBLISHER) throw new Error('현재 사이트에 등록된 광고 계정의 설정만 사용할 수 있습니다.');
   const c=copyDefaults();
   for(const k of ['enabled','siteApproved','cmpPublished']) c[k]=bool(value[k],k);
   c.privacyEffectiveAt=timestamp(value.privacyEffectiveAt,'개인정보 공지 시행',false);
   c.startsAt=timestamp(value.startsAt,'시작');c.endsAt=timestamp(value.endsAt,'종료');
   if(c.startsAt&&c.endsAt&&Date.parse(c.endsAt)<=Date.parse(c.startsAt)) throw new Error('종료는 시작보다 늦어야 합니다.');
-  exact(value.placements,[...GROUPS,'side',...(value.schema>=3?LISTING_GROUPS:value.schema===2?['home']:[])],'광고 위치');
-  for(const k of [...GROUPS,'side']) {
-    const p=value.placements[k];exact(p,Object.keys(DEFAULTS.placements[k]).filter(key=>!(key==='fontsPosition'&&value.schema<4)),LABELS[k]);
+  const groups=value.schema>=5?GROUPS:GROUPS.filter(k=>!['logos','mascots'].includes(k));
+  exact(value.placements,[...groups,'side',...(value.schema>=3?LISTING_GROUPS:value.schema===2?['home']:[])],'광고 위치');
+  for(const k of [...groups,'side']) {
+    const p=value.placements[k];exact(p,Object.keys(DEFAULTS.placements[k]).filter(key=>!(key==='fontsPosition'&&value.schema<4)&&!(value.schema<5&&['logos','mascots','logosPosition','mascotsPosition'].includes(key))),LABELS[k]);
     c.placements[k].enabled=bool(p.enabled,LABELS[k]);
     if(typeof p.slot!=='string'||!/^\d{10}$/.test(p.slot)) throw new Error(LABELS[k]+': 광고 단위 ID는 숫자 10자리입니다.');
     c.placements[k].slot=p.slot;
-    for(const key of k==='side'?GROUPS:['desktop','mobile']) c.placements[k][key]=bool(p[key],LABELS[k]+' '+key);
+    for(const key of k==='side'?groups:['desktop','mobile']) c.placements[k][key]=bool(p[key],LABELS[k]+' '+key);
   }
   const src=value.placements.side,s=c.placements.side;
+  if(value.schema>=5) for(const group of ['logos','mascots']) s[group+'Position']=choice(src[group+'Position'],['left','right'],LABELS[group]+' 측면 위치');
   if(value.schema>=4) s.fontsPosition=choice(src.fontsPosition,['left','right'],'폰트 상세 측면 위치');
   s.position=choice(src.position,['left','right'],'측면 위치');s.size=choice(src.size,SIZES.side,'측면 크기');
   s.gap=integer(src.gap,24,120,'본문과의 간격');s.top=integer(src.top,24,240,'측면 시작 여백');
@@ -94,7 +99,7 @@ export function servingReason(c, now=Date.now()) {
   return '';
 }
 export const dimensions = size => size.split('x').map(Number);
-export const sideSettings = (c,group) => group==='fonts'?{...c.placements.side,position:c.placements.side.fontsPosition}:c.placements[LISTING_GROUPS.includes(group)?group:'side'];
+export const sideSettings = (c,group) => ['fonts','logos','mascots'].includes(group)?{...c.placements.side,position:c.placements.side[group+'Position']}:c.placements[LISTING_GROUPS.includes(group)?group:'side'];
 // A minimum readable listing width plus dedicated ad gutters, without scaling text.
 export const LISTING_MIN_CONTENT = 960;
 export const AD_PREFERENCE_KEY = 'letsum.ads.nonPersonalized.v1';
@@ -116,9 +121,10 @@ export function sideMinWidth(c,group) {
   return Math.max(LISTING_GROUPS.includes(group)?s.minWidth:group==='topics'?s.minTopics:s.minArticle,(LISTING_GROUPS.includes(group)?LISTING_MIN_CONTENT:CONTENT_WIDTH[group])+2*(dimensions(s.size)[0]+s.gap+24)+24);
 }
 export function eligible(c,group,type,pathname,width,now=Date.now()) {
-  const canonical=Object.values(LISTING_PATHS).find(p=>pathname===p+'index.html')||pathname;
+  const canonical=Object.values(LISTING_PATHS).find(p=>pathname===p+'index.html')||pathname.replace(/(\/(?:logos|mascots)\/brands\/[a-z0-9-]+\/)index\.html$/, '$1');
   if(!PAGE_GROUPS.includes(group)||servingReason(c,now)||c.excludedPaths.includes(canonical)) return false;
   if(LISTING_GROUPS.includes(group)) return type==='side'&&[LISTING_PATHS[group],LISTING_PATHS[group]+'index.html'].includes(pathname)&&c.placements[group].enabled&&width>=sideMinWidth(c,group);
+  if(['logos','mascots'].includes(group)&&!new RegExp('^/'+group+'/brands/[a-z0-9-]+/(?:index\\.html)?$').test(pathname)) return false;
   if(type==='side') {const s=c.placements.side;return s.enabled&&s[group]&&width>=sideMinWidth(c,group);}
   const p=c.placements[group];return p.enabled&&(width<800?p.mobile:p.desktop);
 }

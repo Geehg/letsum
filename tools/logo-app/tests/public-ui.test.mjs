@@ -68,3 +68,10 @@ test('the directory leaves out draft and archived records', async () => {
   assert.equal(ui.app.innerHTML.includes('data-record="hidden-draft"'), false);
   assert.equal(ui.app.innerHTML.includes('data-record="hidden-archived"'), false);
 });
+
+test('ordinary detail retains preview art, policy, official files and source copy without a dialog', async()=>{
+ const ui=await runPublicUi(await dataFixture(),{route:'/brand/ganada-university'});
+ assert.match(ui.app.innerHTML,/record-preview-intro/);assert.match(ui.app.innerHTML,/record-preview-art/);
+ assert.match(ui.app.innerHTML,/data-copy-source/);assert.match(ui.app.innerHTML,/사용/);
+ assert.equal(ui.app.innerHTML.includes('<dialog'),false);
+});

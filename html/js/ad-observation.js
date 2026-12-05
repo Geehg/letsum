@@ -1,5 +1,5 @@
 // Operational review rules, not a statistical significance test or an ad experiment.
-import {aggregate, positionMap, todayIn, shiftDay} from './adsense-report.js?v=86714c470f';
+import {aggregate, positionMap, todayIn, shiftDay} from './adsense-report.js?v=99349bb370';
 
 export const OBSERVATION = Object.freeze({
   start:'2026-12-06', end:'2026-12-19', timeZone:'Asia/Seoul',
@@ -25,7 +25,7 @@ export function observationRequest(timeZone,now=Date.now()) {
 const slice=(report,start,end)=>({...report,rows:report.rows.filter(r=>r.date>=start&&r.date<=end)});
 function stopped(config,key) {
   const p=config?.placements?.[key];
-  return !config?.enabled||!p?.enabled||(['guide','topics','fonts'].includes(key)&&!p.desktop&&!p.mobile)||(key==='side'&&!p.guide&&!p.topics&&!p.fonts);
+  return !config?.enabled||!p?.enabled||(['guide','topics','fonts','logos','mascots'].includes(key)&&!p.desktop&&!p.mobile)||(key==='side'&&!p.guide&&!p.topics&&!p.fonts&&!p.logos&&!p.mascots);
 }
 export function buildObservation(report,settings,units,now=Date.now()) {
   const schedule=observationSchedule(now),mapping=positionMap(settings,units);

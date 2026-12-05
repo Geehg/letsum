@@ -162,7 +162,7 @@
         <a class="cf-detail" href="${escape(item.detail)}">캐릭터 상세 보기 <span aria-hidden="true">→</span></a>
       </div>
       <div class="cf-notes">${renderNotes(profile.facts, 0)}</div>
-      <button type="button" style="${portraitStyle(item.portrait)}" class="cf-figure" data-preview-record="${escape(item.id)}" aria-label="${escape(item.name)} 상세 미리보기" aria-haspopup="dialog">
+      <button type="button" style="${portraitStyle(item.portrait)}" class="cf-figure" data-preview-record="${escape(item.id)}" aria-label="${escape(item.name)} 상세 보기">
         ${cutoutMask(item.portrait, maskId)}<span class="cf-shadow"><img${item.portrait.outline ? ` style="clip-path:url(#${maskId})"` : ''} src="${escape(item.image)}" alt="" decoding="async" fetchpriority="high"></span>
       </button>`;
     if (oldFigure) {

@@ -19,11 +19,12 @@ function build(root, files) {
     const file = path.join(root,name); if (!fs.existsSync(file)) continue;
     let s = fs.readFileSync(file,'utf8').replace(/<!--ADSENSE-->[\s\S]*?<!--\/ADSENSE-->/g,'');
     if (c.verificationEnabled && name !== '404.html') s = s.replace('</head>', `<!--ADSENSE--><meta name="google-adsense-account" content="${c.publisher}"><!--/ADSENSE--></head>`);
-    const slot = c.placements[name], sideSlot = (c.sidePlacements || {})[name];
+    const directory = /^(logos|mascots)\/brands\/[a-z0-9-]+\/index\.html$/.exec(name)?.[1];
+    const slot = c.placements[name] || (directory ? '4846262752' : null), sideSlot = (c.sidePlacements || {})[name] || (directory ? '5771110425' : null);
     const listing = {'index.html':'home','en/index.html':'english','multilingual/index.html':'multilingual'}[name];
-    if (sideSlot && !listing && (!slot || !(name === 'guide.html' || /^(font|topics)\/[a-z0-9-]+\.html$/.test(name)))) throw new Error('Side placement requires an approved editorial page: ' + name);
+    if (sideSlot && !listing && !directory && (!slot || !(name === 'guide.html' || /^(font|topics)\/[a-z0-9-]+\.html$/.test(name)))) throw new Error('Side placement requires an approved editorial page: ' + name);
     if (canServe(c) && (slot || (listing && sideSlot))) {
-      const group = listing || ( name === 'guide.html' ? 'guide' : name.startsWith('topics/') ? 'topics' : 'fonts');
+      const group = directory || listing || ( name === 'guide.html' ? 'guide' : name.startsWith('topics/') ? 'topics' : 'fonts');
       s = s.replace('</head>', `<!--ADSENSE--><link rel="stylesheet" href="/css/adsense.css?v=${hash}"><style>.ls-ad[hidden]{display:none!important}</style><script type="module" src="/js/adsense.js?v=${hash}"></script><!--/ADSENSE--></head>`);
       if (listing) {
         const anchor=group==='multilingual'?'<section class="wrap ml-directory" aria-label="다국어 폰트 찾기">':'<div class="wrap body">';
