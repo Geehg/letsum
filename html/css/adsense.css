@@ -4,3 +4,6 @@
 @media(max-width:600px){.ls-ad{margin-top:48px}}
 /* Keep the topic FAQ within the same content width on small phones. */
 @media(max-width:351px){.tp .tp-faq{grid-template-columns:minmax(0,1fr)}}
+
+/* Keep long installed-name tables inside narrow font detail pages. */
+@media(max-width:351px){.fp .spec{display:block;max-width:100%;overflow-x:auto}}
