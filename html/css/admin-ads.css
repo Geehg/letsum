@@ -35,3 +35,5 @@
 @media(max-width:800px){.ar-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.ar-kpis strong{font-size:23px}.ar-filters .aa-field{min-width:130px}.ar-filters .btn{flex:1}.ar-kpis>div{padding:13px}}
 
 @media(max-width:600px){.ar-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:end}.ar-filters .aa-field{min-width:0}.ar-filters .aa-field:first-child{grid-column:1/-1}.ar-filters .btn{min-width:0;padding:10px 6px;font-size:12px;white-space:normal}}
+
+#adReportsPanel [hidden]{display:none!important}
