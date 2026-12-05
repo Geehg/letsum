@@ -16,8 +16,8 @@ function build(root, files) {
     const slot = c.placements[name];
     if (canServe(c) && slot) {
       if (!/^\d+$/.test(slot)) throw new Error('Invalid slot');
-      s = s.replace('</head>', `<!--ADSENSE--><link rel="stylesheet" href="/css/adsense.css?v=${hash}"><style>.LETSUM_guide_banner{width:320px;max-width:100%;height:100px}@media(min-width:500px){.LETSUM_guide_banner{width:468px;height:60px}}@media(min-width:800px){.LETSUM_guide_banner{width:728px;height:90px}}</style><script defer src="/js/adsense.js?v=${hash}"></script><!--/ADSENSE--></head>`);
-      s = s.replace('</main>', `<!--ADSENSE--><aside class="ls-ad" aria-label="광고"><small>광고</small><ins class="adsbygoogle LETSUM_guide_banner" style="display:block;margin:0 auto" data-ad-client="${c.publisher}" data-ad-slot="${slot}" ></ins></aside><!--/ADSENSE--></main>`);
+      s = s.replace('</head>', `<!--ADSENSE--><link rel="stylesheet" href="/css/adsense.css?v=${hash}"><style>.LETSUM_bottom_banner{width:320px;max-width:100%;height:100px}@media(min-width:500px){.LETSUM_bottom_banner{width:468px;height:60px}}@media(min-width:800px){.LETSUM_bottom_banner{width:728px;height:90px}}</style><script defer src="/js/adsense.js?v=${hash}"></script><!--/ADSENSE--></head>`);
+      s = s.replace('</main>', `<!--ADSENSE--><aside class="ls-ad" aria-label="광고"><small>광고</small><ins class="adsbygoogle LETSUM_bottom_banner" style="display:block;margin:0 auto" data-ad-client="${c.publisher}" data-ad-slot="${slot}"></ins></aside><!--/ADSENSE--></main>`);
     }
     fs.writeFileSync(file,s);
   }
