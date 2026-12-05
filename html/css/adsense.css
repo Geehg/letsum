@@ -1,3 +1,4 @@
-.ls-ad{margin:64px auto;max-width:970px;min-height:300px;padding-top:16px;border-top:1px solid var(--rule2);clear:both}
-.ls-ad>small{display:block;margin-bottom:12px;color:var(--ink3);font-size:11px;text-align:center}
-.ls-ad .adsbygoogle{min-height:250px}
+/* One manual banner after the guide article, separated from navigation. */
+.ls-ad{width:100%;max-width:728px;margin:64px auto 0;padding-top:20px;border-top:1px solid var(--rule2);clear:both}
+.ls-ad>small{display:block;margin-bottom:12px;color:var(--ink3);font-size:11px;line-height:16px;text-align:center}
+@media(max-width:600px){.ls-ad{margin-top:48px}}
