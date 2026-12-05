@@ -1,0 +1,138 @@
+import {SCOPE,POSITIONS,dateRange,validateRange,previousRange,reportURL,googleJSON,loadMetadata,parseReport,positionMap,aggregate,toCSV} from './adsense-report.js?v=6d854aa6d6';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const count=n=>new Intl.NumberFormat('ko-KR').format(n);
+const percent=n=>n===null?'—':new Intl.NumberFormat('ko-KR',{style:'percent',maximumFractionDigits:2}).format(n);
+const money=(n,currency)=>new Intl.NumberFormat('ko-KR',{style:'currency',currency,maximumFractionDigits:currency==='KRW'?0:2}).format(n);
+const time=ms=>new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',dateStyle:'medium',timeStyle:'short'}).format(ms)+' KST';
+let library;
+function googleLibrary() {
+  if(window.google?.accounts?.oauth2)return Promise.resolve();
+  if(library)return library;
+  library=new Promise((resolve,reject)=>{
+    const s=document.createElement('script');s.src='https://accounts.google.com/gsi/client';s.async=true;
+    const timer=setTimeout(()=>{s.remove();reject(new Error('Google 연결 도구 응답이 늦습니다. 광고 차단 확장과 네트워크를 확인한 뒤 다시 시도해 주세요.'));},15000);
+    s.onload=()=>{clearTimeout(timer);resolve();};s.onerror=()=>{clearTimeout(timer);s.remove();reject(new Error('Google 연결 도구를 불러오지 못했습니다. 브라우저 차단 설정과 네트워크를 확인해 주세요.'));};document.head.appendChild(s);
+  }).catch(e=>{library=null;throw e;});
+  return library;
+}
+export async function mountReports(root,call) {
+  if(root.dataset.mounted)return;root.dataset.mounted='true';
+  root.innerHTML=`<div class="aa-preview-heading"><h3>광고 성과</h3><span class="aa-status" id="arConnection">Google 연결 전</span></div>
+    <p class="note">Google AdSense가 집계한 <b>letsum.app</b>의 노출수·클릭수·예상 수익입니다. 광고가 표시된 횟수이며 사이트 방문 수와는 다릅니다. 수익은 최종 지급액과 다를 수 있습니다.</p>
+    <div class="aa-toolbar"><button class="btn sm" id="arConnect" type="button" disabled>Google 읽기 전용 연결</button><button class="btn sm" id="arDisconnect" type="button" hidden>이 화면 연결 해제</button><span class="note">연결은 이 탭에서만 유지됩니다. 만료되거나 새로고침하면 다시 연결해 주세요.</span></div>
+    <p id="arStatus" class="aa-message" role="status" aria-live="polite">조회 연결을 준비하는 중…</p>
+    <form id="arForm"><fieldset id="arFields" disabled><div class="ar-filters"><label class="aa-field"><span>조회 기간</span><select id="arPeriod"><option value="today">오늘 (집계 중)</option><option value="yesterday">어제</option><option value="week" selected>최근 7일 (어제까지)</option><option value="month28">최근 28일 (어제까지)</option><option value="month">이번 달 (오늘 포함)</option><option value="custom">직접 지정</option></select></label><label class="aa-field"><span>시작일</span><input type="date" id="arStart" required></label><label class="aa-field"><span>종료일</span><input type="date" id="arEnd" required></label><button class="btn sm" type="submit">성과 조회</button><button class="btn sm" id="arRefresh" type="button">최신 집계 다시 받기</button></div></fieldset></form>
+    <p id="arMeta" class="note">기간은 AdSense 계정 시간대를 기준으로 조회합니다.</p>
+    <div id="arResult" hidden><div id="arKpis" class="ar-kpis"></div><p id="arComparison" class="note"></p><p id="arWarnings" class="aa-hint" hidden></p>
+      <div class="aa-preview-heading"><h4>위치별 성과</h4><button type="button" class="btn sm" id="arExport">CSV 내보내기</button></div>
+      <div class="ar-table-wrap" role="region" aria-label="광고 위치별 성과 표" tabindex="0"><table class="ar-table"><thead><tr><th scope="col">광고 위치 / 단위</th><th scope="col">노출수</th><th scope="col">클릭수</th><th scope="col">CTR</th><th scope="col">예상 수익</th><th scope="col">노출 RPM</th></tr></thead><tbody id="arRows"></tbody></table></div>
+      <p class="note">CTR = 클릭수 ÷ 노출수 · 노출 RPM = 노출 1,000회당 예상 수익. 같은 광고 단위를 여러 위치에서 썼다면 위치별로 나눌 수 없습니다. 현재 설정과 최근 10개 변경 이력·최초 배치를 대조하며, 미연결 단위도 합계에 포함합니다.</p>
+      <details class="ar-daily"><summary>일별 추이·상세</summary><div class="aa-toolbar"><label class="aa-field"><span>추이 지표</span><select id="arChartMetric"><option value="impressions">노출수</option><option value="clicks">클릭수</option><option value="earnings">예상 수익</option></select></label></div><div id="arChart" class="ar-chart"></div><div class="ar-table-wrap" role="region" aria-label="광고 일별 성과 표" tabindex="0"><table class="ar-table"><thead><tr><th scope="col">날짜</th><th scope="col">노출수</th><th scope="col">클릭수</th><th scope="col">CTR</th><th scope="col">예상 수익</th></tr></thead><tbody id="arDays"></tbody></table></div><p class="note">Google이 반환한 날짜만 표시합니다. 행이 없는 날짜는 0으로 채우지 않습니다.</p></details>
+    </div>
+    <details class="ar-help"><summary>연결·집계 안내</summary><p class="note">AdSense 운영 계정으로 로그인하고 <b>AdSense 데이터 보기</b>만 허용해 주세요. 토큰과 수익 보고서는 서버·브라우저 저장소에 저장하지 않고 이 탭 메모리에서만 사용합니다. 일반 방문자에게는 공개되지 않습니다. Google이 반영 중인 최근 수치는 바뀔 수 있으며, 조회 실패·집계 행 없음은 0으로 표시하지 않습니다.</p><p class="note">최초 연결 시 Google Cloud의 letsum 프로젝트에서 AdSense Management API와 승인된 JavaScript 원본 <code>https://letsum.app</code> 설정이 필요합니다. Google 연결 권한 자체를 철회하려면 <a class="linklike" href="https://myaccount.google.com/connections" target="_blank" rel="noopener noreferrer">Google 계정의 연결 관리 ↗</a>를 이용하세요.</p></details>`;
+  const $=s=>root.querySelector(s);
+  let client,token='',expires=0,metadata=null,busy=false,operation=0,abort=null,last=null;
+  const cache=new Map();
+  const status=(text,error=false)=>{$('#arStatus').textContent=text;$('#arStatus').classList.toggle('error',error);};
+  const lock=value=>{busy=value;$('#arFields').disabled=value||!token;$('#arConnect').disabled=value||!client;};
+  function clear() {
+    ++operation;abort?.abort();token='';expires=0;metadata=null;last=null;cache.clear();
+    $('#arConnection').textContent='Google 연결 전';$('#arResult').hidden=true;$('#arKpis').textContent='';$('#arRows').textContent='';$('#arDays').textContent='';$('#arChart').textContent='';$('#arDisconnect').hidden=true;$('#arMeta').textContent='기간은 AdSense 계정 시간대를 기준으로 조회합니다.';lock(false);
+  }
+  function setDates() {
+    const preset=$('#arPeriod').value;if(preset==='custom')return;
+    const range=dateRange(preset,metadata?.timeZone||'Asia/Seoul');$('#arStart').value=range.start;$('#arEnd').value=range.end;
+  }
+  function delta(current,previous,key,currency) {
+    if(!current.records||!previous?.records)return '비교 집계 없음';
+    const a=current[key],b=previous[key],diff=a-b;
+    const value=key==='earnings'?money(diff,currency):count(diff);
+    return (diff>0?'+':'')+value+(b>0?' ('+(diff>0?'+':'')+(diff/b*100).toFixed(1)+'%)':b===0&&a>0?' · 이전 기간 0':'');
+  }
+  function chart() {
+    if(!last)return;
+    const key=$('#arChartMetric').value,days=last.current.days,max=Math.max(...days.map(d=>Math.abs(d[key])),0);
+    $('#arChart').innerHTML=days.length?days.map(d=>{const value=key==='earnings'?money(d[key],last.currency):count(d[key]);return `<div class="ar-bar-row"><span>${d.date.slice(5)}</span><div class="ar-track"><i style="width:${max?Math.abs(d[key])/max*100:0}%"></i></div><span>${esc(value)}</span></div>`;}).join(''):'<p class="note">집계된 날짜가 없습니다.</p>';
+  }
+  function render(data) {
+    last=data;const {current,previous,currency,range,prior,report,settings,fetched,cached,compareError}=data,t=current.total;
+    $('#arResult').hidden=false;
+    const cards=[['노출수','impressions',n=>count(n)],['클릭수','clicks',n=>count(n)],['예상 수익','earnings',n=>money(n,currency)]];
+    $('#arKpis').innerHTML=cards.map(([label,key,format])=>`<div><span>${label}</span><strong>${t.records?esc(format(t[key])):'—'}</strong><small>${esc(delta(t,previous?.total,key,currency))}</small></div>`).join('')+`<div><span>노출 CTR</span><strong>${t.records?percent(t.ctr):'—'}</strong><small>클릭수 ÷ 노출수</small></div>`;
+    $('#arComparison').textContent=`직전 동일 기간 비교: ${prior.start} ~ ${prior.end}${compareError?' · 비교 자료 조회 실패: '+compareError:''}`;
+    $('#arMeta').textContent=`${range.start} ~ ${range.end} · ${metadata.timeZone} · 통화 ${currency} · 최근 집계 행 ${current.latestDay||'없음'} · 조회 ${time(fetched)}${cached?' · 5분 이내 조회 결과':''}`;
+    $('#arRows').innerHTML=current.groups.map(g=>{
+      const configured=settings.config.placements[g.key];
+      const unitText=g.units.length?g.units.map(u=>`${u.slot||u.id}${u.name?' · '+u.name:''}`).join(' / '):configured?.slot||'';
+      const cells=g.records?[count(g.impressions),count(g.clicks),percent(g.ctr),money(g.earnings,currency),g.rpm===null?'—':money(g.rpm,currency)]:Array(5).fill('—');
+      return `<tr><th scope="row">${esc(g.label)}<small>${esc(unitText)}</small>${!g.records?'<small>집계 행 없음</small>':''}</th>${cells.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`;
+    }).join('');
+    $('#arDays').innerHTML=current.days.map(d=>`<tr><th scope="row">${d.date}</th><td>${count(d.impressions)}</td><td>${count(d.clicks)}</td><td>${percent(d.ctr)}</td><td>${esc(money(d.earnings,currency))}</td></tr>`).join('')||'<tr><td colspan="5">선택 기간에 Google이 반환한 집계 행이 없습니다.</td></tr>';
+    const warnings=[...report.warnings];
+    if(!t.records)warnings.unshift('선택 기간에 Google이 반환한 집계 행이 없습니다. 새 광고는 집계 반영까지 시간이 걸릴 수 있습니다.');
+    if(current.groups.some(g=>/^(shared|unmapped):/.test(g.key)))warnings.push('공유·위치 변경 또는 미연결 광고 단위가 있습니다. 중복 합산하지 않고 별도 행으로 표시합니다.');
+    if(report.start&&report.end&&(report.start!==range.start||report.end!==range.end))warnings.push(`Google 응답 기준 기간: ${report.start} ~ ${report.end}`);
+    $('#arWarnings').hidden=!warnings.length;$('#arWarnings').textContent=warnings.join(' ');chart();
+  }
+  async function query(force=false) {
+    if(busy)return;
+    if(!token||Date.now()>=expires){clear();status('Google 조회 연결이 만료되었습니다. 다시 연결해 주세요.',true);return;}
+    lock(true);$('#arResult').hidden=true;status('Google의 광고 단위와 성과 보고서를 조회하고 있습니다…');
+    const op=++operation;abort?.abort();abort=new AbortController();
+    try {
+      if(!metadata||force){metadata=await loadMetadata(token,{signal:abort.signal});if(op!==operation)return;setDates();}
+      const range=validateRange($('#arStart').value,$('#arEnd').value,metadata.timeZone),prior=previousRange(range.start,range.end);
+      const settings=await call('ad-settings');if(op!==operation)return;
+      const key=range.start+':'+range.end,cached=cache.get(key);let data;
+      if(!force&&cached&&Date.now()-cached.fetched<300000)data={...cached,cached:true};
+      else {
+        const results=await Promise.allSettled([googleJSON(reportURL(range.start,range.end),token,{signal:abort.signal}),googleJSON(reportURL(prior.start,prior.end),token,{signal:abort.signal})]);
+        if(results[0].status==='rejected')throw results[0].reason;
+        const report=parseReport(results[0].value);let previousReport=null,compareError='';
+        try{if(results[1].status==='rejected')throw results[1].reason;previousReport=parseReport(results[1].value);if(previousReport.currency!==report.currency)throw new Error('비교 기간 통화가 다릅니다.');}catch(e){previousReport=null;compareError=e.message;}
+        data={report,previousReport,compareError,fetched:Date.now(),cached:false};cache.set(key,data);if(cache.size>12)cache.delete(cache.keys().next().value);
+      }
+      if(op!==operation)return;
+      const mapping=positionMap(settings,metadata.units);
+      render({...data,settings,range,prior,currency:data.report.currency,current:aggregate(data.report,mapping),previous:data.previousReport?aggregate(data.previousReport,mapping):null});
+      $('#arConnection').textContent='읽기 전용 연결됨';status('Google 집계 조회 완료. 수치는 Google의 집계·조정에 따라 변경될 수 있습니다.');
+    }catch(e){if(op!==operation)return;if(e.expired)clear();status(e.message||'보고서를 불러오지 못했습니다.',true);}
+    finally{if(op===operation)lock(false);}
+  }
+  function dirtyPeriod() {$('#arResult').hidden=true;last=null;status('기간이 바뀌었습니다. 성과 조회를 눌러 주세요.');}
+  $('#arPeriod').addEventListener('change',()=>{setDates();dirtyPeriod();});
+  for(const id of ['arStart','arEnd'])$('#'+id).addEventListener('change',()=>{$('#arPeriod').value='custom';dirtyPeriod();});
+  $('#arForm').addEventListener('submit',e=>{e.preventDefault();query();});$('#arRefresh').addEventListener('click',()=>query(true));
+  $('#arDisconnect').addEventListener('click',()=>{clear();status('이 화면의 연결과 조회 자료를 지웠습니다. Google에 부여한 권한 자체는 연결 관리에서 철회할 수 있습니다.');});
+  $('#arChartMetric').addEventListener('change',chart);
+  $('#arExport').addEventListener('click',()=>{
+    if(!last)return;
+    const {range,current,currency}=last;
+    const rows=[['사이트','시작일','종료일','시간대','통화','구분','위치/날짜','광고 단위','노출수','클릭수','CTR','예상 수익'],...current.groups.map(g=>['letsum.app',range.start,range.end,metadata.timeZone,currency,'위치',g.label,g.units.map(u=>u.slot||u.id).join(' / '),g.records?g.impressions:'',g.records?g.clicks:'',g.records?g.ctr??'':'',g.records?g.earnings:'']),...current.days.map(d=>['letsum.app',range.start,range.end,metadata.timeZone,currency,'일별',d.date,'',d.impressions,d.clicks,d.ctr??'',d.earnings])];
+    const url=URL.createObjectURL(new Blob([toCSV(rows)],{type:'text/csv;charset=utf-8'})),a=document.createElement('a');a.href=url;a.download=`letsum-ad-performance-${range.start}-${range.end}.csv`;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+  });
+  setDates();
+  async function prepare() {
+    status('Google 읽기 전용 연결을 준비하는 중…');
+    try {
+      const config=await call('ad-report-config');
+      if(!config.clientId)throw new Error('Google OAuth 클라이언트가 설정되지 않았습니다. 운영 설정을 확인해 주세요.');
+      await googleLibrary();
+      client=window.google.accounts.oauth2.initTokenClient({client_id:config.clientId,scope:SCOPE,include_granted_scopes:false,
+        callback:response=>{
+          if(!response.access_token||!window.google.accounts.oauth2.hasGrantedAllScopes(response,SCOPE)){clear();status('AdSense 데이터 보기 권한을 허용해야 성과를 조회할 수 있습니다.',true);return;}
+          const seconds=Number(response.expires_in);
+          if(!Number.isFinite(seconds)||seconds<=30){clear();status('Google 연결의 유효 시간을 확인할 수 없습니다. 다시 연결해 주세요.',true);return;}
+          token=response.access_token;expires=Date.now()+(seconds-30)*1000;metadata=null;cache.clear();$('#arDisconnect').hidden=false;lock(false);query();
+        },error_callback:()=>{lock(false);status('Google 연결 창이 닫혔거나 열리지 않았습니다. 다시 연결해 주세요.',true);}});
+      lock(false);status('AdSense 운영 계정의 읽기 전용 연결 후 성과를 조회할 수 있습니다.');
+    }catch(e){status(e.message,true);$('#arConnect').disabled=false;}
+  }
+  $('#arConnect').addEventListener('click',()=>{
+    if(!client){prepare();return;}
+    // Keep this call synchronous with the click so popup blockers do not interfere.
+    try{lock(true);client.requestAccessToken({prompt:'select_account'});}catch(e){lock(false);status('Google 연결 창을 열지 못했습니다. 팝업 허용 여부를 확인해 주세요.',true);}
+  });
+  window.addEventListener('pagehide',clear);
+  await prepare();
+}

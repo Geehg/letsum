@@ -105,3 +105,15 @@
 - 본문 폭 + 광고 폭 + 양쪽 안전 여백으로 최소 화면 폭을 계산하고, 렌더링된 좌표를 한 번 더 검사한다. 측면 광고는 본문과 함께 스크롤한다. 같은 광고를 resize/intersection으로 재요청하지 않는다.
 - 광고 단위 생성·자동 광고·Google CMP·차단 목록·수익/노출 집계·Google ads.txt 인식 상태는 AdSense에서 제어한다. 관리자에는 해당 바로가기를 제공한다. 승인/CMP 체크는 운영자가 확인한 사실을 기록하며 Google 상태를 자동 검증한 것으로 표시하지 않는다.
 - 검증: `node --test worker/tests/ad-settings.test.mjs tools/ad-loader.test.mjs`, `node tools/check_adsense.cjs`, `python3 -I tools/validate.py`.
+
+## 2026-12-05 관리자 광고 성과 조회
+
+- 관리자 광고 배너 상단 `광고 성과`: Google 읽기 전용 연결, 오늘/어제/최근 완료 7일·28일/이번 달/직접 지정(최대 93일), 직전 동일 기간 비교, 위치별 노출·클릭·CTR·예상 수익·노출 RPM, 일별 추이, CSV.
+- Google Identity Services 토큰 모델 + AdSense Management API v2. `adsense.readonly`만 요청하고 `include_granted_scopes:false`. 토큰은 모듈의 메모리에만 보관하며 서버/URL/브라우저 저장소/로그에 기록하지 않는다. 보고서도 관리자 탭 메모리에만 5분 캐시(최대 12기간)하며 연결 해제/pagehide 시 지운다. 새로고침·만료 시 운영자가 다시 연결한다. 일반 방문자 코드에는 이 모듈을 로드하지 않는다.
+- `GET /api/admin/ad-report-config`는 기존 관리자 인증 뒤 공개 OAuth client ID만 no-store로 반환한다. `ADSENSE_REPORT_CLIENT_ID`가 있으면 우선, 아니면 기존 `GOOGLE_CLIENT_ID`. 비밀 값과 보고서·토큰은 서버에 전달하지 않는다. Google API 호출은 브라우저에서 고정된 letsum 게시자 계정으로 GET만 수행한다.
+- 최초 설정: letsum Google Cloud 프로젝트에서 AdSense Management API 사용 설정 → 해당 웹 OAuth 클라이언트의 JavaScript 원본에 `https://letsum.app` 추가 → 관리자에서 AdSense 운영 계정으로 연결해 읽기 권한 동의. 기존 로그인 리디렉션·클라이언트 비밀·광고 게재 설정은 바꾸지 않는다. 신규 조회 권한 동의는 운영자 확인 후 진행한다.
+- Google `Account.timeZone.id` 기준 날짜이며 통화는 보고서 `ESTIMATED_EARNINGS` 헤더의 `currencyCode`를 사용한다. 기본값은 어제까지 7일. Google이 반환한 최신 행 날짜·실제 응답 기간·조회 시각·경고를 표시한다. 당일·최근 수익은 조정될 수 있으며 지급 확정액이 아니다.
+- 필터는 `DOMAIN_CODE==letsum.app` 및 해당 `AD_CLIENT_ID`. `DATE, AD_UNIT_ID, AD_UNIT_NAME`별 `IMPRESSIONS, CLICKS, ESTIMATED_EARNINGS`를 조회한다. 티스토리 등 다른 도메인을 합산하지 않는다. 실제 API 광고 단위 `reportingDimensionId`와 슬롯을 정확히 연결하며 이름 유사 매칭을 하지 않는다. 현재·최근 10개 설정·최초 배치 ID를 대조하고 ID 공유/위치 변경은 별도 합산 행으로 표시한다. 측면 광고의 여러 페이지 그룹은 동일 단위여서 하나로 집계된다.
+- 누락·실패·집계 행 없음은 `—`로 표시한다. 응답이 잘리면 기간 축소 안내 후 중단하며 일부만 총합으로 표시하지 않는다. 클릭은 사이트에서 별도 감지하지 않고 Google의 공식 클릭 집계를 사용한다. CSV는 스프레드시트 수식 실행 문자를 무력화한다.
+- 검증: `node --test tools/ad-report.test.mjs worker/tests/ad-settings.test.mjs tools/ad-loader.test.mjs`, `python3 -I tools/validate.py`.
+- 공식 문서: https://developers.google.com/identity/oauth2/web/guides/use-token-model , https://developers.google.com/adsense/management/reference/rest/v2/accounts.reports/generate , https://developers.google.com/adsense/management/metrics-dimensions

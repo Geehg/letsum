@@ -1,3 +1,4 @@
+import {mountReports} from './admin-ad-reports.js?v=e7f5c09166';
 import {PUBLISHER, GROUPS, LABELS, SIZES, copyDefaults, normalize, servingReason, eligible, sideMinWidth, dimensions, CONTENT_WIDTH} from './ad-settings.js?v=1';
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -19,6 +20,7 @@ export async function mount(root, call) {
     <p class="aa-intro">저장한 설정은 방문자가 페이지를 새로 열거나 새로고침할 때 적용됩니다. 이미 열린 페이지의 광고는 자동으로 새로고침하지 않습니다.</p>
     <div class="aa-toolbar"><button type="button" class="btn sm" id="aaReload">저장 설정 불러오기</button><button type="button" class="btn sm aa-danger" id="aaStop" disabled>광고 전체 즉시 중지</button><span id="aaUpdated" class="note"></span></div>
     <p id="aaMessage" class="aa-message" role="status" aria-live="polite"></p>
+    <section id="adReportsPanel" class="aa-card"></section>
     <form id="aaForm"><fieldset id="aaFields" disabled>
       <section class="aa-card"><h3>전체 운영</h3><div class="aa-checks">${check('enabled','광고 사용')}${check('siteApproved','AdSense 사이트 승인 확인')}${check('cmpPublished','Google 동의 메시지 게시 확인')}</div>
         <p class="note">승인·동의 메시지는 AdSense에서 확인한 사실을 기록하는 항목입니다. 여기서 체크해도 Google의 승인이나 동의 설정이 바뀌지는 않습니다.</p>
@@ -38,7 +40,7 @@ export async function mount(root, call) {
       <div class="aa-savebar"><span id="aaDirty">저장된 설정</span><button type="submit" class="btn blue" id="aaSave">저장 — 사이트에 반영</button></div>
     </fieldset></form>
     <details class="aa-card aa-management"><summary>백업·복원·변경 이력</summary><p class="note">가져오기·기본값·이력 복원은 편집값만 바꿉니다. 확인 후 저장해야 운영에 반영됩니다. 이전 설정 10개를 보관합니다.</p><div class="aa-toolbar"><button class="btn sm" type="button" id="aaExport" disabled>편집 설정 내보내기</button><label class="btn sm aa-import">JSON 가져오기<input id="aaImport" type="file" accept=".json,application/json" disabled></label><button class="btn sm" type="button" id="aaDefaults" disabled>초기 배치 불러오기</button></div><div id="aaHistory"></div></details>
-    <section class="aa-card aa-links"><h3>연결된 AdSense 계정</h3><p>게시자 <code>${PUBLISHER}</code></p><div class="aa-toolbar"><a class="btn sm" target="_blank" rel="noopener noreferrer" href="${account}sites">사이트 승인·ads.txt 상태</a><a class="btn sm" target="_blank" rel="noopener noreferrer" href="${account}myads/units">광고 단위 관리</a><a class="btn sm" target="_blank" rel="noopener noreferrer" href="${account}reports">수익·노출 보고서</a><a class="btn sm" target="_blank" rel="noopener noreferrer" href="/ads.txt">게시된 ads.txt</a></div><p class="note">광고 단위 생성, 자동 광고, 동의 메시지, 차단·수익 보고서는 Google AdSense에서 관리합니다. 자동 광고는 꺼진 상태로 유지하세요. 본 화면은 사이트의 수동 배너를 제어합니다.</p></section>`;
+    <section class="aa-card aa-links"><h3>연결된 AdSense 계정</h3><p>게시자 <code>${PUBLISHER}</code></p><div class="aa-toolbar"><a class="btn sm" target="_blank" rel="noopener noreferrer" href="${account}sites">사이트 승인·ads.txt 상태</a><a class="btn sm" target="_blank" rel="noopener noreferrer" href="${account}myads/units">광고 단위 관리</a><a class="btn sm" target="_blank" rel="noopener noreferrer" href="${account}reports">수익·노출 보고서</a><a class="btn sm" target="_blank" rel="noopener noreferrer" href="/ads.txt">게시된 ads.txt</a></div><p class="note">광고 단위 생성, 자동 광고, 동의 메시지, 차단 설정은 Google AdSense에서 관리합니다. 성과 보고서는 위의 광고 성과에서도 조회할 수 있습니다. 자동 광고는 꺼진 상태로 유지하세요. 본 화면은 사이트의 수동 배너를 제어합니다.</p></section>`;
   const $=s=>root.querySelector(s), form=$('#aaForm'), controls=[...form.querySelectorAll('[name]')];
   let saved=null,revision=null,history=[],busy=false;
   const message=(text,error=false)=>{$('#aaMessage').textContent=text;$('#aaMessage').classList.toggle('error',error);};
@@ -127,4 +129,5 @@ export async function mount(root, call) {
   });
   window.addEventListener('beforeunload',e=>{if(saved&&differs()){e.preventDefault();e.returnValue='';}});
   await reload();
+  mountReports($('#adReportsPanel'),call).catch(e=>{$('#adReportsPanel').textContent='성과 조회 화면을 준비하지 못했습니다. '+e.message;});
 }

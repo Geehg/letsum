@@ -439,6 +439,7 @@ async function admin(url, req, env) {
     const r = await env.DB.prepare("SELECT day, name, font, n FROM events WHERE day >= ? ORDER BY day").bind(from).all();
     return json({ from, rows: r.results, diagnostics: await failureReport(env.DB, from) });
   }
+  if (req.method === "GET" && url.pathname === "/api/admin/ad-report-config") return json({clientId:env.ADSENSE_REPORT_CLIENT_ID || env.GOOGLE_CLIENT_ID || ""},200,{"cache-control":"no-store"});
   if (req.method === "GET" && url.pathname === "/api/admin/ad-settings") return adSettingsGet(env, true);
   if (req.method === "POST" && url.pathname === "/api/admin/ad-settings") return adSettingsSave(req, env);
   if (req.method === "GET" && url.pathname === "/api/admin/site-display") return siteDisplayGet(env);
