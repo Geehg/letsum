@@ -1,0 +1,29 @@
+#adSettingsPanel{max-width:1200px;margin:0 auto}
+.aa-heading,.aa-toolbar,.aa-preview-heading,.aa-savebar,.aa-history-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.aa-heading{justify-content:space-between;margin:26px 0 16px}.aa-heading h2{font-size:28px;margin:0}.aa-heading p{margin:6px 0 0;color:var(--ink3)}
+.aa-intro,.aa-hint{padding:14px 18px;background:var(--chip,#efefe6);border-radius:8px;font-size:14px;line-height:1.7}
+.aa-status{padding:7px 14px;border:1px solid var(--rule2);border-radius:30px;font-size:13px;font-weight:700}
+.aa-toolbar{margin:12px 0}.aa-message{min-height:24px;font-size:14px;margin:12px 0}.aa-message.error{color:#b93b35}.aa-danger{color:#ac2924!important;border-color:#bc6964!important}
+#aaFields{border:0;padding:0;margin:0;min-width:0}
+.aa-card{border:1px solid var(--rule2,#d9d9d0);border-radius:10px;padding:22px;margin:18px 0;background:var(--paper,#fff)}
+.aa-card h3{font-size:18px;margin:0 0 16px}.aa-card h4{font-size:15px;margin:0 0 12px}.aa-card .note{line-height:1.7;margin:12px 0}
+.aa-card summary{font-size:17px;font-weight:700;cursor:pointer}.aa-card[open] summary{margin-bottom:16px}
+.aa-grid,.aa-placement-grid{display:grid;gap:18px}.aa-three,.aa-placement-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.aa-placement{border:1px solid var(--rule2);border-radius:8px;padding:18px}
+.aa-field{display:flex;flex-direction:column;gap:7px;min-width:0;font-size:13px;font-weight:600}
+.aa-field input,.aa-field select,.aa-field textarea{width:100%;box-sizing:border-box;min-width:0;padding:10px 12px;border:1px solid var(--rule2);border-radius:6px;background:var(--bg,#fff);color:var(--ink);font:inherit;font-weight:400;min-height:43px}
+.aa-field textarea{resize:vertical}.aa-checks{display:flex;align-items:center;gap:12px 22px;flex-wrap:wrap;margin:12px 0 18px;font-size:14px}
+.aa-check{display:inline-flex;align-items:center;gap:8px;cursor:pointer}.aa-check input{width:17px;height:17px;accent-color:var(--ink)}
+.aa-checks select{padding:7px 10px;margin-left:7px;border:1px solid var(--rule2);border-radius:6px;background:var(--bg,#fff);color:var(--ink)}
+.aa-savebar{position:sticky;bottom:12px;z-index:5;justify-content:space-between;padding:14px 18px;border:1px solid var(--rule2);border-radius:10px;background:var(--bg,#fff);box-shadow:0 4px 18px #00000012;margin:16px 0;font-size:14px}
+.aa-savebar .btn{white-space:normal}.aa-preview-heading{justify-content:space-between}.aa-preview-heading h3{margin:0}
+.aa-preview{position:relative;height:275px;border:1px solid var(--rule2);background:var(--bg,#f8f8f3);border-radius:8px;overflow:hidden}
+.aa-preview-header,.aa-preview-footer{position:absolute;left:0;right:0;display:grid;place-items:center;background:var(--chip,#ecece5);font-size:11px;color:var(--ink3)}
+.aa-preview-header{top:0;height:28px}.aa-preview-footer{bottom:0;height:28px}
+.aa-preview-body{position:absolute;top:42px;height:145px;padding:12px 6px;box-sizing:border-box;border:1px solid var(--rule2);background:var(--paper,#fff);font-size:11px;text-align:center;overflow:hidden}.aa-preview-body b{font-weight:500}.aa-preview-body span{display:block;height:5px;margin:12px 10%;background:var(--rule2)}
+.aa-preview-ad{position:absolute;display:grid;place-content:center;text-align:center;font-size:10px;line-height:1.5;background:#e4ebd7;border:1px dashed #607044;color:#344423;box-sizing:border-box}
+.aa-preview-side{top:42px}.aa-preview-bottom{top:206px;height:28px;left:50%;transform:translateX(-50%)}
+.aa-history-row{padding:12px 0;border-top:1px solid var(--rule2);justify-content:space-between;font-size:13px}.aa-import{position:relative;overflow:hidden}.aa-import input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
+.aa-links code{overflow-wrap:anywhere}.aa-links .btn{text-decoration:none}
+@media(max-width:900px){.aa-three,.aa-placement-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.aa-three,.aa-placement-grid{grid-template-columns:1fr}.aa-card{padding:16px}.aa-heading h2{font-size:24px}.aa-savebar{bottom:6px;gap:8px}.aa-savebar .btn{width:100%}.aa-toolbar{gap:8px}.aa-preview-side{font-size:9px}.aa-preview-body b{font-size:10px}}

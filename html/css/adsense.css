@@ -1,3 +1,4 @@
+.ls-ad[hidden]{display:none!important}
 /* Manual ads use reserved spaces separate from editorial content and navigation. */
 .ls-ad{width:100%;max-width:728px;margin:64px auto 0;padding-top:20px;border-top:1px solid var(--rule2);clear:both}
 .ls-ad>small{display:block;margin-bottom:12px;color:var(--ink3);font-size:11px;line-height:16px;text-align:center}

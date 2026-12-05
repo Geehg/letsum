@@ -53,6 +53,11 @@
   // ---------- 탭 ----------
   let curTab = "home";
   const loaders = {};
+  loaders.ads = async () => {
+    const panel = document.getElementById('adSettingsPanel');
+    try { const module = await import('./admin-ads.js?v=ccdd848fe2'); await module.mount(panel, call); }
+    catch (e) { panel.textContent = '광고 설정을 불러오지 못했습니다. 새로고침해 주세요. ' + e.message; }
+  };
   function tab(name) {
     curTab = name;
     $$("#tabs button").forEach((b) => b.classList.toggle("on", b.dataset.tab === name));
@@ -66,7 +71,7 @@
     $("#loginView").hidden = true; $("#loginView").style.display = "none"; $("#dashView").hidden = false;
     await loadBrandData();
     renderHome(); connect();
-    const h = location.hash.slice(1); tab(["home", "brand", "samples", "shots", "cmts", "traffic", "keywords", "monitor", "metrics", "fonts"].includes(h) ? h : "home");
+    const h = location.hash.slice(1); tab(["home", "ads", "brand", "samples", "shots", "cmts", "traffic", "keywords", "monitor", "metrics", "fonts"].includes(h) ? h : "home");
   }
 
   // ---------- 사이트 표시 설정 ----------

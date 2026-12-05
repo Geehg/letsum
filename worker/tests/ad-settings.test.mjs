@@ -1,0 +1,59 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {DatabaseSync} from 'node:sqlite';
+import worker from '../src/index.js';
+import {copyDefaults,normalize,eligible,sideMinWidth,layoutCSS} from '../../html/js/ad-settings.js';
+const origin='https://letsum.app',key='test-only-admin-credential';
+function setup(t) {
+  const db=new DatabaseSync(':memory:');db.exec('CREATE TABLE settings (key TEXT PRIMARY KEY,data TEXT NOT NULL,updated INTEGER NOT NULL)');t.after(()=>db.close());
+  const DB={prepare(sql){return{bind(...args){return{first:async()=>db.prepare(sql).get(...args),run:async()=>({meta:{changes:Number(db.prepare(sql).run(...args).changes)}})};}};}};
+  const env={DB,ADMIN_KEY:key};
+  const request=(path,init={})=>worker.fetch(new Request(origin+path,init),env);
+  const read=()=>request('/api/admin/ad-settings',{headers:{authorization:'Bearer '+key}});
+  const post=(config,revision=0,extra={})=>request('/api/admin/ad-settings',{method:'POST',headers:{origin,'content-type':'application/json',authorization:'Bearer '+key,...extra},body:JSON.stringify({config,expectedRevision:revision})});
+  return {env,request,read,post};
+}
+test('public defaults match existing placements; administrator history is private',async t=>{
+  const {request,read,post}=setup(t);
+  const r=await request('/api/ad-settings');assert.equal(r.status,200);assert.equal(r.headers.get('cache-control'),'no-store');
+  const b=await r.json();assert.deepEqual(b.config,normalize(copyDefaults()));assert.equal(b.revision,0);assert.equal(b.history,undefined);
+  assert.equal((await request('/api/admin/ad-settings')).status,401);
+  const c=copyDefaults();c.enabled=false;const s=await(await post(c)).json();assert(s.ok);assert(s.revision>0);assert.equal(s.history.length,1);
+  assert.equal((await(await request('/api/ad-settings')).json()).config.enabled,false);
+  assert.equal((await(await request('/api/ad-settings')).json()).history,undefined);
+  assert.equal((await(await read()).json()).history.length,1);
+});
+test('same-origin, auth and schema validation reject unsafe changes',async t=>{
+  const {request,post}=setup(t);
+  assert.equal((await post(copyDefaults(),0,{authorization:'Bearer wrong'})).status,401);
+  assert.equal((await post(copyDefaults(),0,{origin:'https://evil.example'})).status,403);
+  assert.equal((await request('/api/admin/ad-settings',{method:'POST',headers:{'content-type':'application/json',authorization:'Bearer '+key},body:JSON.stringify({config:copyDefaults(),expectedRevision:0})})).status,403);
+  const mutations=[c=>c.publisher='ca-pub-0000000000000000',c=>c.enabled='true',c=>c.placements.fonts.slot='<script>',c=>c.placements.side.gap=0,c=>c.placements.side.minArticle=3001,c=>c.placements.side.size='9999x9999',c=>c.bottom.marginDesktop=-1,c=>c.excludedPaths=['https://other.example/font/x.html'],c=>c.excludedPaths=['/admin.html'],c=>c.excludedPaths=Array(201).fill('/guide.html'),c=>c.startsAt='wrong',c=>{c.startsAt='2026-12-08T00:00:00Z';c.endsAt='2026-12-07T00:00:00Z';},c=>c.html='<script>'];
+  for(const mutate of mutations){const c=copyDefaults();mutate(c);assert.equal((await post(c)).status,400);}
+});
+test('compare-and-swap prevents lost concurrent updates and keeps ten restorable versions',async t=>{
+  const {read,post}=setup(t);
+  const first=await Promise.all([post(copyDefaults()),post({...copyDefaults(),enabled:false})]);
+  assert.deepEqual(first.map(r=>r.status).sort(),[200,409]);
+  let current=await(await read()).json();
+  assert.equal((await post(copyDefaults(),0)).status,409);
+  for(let i=0;i<12;i++){const c=copyDefaults();c.bottom.marginDesktop=40+i;current=await(await post(c,current.revision)).json();assert(current.ok);}
+  assert.equal(current.history.length,10);
+  const restore=current.history[4].config;
+  const result=await(await post(restore,current.revision)).json();assert.deepEqual(result.config,restore);assert(result.revision>current.revision);
+});
+test('database failure fails closed instead of returning enabled defaults',async t=>{
+  const {env,request}=setup(t);env.DB.prepare=()=>{throw new Error('offline');};assert.equal((await request('/api/ad-settings')).status,503);
+});
+test('eligibility honors gates, schedule, exact page exclusions and geometry',()=>{
+  const c=normalize(copyDefaults()),now=Date.parse('2026-12-05T06:00:00Z');
+  assert(eligible(c,'fonts','side','/font/noto-serif-kr.html',1360,now));assert(!eligible(c,'topics','side','/topics/x.html',1700,now));
+  for(const k of ['enabled','siteApproved','cmpPublished'])assert(!eligible({...c,[k]:false},'guide','bottom','/guide.html',390,now));
+  assert(!eligible({...c,startsAt:'2099-01-01T00:00:00Z'},'guide','bottom','/guide.html',390,now));
+  assert(!eligible({...c,endsAt:'2026-12-01T00:00:00Z'},'guide','bottom','/guide.html',390,now));
+  assert(!eligible({...c,excludedPaths:['/guide.html']},'guide','bottom','/guide.html',390,now));
+  const custom=copyDefaults();custom.placements.side.size='300x600';custom.placements.side.position='left';custom.placements.side.minArticle=1024;
+  assert.equal(sideMinWidth(custom,'fonts'),1636);assert(layoutCSS(custom,'fonts').includes('right:calc(100% + 32px);left:auto'));
+  assert(!eligible(custom,'fonts','side','/font/x.html',1600,now));assert(eligible(custom,'fonts','side','/font/x.html',1700,now));
+  custom.placements.fonts.mobile=false;assert(!eligible(custom,'fonts','bottom','/font/x.html',799,now));assert(eligible(custom,'fonts','bottom','/font/x.html',800,now));
+});

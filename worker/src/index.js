@@ -1,3 +1,4 @@
+import { adSettingsGet, adSettingsSave } from './ad-settings.js';
 import { scanBoard } from './scan-board.js';
 import { contact } from './contact.js';
 import { failureStatement, failureReport } from './preview-diagnostics.js';
@@ -438,6 +439,8 @@ async function admin(url, req, env) {
     const r = await env.DB.prepare("SELECT day, name, font, n FROM events WHERE day >= ? ORDER BY day").bind(from).all();
     return json({ from, rows: r.results, diagnostics: await failureReport(env.DB, from) });
   }
+  if (req.method === "GET" && url.pathname === "/api/admin/ad-settings") return adSettingsGet(env, true);
+  if (req.method === "POST" && url.pathname === "/api/admin/ad-settings") return adSettingsSave(req, env);
   if (req.method === "GET" && url.pathname === "/api/admin/site-display") return siteDisplayGet(env);
   if (req.method === "POST" && url.pathname === "/api/admin/site-display") return siteDisplaySave(req, env);
   if (req.method === "POST" && url.pathname === "/api/admin/samples") return samplesSave(req, env);
@@ -510,6 +513,7 @@ export default {
       if (p.startsWith("/api/admin/")) return await admin(url, req, env);
       if (req.method === "GET" && p === "/api/stats") return await stats(url, req, env);
       if (req.method === "GET" && p === "/api/brand") return await brandList(env);
+      if (req.method === "GET" && p === "/api/ad-settings") return await adSettingsGet(env);
       if (req.method === "GET" && p === "/api/site-display") return await siteDisplayGet(env);
       if (req.method === "GET" && p === "/api/samples") return await samplesGet(url, env);
       if (req.method === "POST" && p === "/api/like") return await like(req, env);
