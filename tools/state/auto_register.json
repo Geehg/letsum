@@ -218,8 +218,8 @@
  "hunterhogan/Integrated_code_fire_font": {
   "result": "skip",
   "why": "라이선스 NOASSERTION",
-  "pushed": "2026-11-29T23:39:02Z",
-  "checked": "2026-11-30"
+  "pushed": "2026-12-05T00:18:46Z",
+  "checked": "2026-12-07"
  },
  "xkho/presevka": {
   "result": "skip",
@@ -301,9 +301,9 @@
  },
  "lxgw/LxgwMarkerGothicKR": {
   "result": "skip",
-  "why": "별 3개(기준 15)",
-  "pushed": "2026-11-05T16:58:17Z",
-  "checked": "2026-11-09"
+  "why": "별 4개(기준 15)",
+  "pushed": "2026-12-04T10:20:16Z",
+  "checked": "2026-12-07"
  },
  "oqoz/presevka": {
   "result": "skip",
@@ -332,8 +332,8 @@
  "shake-fonts/shake-sans": {
   "result": "skip",
   "why": "별 0개(기준 15)",
-  "pushed": "2026-11-29T07:19:44Z",
-  "checked": "2026-11-30"
+  "pushed": "2026-12-01T13:04:22Z",
+  "checked": "2026-12-07"
  },
  "johunsang/hangul-handfont": {
   "result": "skip",
@@ -362,7 +362,49 @@
  "lilykwon/kr-font-skill": {
   "result": "skip",
   "why": "라이선스 MIT",
-  "pushed": "2026-11-27T07:54:37Z",
-  "checked": "2026-11-30"
+  "pushed": "2026-12-01T04:32:47Z",
+  "checked": "2026-12-07"
+ },
+ "partrita/FiraD2": {
+  "result": "skip",
+  "why": "별 5개(기준 15)",
+  "pushed": "2026-12-06T03:06:02Z",
+  "checked": "2026-12-07"
+ },
+ "shake-fonts/shake-nemo": {
+  "result": "skip",
+  "why": "별 0개(기준 15)",
+  "pushed": "2026-12-03T23:15:36Z",
+  "checked": "2026-12-07"
+ },
+ "lumpen-mya/dec-browser-sans": {
+  "result": "skip",
+  "why": "별 0개(기준 15)",
+  "pushed": "2026-12-03T06:37:06Z",
+  "checked": "2026-12-07"
+ },
+ "IrgenSlj/Confufont": {
+  "result": "skip",
+  "why": "별 0개(기준 15)",
+  "pushed": "2026-12-01T13:19:12Z",
+  "checked": "2026-12-07"
+ },
+ "ll7098ll/moa-type": {
+  "result": "skip",
+  "why": "라이선스 MIT",
+  "pushed": "2026-12-07T06:12:18Z",
+  "checked": "2026-12-07"
+ },
+ "fangquinlan/jamoweave-hangul": {
+  "result": "skip",
+  "why": "라이선스 MIT",
+  "pushed": "2026-12-04T15:19:56Z",
+  "checked": "2026-12-07"
+ },
+ "nk-mjk/design-sense": {
+  "result": "skip",
+  "why": "라이선스 MIT",
+  "pushed": "2026-12-03T04:26:06Z",
+  "checked": "2026-12-07"
  }
 }
