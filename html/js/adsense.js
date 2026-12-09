@@ -1,5 +1,7 @@
 import {normalize, eligible, layoutCSS, PAGE_GROUPS, LISTING_GROUPS, LISTING_ANCHORS, sideSettings, readAdPreference, adPrivacy} from './ad-settings.js?v=7';
 
+const SLOP=1; // CSS px tolerance for subpixel layout
+
 // Only explicit, build-approved pages contain these inert placements.
 export async function initAds({document=globalThis.document, window=globalThis.window, location=globalThis.location, navigator=globalThis.navigator, fetch=globalThis.fetch}={}) {
   if (!document || location.hostname !== 'letsum.app' || location.search || location.hash) return;
@@ -46,14 +48,16 @@ export async function initAds({document=globalThis.document, window=globalThis.w
     if(p.hidden || !visible(p)) return false;
     const space=p.querySelector('.ls-ad-space');if(!space)return false;
     const r=space.getBoundingClientRect(), width=document.documentElement.clientWidth;
-    if(!r.width||!r.height||r.left<0||r.right>width) return false;
+    // Layout is computed so a rail ends exactly at the 24px edge clearance; fractional CSS pixels
+    // (e.g. 1682.67 vs 1682) must not reject it, or the reserved space stays empty.
+    if(!r.width||!r.height||r.left<-SLOP||r.right>width+SLOP) return false;
     if(isSide(p)) {
       const parent=p.closest(LISTING_ANCHORS[group]||'main');if(!parent)return false;
       const article=parent.getBoundingClientRect();
       const review=document.querySelector('#rvSide');
-      if(review && !review.hidden) { const box=review.getBoundingClientRect(); if(box.width && r.left<box.right+24 && r.right>box.left-24) return false; }
-      if(r.left<24||r.right>width-24) return false;
-      if(sideSettings(config,group).position==='right' ? r.left<article.right+24 : r.right>article.left-24) return false;
+      if(review && !review.hidden) { const box=review.getBoundingClientRect(); if(box.width && r.left<box.right+24-SLOP && r.right>box.left-24+SLOP) return false; }
+      if(r.left<24-SLOP||r.right>width-24+SLOP) return false;
+      if(sideSettings(config,group).position==='right' ? r.left<article.right+24-SLOP : r.right>article.left-24+SLOP) return false;
     }
     return r.bottom>-300 && r.top<window.innerHeight+300;
   }
@@ -83,10 +87,17 @@ export async function initAds({document=globalThis.document, window=globalThis.w
       }
     },{rootMargin:'300px'});
     placements.forEach(p=>observer.observe(p));
-  } else {
-    placements.forEach(start);
-    window.addEventListener('scroll',()=>placements.forEach(start),{passive:true});
-  }
+  } else placements.forEach(start);
+  // The observer reports entering the viewport only once; if layout was still settling at that
+  // moment (late content, restored or instant scroll) the unit would never be requested. Re-check
+  // unstarted units on scroll, at most once per frame, until every placement has started.
+  let pending=false;
+  const retry=()=>{
+    if(pending||started.size>=placements.length) return;pending=true;
+    (window.requestAnimationFrame||(fn=>setTimeout(fn,16)))(()=>{pending=false;placements.forEach(start);});
+  };
+  window.addEventListener('scroll',retry,{passive:true});
+  window.addEventListener('load',retry);
   // Each unit is requested once; resizing never refreshes a previously requested ad.
   const refresh=()=>{visibility();placements.forEach(start);};
   window.addEventListener('resize',refresh,{passive:true});

@@ -140,3 +140,23 @@ test('ordinary detail ads disappear during auxiliary tools and resume without re
  h.bottom.rect={...h.bottom.rect,top:300,bottom:390};h.notify(h.bottom);assert.equal(h.bottom.inserted,0);
  h.overlay.open=false;h.mutate();assert.equal(h.rail.inserted,1);assert.equal(h.bottom.inserted,1);
 });
+
+test('a rail ending a fraction of a pixel past the edge clearance is still requested',async()=>{
+  const config=rightSideConfig();config.placements.home.enabled=true;config.placements.home.position='right';
+  // 1706px viewport: content 1274px centred, rail 1522.67-1682.67 against a 1682 clearance line.
+  const h=await harness({config,group:'home',width:1706});
+  h.rail.article={left:216.67,right:1490.67};h.rail.rect={...h.rail.rect,left:1522.67,right:1682.67};
+  h.notify(h.rail);assert.equal(h.rail.inserted,1);
+  const far=await harness({config,group:'home',width:1706});
+  far.rail.article={left:216.67,right:1490.67};far.rail.rect={...far.rail.rect,left:1530,right:1690};
+  far.notify(far.rail);assert.equal(far.rail.inserted,0);
+});
+
+test('a unit missed when it first intersected is requested on a later scroll',async()=>{
+  const h=await harness();h.notify(h.rail);assert.equal(h.rail.inserted,1);
+  h.notify(h.bottom);assert.equal(h.bottom.inserted,0); // still below the viewport when reported
+  h.bottom.rect={...h.bottom.rect,top:500,bottom:590};
+  h.callbacks.scroll();await new Promise(r=>setTimeout(r,40));
+  assert.equal(h.bottom.inserted,1);assert.equal(h.window.adsbygoogle.length,2);
+  h.callbacks.scroll();await new Promise(r=>setTimeout(r,40));assert.equal(h.window.adsbygoogle.length,2);
+});
