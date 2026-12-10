@@ -123,13 +123,30 @@ def load_existing():
     except Exception: return {}
 
 
+# Explicit duplicate families only. Keep the first verified ID for old links and saved fonts.
+with open(os.path.join(ROOT, "tools", "state", "font_redirects.json"), encoding="utf-8") as fp:
+    REDIRECTS = json.load(fp)
+
+
+def canonical_fonts(fonts):
+    by_id = {f["id"]: f for f in fonts}
+    for alias, target in REDIRECTS.items():
+        if alias not in by_id:
+            continue
+        if target in REDIRECTS or target not in by_id or not by_id[target].get("manualSource"):
+            raise ValueError("Missing canonical publisher font: " + target)
+        if any(by_id[alias][key] != by_id[target][key] for key in ("name", "designer", "weights")):
+            raise ValueError("Conflicting font identities: " + alias)
+    return [f for f in fonts if f["id"] not in REDIRECTS]
+
+
 def preserve_manual_sources(generated, existing):
     """Keep verified publisher sources/conditions, even when absent from Google Fonts."""
     pinned = {fid: f for fid, f in existing.items() if f.get("manualSource")}
     merged = [pinned.get(f["id"], f) for f in generated]
     seen = {f["id"] for f in merged}
     merged.extend(f for fid, f in pinned.items() if fid not in seen)
-    return merged
+    return canonical_fonts(merged)
 
 
 def main():

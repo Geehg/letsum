@@ -31,7 +31,27 @@ const assetURLs = h => h.replace(/((?:src|href)="(?:\.\.\/|\/)?)([^"?]+)\?v=[^" 
 const { TOPICS, TOPICS_EN, Q } = require("./seo_topics");
 const byPop = (a, b) => (b.pop || 0) - (a.pop || 0) || String(a.name).localeCompare(String(b.name), "ko");
 const TOPIC_LISTS = [...TOPICS.map((t) => [t, FONTS.filter(t.filter).sort(byPop)]), ...TOPICS_EN.map((t) => [t, (t.db ? FONTS_DB : FONTS_EN).filter(t.filter).sort(byPop)])].filter(([, l]) => l.length >= 3);
-const topicsOf = (f) => TOPIC_LISTS.filter(([, l]) => l.includes(f)).map(([t]) => t);
+const topicsOf = (f) => TOPIC_LISTS.filter(([, l]) => l.includes(f)).map(([t]) => t)
+  .sort((a,b) => Number(!!b.picks) - Number(!!a.picks));
+const redirects = require("./state/font_redirects.json");
+const searchPicks = TOPIC_LISTS.filter(([t]) => t.picks).map(([t, l]) => ({
+  slug:t.slug, label:t.short, queries:t.queries, suggest:t.suggest || [], ids:l.map(f=>f.id)
+}));
+const jsonData = (id, data) => '<script type="application/json" id="' + id + '">' + JSON.stringify(data).replace(/</g, "\\u003c") + '</script>';
+const searchData = kind => kind === "ko" ? jsonData("searchPicks", searchPicks) : kind === "en" ? jsonData("fontRedirects", redirects) : "";
+const searchTitles = {
+  "noto-sans-kr": "본고딕 (Noto Sans KR) 다운로드·웹폰트",
+  "noto-serif-kr": "본명조 (Noto Serif KR) 다운로드·미리보기",
+  "k-suit": "SUIT 수트 폰트 다운로드·굵기별 미리보기",
+  "k-pretendard": "프리텐다드 (Pretendard) 다운로드·웹폰트",
+  "k-kakao-small-sans": "카카오 작은글씨 다운로드·작은 크기 비교",
+  "k-heejoy": "히조이체 (HEEJOY) 손글씨 다운로드·미리보기",
+  "k-griun-semfafa": "그리운 셈빠성희 손글씨 견본·사용 제한과 배포처",
+  "k-bookend-batang": "북엔드 바탕 견본·사용 조건과 공식 배포처",
+  "k-busan-dandi-myeongjo": "부산단디명조 다운로드·굵기별 미리보기",
+  "k-busan-dandi-handwriting": "부산단디손글씨 다운로드·이용조건",
+  "k-busan-dandi-gothic": "부산단디고딕 다운로드·굵기별 미리보기"
+};
 // 비슷한 폰트(상세 페이지 아래 링크 8개) — 같은 목록(한글·영문·딩벳) 안에서 분류·태그·분위기가 겹치는 폰트.
 // 점수가 같으면 인기순이 아니라 id 해시로 고르게 섞는다(인기 폰트에만 링크가 몰리지 않고, 검색엔진이 모든 상세 페이지를 따라갈 수 있게).
 const RELATED_N = 8, RELATED_SAME_HOLDER = 3;
@@ -65,7 +85,7 @@ function page(f, en, db) {
   const faceCss = !f.webfont ? "" : Object.entries(f.webfont).map(([w, u]) => `@font-face{font-family:"${famName}";src:url("${u}") format("${((v) => /\.otf$/.test(v) ? "opentype" : /\.ttf$/.test(v) ? "truetype" : /\.woff$/.test(v) ? "woff" : "woff2")(u.split("?")[0])}");font-weight:${w};font-display:swap}`).join("");
   const allOk = LICENSE_CATS.every((c) => f.matrix[c.key] === "ok");
   const commercial = (f.matrix || {}).print === "ok" || (f.matrix || {}).web === "ok"; // 상업 이용이 원문으로 확인된 폰트만 '상업용 무료'
-  const title = `${f.name}${db ? " 딩벳" : ""} 폰트 — ${f.intro ? "견본·사용 조건" : "미리보기·라이선스"}·다운로드 | 렛섬`;
+  const title = Object.hasOwn(searchTitles, f.id) ? searchTitles[f.id] + " | 렛섬" : `${f.name}${db ? " 딩벳" : ""} 폰트 — ${f.intro ? "견본·사용 조건" : "미리보기·라이선스"}·다운로드 | 렛섬`;
   const desc = `${f.name}${f.en !== f.name ? `(${f.en})` : ""}. ${f.desc} ${f.intro ? "견본과 사용 제한" : "미리보기와 사용 조건"}을 확인하고 공식 배포처에서 다운로드하세요.`;
   const ld = { "@context": "https://schema.org", "@type": "WebPage", name: title, description: desc, url: `${SITE}/font/${f.id}.html`,
     mainEntity: { "@type": "CreativeWork", name: f.name, alternateName: [...new Set([f.en, NAMES[f.id]?.fam, NAMES[f.id]?.famEn].filter(n => n && n !== f.name))], author: { "@type": "Organization", name: f.designer }, copyrightHolder: { "@type": "Organization", name: f.holder },
@@ -103,7 +123,7 @@ function page(f, en, db) {
 <main class="wrap fp font-detail-layout">
   <nav class="crumb" aria-label="현재 위치"><a href="${home}">홈</a>${topicsOf(f)[0] ? ` › <a href="/topics/${topicsOf(f)[0].slug}.html">${esc(topicsOf(f)[0].short)}</a>` : ""} › <span>${esc(f.name)}</span></nav>
   <div class="detail-preview-editor" hidden><label for="previewText">내 문장으로 미리보기</label><input id="previewText" type="text" maxlength="200" placeholder="문장을 입력해 보세요" autocomplete="off"></div>
-  <article id="fontDetail" class="font-detail" hidden aria-label="${esc(f.name)} 상세"></article>
+  ${en ? searchData("en") : ""}<article id="fontDetail" class="font-detail" hidden aria-label="${esc(f.name)} 상세"></article>
   <section id="fontFallback">
   <p class="k">${esc(f.category)} · ${esc(f.designer)} · ${f.weightsUnknown ? "굵기 배포처 확인" : `굵기 ${f.weights.length}종`} · ${esc(f.glyphs)}</p>
   <h1>${esc(f.name)} <span style="font-family:var(--mono);font-size:16px;font-weight:500;color:var(--ink3)">${esc(f.en)}</span></h1>
@@ -138,9 +158,11 @@ ${!en && !db ? `<tr><th>한자 지원 여부</th><td>${taxonomy.hanja(f, coverag
   ${f.intro ? "" : gf || (en && f.dl && f.dl.srcName === "Google Fonts") ? `<h2>웹폰트</h2>
   <pre class="code">&lt;link href="https://fonts.googleapis.com/css2?family=${gfam}:wght@${f.weights.join(";")}&amp;display=swap" rel="stylesheet"&gt;
 font-family: ${esc(f.family)};</pre>` : `<h2>웹사이트·앱에 쓸 때</h2><p>${f.matrix.embed === "ok" ? "원 배포처에서 받은 파일을 직접 호스팅하세요(라이선스상 웹 임베딩 허용)." : f.matrix.embed === "no" ? "<b>이 폰트는 웹폰트·앱 임베딩이 허용되지 않습니다.</b> 이미지·인쇄물·영상 등 위 표에서 허용된 방식으로만 쓰세요." : "<b>웹폰트·앱 임베딩은 조건부입니다.</b> " + esc((LICENSE_INFO[f.license] || {}).note || "") + " — 직접 호스팅하기 전에 라이선스 원문을 확인하세요."} 이 페이지의 미리보기 웹폰트는 LETSUM 미리보기 전용입니다.</p>`}
-  ${(() => { const rel = relatedOf(f, db ? FONTS_DB : en ? FONTS_EN : FONTS); return rel.length ? `<h2>비슷한 폰트</h2>\n  <p class="tp-links rel-links">${rel.map((g) => `<a href="/font/${g.id}.html">${esc(g.name)} <span>${esc(g.category)}</span></a>`).join("")}</p>\n  ` : ""; })()}${topicsOf(f).length ? `<h2>이 폰트가 포함된 목록</h2>\n  <p class="tp-links">${topicsOf(f).map((t) => `<a href="/topics/${t.slug}.html">${esc(t.short)}</a>`).join("")}</p>` : ""}
   <p class="disclaimer">※ 위 사용 범위는 참고용으로, 정확한 사용 범위는 이용 전 폰트 저작권자에게 확인하시기 바랍니다. 모든 폰트의 저작권은 각 저작권자에게 있으며, 다운로드는 원 배포처로 연결합니다.</p>
 </section>
+<nav class="font-discovery" aria-label="관련 폰트와 주제">
+  ${(() => { const rel = relatedOf(f, db ? FONTS_DB : en ? FONTS_EN : FONTS); return rel.length ? `<h2>비슷한 폰트</h2>\n  <p class="tp-links rel-links">${rel.map((g) => `<a href="/font/${g.id}.html">${esc(g.name)} <span>${esc(g.category)}</span></a>`).join("")}</p>\n  ` : ""; })()}${topicsOf(f).length ? `<h2>이 폰트가 포함된 목록</h2>\n  <p class="tp-links">${topicsOf(f).map((t) => `<a href="/topics/${t.slug}.html">${esc(t.short)}</a>`).join("")}</p>` : ""}
+</nav>
 </main>
 <footer><div class="wrap"><p class="fine">LETSUM(렛섬) — 상업용 무료 ${kind} 폰트 · <a href="${home}">전체 폰트 보기</a> · <a href="/guide.html">라이선스 가이드</a> · <a href="/notice.html">저작권·라이선스 고지</a></p></div></footer>
 <script type="application/json" id="instData">${JSON.stringify((() => { const n = NAMES[f.id] || {}; const w = (n.w || {})[400] || Object.values(n.w || {})[0] || {}; return { name: f.name, fam: n.fam || "", win: w.win || "", ps: w.ps || "", gf: /fonts\.google\.com/.test(dl.page || "") }; })()).replace(/</g, "\\u003c")}</script>
@@ -170,6 +192,7 @@ const INTRO_GROUPS = {
   ko: [["분류", [["free-gothic-fonts", "고딕"], ["free-myeongjo-fonts", "명조"], ["free-handwriting-fonts", "손글씨"], ["free-display-title-fonts", "제목용"]]],
     ["분위기", [["cute-fonts", "귀여운"], ["pretty-aesthetic-fonts", "예쁜 감성"], ["retro-pixel-fonts", "레트로·픽셀"], ["calligraphy-brush-fonts", "캘리그라피"]]],
     ["용도", [["youtube-thumbnail-fonts", "유튜브 썸네일"], ["presentation-ppt-fonts", "PPT"], ["logo-bi-ci-fonts", "로고(BI/CI)"], ["free-korean-webfonts", "웹폰트"]]],
+    ["추천 모음", searchPicks.map(t => [t.slug, t.label])],
     ["캘리·서예", taxonomy.groups.map(g => [g.slug, g.name])],
     ["글자·라이선스", [["full-hangul-11172-fonts", "11,172자"], ["hanja-support-fonts", "한자"], ["old-hangul-fonts", "옛한글"], ["coding-monospace-fonts", "코딩"], ["ofl-korean-fonts", "OFL"], ["kogl-public-fonts", "공공누리"]]]],
   en: [["분류", [["english-sans-serif-fonts", "산세리프"], ["english-serif-fonts", "세리프"], ["english-script-handwriting-fonts", "필기체·손글씨"], ["english-display-logo-fonts", "제목·로고"]]],
@@ -182,7 +205,7 @@ function seoIntro(kind) {
   const sub = kind === "db" ? "아이콘·이모지·기호·바코드 · 상업용 무료 · 제작사 공식 배포본" : kind === "en" ? "상업적 이용 가능 · Google Fonts 공식 OFL·Apache · 무료 다운로드" : "상업적 이용 가능 · 라이선스 원문 확인 · 원 배포처 다운로드";
   const has = new Set(TOPIC_LISTS.map(([t]) => t.slug));
   const groups = INTRO_GROUPS[kind].map(([g, L]) => [g, L.filter(([sl]) => has.has(sl))]).filter(([, L]) => L.length);
-  return `<section class="seo-intro"><div class="wrap"><details class="si-d" open><summary><span class="si-h"><h1>${h}</h1><span class="si-sub">${sub}</span></span><span class="si-btn">주제로 보기</span></summary>`
+  return `${searchData(kind)}<section class="seo-intro"><div class="wrap"><details class="si-d" open><summary><span class="si-h"><h1>${h}</h1><span class="si-sub">${sub}</span></span><span class="si-btn">주제로 보기</span></summary>`
     + `<nav class="seo-topics si-idx" aria-label="주제별 무료 폰트">${groups.map(([g, L]) => `<div class="si-g${g === "글자·라이선스" ? " si-g-wide" : ""}"><b>${g}</b><p>${L.map(([sl, l]) => `<a href="topics/${sl}.html">${esc(l)}</a>`).join('<i aria-hidden="true">·</i>')}</p></div>`).join("")}</nav></details></div></section>`;
 }
 function seoDir(kind) {
@@ -251,7 +274,7 @@ function topicPage(t, list) {
   const others = TOPIC_LISTS.filter(([o]) => o !== t);
   const okTxt = (f) => [["print", "인쇄"], ["web", "웹"], ["video", "영상"], ["bici", "BI/CI"]].filter(([k]) => (f.matrix || {})[k] === "ok").map(([, l]) => l).join("·");
   const card = (f) => { const og = fs.existsSync(path.join(ROOT, "img/og", f.id + ".png"));
-    return `<a class="tp-card" href="../font/${f.id}.html">${og ? `<img src="../img/og/${f.id}.png" alt="${esc(f.name)} 글꼴 견본" loading="lazy" width="600" height="315">` : `<span class="tp-noimg">${esc(f.name)}</span>`}<b>${esc(f.name)}</b><span>${esc(f.category)} · ${f.weightsUnknown ? "굵기 배포처 확인" : `굵기 ${f.weights.length}종`} · ${esc(f.glyphs || "")}</span>${!t.db && !TOPICS_EN.includes(t) ? `<span title="${taxonomy.note}">${taxonomy.hanja(f, coverageData)}${taxonomy.group(f) ? " · " + taxonomy.group(f).name : ""}</span>` : ""}<span class="tp-lic">${esc(((LICENSE_INFO[f.license] || {}).short) || f.license)}${okTxt(f) ? ` · ${okTxt(f)} 가능` : ""}</span></a>`; };
+    return `<a class="tp-card" href="../font/${f.id}.html">${og ? `<img src="../img/og/${f.id}.png" alt="${esc(f.name)} 글꼴 견본" loading="lazy" width="600" height="315">` : `<span class="tp-noimg">${esc(f.name)}</span>`}<b>${esc(f.name)}</b>${t.picks ? `<span class="tp-lic">${esc(t.picks[f.id])}</span>` : ""}<span>${esc(f.category)} · ${f.weightsUnknown ? "굵기 배포처 확인" : `굵기 ${f.weights.length}종`} · ${esc(f.glyphs || "")}</span>${!t.db && !TOPICS_EN.includes(t) ? `<span title="${taxonomy.note}">${taxonomy.hanja(f, coverageData)}${taxonomy.group(f) ? " · " + taxonomy.group(f).name : ""}</span>` : ""}<span class="tp-lic">${esc(((LICENSE_INFO[f.license] || {}).short) || f.license)}${okTxt(f) ? ` · ${okTxt(f)} 가능` : ""}</span></a>`; };
   const ld = [{ "@context": "https://schema.org", "@type": "CollectionPage", name: t.title(n), description: t.desc(n), url, inLanguage: "ko",
       mainEntity: { "@type": "ItemList", numberOfItems: n, itemListElement: list.slice(0, 100).map((f, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE}/font/${f.id}.html`, name: f.name })) } },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "LETSUM", item: SITE + "/" }, { "@type": "ListItem", position: 2, name: t.short, item: url }] }];
@@ -285,7 +308,7 @@ ${ld.map((x) => `<script type="application/ld+json">${JSON.stringify(x)}</script
   <p class="tp-go"><a class="btn" href="../${t.db ? "dingbat/" : TOPICS_EN.includes(t) ? "en/" : ""}?topic=${t.slug}">메인 화면에서 이 목록 보기 →</a><span class="note">내 문장으로 미리보기·비교·필터를 함께 쓸 수 있습니다</span></p>
 ${t.slug === 'calligraphy-brush-fonts' || taxonomy.groups.some(g => g.slug === t.slug) ? `<nav class="tp-links" aria-label="캘리그라피 세부 분류"><a href="calligraphy-brush-fonts.html">전체 붓글씨</a>${taxonomy.groups.map(g => `<a href="${g.slug}.html">${g.name}</a>`).join('')}</nav><p class="note">${taxonomy.note}</p>` : ''}
   <p class="lead" data-ui-editorial>${esc(t.lead)}</p>
-  <p class="note">라이선스 원문 대조 · 다운로드는 원 배포처로 연결 · 목록 갱신 ${today} · 견본 이미지를 누르면 상세 정보와 내 문장 미리보기로 갑니다.</p>
+${t.source ? `  <p class="tp-links"><a href="${esc(t.source[0])}">${esc(t.source[1])} →</a></p>\n` : ""}  <p class="note">라이선스 원문 대조 · 다운로드는 원 배포처로 연결 · 목록 갱신 ${today} · 견본 이미지를 누르면 상세 정보와 내 문장 미리보기로 갑니다.</p>
   <div class="tp-grid">${list.map(card).join("")}</div>
   <h2>자주 묻는 질문</h2>
   <div class="tp-faq">${t.faq.map((k) => `<div><h3>${esc(Q[k][0])}</h3><p>${esc(Q[k][1])}</p></div>`).join("")}</div>
@@ -363,7 +386,7 @@ fs.writeFileSync(path.join(ROOT, "data", "topics.json"), JSON.stringify(Object.f
 }
 fs.mkdirSync(path.join(ROOT, "topics"), { recursive: true });
 TOPIC_LISTS.forEach(([t, l]) => fs.writeFileSync(path.join(ROOT, "topics", t.slug + ".html"), topicPage(t, l)));
-const fontDirectoryUrls = require("./build_font_directory.cjs").build({root: ROOT, site: SITE, groups: [["ko", "한글", FONTS], ["en", "영문", FONTS_EN], ["dingbat", "딩벳", FONTS_DB]]});
+const fontDirectoryUrls = require("./build_font_directory.cjs").build({root: ROOT, site: SITE, picks:searchPicks, groups: [["ko", "한글", FONTS], ["en", "영문", FONTS_EN], ["dingbat", "딩벳", FONTS_DB]]});
 const urls = [...fontDirectoryUrls, `${SITE}/contact.html`, `${SITE}/about.html`, `${SITE}/`, `${SITE}/en/`, `${SITE}/multilingual/`, `${SITE}/dingbat/`, `${SITE}/symbols.html`, `${SITE}/guide.html`, `${SITE}/font-extractor.html`, `${SITE}/subset.html`, `${SITE}/notice.html`, ...FONTS.map((f) => `${SITE}/font/${f.id}.html`), ...FONTS_EN.map((f) => `${SITE}/font/${f.id}.html`), ...FONTS_DB.map((f) => `${SITE}/font/${f.id}.html`), ...TOPIC_LISTS.map(([t]) => `${SITE}/topics/${t.slug}.html`)];
 fs.writeFileSync(path.join(ROOT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${u}</loc></url>`).join("\n")}\n</urlset>\n`);
 // robots.txt: 검색엔진·링크 미리보기는 허용, AI 학습용 수집기·대량 수집 봇은 금지.
@@ -438,4 +461,18 @@ require("node:child_process").execFileSync(process.execPath, [path.join(__dirnam
   const xml = fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8");
   const entries = [...xml.matchAll(/<url><loc>https:\/\/letsum\.app\/fonts?\/[^<]*<\/loc>[\s\S]*?<\/url>/g)].map(m => m[0]);
   fs.writeFileSync(path.join(ROOT, "sitemap-fonts.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries.join("\n")}\n</urlset>\n`);
+}
+
+// A legacy bookmark should resolve even with JS disabled, without introducing a second indexable page.
+for (const [alias, id] of Object.entries(redirects)) {
+  const f = FONTS_EN.find(font => font.id === id);
+  if (!/^e-[a-z0-9-]+$/.test(alias) || !f || FONTS_EN.some(font => font.id === alias) || Object.hasOwn(redirects,id))
+    throw new Error("Invalid English font redirect: " + alias);
+  const url = SITE + "/font/" + id + ".html";
+  fs.writeFileSync(path.join(out, alias + ".html"), `<!doctype html><html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(f.name)} 상세 페이지로 이동 | 렛섬</title>
+<link rel="canonical" href="${url}"><meta http-equiv="refresh" content="0;url=${url}">
+</head><body><a href="${url}">${esc(f.name)} 상세 페이지로 이동</a></body></html>
+`);
 }

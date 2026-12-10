@@ -1,7 +1,7 @@
 // Readable, paginated font directory. Every detail page has a normal HTML link.
 const fs = require('node:fs'), path = require('node:path');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-exports.build = ({root, site, groups}) => {
+exports.build = ({root, site, groups, picks=[]}) => {
   const dir = path.join(root, 'fonts'); fs.mkdirSync(dir, {recursive:true});
   const home = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   const rooted = html => html.replace(/\b(href|src|action)="(?![a-z]+:|\/|#)([^"]+)"/gi, (_,attr,url) => `${attr}="/${url}"`);
@@ -20,7 +20,8 @@ exports.build = ({root, site, groups}) => {
     fs.writeFileSync(path.join(dir,file),`<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} | 렛섬</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:type" content="website"><meta property="og:image" content="${site}/img/og-main.png"><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/css/style.css?v=98"><style>${style}</style><script type="application/ld+json">${JSON.stringify(ld).replace(/</g,'\\u003c')}</script></head><body>${header}<main class="wrap font-directory"><nav class="crumb" aria-label="현재 위치"><a href="/">렛섬</a> › ${file==='index.html'?'폰트 이름 목록':'<a href="/fonts/">폰트 이름 목록</a>'}</nav><h1>${esc(title)}</h1><p class="fd-lead">${esc(desc)}</p>${body}</main>${footer}<script src="/js/common.js?v=1" defer></script></body></html>`);
   };
   const nav = `<nav class="fd-groups" aria-label="폰트 언어별 목록">${chunks.map(g=>`<a href="${href(g,0)}">${g.label} ${g.total.toLocaleString()}종</a>`).join('')}</nav>`;
-  write('index.html','폰트 이름으로 찾기','한글·영문·딩벳 폰트를 이름순으로 찾아보세요. 상세 페이지에서 견본, 설치 이름, 사용 조건과 공식 다운로드를 확인할 수 있습니다.',nav+chunks.map(g=>`<section class="fd-section"><h2>${g.label} 폰트 ${g.total.toLocaleString()}종</h2><p>페이지당 최대 100종 · 이름순</p>${pageLinks(g)}</section>`).join(''));
+  const topics = `<nav class="fd-groups" aria-label="추천 글꼴 모음">${picks.map(t=>`<a href="/topics/${t.slug}.html">${esc(t.label)}</a>`).join('')}</nav>`;
+  write('index.html','폰트 이름으로 찾기','한글·영문·딩벳 폰트를 이름순으로 찾아보세요. 상세 페이지에서 견본, 설치 이름, 사용 조건과 공식 다운로드를 확인할 수 있습니다.',nav+topics+chunks.map(g=>`<section class="fd-section"><h2>${g.label} 폰트 ${g.total.toLocaleString()}종</h2><p>페이지당 최대 100종 · 이름순</p>${pageLinks(g)}</section>`).join(''));
   for(const g of chunks) g.pages.forEach((fonts,i)=> {
     const title = `${g.label} 폰트 이름 목록 ${i+1}/${g.pages.length}`;
     const range = `${fonts[0].name}부터 ${fonts.at(-1).name}까지`;

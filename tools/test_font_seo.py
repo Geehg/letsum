@@ -5,12 +5,13 @@ import xml.etree.ElementTree as ET,json,collections,subprocess
 r=Path(__file__).resolve().parents[1]/'html'
 class Page(HTMLParser):
  def __init__(self,s):
-  super().__init__();self.links=[];self.canonical=[];self.robots=[];self.jsonld=[];self.titles=[];self.title=False;self.ld=False;self.buf='';self.h1=0;self.feed(s)
+  super().__init__();self.links=[];self.refresh=[];self.canonical=[];self.robots=[];self.jsonld=[];self.titles=[];self.title=False;self.ld=False;self.buf='';self.h1=0;self.feed(s)
  def handle_starttag(self,t,a):
   a=dict(a)
   if t=='a' and a.get('href'):self.links.append(a['href'])
   if t=='link' and a.get('rel')=='canonical':self.canonical.append(a.get('href'))
   if t=='meta' and a.get('name')=='robots':self.robots.append(a.get('content',''))
+  if t=='meta' and (a.get('http-equiv') or '').lower()=='refresh':self.refresh.append(a.get('content'))
   if t=='h1':self.h1+=1
   if t=='title':self.title=True;self.buf=''
   if t=='script' and a.get('type')=='application/ld+json':self.ld=True;self.buf=''
@@ -20,15 +21,26 @@ class Page(HTMLParser):
   if t=='title' and self.title:self.titles.append(self.buf);self.title=False
   if t=='script' and self.ld:self.jsonld.append(json.loads(self.buf));self.ld=False
 xml=ET.parse(r/'sitemap.xml');urls=[n.text for n in xml.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')];errors=[];titles=collections.defaultdict(list);docs={}
+aliases=json.loads((r.parent/'tools/state/font_redirects.json').read_text())
+def detail(fid):return 'https://letsum.app/font/'+fid+'.html'
+redirects={detail(alias):detail(fid) for alias,fid in aliases.items()}
 for d in ['font','fonts']:
  for f in (r/d).glob('*.html'):
-  rel=str(f.relative_to(r));url='https://letsum.app/'+(rel[:-10] if rel.endswith('index.html') else rel);p=Page(f.read_text());docs[url]=p
+  rel=str(f.relative_to(r));url='https://letsum.app/'+(rel[:-10] if rel.endswith('index.html') else rel);p=Page(f.read_text())
+  if url in redirects:
+   target=redirects[url]
+   if p.canonical!=[target] or p.refresh!=['0;url='+target] or p.links!=[target] or url in urls:errors.append([rel,'invalid redirect'])
+   continue
+  if p.refresh:errors.append([rel,'unexpected redirect'])
+  docs[url]=p
   if p.canonical!=[url]:errors.append([rel,'canonical',p.canonical])
   if any('noindex' in n for n in p.robots):errors.append([rel,'noindex'])
   if url not in urls:errors.append([rel,'missing sitemap'])
   if len(p.titles)!=1 or p.h1!=1:errors.append([rel,'title/h1'])
   if not p.jsonld:errors.append([rel,'missing JSON-LD'])
   for title in p.titles:titles[title].append(rel)
+for alias,target in redirects.items():
+ if not (r/urlparse(alias).path[1:]).is_file() or target not in docs:errors.append([alias,'missing redirect or target'])
 for title,paths in titles.items():
  if len(paths)>1:errors.append(['duplicate title',title,paths])
 # Every font must be reachable from directory hub using visible, ordinary links in <=2 hops.
@@ -42,6 +54,19 @@ fonturls=[u for u in docs if '/font/' in u]
 for u in fonturls:
  if u not in seen or seen[u]>2:errors.append([u,'not reachable within 2 links',seen.get(u)])
 home=Page((r/'index.html').read_text())
+# Validate real navigation, named collections and recommendations on JS-enabled details.
+topics=json.loads((r/'data/topics.json').read_text())
+for slug in ['human-myeongjo-alternatives','baemin-fonts','small-korean-ui-fonts','busan-dandi-fonts']:
+ url='https://letsum.app/topics/'+slug+'.html'
+ p=Page((r/'topics'/(slug+'.html')).read_text())
+ if p.canonical!=[url] or p.h1!=1 or not p.jsonld or urls.count(url)!=1:errors.append([slug,'topic metadata'])
+ for parent in (home,docs[hub]):
+  if url not in [urljoin(hub if parent is docs[hub] else 'https://letsum.app/',v) for v in parent.links]:errors.append([slug,'topic not linked'])
+ ids=topics[slug]['ids']
+ if len(ids)<3 or len(ids)!=len(set(ids)):errors.append([slug,'invalid choices'])
+ for fid in ids:
+  target=detail(fid)
+  if target not in docs or target not in [urljoin(url,v) for v in p.links] or url not in [urljoin(target,v) for v in docs[target].links]:errors.append([slug,fid,'missing reciprocal link'])
 if '/fonts/' not in home.links:errors.append(['home missing directory link'])
 # User-requested hidden Korean footer toggle remains hidden.
 if 'data-korean-font-directory hidden' not in (r/'index.html').read_text():errors.append(['Korean footer toggle visibility regressed'])

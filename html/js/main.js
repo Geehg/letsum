@@ -232,9 +232,12 @@
     sort: "released", text: DB ? "" : curSample.t, size: DB ? 44 : EN ? 60 : 30, weight: 400, inv: false, pair: false,
     view: "feed", ctx: "thumb",
   };
-  const favs = new Set(LS("fm_favs", []));
+  // Generated from the same verified records as the topic pages and sitemaps.
+  const redirects = JSON.parse($("#fontRedirects")?.textContent || "{}");
+  const currentId = id => Object.prototype.hasOwnProperty.call(redirects, id) ? redirects[id] : id;
+  const favs = new Set(LS("fm_favs", []).map(currentId));
   const CMP_KEY = 'ls_compare_' + (DB ? 'db' : EN ? 'en' : 'ko');
-  const cmp = new Set((() => { try { return JSON.parse(sessionStorage.getItem(CMP_KEY) || '[]').filter(id => FONTS.some(f => f.id === id)).slice(0,4); } catch (_) { return []; } })());
+  const cmp = new Set((() => { try { return JSON.parse(sessionStorage.getItem(CMP_KEY) || '[]').map(currentId).filter(id => FONTS.some(f => f.id === id)).slice(0,4); } catch (_) { return []; } })());
   const detect = {}; // id → { old: bool, hanja: bool } 자동 검출 결과
   const coverage = {}; // id → 누락 글자 배열 (현재 문장 기준)
 
@@ -379,6 +382,16 @@
     });
   });
 
+  const searchPicks = JSON.parse($("#searchPicks")?.textContent || "[]");
+  const pickKey = q => nk(q).replace(/^#/, "").replace(/[+*]+$/, "").replace(/^(?:상업용)?무료/, "").replace(/^(?:한글)(?=작은|모바일)/, "").replace(/(?:무료)?(?:폰트|글꼴|서체)$/, "");
+  const picksByKey = new Map(), suggestionsByKey = new Map();
+  for (const t of searchPicks) {
+    t.ids = new Set(t.ids);
+    for (const term of t.queries) picksByKey.set(pickKey(term), t);
+    // A bundled font is never treated as the name of a free family.
+    for (const term of t.suggest) suggestionsByKey.set(pickKey(term), t);
+  }
+
   const latinSearchLinks = new Map([
     ["courgette", "Courgette"], ["courgettefont", "Courgette"],
     ["pacifico", "Pacifico"], ["pacificoregular", "Pacifico"], ["pacificoregular*", "Pacifico"],
@@ -421,10 +434,11 @@
     return /[가-힣]/.test(out) ? out : "";
   }
   // 굵기·확장자·'체/폰트' 같은 덧붙은 말을 떼어 낸 검색어(온글잎 아라라체 regular → 온글잎 아라라)
-  const relax = (q) => String(q).replace(/(extra|ultra|semi|demi)?\s?(thin|light|regular|normal|book|medium|bold|heavy|black)|italic|otf|ttf|woff2?/gi, " ")
+  const relax = (q) => String(q).replace(/^#|[*+]+$/g, "").replace(/(extra|ultra|semi|demi)?\s?(thin|light|regular|normal|book|medium|bold|heavy|black)|italic|otf|ttf|woff2?/gi, " ")
     .replace(/레귤러|볼드|라이트|미디엄|상업용|무료/g, " ").replace(/(폰트|글꼴|서체|fonts?)\s*$/i, "").replace(/\s+/g, " ").trim().replace(/체$/, "").trim();
   // 같은 뜻 다른 말 → 사이트 분류·태그 이름
-  const SYN = [[/^(필기체|필기|손글씨체|손글씨폰트|손편지체|handwriting|script)$/, "손글씨"], [/^(바탕|바탕체|명조체|세리프|serif)$/, "명조"], [/^(돋움|돋움체|고딕체|산세리프|sans|sansserif)$/, "고딕"],
+  const SYN = [[/^(노토산스|노토산스kr|노토산스한글)$/, "본고딕"], [/^(노토세리프|노토세리프kr)$/, "본명조"],
+    [/^동햐독도체?$/, "동해독도"], [/^picxel$/, "픽셀"], [/^(필기체|필기|손글씨체|손글씨폰트|손편지체|handwriting|script)$/, "손글씨"], [/^(바탕|바탕체|명조체|세리프|serif)$/, "명조"], [/^(돋움|돋움체|고딕체|산세리프|sans|sansserif)$/, "고딕"],
     [/^(고어|옛글|옛글자|옛한글체|아래아|중세국어)$/, "옛한글"], [/^(날카로운|샤프|sharp|각진체|각진글씨|각진고딕)$/, "각진"], [/^(둥근체|라운드|round|rounded|동글|동글체)$/, "둥근"],
     [/^(도트|도트체|8비트|비트맵|pixel)$/, "픽셀"], [/^(코딩|코딩용|mono|monospace|모노)$/, "고정폭"], [/^(궁서체)$/, "궁서"], [/^(귀여운체|귀염|큐트|cute)$/, "귀여운"], [/^(굵은체|두꺼운|헤비)$/, "굵은"], [/^(얇은|가는체)$/, "가는"]];
   const synOf = (q) => { const k = nk(q); const hit = SYN.find(([rx]) => rx.test(k)); return hit ? hit[1] : ""; };
@@ -454,12 +468,25 @@
     return simIdx.map(({ f, vs }) => ({ f, s: Math.max(...vs.map(([v, g]) => dice(gq, g) + (v.includes(key) || key.includes(v) && v.length >= 4 ? 0.25 : 0))) }))
       .filter((x) => x.s >= 0.5).sort((a, b) => b.s - a.s || (a.f.intro ? 1 : 0) - (b.f.intro ? 1 : 0) || b.f.pop - a.f.pop).slice(0, limit).map((x) => x.f);
   }
+  function scannerIntent(q) {
+    const key = nk(q);
+    if (/^(?:이미지|사진|캡처|캡쳐)?(?:로|에서|속)?(?:한글)?(?:폰트|글씨체|글꼴|서체)(?:찾기|검색|인식|판별|찾아줘)$/.test(key) || /^(이미지|사진)(폰트|글꼴)$/.test(key)) return "image";
+    if (/^(?:pdf|psd|pptx?|hwpx|docx|파일|문서)(?:에서|속)?(?:폰트|서체|글꼴)(?:확인|검색|추출|찾기|분석)?$/.test(key) || /^(폰트스캐너|폰트추출기)$/.test(key)) return "file";
+    return "";
+  }
   function searchAssist(list) {
     const q = state.q; if (!q || isChoQuery(q)) return "";
     const uiEn = /^en/.test(document.documentElement.lang || ""); const T = (ko, en) => (uiEn ? en : ko); // 화면 언어(한국어/English 버튼) 기준
     let html = "";
     if (state.qUsed) html += `<div class="sq-note">${T(`‘${esc(q)}’(으)로는 찾은 폰트가 없어 <b>‘${esc(state.qUsed)}’</b>(으)로 찾은 결과입니다.`, `No fonts matched “${esc(q)}”, so these are results for <b>“${esc(state.qUsed)}”</b>.`)}</div>`;
     const bundle = BUNDLE_GUIDANCE.find((r) => r.rx.test(nk(q)));
+    if (scannerIntent(q)) {
+      const image = scannerIntent(q) === "image";
+      const text = image ? T("이미지로 한글 폰트 찾기 (베타)", "Find a Korean font from an image (beta)") : T("파일에서 사용한 글꼴 확인하기", "Check fonts used in a file");
+      html += `<div class="sq-note"><a href="/font-extractor.html#${image ? "image-finder" : "formats-title"}"><b>${text} →</b></a></div>`;
+    }
+    const pick = picksByKey.get(pickKey(q)) || suggestionsByKey.get(pickKey(q));
+    if (pick) html += `<div class="sq-note"><a href="/topics/${esc(pick.slug)}.html"><b>${esc(pick.label)}</b> · ${pick.ids.size}${T("종 비교와 사용 조건 보기 →", " fonts · Compare and check usage terms →")}</a></div>`;
     const rule = paidRule(q);
     const notice = SEARCH_NOTICES.find((r) => r.rx.test(nk(q)));
     if (!list.length && !rule && notice) html += `<div class="sq-note"><b>${T("이용조건 확인 중", "License not verified")}</b> · ${esc(uiEn ? notice.note_en || notice.note : notice.note)}</div>`;
@@ -499,7 +526,7 @@
         <p class="font-alt-note">${T("상업 이용 가능한 OFL 검증 폰트입니다. 파일 재배포 시 저작권·라이선스 고지를 유지하고, 수정본은 예약 글꼴 이름 조건을 확인하세요. 교체 후 글자 지원·줄바꿈·굵기를 확인하세요.", "Verified OFL fonts allow commercial use. Keep copyright and license notices when redistributing files and check reserved font names for modified versions. Check glyph coverage, line breaks and weights after replacement.")}</p>
       </section>`;
     }
-    if (!list.length && !rule) {
+    if (!list.length && !rule && !scannerIntent(q) && !suggestionsByKey.has(pickKey(q))) {
       const sims = similarFonts(q);
       const toks = tokensOf(relax(q) || q).map((t) => synOf(t) || t).filter((t) => filterBy(t.toLowerCase()).length);
       if (toks.length >= 2) html += `<div class="sq-sugg"><p>${T("낱말을 모두 갖춘 폰트는 없어요. 하나씩 찾아 보세요.", "No font matches every word. Try them one at a time.")}</p><div class="sq-chips">${toks.map((t) => `<button class="fbtn" data-sq="${esc(t)}">${esc(t)} <small>${filterBy(t.toLowerCase()).length}</small></button>`).join("")}</div></div>`;
@@ -720,6 +747,7 @@
     return sortList(list);
   }
   function filterBy(q) {
+    const key = nk(q), pick = q && picksByKey.get(pickKey(q));
     return FONTS.filter((f) => {
       if (state.only && !state.only.has(f.id)) return false;
       if (state.cat !== "전체" && f.category !== state.cat) return false;
@@ -733,6 +761,9 @@
       if (state.coverOnly && covState[f.id] !== "ok") return false;
       if (state.liveOnly && f.intro) return false; // 확인 중·확인 불가는 '지원'으로 치지 않는다
       if (q) {
+        if (q === f.id || pick?.ids.has(f.id)) return true;
+        if (!LAT && /^(?:한자|한자지원)(?:폰트|서체|글꼴)?(?:찾기)?$/.test(key)) return FontTaxonomy.hanja(f, covData) === "한자 지원";
+        if (!LAT && key === "가는" && f.weights.some(w => w <= 300) && !f.weightsUnknown && !f.intro) return true;
         if (isChoQuery(q)) { if (!choseong(f.name).includes(q.replace(/ /g, ""))) return false; }
         else { const hay = (f.name + " " + f.en + " " + f.designer + " " + f.tags.join(" ") + " " + f.mood.join(" ")).toLowerCase(); if (!FontTaxonomy.matches(f, q) && !hay.includes(q) && !(nk(q).length >= 2 && ((nameIdx[f.id] || "").includes(nk(q)) || (f.searchAliases || []).some((a) => nk(a) === nk(q)) || nk(f.name + f.en).includes(nk(q)) || nk((f.holder || "") + f.name).includes(nk(q))))) return false; }
       }
@@ -1180,7 +1211,8 @@
     const hits = state.q && !isChoQuery(state.q) ? list.slice(0, 3).map((f) => [f, nameHit(f, state.q)]).filter(([f, h]) => h && !(f.name + f.en).toLowerCase().includes(state.q.toLowerCase())) : [];
     const hitBar = hits.length ? `<div class="name-hit">${hits.map(([f, h]) => `<p><span class="nh-k">${esc(h.lab)}</span> <code>${esc(h.val)}</code> → <button class="linklike" data-open="${f.id}"><b>${esc(f.name)}</b>${h.w ? ` ${WN[h.w] || h.w}(${h.w})` : ""}</button></p>`).join("")}<small>프로그램에 보이는 이름이 LETSUM 표기와 달라도 찾아 드려요.</small></div>` : "";
     const assist = append ? "" : searchAssist(list);
-    if (!list.length) mount.innerHTML = assist + `<div class="empty">조건에 맞는 폰트가 없습니다. 필터를 줄여 보세요.${state.q ? `<br><small>포토샵 '글꼴 누락' 창의 이름은 하이픈(-) 앞부분만 넣어 보세요. ${/^en/.test(document.documentElement.lang || "") ? "" : `찾는 무료 폰트가 아직 없다면 <a href="submit.html">등록을 제보</a>해 주세요.`}</small>` : ""}</div>`;
+    if (!list.length && assist && (scannerIntent(state.q) || suggestionsByKey.has(pickKey(state.q)))) mount.innerHTML = assist;
+    else if (!list.length) mount.innerHTML = assist + `<div class="empty">조건에 맞는 폰트가 없습니다. 필터를 줄여 보세요.${state.q ? `<br><small>포토샵 '글꼴 누락' 창의 이름은 하이픈(-) 앞부분만 넣어 보세요. ${/^en/.test(document.documentElement.lang || "") ? "" : `찾는 무료 폰트가 아직 없다면 <a href="submit.html">등록을 제보</a>해 주세요.`}</small>` : ""}</div>`;
     else if (state.view === "list") mount.innerHTML = part.map(rowHTML).join("") + more;
     else if (state.view === "grid") mount.innerHTML = `<div class="grid">${part.map(cardHTML).join("")}</div>` + more;
     else if (state.view === "feed") {
@@ -1236,7 +1268,7 @@
   // 주제 바로가기(홈 소개 아래 칩): 다른 페이지로 가지 않고 이 화면에서 그 주제 목록만 거른다. 주소 ?topic=<slug>로 새로고침·공유해도 유지.
   // 칩의 href(/topics/…)는 검색엔진용 소개 페이지 그대로 둔다(스크립트가 클릭만 가로챔).
   let TOPIC_DATA = null;
-  const topicLoad = () => TOPIC_DATA ? Promise.resolve(TOPIC_DATA) : fetch("data/topics.json").then((r) => (r.ok ? r.json() : {})).then((j) => (TOPIC_DATA = j)).catch(() => ({}));
+  const topicLoad = () => TOPIC_DATA ? Promise.resolve(TOPIC_DATA) : fetch("data/topics.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : {})).then((j) => (TOPIC_DATA = j)).catch(() => ({}));
   function topicTextBack() { // 주제를 해제하면, 주제 문장을 그대로 쓰고 있을 때만 원래 문장으로 되돌린다
     if (topicLines && topicLines.lines.includes(sampleText) && beforeTopic != null) {
       sampleText = beforeTopic;
@@ -1270,6 +1302,7 @@
   document.addEventListener("click", (e) => {
     const a = e.target.closest(".seo-topics a"); if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
     const m = (a.getAttribute("href") || "").match(/topics\/([\w-]+)\.html/); if (!m) return;
+    if (searchPicks.some(t => t.slug === m[1])) return; // Curated comparisons have their own reading guides.
     e.preventDefault(); applyTopic(m[1], true);
   });
   function removeFilter(k) {
@@ -1854,7 +1887,7 @@ import "@fontsource/${f.id}/400.css";</pre>
   }).observe(overlay, { attributes: true, attributeFilter: ["class"] });
   function closeModal() { if (!DETAIL_ID) rvUnmount && rvUnmount(); overlay.classList.remove("open"); modal.replaceChildren(); trimFaces(); try { if (location.hash.startsWith("#f=")) history.replaceState(null, "", location.pathname); } catch (e) {} }
   // 폰트별 정적 페이지(font/<id>.html)와 공유 링크에서 #f=<id>로 들어오면 바로 상세를 연다
-  function openFromHash() { const m = location.hash.match(/^#f=([\w-]+)/); if (m && FONTS.some((x) => x.id === m[1])) openDetail(m[1]); }
+  function openFromHash() { const m = location.hash.match(/^#f=([\w-]+)/); if (m && FONTS.some((x) => x.id === currentId(m[1]))) openDetail(currentId(m[1])); }
   window.addEventListener("hashchange", openFromHash);
   overlay.addEventListener("click", (e) => { if (e.target === overlay) closeModal(); });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
@@ -2178,6 +2211,7 @@ import "@fontsource/${f.id}/400.css";</pre>
   }
   const PK = "ls_projects";
   let projects = LS(PK, []);
+  if (EN) for (const p of projects) for (const item of p.items || []) item.id = currentId(item.id);
   const saveProjects = () => save(PK, projects);
   const newProject = (name) => { const p = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 5), name: name || `새 폴더 ${projects.length + 1}`, created: Date.now(), updated: Date.now(), text: state.text, items: [] }; projects.unshift(p); saveProjects(); return p; };
   function addToProject(p, ids) {
@@ -2299,7 +2333,7 @@ import "@fontsource/${f.id}/400.css";</pre>
   function openSharedFromHash() {
     const m = location.hash.match(/^#p=([\w-]+)/); if (!m) return;
     let j; try { j = JSON.parse(unb64u(m[1])); } catch (e) { return; }
-    const ids = (Array.isArray(j.i) ? j.i : []).filter((x) => Array.isArray(x) && FONTS.some((f) => f.id === x[0])).slice(0, 60);
+    const ids = (Array.isArray(j.i) ? j.i : []).filter(Array.isArray).map(([id, note]) => [currentId(id), note]).filter(([id]) => FONTS.some(f => f.id === id)).slice(0, 60);
     modal.className = "modal proj";
     modal.innerHTML = `<button class="x" id="mx" aria-label="닫기">×</button>
       <div class="m-head"><h2>공유받은 폰트 모음</h2><span class="en">${esc(String(j.n || "").slice(0, 40))}</span></div>
