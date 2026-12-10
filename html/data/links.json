@@ -5496,10 +5496,10 @@
   "checked": "2026-12-07"
  },
  "k-busan-dandi-gothic": {
-  "url": "https://www.busan.go.kr/bhbusan/font",
-  "ok": false,
-  "code": "<urlopen error [Errno 104] Connection re",
-  "checked": "2026-12-07"
+  "url": "https://www.busan.go.kr/comm/getFile?srvcId=MEDIA&upperNo=24333&fileTy=MEDIA&fileNo=1",
+  "ok": true,
+  "code": 200,
+  "checked": "2026-12-10"
  },
  "k-busan-dandi-myeongjo": {
   "url": "https://www.busan.go.kr/bhbusan/font",
@@ -5568,10 +5568,10 @@
   "checked": "2026-12-07"
  },
  "k-suit": {
-  "url": "https://github.com/sun-typeface/SUIT/releases/download/v2.0.5/SUIT-v2.0.5.zip",
-  "ok": false,
-  "code": 404,
-  "checked": "2026-12-07"
+  "url": "https://github.com/sun-typeface/SUIT/releases/latest/download/SUIT-ttf.zip",
+  "ok": true,
+  "code": 206,
+  "checked": "2026-12-10"
  },
  "k-nanum-square-neo": {
   "url": "https://hangeul.naver.com/fonts/search?f=nanum",
@@ -7093,27 +7093,27 @@
  },
  "k-jne-ttobak": {
   "url": "https://www.jne.go.kr/main/cm/cntnts/cntntsView.do?mi=1778&cntntsId=620",
-  "ok": false,
-  "code": "<urlopen error timed out>",
-  "checked": "2026-12-07"
+  "ok": true,
+  "code": 200,
+  "checked": "2026-12-10"
  },
  "k-jne-bareun": {
   "url": "https://www.jne.go.kr/main/cm/cntnts/cntntsView.do?mi=1778&cntntsId=620",
-  "ok": false,
-  "code": "<urlopen error timed out>",
-  "checked": "2026-12-07"
+  "ok": true,
+  "code": 200,
+  "checked": "2026-12-10"
  },
  "k-jne-yuna": {
   "url": "https://www.jne.go.kr/main/cm/cntnts/cntntsView.do?mi=1778&cntntsId=620",
-  "ok": false,
-  "code": "<urlopen error timed out>",
-  "checked": "2026-12-07"
+  "ok": true,
+  "code": 200,
+  "checked": "2026-12-10"
  },
  "k-inje-haneulnaerin": {
   "url": "https://www.inje.go.kr/portal/inje-news/inje/inje-font",
-  "ok": false,
-  "code": "<urlopen error [SSL: CERTIFICATE_VERIFY_",
-  "checked": "2026-12-07"
+  "ok": true,
+  "code": 200,
+  "checked": "2026-12-10"
  },
  "k-andong-264": {
   "url": "https://www.andong.go.kr/portal/contents.do?mId=0301030500",
@@ -7620,10 +7620,10 @@
   "checked": "2026-12-07"
  },
  "k-ridi-batang": {
-  "url": "https://ridicorp.com/ridibatang/",
-  "ok": false,
-  "code": 403,
-  "checked": "2026-12-07"
+  "url": "https://ridicorp.com/wp-content/themes/ridicorp/css/font/RIDIBatang.otf",
+  "ok": true,
+  "code": 200,
+  "checked": "2026-12-10"
  },
  "k-moneygraphy-pixel": {
   "url": "https://toss.im/moneygraphy-font",
@@ -7722,10 +7722,11 @@
   "checked": "2026-12-07"
  },
  "k-yuhan-green-forest": {
-  "url": "https://www.yuhan-kimberly.co.kr/society/woopoopoofont",
-  "ok": false,
+  "url": "https://www.yuhan-kimberly.co.kr/resource/font/yuhan-kimberly_font.zip",
+  "ok": null,
   "code": 403,
-  "checked": "2026-12-07"
+  "checked": "2026-12-10",
+  "reason": "browser_check_required"
  },
  "k-hada-levelup": {
   "url": "https://hada-type.com/levelup",

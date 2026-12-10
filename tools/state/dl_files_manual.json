@@ -271,5 +271,39 @@
     "file": "Lacquer-Regular.ttf"
    }
   ]
+ },
+ "k-suit": {
+  "add": [
+   {
+    "url": "https://github.com/sun-typeface/SUIT/releases/latest/download/SUIT-otf.zip",
+    "fmt": "OTF 묶음(ZIP)",
+    "w": "9굵기",
+    "file": "SUIT-otf.zip"
+   },
+   {
+    "url": "https://github.com/sun-typeface/SUIT/releases/latest/download/SUIT-ttf.zip",
+    "fmt": "TTF 묶음(ZIP)",
+    "w": "9굵기",
+    "file": "SUIT-ttf.zip"
+   },
+   {
+    "url": "https://github.com/sun-typeface/SUIT/releases/latest/download/SUIT-woff2.zip",
+    "fmt": "웹폰트 WOFF2(ZIP)",
+    "w": "9굵기",
+    "file": "SUIT-woff2.zip"
+   },
+   {
+    "url": "https://github.com/sun-typeface/SUIT/releases/latest/download/SUIT-Variable-ttf.zip",
+    "fmt": "가변 TTF(ZIP)",
+    "w": "가변 1파일",
+    "file": "SUIT-Variable-ttf.zip"
+   },
+   {
+    "url": "https://github.com/sun-typeface/SUIT/releases/latest/download/SUIT-Variable-woff2.zip",
+    "fmt": "가변 WOFF2(ZIP)",
+    "w": "가변 1파일",
+    "file": "SUIT-Variable-woff2.zip"
+   }
+  ]
  }
 }

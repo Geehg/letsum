@@ -17,6 +17,7 @@
 원칙: 라이선스 안내문 해석과 사이트 공개는 자동화하지 않는다. 카탈로그의 review 필드는 사람이 바꾼다.
 """
 import runpy
+import subprocess
 import csv, glob, hashlib, json, os, re, sys, urllib.request
 from datetime import date
 
@@ -291,10 +292,48 @@ def export_candidates(catalog):
 
 LINKS = os.path.join(HERE, "..", "html", "data", "links.json")
 
+def probe_link(url, direct=False):
+    """파일은 첫 4바이트까지 대조한다. 브라우저 확인 화면은 링크 단절과 구분한다."""
+    result = {"url": url, "checked": TODAY}
+    def answer(code, data):
+        ok = code in (200, 206)
+        if ok and direct:
+            suffix = urllib.parse.urlsplit(url).path.lower()
+            if suffix.endswith(".zip"):
+                ok = data.startswith(b"PK\x03\x04")
+            elif suffix.endswith(".otf"):
+                ok = data.startswith((b"OTTO", b"\x00\x01\x00\x00"))
+            else:
+                ok = bool(data) and not data.lstrip().startswith(b"<")
+        return dict(result, ok=ok, code=code)
+
+    req = urllib.request.Request(url, headers=dict(UA, Range="bytes=0-3" if direct else "bytes=0-0"))
+    try:
+        with urllib.request.urlopen(req, timeout=25) as r:
+            return answer(r.status, r.read(4) if direct else b"")
+    except urllib.error.HTTPError as e:
+        if e.headers.get("cf-mitigated", "").lower() == "challenge":
+            return dict(result, ok=None, code=e.code, reason="browser_check_required")
+        return dict(result, ok=False, code=e.code)
+    except OSError as e:
+        # 구형 macOS Python의 TLS 협상 실패나 일시적인 연결 초기화만 독립 클라이언트로 재시도.
+        reason = getattr(e, "reason", e)
+        if direct and (isinstance(reason, ConnectionResetError) or "TLSV1_ALERT_PROTOCOL_VERSION" in str(reason)):
+            try:
+                res = subprocess.run(["curl", "-sSL", "--proto", "=https", "--max-time", "25",
+                                      "--max-filesize", "16777216", "--range", "0-3", "-A", UA["User-Agent"],
+                                      "-w", "%{http_code}", url], capture_output=True, timeout=30, check=True)
+                return answer(int(res.stdout[-3:]), res.stdout[:-3][:4])
+            except (OSError, subprocess.SubprocessError, ValueError):
+                pass
+        return dict(result, ok=False, code=str(e)[:40])
+
+
 def check_links():
     """사이트에 올라간 폰트의 직접 다운로드 링크가 살아 있는지 점검 → html/data/links.json (끊기면 UI가 배포처 페이지로 안내)."""
     try:
-        src = open(SITE_DATA, encoding="utf-8").read()
+        with open(SITE_DATA, encoding="utf-8") as source:
+            src = source.read()
     except Exception:
         return {}
     out = {}
@@ -303,25 +342,22 @@ def check_links():
         mz = re.search(r'\bzip: "([^"]+)"', body)  # 사이트가 기본으로 거는 것은 원 배포처 링크. 보관본(mirror)은 끊겼을 때만 대체
         mp = re.search(r'\bpage: "([^"]+)"', body)
         if mz: url = mz.group(1)
-        elif "webfont:" in body and mp: url = mp.group(1)  # 공공 안심글꼴: 공유마당 페이지가 원 배포처
+        elif mp: url = mp.group(1)  # 미리보기 필드 위치와 무관하게 명시된 원 배포처를 우선한다.
         else: url = f"https://fonts.google.com/download?family={en.replace(' ', '+')}"
         try:
-            req = urllib.request.Request(url, headers=dict(UA, Range="bytes=0-0"))
-            with urllib.request.urlopen(req, timeout=25) as r:
-                ok = r.status in (200, 206)
-                out[fid] = {"url": url, "ok": ok, "code": r.status, "checked": TODAY}
-        except urllib.error.HTTPError as e:
-            out[fid] = {"url": url, "ok": False, "code": e.code, "checked": TODAY}
+            out[fid] = probe_link(url, direct=bool(mz))
         except Exception as e:
             out[fid] = {"url": url, "ok": False, "code": str(e)[:40], "checked": TODAY}
     os.makedirs(os.path.dirname(LINKS), exist_ok=True)
-    json.dump(out, open(LINKS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    with open(LINKS, "w", encoding="utf-8") as target:
+        json.dump(out, target, ensure_ascii=False, indent=1)
     return out
 
 def main():
     os.makedirs(STATE_DIR, exist_ok=True)
     links = check_links()
-    dead = [k for k, v in links.items() if not v["ok"]]
+    dead = [k for k, v in links.items() if v["ok"] is False]
+    manual = [k for k, v in links.items() if v["ok"] is None]
     catalog = load_json(CATALOG, {})
     first = not catalog
     snap = {"checked": TODAY, "google": root_google(), "fontsource": root_fontsource(), "github": root_github(),
@@ -331,6 +367,8 @@ def main():
     for k, v in snap.get("news", {}).items():
         if k not in prev_news:
             changes.append(f"- 📰 새 배포 소식: {v['title']} → {v['url']}")
+    for k in manual:
+        changes.append(f"- 🔎 자동 점검 제한: **{k}** ({links[k]['code']}) — 브라우저에서 공식 다운로드 확인 필요")
     for k in dead:
         changes.append(f"- 🔗 다운로드 직링크 끊김: **{k}** ({links[k]['code']}) — 사이트는 배포처 페이지로 자동 안내 중, 링크 갱신 필요")
     json.dump(catalog, open(CATALOG, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -339,7 +377,7 @@ def main():
     roots = {k: len(v) for k, v in snap.items() if isinstance(v, dict)}
     stat = (f"카탈로그 {len(catalog)}종 · 루트 수집 " + ", ".join(f"{k} {v}" for k, v in roots.items())
             + f" · 사이트 반영 {sum(1 for r in catalog.values() if r.get('site_id'))}종 · 검수 대기 {sum(1 for r in catalog.values() if r.get('review') == 'pending')}종"
-            + f" · 다운로드 링크 {len(links) - len(dead)}/{len(links)} 정상")
+            + f" · 다운로드 링크 {len(links) - len(dead) - len(manual)}/{len(links)} 정상 · 브라우저 확인 필요 {len(manual)}")
     body = "\n".join(changes) if (changes and not first) else ("- 최초 수집 — 모든 레코드를 새로 만들었습니다" if first else "- 변경 없음")
     md = f"# 배포처 수집 보고 — {TODAY}\n\n{stat}\n\n{body}\n\n> 라이선스 해석·사이트 공개는 자동화하지 않습니다. 카탈로그(tools/state/catalog.json)의 review 필드는 사람이 바꿉니다." + (f"\n> 승인 후 미반영 {n_cand}종 초안: tools/state/candidates.data.js" if n_cand else "")
     open(REPORT, "w", encoding="utf-8").write(md + "\n")

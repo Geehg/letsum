@@ -881,12 +881,12 @@
   addEventListener("pagehide", flushEv); document.addEventListener("visibilitychange", () => { if (document.hidden) flushEv(); });
   try { if (!sessionStorage.getItem("ls_v")) { sessionStorage.setItem("ls_v", "1"); ev("visit"); } } catch (e) {}
   // 다운로드·배포처 링크: data-dl="zip|page" data-fid="<id>"
-  document.addEventListener("click", (e) => { const a = e.target.closest("a[data-dl]"); if (a) { ev(a.dataset.dl === "zip" ? "dl_zip" : "dl_page", a.dataset.fid); installTip(a.dataset.fid, a.dataset.dl); } }, true);
+  document.addEventListener("click", (e) => { const a = e.target.closest("a[data-dl]"); if (a) { ev(a.dataset.dl === "zip" ? "dl_zip" : "dl_page", a.dataset.fid); installTip(a.dataset.fid, a.dataset.dl, a.pathname); } }, true);
 
   // ---------- 받은 뒤 설치 안내(운영체제별) ----------
   // 브라우저는 보안상 사이트가 글꼴을 대신 설치할 수 없다 → 받기를 누르면 내 컴퓨터에 맞는 설치 순서와 '설치 후 보이는 이름'을 오른쪽 아래에 알려 준다
   const OS = (() => { const u = navigator.userAgent; return /iPhone|iPad|iPod/.test(u) || (/Macintosh/.test(u) && navigator.maxTouchPoints > 1) ? "ios" : /Android/.test(u) ? "android" : /Mac/.test(u) ? "mac" : /Windows/.test(u) ? "win" : "etc"; })();
-  function installTip(id, kind) {
+  function installTip(id, kind, path) {
     try { if (localStorage.getItem("ls_noTip") === "1") return; } catch (e) {}
     const f = FONTS.find((x) => x.id === id); if (!f) return;
     const n = NAMES[f.id] || {}; const w4 = (n.w || {})[400] || Object.values(n.w || {})[0] || {};
@@ -897,6 +897,8 @@
       ios: ["아이폰·아이패드는 글꼴 설치를 지원하는 앱에서만 쓸 수 있어요", "PC나 Mac에서 설치해 작업하는 것을 권합니다"],
       android: ["안드로이드는 앱마다 글꼴 추가 방법이 다릅니다", "PC나 Mac에서 설치해 작업하는 것을 권합니다"],
     }[OS] || ["받은 파일의 압축을 풀고 글꼴 파일(.ttf·.otf)을 운영체제 글꼴 폴더에 설치하세요"];
+    // 리디바탕처럼 설치 파일 자체를 받은 경우에는 압축 해제 단계가 없다.
+    if (kind === "zip" && /\.(otf|ttf)$/i.test(path) && (OS === "win" || OS === "mac")) steps.shift();
     const pre = kind === "page" ? [gfPage ? "열린 Google Fonts 페이지 오른쪽 위 <b>Get font → Download all</b>" : "열린 배포처 페이지에서 이용 조건을 확인하고 파일을 받으세요"] : [];
     const nameRow = n.fam || w4.win ? `<p class="it-name">설치 후 프로그램에서 찾을 이름<br><b>${esc(OS === "mac" ? (n.fam || w4.win) : (w4.win || n.fam))}</b>${w4.ps ? ` <small>포토샵 PostScript: ${esc(w4.ps)}</small>` : ""}</p>` : "";
     let el = document.getElementById("instTip");
@@ -1445,7 +1447,8 @@
     const files = f.intro ? [] : dlFiles[f.id] || [];
     const zip = o.zip || (files[0] && files[0].url) || (isGF(f) ? `https://fonts.google.com/download?family=${gfam}` : null);
     const page = o.page || `https://fonts.google.com/specimen/${gfam}`;
-    const st = links[f.id];
+    // 이전 주소의 실패 기록이 새 공식 파일을 숨기지 않도록 URL도 비교한다.
+    const st = links[f.id]?.url === zip ? links[f.id] : null;
     return { zip, page, files, ok: files.length > 0 || (!!zip && !(st && st.ok === false)), checked: st && st.checked, srcName: o.srcName || (isGF(f) ? "Google Fonts" : "공유마당"), mirror: o.mirror || null };
   }
   // 다운로드 버튼: 형식별 링크가 2개 이상이면 '형식 골라 받기' 메뉴(마우스를 올리거나 누르면 펼침), 아니면 바로 받기 링크
@@ -1666,7 +1669,7 @@
           <button class="btn ghost" id="proofBtn" title="이 폰트의 라이선스·사용 범위·출처·LETSUM 확인일을 A4 확인서(PDF)로 받습니다">📑 라이선스 확인서 (PDF)</button>
         </div>
         ${dl.ok ? "" : f.intro ? `<p class="note" style="margin-top:6px">파일은 <b>${esc(dl.srcName)}</b>에서만 받을 수 있습니다. 이용 조건을 그곳에서 확인한 뒤 내려받으세요.</p>` : !isGF(f) ? `<p class="note" style="margin-top:6px">이 폰트는 <b>${esc(dl.srcName)}</b> 페이지에서 이용 범위를 확인한 뒤 내려받습니다. 원 배포처 페이지 버튼을 눌러 주세요.</p>` : `<p class="note" style="margin-top:6px">⚠ 배포처 다운로드 링크가 최근 점검(${esc(dl.checked || "—")})에서 응답하지 않습니다. 배포처 페이지에서 받아 주세요.${dl.mirror ? " 급하면 LETSUM이 보관한 원본 그대로의 ZIP(폰트 파일·라이선스 원문·출처 포함)을 받을 수 있습니다." : ""}</p>`}
-        <p class="note" style="margin-top:8px">${dl.ok ? `파일은 LETSUM이 아니라 <b>원 배포처(${esc(dl.srcName)})</b>에서 내려받습니다. ${f.license === "OFL" && /\.zip(\?|$)|fonts\.google\.com\/download/.test(dl.zip || "") ? " ZIP 안에 라이선스 원문(OFL.txt)이 함께 들어 있습니다." : " 라이선스 원문은 배포처에서 함께 확인하세요."}` : ""} 받은 뒤가 막히면 아래 설치 안내를 펼쳐 보세요.</p>
+        <p class="note" style="margin-top:8px">${dl.ok ? `파일은 LETSUM이 아니라 <b>원 배포처(${esc(dl.srcName)})</b>에서 내려받습니다. ${esc(f.downloadNote || "라이선스 원문은 배포처에서 함께 확인하세요.")}` : ""} 받은 뒤가 막히면 아래 설치 안내를 펼쳐 보세요.</p>
         <details class="howto"><summary>설치 · PPT/한글 적용 안내 (Windows · Mac · 아이폰 · 갤럭시)</summary>
           <div class="howto-body">
             <p><b>Windows</b> — ZIP 압축을 풀고 .ttf/.otf 파일을 우클릭 → <b>모든 사용자용으로 설치</b>. 여러 굵기 파일은 전부 설치합니다.</p>
