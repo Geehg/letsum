@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "version": "0.1.0",
-  "updated_at": "2026-11-10",
+  "updated_at": "2026-12-10",
   "scope_note": "공식 페이지 본문을 확인한 초기 안내 데이터입니다. source-reviewed는 출처 검토 상태이며 최신 로고·이용허락·실제 파일 다운로드 검증을 뜻하지 않습니다. 제3자 로고 이미지는 포함하지 않았고 모든 파일 메타데이터 및 직접 다운로드 URL은 미검증으로 null입니다.",
   "records": [
     {
@@ -42853,6 +42853,451 @@
       "review": {
         "status": "needs-review",
         "checked_at": "2026-11-09",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-git",
+      "organization_id": "oss-git",
+      "organization_name": "Git",
+      "name": "깃",
+      "name_en": "Git",
+      "aliases": [
+        "깃 로고",
+        "Git SCM"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "주황색 마름모 안에 세 개의 점과 선으로 버전 관리의 분기를 그린 Git 로고입니다.",
+      "source_ids": [
+        "oss-git-src",
+        "oss-git-cc"
+      ],
+      "source_url": "https://git-scm.com/community/logos",
+      "guideline_url": "https://git-scm.com/community/logos",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY 3.0 · 출처와 저작자, 라이선스 링크, 변경 여부를 표시하세요. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://git-scm.com/community/logos"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-10",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-godot",
+      "organization_id": "oss-godot",
+      "organization_name": "Godot Engine",
+      "name": "고도 엔진",
+      "name_en": "Godot Engine",
+      "aliases": [
+        "고닷",
+        "Godot",
+        "고도엔진"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "톱니 모양의 파란 얼굴과 Godot 글자를 나란히 배치한 게임 엔진 로고입니다.",
+      "source_ids": [
+        "oss-godot-src",
+        "oss-godot-cc"
+      ],
+      "source_url": "https://godotengine.org/press/",
+      "guideline_url": "https://godotengine.org/press/",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY 4.0 · 출처와 저작자, 라이선스 링크, 변경 여부를 표시하세요. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://godotengine.org/press/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-10",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-php",
+      "organization_id": "oss-php",
+      "organization_name": "PHP 프로젝트",
+      "name": "PHP",
+      "name_en": "PHP",
+      "aliases": [
+        "피에이치피"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "청보라색 타원에 오른쪽으로 기운 소문자 php를 배치한 프로그래밍 언어 로고입니다.",
+      "source_ids": [
+        "oss-php-src",
+        "oss-php-cc"
+      ],
+      "source_url": "https://www.php.net/download-logos.php",
+      "guideline_url": "https://www.php.net/download-logos.php",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY-SA 4.0 · 출처와 저작자, 라이선스 링크, 변경 여부를 표시하세요. 수정본 배포 시 동일 조건을 적용하세요. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://www.php.net/download-logos.php"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-10",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-r-project",
+      "organization_id": "oss-r-project",
+      "organization_name": "The R Foundation",
+      "name": "R 프로젝트",
+      "name_en": "R Project",
+      "aliases": [
+        "알 프로젝트",
+        "R 언어",
+        "R 통계",
+        "R logo"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "회색 타원과 파란 대문자 R을 겹쳐 놓은 통계 프로그래밍 언어의 로고입니다.",
+      "source_ids": [
+        "oss-r-project-src",
+        "oss-r-project-cc"
+      ],
+      "source_url": "https://www.r-project.org/logo/",
+      "guideline_url": "https://www.r-project.org/logo/",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY-SA 4.0 · 출처와 저작자, 라이선스 링크, 변경 여부를 표시하세요. 수정본 배포 시 동일 조건을 적용하세요. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://www.r-project.org/logo/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-10",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-inkscape",
+      "organization_id": "oss-inkscape",
+      "organization_name": "Inkscape",
+      "name": "잉크스케이프",
+      "name_en": "Inkscape",
+      "aliases": [
+        "잉크 스케이프"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "산봉우리처럼 솟은 검은 실루엣 아래 잉크 방울을 그린 벡터 그래픽 편집기의 상징입니다.",
+      "source_ids": [
+        "oss-inkscape-src",
+        "oss-inkscape-cc"
+      ],
+      "source_url": "https://inkscape.org/about/branding/",
+      "guideline_url": "https://inkscape.org/about/branding/",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY-SA 3.0 · 출처와 저작자, 라이선스 링크, 변경 여부를 표시하세요. 수정본 배포 시 동일 조건을 적용하세요. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://inkscape.org/about/branding/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-10",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-debian",
+      "organization_id": "oss-debian",
+      "organization_name": "Debian 프로젝트",
+      "name": "데비안",
+      "name_en": "Debian",
+      "aliases": [
+        "Debian Open Use Logo",
+        "데비안 리눅스"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "붉은 소용돌이 아래에 debian 글자가 있는 데비안 공개용 로고입니다.",
+      "source_ids": [
+        "oss-debian-src",
+        "oss-debian-cc"
+      ],
+      "source_url": "https://www.debian.org/logos/",
+      "guideline_url": "https://www.debian.org/logos/",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY-SA 3.0 · 출처와 저작자, 라이선스 링크, 변경 여부를 표시하세요. 수정본 배포 시 동일 조건을 적용하세요. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://www.debian.org/logos/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-10",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-gnu",
+      "organization_id": "oss-gnu",
+      "organization_name": "Free Software Foundation",
+      "name": "GNU",
+      "name_en": "GNU",
+      "aliases": [
+        "그누",
+        "GNU Head",
+        "누 머리"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "뿔과 턱수염을 선으로 표현한 GNU 프로젝트의 누 머리 그림입니다.",
+      "source_ids": [
+        "oss-gnu-src",
+        "oss-gnu-cc"
+      ],
+      "source_url": "https://www.gnu.org/graphics/heckert_gnu.html",
+      "guideline_url": "https://www.gnu.org/graphics/heckert_gnu.html",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY-SA 2.0 · 출처와 저작자, 라이선스 링크, 변경 여부를 표시하세요. 수정본 배포 시 동일 조건을 적용하세요. GNU·FSF 소개 및 링크 외의 용도는 재단에 확인하세요. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://www.gnu.org/graphics/heckert_gnu.html"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-10",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-dotnet",
+      "organization_id": "oss-dotnet",
+      "organization_name": "Microsoft",
+      "name": "닷넷",
+      "name_en": ".NET",
+      "aliases": [
+        "dotnet",
+        "닷 넷",
+        "마이크로소프트 닷넷"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "보라색 사각형에 흰색 .NET 글자를 넣은 개발 플랫폼 로고입니다.",
+      "source_ids": [
+        "oss-dotnet-src",
+        "oss-dotnet-cc",
+        "oss-dotnet-terms"
+      ],
+      "source_url": "https://github.com/dotnet/brand",
+      "guideline_url": "https://github.com/dotnet/brand",
+      "assets": [],
+      "usage": {
+        "summary": "CC0 1.0 · 저작권상 출처 표시 의무 없이 사용할 수 있습니다. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://github.com/dotnet/brand"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-10",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-zig",
+      "organization_id": "oss-zig",
+      "organization_name": "Zig 프로젝트",
+      "name": "지그",
+      "name_en": "Zig",
+      "aliases": [
+        "Ziglang",
+        "지그 언어"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "번개를 닮은 노란색 Z와 Zig 글자로 구성한 프로그래밍 언어 로고입니다.",
+      "source_ids": [
+        "oss-zig-src",
+        "oss-zig-cc"
+      ],
+      "source_url": "https://github.com/ziglang/logo",
+      "guideline_url": "https://github.com/ziglang/logo",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY-SA 4.0 · 출처와 저작자, 라이선스 링크, 변경 여부를 표시하세요. 수정본 배포 시 동일 조건을 적용하세요. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://github.com/ziglang/logo"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-10",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-jenkins",
+      "organization_id": "oss-jenkins",
+      "organization_name": "Jenkins 프로젝트",
+      "name": "젠킨스",
+      "name_en": "Jenkins",
+      "aliases": [
+        "젠킨스 집사",
+        "Jenkins Butler"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "빨간 나비넥타이를 매고 잔을 든 집사를 그린 젠킨스 자동화 서버의 로고입니다.",
+      "source_ids": [
+        "oss-jenkins-src",
+        "oss-jenkins-cc",
+        "oss-jenkins-project"
+      ],
+      "source_url": "https://www.jenkins.io/artwork/",
+      "guideline_url": "https://www.jenkins.io/artwork/",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY-SA 3.0 · 출처와 저작자, 라이선스 링크, 변경 여부를 표시하세요. 수정본 배포 시 동일 조건을 적용하세요. Jenkins 프로젝트 및 https://jenkins.io/ 링크 표시가 필요합니다. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://www.jenkins.io/artwork/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-10",
         "source_scope": "page"
       },
       "related_fonts": []

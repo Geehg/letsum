@@ -2447,6 +2447,68 @@
     "bytes": 324312,
     "filename": "mascot.zip"
    }
+  ],
+  "mc-go-gopher": [
+   {
+    "format": "PNG",
+    "url": "https://go.dev/doc/gopher/gophercolor.png",
+    "bytes": 169406,
+    "filename": "gophercolor.png"
+   }
+  ],
+  "mc-rust-ferris": [
+   {
+    "format": "SVG",
+    "url": "https://www.rustacean.net/assets/rustacean-orig-noshadow.svg",
+    "bytes": 8302,
+    "filename": "rustacean-orig-noshadow.svg"
+   },
+   {
+    "format": "PNG",
+    "url": "https://www.rustacean.net/assets/rustacean-orig-noshadow.png",
+    "bytes": 58413,
+    "filename": "rustacean-orig-noshadow.png"
+   }
+  ],
+  "mc-krita-kiki": [
+   {
+    "format": "JPG",
+    "url": "https://krita.org/images/pages/electric_final_20240506A_kiki_03_fullbody.jpg",
+    "bytes": 677320,
+    "filename": "electric_final_20240506A_kiki_03_fullbody.jpg"
+   }
+  ],
+  "mc-dotnet-bot": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/dotnet/brand/main/spot-illustrations/bot_frontal.png",
+    "bytes": 32045,
+    "filename": "bot_frontal.png"
+   }
+  ],
+  "mc-zig-zero": [
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/ziglang/logo/HEAD/zero.svg",
+    "bytes": 246055,
+    "filename": "zero.svg"
+   }
+  ],
+  "mc-zig-ziggy": [
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/ziglang/logo/HEAD/ziggy.svg",
+    "bytes": 21988,
+    "filename": "ziggy.svg"
+   }
+  ],
+  "mc-zig-carmen": [
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/ziglang/logo/HEAD/carmen.svg",
+    "bytes": 107728,
+    "filename": "carmen.svg"
+   }
   ]
  }
 }

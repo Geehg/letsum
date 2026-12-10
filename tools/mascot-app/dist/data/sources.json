@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22",
+  "updated_at": "2026-12-10",
   "sources": [
     {
       "id": "mc-q20714-src",
@@ -5577,6 +5577,171 @@
       "scope": "page",
       "observation": "해외 캐릭터 히어로의 공식 소개 연결. 이용 허락을 확인한 자료가 아님.",
       "note": "이미지는 기존 Wikimedia Commons 견본의 출처·이용조건을 유지합니다."
+    },
+    {
+      "id": "mc-go-gopher-src",
+      "title": "고 고퍼 배포 안내",
+      "url": "https://go.dev/blog/gopher",
+      "publisher": "Go 프로젝트",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "둥근 눈과 두 개의 앞니가 돋보이는 파란 고퍼입니다. 르네 프렌치가 그린 Go 언어의 마스코트입니다.",
+      "note": "Renée French · CC BY 4.0 · 출처와 저작자, 라이선스 링크, 변경 여부를 표시하세요. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다."
+    },
+    {
+      "id": "mc-rust-ferris-src",
+      "title": "페리스 작가의 공개 안내",
+      "url": "https://www.rustacean.net/",
+      "publisher": "Rust 커뮤니티",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "두 집게를 치켜든 주황빛 게 페리스는 러스트 개발자 커뮤니티의 비공식 마스코트입니다.",
+      "note": "Karen Rustad Tölva · CC0 1.0 · 저작권상 출처 표시 의무 없이 사용할 수 있습니다. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다."
+    },
+    {
+      "id": "mc-krita-kiki-src",
+      "title": "키키 배포 안내",
+      "url": "https://krita.org/en/about/mascot/",
+      "publisher": "Krita",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "디지털 페인팅 도구 크리타의 로봇 다람쥐 키키입니다. 타이슨 탄이 그린 2024년 전신 일러스트를 소개합니다.",
+      "note": "Tyson Tan · CC BY-SA 4.0 · 출처와 저작자, 라이선스 링크, 변경 여부를 표시하세요. 수정본 배포 시 동일 조건을 적용하세요. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다."
+    },
+    {
+      "id": "mc-dotnet-bot-src",
+      "title": "닷넷 봇 배포 안내",
+      "url": "https://github.com/dotnet/brand",
+      "publisher": "Microsoft",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "보라색 몸체를 지닌 닷넷 개발자 커뮤니티의 로봇입니다. 공식 브랜드 모음에 실린 정면 포즈입니다.",
+      "note": "Microsoft · CC0 1.0 · 저작권상 출처 표시 의무 없이 사용할 수 있습니다. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다."
+    },
+    {
+      "id": "mc-zig-zero-src",
+      "title": "제로 배포 안내",
+      "url": "https://github.com/ziglang/logo",
+      "publisher": "Zig 프로젝트",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "가방을 멘 초록색 이구아나 제로입니다. Zig 언어의 공식 캐릭터 중 하나로, 주황색 지기와 다른 모습입니다.",
+      "note": "Zig 프로젝트 · CC BY 4.0 · 출처와 저작자, 라이선스 링크, 변경 여부를 표시하세요. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다."
+    },
+    {
+      "id": "mc-zig-ziggy-src",
+      "title": "지기 배포 안내",
+      "url": "https://github.com/ziglang/logo",
+      "publisher": "Zig 프로젝트",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "주황색 이구아나 지기는 Zig 프로젝트를 대표하는 캐릭터입니다. 이름에 언어 이름인 Zig가 들어갑니다.",
+      "note": "Zig 프로젝트 · CC BY 4.0 · 출처와 저작자, 라이선스 링크, 변경 여부를 표시하세요. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다."
+    },
+    {
+      "id": "mc-zig-carmen-src",
+      "title": "카르멘 배포 안내",
+      "url": "https://github.com/ziglang/logo",
+      "publisher": "Zig 프로젝트",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "공중을 나는 악어 카르멘입니다. 프로젝트에서 붙인 영문 별명 Allocgator는 메모리 할당기와 악어를 결합한 표현입니다.",
+      "note": "Zig 프로젝트 · CC BY 4.0 · 출처와 저작자, 라이선스 링크, 변경 여부를 표시하세요. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다."
+    },
+    {
+      "id": "mc-go-gopher-cc",
+      "title": "CC BY 4.0 원문",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "Renée French · CC BY 4.0 · 원본 이미지 사용",
+      "note": "CC BY 4.0"
+    },
+    {
+      "id": "mc-rust-ferris-cc",
+      "title": "CC0 1.0 원문",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "Karen Rustad Tölva · CC0 1.0 · 원본 이미지 사용",
+      "note": "CC0 1.0"
+    },
+    {
+      "id": "mc-krita-kiki-cc",
+      "title": "CC BY-SA 4.0 원문",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "Tyson Tan · CC BY-SA 4.0 · 원본 이미지 사용",
+      "note": "CC BY-SA 4.0"
+    },
+    {
+      "id": "mc-dotnet-bot-cc",
+      "title": "CC0 1.0 원문",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "Microsoft · CC0 1.0 · 원본 이미지 사용",
+      "note": "CC0 1.0"
+    },
+    {
+      "id": "mc-dotnet-bot-terms",
+      "title": ".NET 브랜드 저장소 배포 조건",
+      "url": "https://github.com/dotnet/brand/blob/main/LICENSE",
+      "publisher": "Microsoft",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "공식 저장소의 CC0 1.0 고지",
+      "note": "CC0 1.0"
+    },
+    {
+      "id": "mc-zig-zero-cc",
+      "title": "CC BY 4.0 원문",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "Zig 프로젝트 · CC BY 4.0 · 원본 이미지 사용",
+      "note": "CC BY 4.0"
+    },
+    {
+      "id": "mc-zig-ziggy-cc",
+      "title": "CC BY 4.0 원문",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "Zig 프로젝트 · CC BY 4.0 · 원본 이미지 사용",
+      "note": "CC BY 4.0"
+    },
+    {
+      "id": "mc-zig-carmen-cc",
+      "title": "CC BY 4.0 원문",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "Zig 프로젝트 · CC BY 4.0 · 원본 이미지 사용",
+      "note": "CC BY 4.0"
     }
   ]
 }

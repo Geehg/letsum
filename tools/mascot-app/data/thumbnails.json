@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-22",
+ "updated_at": "2026-12-10",
  "thumbnails": {
   "mc-q20714": {
    "mode": "image",
@@ -5325,6 +5325,111 @@
    "file": "/mascots/thumbs/mm-seocho-seorang.jpg",
    "sha256": "8bdd82f5b85eaf0338ff56238f5389c95e23c6f98f7ca0d0dac907cf88d55c0f",
    "bytes": 49306
+  },
+  "mc-go-gopher": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://go.dev/doc/gopher/gophercolor.png",
+   "page_url": "https://go.dev/blog/gopher",
+   "license": "CC BY 4.0",
+   "author": "Renée French",
+   "fetched_at": "2026-12-10",
+   "tone": "normal",
+   "file": "/mascots/thumbs/mc-go-gopher.png",
+   "sha256": "50151987bdeb49f097d1e29b0a9b3384eb0966c6452cf05449f5255bca3ba745",
+   "bytes": 169406
+  },
+  "mc-rust-ferris": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://www.rustacean.net/assets/rustacean-orig-noshadow.svg",
+   "page_url": "https://www.rustacean.net/",
+   "license": "CC0 1.0",
+   "author": "Karen Rustad Tölva",
+   "fetched_at": "2026-12-10",
+   "tone": "normal",
+   "file": "/mascots/thumbs/mc-rust-ferris.svg",
+   "sha256": "06bd03238207b97aa9e768063847d45065e9669795b5d7cc8beacfea13d2b72e",
+   "bytes": 8302
+  },
+  "mc-krita-kiki": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://krita.org/images/pages/electric_final_20240506A_kiki_03_fullbody.jpg",
+   "page_url": "https://krita.org/en/about/mascot/",
+   "license": "CC BY-SA 4.0",
+   "author": "Tyson Tan",
+   "fetched_at": "2026-12-10",
+   "tone": "normal",
+   "file": "/mascots/thumbs/mc-krita-kiki.jpg",
+   "sha256": "f420827a443b6cf2039d9f857d4efc27b3aac6bba61b24a97bb64e84e52f56ba",
+   "bytes": 677320
+  },
+  "mc-dotnet-bot": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://raw.githubusercontent.com/dotnet/brand/main/spot-illustrations/bot_frontal.png",
+   "page_url": "https://github.com/dotnet/brand",
+   "license": "CC0 1.0",
+   "author": "Microsoft",
+   "fetched_at": "2026-12-10",
+   "tone": "normal",
+   "file": "/mascots/thumbs/mc-dotnet-bot.png",
+   "sha256": "d3f51b3ebdafaf23d702115cdceaeb9616364e793f5842a085d38e4733294b03",
+   "bytes": 32045
+  },
+  "mc-zig-zero": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://raw.githubusercontent.com/ziglang/logo/HEAD/zero.svg",
+   "page_url": "https://github.com/ziglang/logo",
+   "license": "CC BY 4.0",
+   "author": "Zig 프로젝트",
+   "fetched_at": "2026-12-10",
+   "tone": "normal",
+   "file": "/mascots/thumbs/mc-zig-zero.svg",
+   "sha256": "f952f63cae87cef94d4940a8029895f080149ac91d9bb6bfa6784df1b04961c4",
+   "bytes": 246055
+  },
+  "mc-zig-ziggy": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://raw.githubusercontent.com/ziglang/logo/HEAD/ziggy.svg",
+   "page_url": "https://github.com/ziglang/logo",
+   "license": "CC BY 4.0",
+   "author": "Zig 프로젝트",
+   "fetched_at": "2026-12-10",
+   "tone": "normal",
+   "file": "/mascots/thumbs/mc-zig-ziggy.svg",
+   "sha256": "d556ddc3ca2021cf7cb5837d5d8dbfb0a3329ef3041c046c34a914963f4170fa",
+   "bytes": 21988
+  },
+  "mc-zig-carmen": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://raw.githubusercontent.com/ziglang/logo/HEAD/carmen.svg",
+   "page_url": "https://github.com/ziglang/logo",
+   "license": "CC BY 4.0",
+   "author": "Zig 프로젝트",
+   "fetched_at": "2026-12-10",
+   "tone": "normal",
+   "file": "/mascots/thumbs/mc-zig-carmen.svg",
+   "sha256": "5784acfaca85de32918d340052cae7dfc0a95e07a33c2d18f7b52fd122f3e7a4",
+   "bytes": 107728
   }
  }
 }

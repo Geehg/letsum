@@ -4224,5 +4224,82 @@
   "files": {
    "400": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/lacquer/Lacquer-Regular.ttf"
   }
+ },
+ "k-shake-sans": {
+  "page": "https://github.com/shake-fonts/shake-sans/releases/tag/v1.402",
+  "files": {
+   "100": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-sans/400.woff2",
+   "200": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-sans/400.woff2",
+   "300": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-sans/400.woff2",
+   "400": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-sans/400.woff2",
+   "500": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-sans/400.woff2",
+   "600": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-sans/400.woff2",
+   "700": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-sans/400.woff2",
+   "800": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-sans/400.woff2",
+   "900": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-sans/400.woff2"
+  },
+  "source": "LETSUM 미러 원본 · jsDelivr 고정 커밋",
+  "license": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-sans/LICENSE.txt"
+ },
+ "k-shake-nemo": {
+  "page": "https://github.com/shake-fonts/shake-nemo/releases/tag/v1.002",
+  "files": {
+   "100": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-nemo/400.woff2",
+   "200": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-nemo/400.woff2",
+   "300": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-nemo/400.woff2",
+   "400": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-nemo/400.woff2",
+   "500": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-nemo/400.woff2",
+   "600": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-nemo/400.woff2",
+   "700": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-nemo/400.woff2",
+   "800": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-nemo/400.woff2",
+   "900": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-nemo/400.woff2"
+  },
+  "source": "LETSUM 미러 원본 · jsDelivr 고정 커밋",
+  "license": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-nemo/LICENSE.txt"
+ },
+ "k-mya-browser-sans": {
+  "page": "https://github.com/lumpen-mya/mya-browser-sans/releases/tag/v1.0.1",
+  "files": {
+   "900": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-mya-browser-sans/900.woff2",
+   "700": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-mya-browser-sans/700.woff2",
+   "300": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-mya-browser-sans/300.woff2",
+   "500": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-mya-browser-sans/500.woff2",
+   "400": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-mya-browser-sans/400.woff2"
+  },
+  "source": "LETSUM 미러 원본 · jsDelivr 고정 커밋",
+  "license": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-mya-browser-sans/LICENSE.txt"
+ },
+ "k-seolnong": {
+  "page": "https://dolsup.github.io/seolnong/",
+  "files": {
+   "400": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-seolnong/400.woff2"
+  },
+  "source": "LETSUM 미러 원본 · jsDelivr 고정 커밋",
+  "license": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-seolnong/LICENSE.txt"
+ },
+ "k-firad2": {
+  "page": "https://github.com/partrita/FiraD2/releases/tag/v1.0.4",
+  "files": {
+   "700": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-firad2/700.woff2",
+   "400": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-firad2/400.woff2"
+  },
+  "source": "LETSUM 미러 원본 · jsDelivr 고정 커밋",
+  "license": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-firad2/LICENSE.txt"
+ },
+ "k-jamoweave-hangul-weight": {
+  "page": "https://github.com/fangquinlan/jamoweave-hangul/releases/tag/v1.0.1",
+  "files": {
+   "100": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-jamoweave-hangul-weight/400.woff2",
+   "200": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-jamoweave-hangul-weight/400.woff2",
+   "300": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-jamoweave-hangul-weight/400.woff2",
+   "400": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-jamoweave-hangul-weight/400.woff2",
+   "500": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-jamoweave-hangul-weight/400.woff2",
+   "600": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-jamoweave-hangul-weight/400.woff2",
+   "700": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-jamoweave-hangul-weight/400.woff2",
+   "800": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-jamoweave-hangul-weight/400.woff2",
+   "900": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-jamoweave-hangul-weight/400.woff2"
+  },
+  "source": "LETSUM 미러 원본 · jsDelivr 고정 커밋",
+  "license": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-jamoweave-hangul-weight/LICENSE.txt"
  }
 }

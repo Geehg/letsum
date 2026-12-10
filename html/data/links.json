@@ -8098,5 +8098,59 @@
   "ok": true,
   "code": 200,
   "checked": "2026-12-07"
+ },
+ "k-shake-sans": {
+  "url": "https://github.com/shake-fonts/shake-sans/releases/download/v1.402/ShakeSans-Variable.zip",
+  "ok": true,
+  "code": 200,
+  "checked": "2026-12-10"
+ },
+ "k-shake-nemo": {
+  "url": "https://github.com/shake-fonts/shake-nemo/releases/download/v1.002/ShakeNemo-Variable.zip",
+  "ok": true,
+  "code": 200,
+  "checked": "2026-12-10"
+ },
+ "k-mya-browser-sans": {
+  "url": "https://github.com/lumpen-mya/mya-browser-sans/releases/download/v1.0.1/MyaBrowserSans-1.000.zip",
+  "ok": true,
+  "code": 200,
+  "checked": "2026-12-10"
+ },
+ "k-seolnong": {
+  "url": "https://github.com/dolsup/seolnong/raw/refs/heads/main/downloads/Seolnong-1.003.zip",
+  "ok": true,
+  "code": 200,
+  "checked": "2026-12-10"
+ },
+ "k-firad2": {
+  "url": "https://github.com/partrita/FiraD2/releases/tag/v1.0.4",
+  "ok": true,
+  "code": 200,
+  "checked": "2026-12-10"
+ },
+ "k-jamoweave-hangul-weight": {
+  "url": "https://github.com/fangquinlan/jamoweave-hangul/releases/download/v1.0.1/JamoWeaveHangulWeight-VF.ttf",
+  "ok": true,
+  "code": 200,
+  "checked": "2026-12-10"
+ },
+ "k-jgh-kim-ree-won": {
+  "url": "https://janggok-h.goesh.kr/janggok-h/na/ntt/selectNttInfo.do?mi=4973&bbsId=3242&nttSn=543252",
+  "ok": true,
+  "code": 200,
+  "checked": "2026-12-10"
+ },
+ "k-jgh-cong-eun-jin": {
+  "url": "https://janggok-h.goesh.kr/janggok-h/na/ntt/selectNttInfo.do?mi=4973&bbsId=3242&nttSn=543252",
+  "ok": true,
+  "code": 200,
+  "checked": "2026-12-10"
+ },
+ "k-jgh-jang-hye-yeon": {
+  "url": "https://janggok-h.goesh.kr/janggok-h/na/ntt/selectNttInfo.do?mi=4973&bbsId=3242&nttSn=543252",
+  "ok": true,
+  "code": 200,
+  "checked": "2026-12-10"
  }
 }

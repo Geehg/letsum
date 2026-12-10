@@ -217,6 +217,278 @@
     "서초구"
    ],
    "region": "서울특별시"
+  },
+  {
+   "id": "mc-go-gopher",
+   "organization": "Go 프로젝트",
+   "name": "고 고퍼",
+   "name_en": "Go Gopher",
+   "aliases": [
+    "고퍼",
+    "Golang",
+    "Go 언어",
+    "Gopher"
+   ],
+   "group": "business/tech",
+   "country": null,
+   "region": null,
+   "summary": "둥근 눈과 두 개의 앞니가 돋보이는 파란 고퍼입니다. 르네 프렌치가 그린 Go 언어의 마스코트입니다.",
+   "page": "https://go.dev/blog/gopher",
+   "image": {
+    "mode": "image",
+    "bg": null,
+    "ink": null,
+    "source": "official-page-image",
+    "source_url": "https://go.dev/doc/gopher/gophercolor.png",
+    "page_url": "https://go.dev/blog/gopher",
+    "license": "CC BY 4.0",
+    "author": "Renée French",
+    "fetched_at": "2026-12-10",
+    "tone": "normal",
+    "file": "/mascots/thumbs/mc-go-gopher.png",
+    "sha256": "50151987bdeb49f097d1e29b0a9b3384eb0966c6452cf05449f5255bca3ba745",
+    "bytes": 169406
+   },
+   "files": [
+    [
+     "https://go.dev/doc/gopher/gophercolor.png",
+     "PNG"
+    ]
+   ],
+   "kind": "mascot"
+  },
+  {
+   "id": "mc-rust-ferris",
+   "organization": "Rust 커뮤니티",
+   "name": "페리스",
+   "name_en": "Ferris the Rustacean",
+   "aliases": [
+    "러스트",
+    "Rust",
+    "Ferris",
+    "Rustacean"
+   ],
+   "group": "business/tech",
+   "country": null,
+   "region": null,
+   "summary": "두 집게를 치켜든 주황빛 게 페리스는 러스트 개발자 커뮤니티의 비공식 마스코트입니다.",
+   "page": "https://www.rustacean.net/",
+   "image": {
+    "mode": "image",
+    "bg": null,
+    "ink": null,
+    "source": "official-page-image",
+    "source_url": "https://www.rustacean.net/assets/rustacean-orig-noshadow.svg",
+    "page_url": "https://www.rustacean.net/",
+    "license": "CC0 1.0",
+    "author": "Karen Rustad Tölva",
+    "fetched_at": "2026-12-10",
+    "tone": "normal",
+    "file": "/mascots/thumbs/mc-rust-ferris.svg",
+    "sha256": "06bd03238207b97aa9e768063847d45065e9669795b5d7cc8beacfea13d2b72e",
+    "bytes": 8302
+   },
+   "files": [
+    [
+     "https://www.rustacean.net/assets/rustacean-orig-noshadow.svg",
+     "SVG"
+    ],
+    [
+     "https://www.rustacean.net/assets/rustacean-orig-noshadow.png",
+     "PNG"
+    ]
+   ],
+   "kind": "mascot"
+  },
+  {
+   "id": "mc-krita-kiki",
+   "organization": "Krita",
+   "name": "키키",
+   "name_en": "Kiki the Cyber Squirrel",
+   "aliases": [
+    "크리타",
+    "Kiki",
+    "사이버 다람쥐"
+   ],
+   "group": "business/tech",
+   "country": null,
+   "region": null,
+   "summary": "디지털 페인팅 도구 크리타의 로봇 다람쥐 키키입니다. 타이슨 탄이 그린 2024년 전신 일러스트를 소개합니다.",
+   "page": "https://krita.org/en/about/mascot/",
+   "image": {
+    "mode": "image",
+    "bg": null,
+    "ink": null,
+    "source": "official-page-image",
+    "source_url": "https://krita.org/images/pages/electric_final_20240506A_kiki_03_fullbody.jpg",
+    "page_url": "https://krita.org/en/about/mascot/",
+    "license": "CC BY-SA 4.0",
+    "author": "Tyson Tan",
+    "fetched_at": "2026-12-10",
+    "tone": "normal",
+    "file": "/mascots/thumbs/mc-krita-kiki.jpg",
+    "sha256": "f420827a443b6cf2039d9f857d4efc27b3aac6bba61b24a97bb64e84e52f56ba",
+    "bytes": 677320
+   },
+   "files": [
+    [
+     "https://krita.org/images/pages/electric_final_20240506A_kiki_03_fullbody.jpg",
+     "JPG"
+    ]
+   ],
+   "kind": "mascot"
+  },
+  {
+   "id": "mc-dotnet-bot",
+   "organization": "Microsoft",
+   "name": "닷넷 봇",
+   "name_en": "dotnet-bot",
+   "aliases": [
+    "닷넷봇",
+    ".NET Bot",
+    "dotnet bot"
+   ],
+   "group": "business/tech",
+   "country": null,
+   "region": null,
+   "summary": "보라색 몸체를 지닌 닷넷 개발자 커뮤니티의 로봇입니다. 공식 브랜드 모음에 실린 정면 포즈입니다.",
+   "page": "https://github.com/dotnet/brand",
+   "image": {
+    "mode": "image",
+    "bg": null,
+    "ink": null,
+    "source": "official-page-image",
+    "source_url": "https://raw.githubusercontent.com/dotnet/brand/main/spot-illustrations/bot_frontal.png",
+    "page_url": "https://github.com/dotnet/brand",
+    "license": "CC0 1.0",
+    "author": "Microsoft",
+    "fetched_at": "2026-12-10",
+    "tone": "normal",
+    "file": "/mascots/thumbs/mc-dotnet-bot.png",
+    "sha256": "d3f51b3ebdafaf23d702115cdceaeb9616364e793f5842a085d38e4733294b03",
+    "bytes": 32045
+   },
+   "files": [
+    [
+     "https://raw.githubusercontent.com/dotnet/brand/main/spot-illustrations/bot_frontal.png",
+     "PNG"
+    ]
+   ],
+   "kind": "mascot"
+  },
+  {
+   "id": "mc-zig-zero",
+   "organization": "Zig 프로젝트",
+   "name": "제로",
+   "name_en": "Zero the Ziguana",
+   "aliases": [
+    "지그 제로",
+    "Zero",
+    "Ziglang"
+   ],
+   "group": "business/tech",
+   "country": null,
+   "region": null,
+   "summary": "가방을 멘 초록색 이구아나 제로입니다. Zig 언어의 공식 캐릭터 중 하나로, 주황색 지기와 다른 모습입니다.",
+   "page": "https://github.com/ziglang/logo",
+   "image": {
+    "mode": "image",
+    "bg": null,
+    "ink": null,
+    "source": "official-page-image",
+    "source_url": "https://raw.githubusercontent.com/ziglang/logo/HEAD/zero.svg",
+    "page_url": "https://github.com/ziglang/logo",
+    "license": "CC BY 4.0",
+    "author": "Zig 프로젝트",
+    "fetched_at": "2026-12-10",
+    "tone": "normal",
+    "file": "/mascots/thumbs/mc-zig-zero.svg",
+    "sha256": "f952f63cae87cef94d4940a8029895f080149ac91d9bb6bfa6784df1b04961c4",
+    "bytes": 246055
+   },
+   "files": [
+    [
+     "https://raw.githubusercontent.com/ziglang/logo/HEAD/zero.svg",
+     "SVG"
+    ]
+   ],
+   "kind": "mascot"
+  },
+  {
+   "id": "mc-zig-ziggy",
+   "organization": "Zig 프로젝트",
+   "name": "지기",
+   "name_en": "Ziggy the Ziguana",
+   "aliases": [
+    "지그 지기",
+    "Ziggy",
+    "Ziglang"
+   ],
+   "group": "business/tech",
+   "country": null,
+   "region": null,
+   "summary": "주황색 이구아나 지기는 Zig 프로젝트를 대표하는 캐릭터입니다. 이름에 언어 이름인 Zig가 들어갑니다.",
+   "page": "https://github.com/ziglang/logo",
+   "image": {
+    "mode": "image",
+    "bg": null,
+    "ink": null,
+    "source": "official-page-image",
+    "source_url": "https://raw.githubusercontent.com/ziglang/logo/HEAD/ziggy.svg",
+    "page_url": "https://github.com/ziglang/logo",
+    "license": "CC BY 4.0",
+    "author": "Zig 프로젝트",
+    "fetched_at": "2026-12-10",
+    "tone": "normal",
+    "file": "/mascots/thumbs/mc-zig-ziggy.svg",
+    "sha256": "d556ddc3ca2021cf7cb5837d5d8dbfb0a3329ef3041c046c34a914963f4170fa",
+    "bytes": 21988
+   },
+   "files": [
+    [
+     "https://raw.githubusercontent.com/ziglang/logo/HEAD/ziggy.svg",
+     "SVG"
+    ]
+   ],
+   "kind": "mascot"
+  },
+  {
+   "id": "mc-zig-carmen",
+   "organization": "Zig 프로젝트",
+   "name": "카르멘",
+   "name_en": "Carmen the Allocgator",
+   "aliases": [
+    "지그 카르멘",
+    "Carmen",
+    "Ziglang"
+   ],
+   "group": "business/tech",
+   "country": null,
+   "region": null,
+   "summary": "공중을 나는 악어 카르멘입니다. 프로젝트에서 붙인 영문 별명 Allocgator는 메모리 할당기와 악어를 결합한 표현입니다.",
+   "page": "https://github.com/ziglang/logo",
+   "image": {
+    "mode": "image",
+    "bg": null,
+    "ink": null,
+    "source": "official-page-image",
+    "source_url": "https://raw.githubusercontent.com/ziglang/logo/HEAD/carmen.svg",
+    "page_url": "https://github.com/ziglang/logo",
+    "license": "CC BY 4.0",
+    "author": "Zig 프로젝트",
+    "fetched_at": "2026-12-10",
+    "tone": "normal",
+    "file": "/mascots/thumbs/mc-zig-carmen.svg",
+    "sha256": "5784acfaca85de32918d340052cae7dfc0a95e07a33c2d18f7b52fd122f3e7a4",
+    "bytes": 107728
+   },
+   "files": [
+    [
+     "https://raw.githubusercontent.com/ziglang/logo/HEAD/carmen.svg",
+     "SVG"
+    ]
+   ],
+   "kind": "mascot"
   }
  ]
 }

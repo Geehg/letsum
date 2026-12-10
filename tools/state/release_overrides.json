@@ -348,5 +348,45 @@
   "date": "2025",
   "src": "제작자 공식 페이지 배포 연도",
   "url": "https://www.griun.co.kr/fonts/cocochoitoon"
+ },
+ "k-shake-sans": {
+  "date": "2026-11-13",
+  "src": "제작자 공식 저장소 첫 정식 릴리스",
+  "url": "https://github.com/shake-fonts/shake-sans/releases/tag/v1.000"
+ },
+ "k-shake-nemo": {
+  "date": "2026-12-01",
+  "src": "제작자 공식 저장소 첫 정식 릴리스",
+  "url": "https://github.com/shake-fonts/shake-nemo/releases/tag/v1.000"
+ },
+ "k-mya-browser-sans": {
+  "date": "2026-12-03",
+  "src": "제작자 공식 저장소 첫 정식 릴리스",
+  "url": "https://github.com/lumpen-mya/mya-browser-sans/releases/tag/v1.0.0"
+ },
+ "k-firad2": {
+  "date": "2025-08-06",
+  "src": "제작자 공식 저장소 첫 정식 릴리스",
+  "url": "https://github.com/partrita/FiraD2/releases/tag/v1.0.1"
+ },
+ "k-jamoweave-hangul-weight": {
+  "date": "2026-12-04",
+  "src": "제작자 공식 저장소 첫 정식 릴리스",
+  "url": "https://github.com/fangquinlan/jamoweave-hangul/releases/tag/v1.0.0"
+ },
+ "k-jgh-kim-ree-won": {
+  "date": "2026-12-09",
+  "src": "장곡고등학교 배포 공지",
+  "url": "https://janggok-h.goesh.kr/janggok-h/na/ntt/selectNttInfo.do?mi=4973&bbsId=3242&nttSn=543252"
+ },
+ "k-jgh-cong-eun-jin": {
+  "date": "2026-12-09",
+  "src": "장곡고등학교 배포 공지",
+  "url": "https://janggok-h.goesh.kr/janggok-h/na/ntt/selectNttInfo.do?mi=4973&bbsId=3242&nttSn=543252"
+ },
+ "k-jgh-jang-hye-yeon": {
+  "date": "2026-12-09",
+  "src": "장곡고등학교 배포 공지",
+  "url": "https://janggok-h.goesh.kr/janggok-h/na/ntt/selectNttInfo.do?mi=4973&bbsId=3242&nttSn=543252"
  }
 }

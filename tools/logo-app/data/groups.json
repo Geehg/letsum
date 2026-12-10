@@ -1124,6 +1124,16 @@
   "snu-ui": "education/national",
   "unesco-logo": "global/international",
   "wikimedia-foundation-mark": "global/nonprofit",
-  "yonsei-ui": "education/private"
+  "yonsei-ui": "education/private",
+  "oss-git": "business/it",
+  "oss-godot": "business/it",
+  "oss-php": "business/it",
+  "oss-r-project": "business/it",
+  "oss-inkscape": "business/it",
+  "oss-debian": "business/it",
+  "oss-gnu": "business/it",
+  "oss-dotnet": "business/it",
+  "oss-zig": "business/it",
+  "oss-jenkins": "business/it"
  }
 }

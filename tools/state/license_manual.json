@@ -10420,5 +10420,369 @@
   "checked": "2026-12-03",
   "evidence": "상업적 이용·임베딩·재배포가 가능합니다. 폰트 파일 자체의 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포해야 합니다. 예약 글꼴 이름이 지정된 경우 허가 없이 수정본에 그 이름을 쓸 수 없습니다. 공식 원본 파일을 변환하지 않고 사용합니다.",
   "licenseUrl": "https://peartype.kr/#font-avocado"
+ },
+ "k-shake-sans": {
+  "license": "공식 원본 OFL 1.1",
+  "page": "https://github.com/shake-fonts/shake-sans/releases/tag/v1.402",
+  "checked": "2026-12-10",
+  "evidence": "공식 배포본의 저작권과 SIL OFL 1.1 원문을 대조했습니다. 폰트 단독 판매 금지, 재배포 시 저작권·라이선스 동봉, 수정 시 예약 이름 제한이 적용됩니다. 웹 견본에는 제작자의 WOFF2 원본을 사용합니다.",
+  "licenseUrl": "https://github.com/shake-fonts/shake-sans/blob/v1.402/OFL.txt"
+ },
+ "k-shake-nemo": {
+  "license": "공식 원본 OFL 1.1",
+  "page": "https://github.com/shake-fonts/shake-nemo/releases/tag/v1.002",
+  "checked": "2026-12-10",
+  "evidence": "공식 배포본의 저작권과 SIL OFL 1.1 원문을 대조했습니다. 폰트 단독 판매 금지, 재배포 시 저작권·라이선스 동봉, 수정 시 예약 이름 제한이 적용됩니다. 웹 견본에는 제작자의 WOFF2 원본을 사용합니다.",
+  "licenseUrl": "https://github.com/shake-fonts/shake-nemo/blob/v1.002/OFL.txt"
+ },
+ "k-mya-browser-sans": {
+  "license": "공식 원본 OFL 1.1",
+  "page": "https://github.com/lumpen-mya/mya-browser-sans/releases/tag/v1.0.1",
+  "checked": "2026-12-10",
+  "evidence": "공식 배포본의 저작권과 SIL OFL 1.1 원문을 대조했습니다. 폰트 단독 판매 금지, 재배포 시 저작권·라이선스 동봉, 수정 시 예약 이름 제한이 적용됩니다. 웹 견본에는 제작자의 WOFF2 원본을 사용합니다.",
+  "licenseUrl": "https://github.com/lumpen-mya/mya-browser-sans/blob/v1.0.1/OFL.txt"
+ },
+ "k-seolnong": {
+  "license": "공식 원본 OFL 1.1",
+  "page": "https://dolsup.github.io/seolnong/",
+  "checked": "2026-12-10",
+  "evidence": "공식 배포본의 저작권과 SIL OFL 1.1 원문을 대조했습니다. 폰트 단독 판매 금지, 재배포 시 저작권·라이선스 동봉, 수정 시 예약 이름 제한이 적용됩니다. 웹 견본에는 제작자의 WOFF2 원본을 사용합니다.",
+  "licenseUrl": "https://github.com/dolsup/seolnong/blob/main/OFL.txt"
+ },
+ "k-firad2": {
+  "license": "공식 원본 OFL 1.1",
+  "page": "https://github.com/partrita/FiraD2/releases/tag/v1.0.4",
+  "checked": "2026-12-10",
+  "evidence": "공식 배포본의 저작권과 SIL OFL 1.1 원문을 대조했습니다. 폰트 단독 판매 금지, 재배포 시 저작권·라이선스 동봉, 수정 시 예약 이름 제한이 적용됩니다. 웹 견본에는 제작자의 WOFF2 원본을 사용합니다.",
+  "licenseUrl": "https://github.com/partrita/FiraD2/blob/v1.0.4/LICENSE"
+ },
+ "k-jamoweave-hangul-weight": {
+  "license": "공식 원본 OFL 1.1",
+  "page": "https://github.com/fangquinlan/jamoweave-hangul/releases/tag/v1.0.1",
+  "checked": "2026-12-10",
+  "evidence": "공식 배포본의 저작권과 SIL OFL 1.1 원문을 대조했습니다. 폰트 단독 판매 금지, 재배포 시 저작권·라이선스 동봉, 수정 시 예약 이름 제한이 적용됩니다. 웹 견본에는 제작자의 WOFF2 원본을 사용합니다.",
+  "licenseUrl": "https://github.com/fangquinlan/jamoweave-hangul/blob/v1.0.1/OFL.txt"
+ },
+ "k-jgh-kim-ree-won": {
+  "license": "장곡고 우리마을 나눔폰트 이용조건",
+  "page": "https://janggok-h.goesh.kr/janggok-h/na/ntt/selectNttInfo.do?mi=4973&bbsId=3242&nttSn=543252",
+  "checked": "2026-12-10",
+  "evidence": "장곡고등학교는 공공누리 제1유형(출처표시)을 안내합니다. 인쇄·광고 이미지·영상 자막 등 상업적 제작물에 사용할 수 있습니다. 다온폰트 배포 안내에는 앱·게임·전자책 등에 글꼴 파일을 포함하려면 학교의 사전 허가가 필요하다고 적혀 있습니다. 웹폰트 제공·수정·재배포는 학교에 먼저 확인하세요. 학교 ZIP의 TTF·OTF 각각 한글 2,780자 확인.",
+  "licenseUrl": "https://www.daonfont.com/index.php?GP=font/free&ACT=FontView&cate=&page=1&sf_str=&key=11574"
+ },
+ "k-jgh-cong-eun-jin": {
+  "license": "장곡고 우리마을 나눔폰트 이용조건",
+  "page": "https://janggok-h.goesh.kr/janggok-h/na/ntt/selectNttInfo.do?mi=4973&bbsId=3242&nttSn=543252",
+  "checked": "2026-12-10",
+  "evidence": "장곡고등학교는 공공누리 제1유형(출처표시)을 안내합니다. 인쇄·광고 이미지·영상 자막 등 상업적 제작물에 사용할 수 있습니다. 다온폰트 배포 안내에는 앱·게임·전자책 등에 글꼴 파일을 포함하려면 학교의 사전 허가가 필요하다고 적혀 있습니다. 웹폰트 제공·수정·재배포는 학교에 먼저 확인하세요. 학교 ZIP의 TTF·OTF 각각 한글 2,780자 확인.",
+  "licenseUrl": "https://www.daonfont.com/index.php?GP=font/free&ACT=FontView&cate=&page=1&sf_str=&key=11574"
+ },
+ "k-jgh-jang-hye-yeon": {
+  "license": "장곡고 우리마을 나눔폰트 이용조건",
+  "page": "https://janggok-h.goesh.kr/janggok-h/na/ntt/selectNttInfo.do?mi=4973&bbsId=3242&nttSn=543252",
+  "checked": "2026-12-10",
+  "evidence": "장곡고등학교는 공공누리 제1유형(출처표시)을 안내합니다. 인쇄·광고 이미지·영상 자막 등 상업적 제작물에 사용할 수 있습니다. 다온폰트 배포 안내에는 앱·게임·전자책 등에 글꼴 파일을 포함하려면 학교의 사전 허가가 필요하다고 적혀 있습니다. 웹폰트 제공·수정·재배포는 학교에 먼저 확인하세요. 학교 ZIP의 TTF·OTF 각각 한글 2,780자 확인.",
+  "licenseUrl": "https://www.daonfont.com/index.php?GP=font/free&ACT=FontView&cate=&page=1&sf_str=&key=11574"
+ },
+ "e-bubblegum-sans": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Bubblegum+Sans",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2011 Angel Koziupa (sudtipos@sudtipos.com), ",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/bubblegumsans/OFL.txt"
+ },
+ "e-pompiere": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Pompiere",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2011 by Sorkin Type Co (www.sorkintype.com),",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/pompiere/OFL.txt"
+ },
+ "e-prosto-one": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Prosto+One",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2012, Jovanny Lemonad (http://www.jovanny.ru),",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/prostoone/OFL.txt"
+ },
+ "e-scada": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Scada",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2012 The Scada Project Authors (lemonad@jovanny.ru)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/scada/OFL.txt"
+ },
+ "e-meddon": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Meddon",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2010, 2011 by vernon adams (vern@newtypography.co.uk),",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/meddon/OFL.txt"
+ },
+ "e-macondo": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Macondo",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright � 1997 - 2011, John Vargas Beltr�n (www.johnvargasbeltran.com|john.vargasbeltran@gmail.com),",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/macondo/OFL.txt"
+ },
+ "e-varta": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Varta",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2019 The Varta Project Authors (https://github.com/SorkinType/Varta)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/varta/OFL.txt"
+ },
+ "e-just-me-again-down-here": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Just+Me+Again+Down+Here",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2010, Kimberly Geswein (kimberlygeswein.com)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/justmeagaindownhere/OFL.txt"
+ },
+ "e-fuzzy-bubbles": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Fuzzy+Bubbles",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2005 The Fuzzy Bubbles Project Authors (https://github.com/googlefonts/fuzzy-bubbles)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/fuzzybubbles/OFL.txt"
+ },
+ "e-qwigley": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Qwigley",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2011 The Qwigley Project Authors (https://github.com/googlefonts/qwigley)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/qwigley/OFL.txt"
+ },
+ "e-major-mono-display": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Major+Mono+Display",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2018 The Major Mono Project Authors (https://github.com/googlefonts/majormono)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/majormonodisplay/OFL.txt"
+ },
+ "e-kelly-slab": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Kelly+Slab",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2011, Denis Masharov <denis.masharov@gmail.com>,",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/kellyslab/OFL.txt"
+ },
+ "e-gluten": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Gluten",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2020 The Gluten Project Authors (https://github.com/Etcetera-Type-Co/Gluten)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/gluten/OFL.txt"
+ },
+ "e-amarante": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Amarante",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2012 by Sorkin Type Co (www.sorkintype.com), with Reserved Font Name \"Amarante\".",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/amarante/OFL.txt"
+ },
+ "e-capriola": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Capriola",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2025 The Capriola Project Authors (https://github.com/SorkinType/Capriola-VF)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/capriola/OFL.txt"
+ },
+ "e-mclaren": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/McLaren",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2012, Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Names \"McLaren\"",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/mclaren/OFL.txt"
+ },
+ "e-moon-dance": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Moon+Dance",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2004 The Moon Dance Project Authors (https://github.com/googlefonts/moondance)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/moondance/OFL.txt"
+ },
+ "e-sulphur-point": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Sulphur+Point",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2016 Michal Sahar. All rights reserved.",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/sulphurpoint/OFL.txt"
+ },
+ "e-euphoria-script": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Euphoria+Script",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c), 2012 Typesenses (typesenses@live.com.ar), ",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/euphoriascript/OFL.txt"
+ },
+ "e-aguafina-script": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Aguafina+Script",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2011 Angel Koziupa (sudtipos@sudtipos.com),",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/aguafinascript/OFL.txt"
+ },
+ "e-lekton": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Lekton",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2008-2010, Isia Urbino (http://www.isiaurbino.net)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/lekton/OFL.txt"
+ },
+ "e-croissant-one": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Croissant+One",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2012, Eduardo Tunni (http://www.tipo.net.ar), with Reserved Font Name 'Croissant'",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/croissantone/OFL.txt"
+ },
+ "e-raleway-dots": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Raleway+Dots",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2010, Matt McInerney (matt@pixelspread.com), Copyright (c) 2012, Pablo Impallari (www.impallari.com|impallari@gmail.com), Copyright (c) 2012, Brenda Gallo. (gbrenda1987@gmail.com), Copyright (c) 2012, Rodrigo Fuenzalida (www.rfuenzalida.com|hello@rfuenzalida.com), with Reserved Font Name \"Raleway\"",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/ralewaydots/OFL.txt"
+ },
+ "e-xanh-mono": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Xanh+Mono",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2020 The XanhMono Project Authors (https://github.com/yellow-type-foundry/xanhmono).",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/xanhmono/OFL.txt"
+ },
+ "e-happy-monkey": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Happy+Monkey",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2011 by Brenda Gallo (gbrenda1987@gmail.com), with Reserved Font Name \"Happy Monkey\".",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/happymonkey/OFL.txt"
+ },
+ "e-finger-paint": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Finger+Paint",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2011 by Ralph du Carrois, with Reserved Font Name 'Finger Paint'",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/fingerpaint/OFL.txt"
+ },
+ "e-average": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Average",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2012 The Average Project Authors (https://github.com/etunni/average)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/average/OFL.txt"
+ },
+ "e-grape-nuts": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Grape+Nuts",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2003 The Grape Nuts Project Authors (https://github.com/googlefonts/grapenuts)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/grapenuts/OFL.txt"
+ },
+ "e-whisper": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Whisper",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 1993-2022 The Whisper Project Authors (https://github.com/googlefonts/whisper)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/whisper/OFL.txt"
+ },
+ "e-cambo": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Cambo",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2011, Carolina Giovagnoli (carolina.giovagnoli@htfonts.com),",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/cambo/OFL.txt"
+ },
+ "e-vollkorn-sc": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Vollkorn+SC",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2017 The Vollkorn Project Authors (https://github.com/FAlthausen/Vollkorn-Typeface)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/vollkornsc/OFL.txt"
+ },
+ "e-arima": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Arima",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2020 The Arima Project Authors (https://github.com/NDISCOVER/Arima-Font)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/arima/OFL.txt"
+ },
+ "e-monofett": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Monofett",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2010 The Monofett Project Authors (https://github.com/googlefonts/monofett), with Reserved Font Name Monofett.",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/monofett/OFL.txt"
+ },
+ "e-headland-one": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Headland+One",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2011 by Sorkin Type Co (www.sorkintype.com),",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/headlandone/OFL.txt"
+ },
+ "e-rambla": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Rambla",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2011-2012, Martin Sommaruga (martin@estudiotrama.com), with Reserved Font Name 'Rambla'",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/rambla/OFL.txt"
+ },
+ "e-scope-one": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Scope+One",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2015 Dalton Maag Ltd (info@daltonmaag.com)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/scopeone/OFL.txt"
+ },
+ "e-cutive": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Cutive",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2012 The Cutive Project Authors (https://github.com/googlefonts/CutiveFont), with Reserved Font Names \"Cutive\"",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/cutive/OFL.txt"
+ },
+ "e-rubik-dirt": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Rubik+Dirt",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2020 The Rubik Filtered Project Authors (https://https://github.com/NaN-xyz/Rubik-Filtered)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/rubikdirt/OFL.txt"
+ },
+ "e-im-fell-dw-pica": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/IM+Fell+DW+Pica",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2010, Igino Marini (mail@iginomarini.com)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/imfelldwpica/OFL.txt"
+ },
+ "e-dynalight": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Dynalight",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/dynalight/OFL.txt"
+ },
+ "e-balthazar": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Balthazar",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2011, Dario Manuel Muhafara (http://www.tipo.net.ar), ",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/balthazar/OFL.txt"
+ },
+ "e-new-rocker": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/New+Rocker",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2011, Pablo Impallari (www.impallari.com|impallari@gmail.com),",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/newrocker/OFL.txt"
+ },
+ "e-uncial-antiqua": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Uncial+Antiqua",
+  "checked": "2026-12-10",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/uncialantiqua/OFL.txt"
  }
 }

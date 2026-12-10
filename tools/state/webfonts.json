@@ -13275,5 +13275,164 @@
    "300": "567e836349929002611d19343975d469098377ba2e11f91b7f4305013508b9e7",
    "400": "cac9c2ec969addce81fe88f970f1c53266752e91e7a5fa29f3a02cb7768ebdbf"
   }
+ },
+ "k-shake-sans": {
+  "name": "Shake Sans",
+  "en": "Shake Sans",
+  "page": "https://github.com/shake-fonts/shake-sans/releases/tag/v1.402",
+  "license": "공식 원본 OFL 1.1",
+  "weights": {
+   "100": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-sans/400.woff2",
+   "200": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-sans/400.woff2",
+   "300": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-sans/400.woff2",
+   "400": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-sans/400.woff2",
+   "500": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-sans/400.woff2",
+   "600": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-sans/400.woff2",
+   "700": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-sans/400.woff2",
+   "800": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-sans/400.woff2",
+   "900": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-sans/400.woff2"
+  },
+  "originalUnmodified": true,
+  "sha256": {
+   "100": "2615aaed4102bf51979ee9e7160c80b846f4f8c23f6664f0372d81ae7b83aaa5",
+   "200": "2615aaed4102bf51979ee9e7160c80b846f4f8c23f6664f0372d81ae7b83aaa5",
+   "300": "2615aaed4102bf51979ee9e7160c80b846f4f8c23f6664f0372d81ae7b83aaa5",
+   "400": "2615aaed4102bf51979ee9e7160c80b846f4f8c23f6664f0372d81ae7b83aaa5",
+   "500": "2615aaed4102bf51979ee9e7160c80b846f4f8c23f6664f0372d81ae7b83aaa5",
+   "600": "2615aaed4102bf51979ee9e7160c80b846f4f8c23f6664f0372d81ae7b83aaa5",
+   "700": "2615aaed4102bf51979ee9e7160c80b846f4f8c23f6664f0372d81ae7b83aaa5",
+   "800": "2615aaed4102bf51979ee9e7160c80b846f4f8c23f6664f0372d81ae7b83aaa5",
+   "900": "2615aaed4102bf51979ee9e7160c80b846f4f8c23f6664f0372d81ae7b83aaa5"
+  },
+  "source_files": [
+   "ShakeSans[wdth,wght].woff2"
+  ]
+ },
+ "k-shake-nemo": {
+  "name": "Shake Nemo",
+  "en": "Shake Nemo",
+  "page": "https://github.com/shake-fonts/shake-nemo/releases/tag/v1.002",
+  "license": "공식 원본 OFL 1.1",
+  "weights": {
+   "100": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-nemo/400.woff2",
+   "200": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-nemo/400.woff2",
+   "300": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-nemo/400.woff2",
+   "400": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-nemo/400.woff2",
+   "500": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-nemo/400.woff2",
+   "600": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-nemo/400.woff2",
+   "700": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-nemo/400.woff2",
+   "800": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-nemo/400.woff2",
+   "900": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-shake-nemo/400.woff2"
+  },
+  "originalUnmodified": true,
+  "sha256": {
+   "100": "7645d8e1132c2b7989154d2c18939da8d68244277e126f97ded161f66862feba",
+   "200": "7645d8e1132c2b7989154d2c18939da8d68244277e126f97ded161f66862feba",
+   "300": "7645d8e1132c2b7989154d2c18939da8d68244277e126f97ded161f66862feba",
+   "400": "7645d8e1132c2b7989154d2c18939da8d68244277e126f97ded161f66862feba",
+   "500": "7645d8e1132c2b7989154d2c18939da8d68244277e126f97ded161f66862feba",
+   "600": "7645d8e1132c2b7989154d2c18939da8d68244277e126f97ded161f66862feba",
+   "700": "7645d8e1132c2b7989154d2c18939da8d68244277e126f97ded161f66862feba",
+   "800": "7645d8e1132c2b7989154d2c18939da8d68244277e126f97ded161f66862feba",
+   "900": "7645d8e1132c2b7989154d2c18939da8d68244277e126f97ded161f66862feba"
+  },
+  "source_files": [
+   "ShakeNemo[wght].woff2"
+  ]
+ },
+ "k-mya-browser-sans": {
+  "name": "먀 브라우저체",
+  "en": "Mya Browser Sans",
+  "page": "https://github.com/lumpen-mya/mya-browser-sans/releases/tag/v1.0.1",
+  "license": "공식 원본 OFL 1.1",
+  "weights": {
+   "900": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-mya-browser-sans/900.woff2",
+   "700": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-mya-browser-sans/700.woff2",
+   "300": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-mya-browser-sans/300.woff2",
+   "500": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-mya-browser-sans/500.woff2",
+   "400": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-mya-browser-sans/400.woff2"
+  },
+  "originalUnmodified": true,
+  "sha256": {
+   "900": "342459f8ca014f7c481906eaa699acb489871df0d009cb78464c293b68648260",
+   "700": "2b8a486257e75c577927799226367683490dc5dfb1cf68e756f462330c1016f4",
+   "300": "eb9e64295f6bf9efc0d16d9852fee5f982a959ee37e7be428b1596a2ff618563",
+   "500": "347ffb056a9378c977e1162b605e664144a4ea66de1e2ea053c1eb8b24e8b98a",
+   "400": "71192cb5a2b5fa31794f21859d71097ad59f9e0804d9d117d0ec2b3e61cc986d"
+  },
+  "source_files": [
+   "MyaBrowserSans-Black.woff2",
+   "MyaBrowserSans-Bold.woff2",
+   "MyaBrowserSans-Light.woff2",
+   "MyaBrowserSans-Medium.woff2",
+   "MyaBrowserSans-Regular.woff2"
+  ]
+ },
+ "k-seolnong": {
+  "name": "설농체",
+  "en": "Seolnong",
+  "page": "https://dolsup.github.io/seolnong/",
+  "license": "공식 원본 OFL 1.1",
+  "weights": {
+   "400": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-seolnong/400.woff2"
+  },
+  "originalUnmodified": true,
+  "sha256": {
+   "400": "c73065345caf9bde27b10259c33c2c9222f8902ffbf6e1600bd67171001c5eaa"
+  },
+  "source_files": [
+   "Seolnong-Regular.woff2"
+  ]
+ },
+ "k-firad2": {
+  "name": "FiraD2",
+  "en": "FiraD2",
+  "page": "https://github.com/partrita/FiraD2/releases/tag/v1.0.4",
+  "license": "공식 원본 OFL 1.1",
+  "weights": {
+   "700": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-firad2/700.woff2",
+   "400": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-firad2/400.woff2"
+  },
+  "originalUnmodified": true,
+  "sha256": {
+   "700": "a4499866d8654cb01af8bbda6ea563a96e3e9cd68c899e7fb3f52d66988d1130",
+   "400": "38df0bbad63f0b49f44fdfd8c4d24d74f49abdc489f1962449692e6806070ea1"
+  },
+  "source_files": [
+   "FiraD2-Bold.woff2",
+   "FiraD2-Regular.woff2"
+  ]
+ },
+ "k-jamoweave-hangul-weight": {
+  "name": "JamoWeave Hangul Weight",
+  "en": "JamoWeave Hangul Weight",
+  "page": "https://github.com/fangquinlan/jamoweave-hangul/releases/tag/v1.0.1",
+  "license": "공식 원본 OFL 1.1",
+  "weights": {
+   "100": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-jamoweave-hangul-weight/400.woff2",
+   "200": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-jamoweave-hangul-weight/400.woff2",
+   "300": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-jamoweave-hangul-weight/400.woff2",
+   "400": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-jamoweave-hangul-weight/400.woff2",
+   "500": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-jamoweave-hangul-weight/400.woff2",
+   "600": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-jamoweave-hangul-weight/400.woff2",
+   "700": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-jamoweave-hangul-weight/400.woff2",
+   "800": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-jamoweave-hangul-weight/400.woff2",
+   "900": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-jamoweave-hangul-weight/400.woff2"
+  },
+  "originalUnmodified": true,
+  "sha256": {
+   "100": "30c8d2db169edb51b6d9b362fe757eb5d7f5cae69dab47f5f87b08cc0ab9b7e7",
+   "200": "30c8d2db169edb51b6d9b362fe757eb5d7f5cae69dab47f5f87b08cc0ab9b7e7",
+   "300": "30c8d2db169edb51b6d9b362fe757eb5d7f5cae69dab47f5f87b08cc0ab9b7e7",
+   "400": "30c8d2db169edb51b6d9b362fe757eb5d7f5cae69dab47f5f87b08cc0ab9b7e7",
+   "500": "30c8d2db169edb51b6d9b362fe757eb5d7f5cae69dab47f5f87b08cc0ab9b7e7",
+   "600": "30c8d2db169edb51b6d9b362fe757eb5d7f5cae69dab47f5f87b08cc0ab9b7e7",
+   "700": "30c8d2db169edb51b6d9b362fe757eb5d7f5cae69dab47f5f87b08cc0ab9b7e7",
+   "800": "30c8d2db169edb51b6d9b362fe757eb5d7f5cae69dab47f5f87b08cc0ab9b7e7",
+   "900": "30c8d2db169edb51b6d9b362fe757eb5d7f5cae69dab47f5f87b08cc0ab9b7e7"
+  },
+  "source_files": [
+   "JamoWeaveHangulWeight-VF.woff2"
+  ]
  }
 }

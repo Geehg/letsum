@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-10",
+  "updated_at": "2026-12-10",
   "sources": [
     {
       "id": "gok-symbol",
@@ -9900,6 +9900,248 @@
       "scope": "page",
       "observation": "자동 수집(2026-11-10): 공식 홈페이지 메뉴 'Brand'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
       "note": "명단: LETSUM AI 기업 목록(수작업 선정)"
+    },
+    {
+      "id": "oss-git-src",
+      "title": "깃 배포 안내",
+      "url": "https://git-scm.com/community/logos",
+      "publisher": "Git",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "주황색 마름모 안에 세 개의 점과 선으로 버전 관리의 분기를 그린 Git 로고입니다.",
+      "note": "Jason Long · CC BY 3.0 · 출처와 저작자, 라이선스 링크, 변경 여부를 표시하세요. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다."
+    },
+    {
+      "id": "oss-godot-src",
+      "title": "고도 엔진 배포 안내",
+      "url": "https://godotengine.org/press/",
+      "publisher": "Godot Engine",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "톱니 모양의 파란 얼굴과 Godot 글자를 나란히 배치한 게임 엔진 로고입니다.",
+      "note": "Godot Engine contributors · CC BY 4.0 · 출처와 저작자, 라이선스 링크, 변경 여부를 표시하세요. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다."
+    },
+    {
+      "id": "oss-php-src",
+      "title": "PHP 배포 안내",
+      "url": "https://www.php.net/download-logos.php",
+      "publisher": "PHP 프로젝트",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "청보라색 타원에 오른쪽으로 기운 소문자 php를 배치한 프로그래밍 언어 로고입니다.",
+      "note": "Colin Viebrock · CC BY-SA 4.0 · 출처와 저작자, 라이선스 링크, 변경 여부를 표시하세요. 수정본 배포 시 동일 조건을 적용하세요. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다."
+    },
+    {
+      "id": "oss-r-project-src",
+      "title": "R 프로젝트 배포 안내",
+      "url": "https://www.r-project.org/logo/",
+      "publisher": "The R Foundation",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "회색 타원과 파란 대문자 R을 겹쳐 놓은 통계 프로그래밍 언어의 로고입니다.",
+      "note": "The R Foundation © 2016 · CC BY-SA 4.0 · 출처와 저작자, 라이선스 링크, 변경 여부를 표시하세요. 수정본 배포 시 동일 조건을 적용하세요. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다."
+    },
+    {
+      "id": "oss-inkscape-src",
+      "title": "잉크스케이프 배포 안내",
+      "url": "https://inkscape.org/about/branding/",
+      "publisher": "Inkscape",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "산봉우리처럼 솟은 검은 실루엣 아래 잉크 방울을 그린 벡터 그래픽 편집기의 상징입니다.",
+      "note": "Andrew Michael Fitzsimon · CC BY-SA 3.0 · 출처와 저작자, 라이선스 링크, 변경 여부를 표시하세요. 수정본 배포 시 동일 조건을 적용하세요. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다."
+    },
+    {
+      "id": "oss-debian-src",
+      "title": "데비안 배포 안내",
+      "url": "https://www.debian.org/logos/",
+      "publisher": "Debian 프로젝트",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "붉은 소용돌이 아래에 debian 글자가 있는 데비안 공개용 로고입니다.",
+      "note": "Raul Silva · CC BY-SA 3.0 · 출처와 저작자, 라이선스 링크, 변경 여부를 표시하세요. 수정본 배포 시 동일 조건을 적용하세요. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다."
+    },
+    {
+      "id": "oss-gnu-src",
+      "title": "GNU 배포 안내",
+      "url": "https://www.gnu.org/graphics/heckert_gnu.html",
+      "publisher": "Free Software Foundation",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "뿔과 턱수염을 선으로 표현한 GNU 프로젝트의 누 머리 그림입니다.",
+      "note": "Aurélio A. Heckert · © 2003 Free Software Foundation · CC BY-SA 2.0 · 출처와 저작자, 라이선스 링크, 변경 여부를 표시하세요. 수정본 배포 시 동일 조건을 적용하세요. GNU·FSF 소개 및 링크 외의 용도는 재단에 확인하세요. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다."
+    },
+    {
+      "id": "oss-dotnet-src",
+      "title": "닷넷 배포 안내",
+      "url": "https://github.com/dotnet/brand",
+      "publisher": "Microsoft",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "보라색 사각형에 흰색 .NET 글자를 넣은 개발 플랫폼 로고입니다.",
+      "note": "Microsoft · CC0 1.0 · 저작권상 출처 표시 의무 없이 사용할 수 있습니다. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다."
+    },
+    {
+      "id": "oss-zig-src",
+      "title": "지그 배포 안내",
+      "url": "https://github.com/ziglang/logo",
+      "publisher": "Zig 프로젝트",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "번개를 닮은 노란색 Z와 Zig 글자로 구성한 프로그래밍 언어 로고입니다.",
+      "note": "Zig 프로젝트 · CC BY-SA 4.0 · 출처와 저작자, 라이선스 링크, 변경 여부를 표시하세요. 수정본 배포 시 동일 조건을 적용하세요. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다."
+    },
+    {
+      "id": "oss-jenkins-src",
+      "title": "젠킨스 배포 안내",
+      "url": "https://www.jenkins.io/artwork/",
+      "publisher": "Jenkins 프로젝트",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "빨간 나비넥타이를 매고 잔을 든 집사를 그린 젠킨스 자동화 서버의 로고입니다.",
+      "note": "Frontside · Jenkins project (https://jenkins.io/) · CC BY-SA 3.0 · 출처와 저작자, 라이선스 링크, 변경 여부를 표시하세요. 수정본 배포 시 동일 조건을 적용하세요. Jenkins 프로젝트 및 https://jenkins.io/ 링크 표시가 필요합니다. 상표 사용과 공식 제휴를 암시하는 표현에는 별도 지침이 적용될 수 있습니다."
+    },
+    {
+      "id": "oss-git-cc",
+      "title": "CC BY 3.0 원문",
+      "url": "https://creativecommons.org/licenses/by/3.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "Jason Long · CC BY 3.0 · 원본 이미지 사용",
+      "note": "CC BY 3.0"
+    },
+    {
+      "id": "oss-godot-cc",
+      "title": "CC BY 4.0 원문",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "Godot Engine contributors · CC BY 4.0 · 원본 이미지 사용",
+      "note": "CC BY 4.0"
+    },
+    {
+      "id": "oss-php-cc",
+      "title": "CC BY-SA 4.0 원문",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "Colin Viebrock · CC BY-SA 4.0 · 원본 이미지 사용",
+      "note": "CC BY-SA 4.0"
+    },
+    {
+      "id": "oss-r-project-cc",
+      "title": "CC BY-SA 4.0 원문",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "The R Foundation © 2016 · CC BY-SA 4.0 · 원본 이미지 사용",
+      "note": "CC BY-SA 4.0"
+    },
+    {
+      "id": "oss-inkscape-cc",
+      "title": "CC BY-SA 3.0 원문",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "Andrew Michael Fitzsimon · CC BY-SA 3.0 · 원본 이미지 사용",
+      "note": "CC BY-SA 3.0"
+    },
+    {
+      "id": "oss-debian-cc",
+      "title": "CC BY-SA 3.0 원문",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "Raul Silva · CC BY-SA 3.0 · 원본 이미지 사용",
+      "note": "CC BY-SA 3.0"
+    },
+    {
+      "id": "oss-gnu-cc",
+      "title": "CC BY-SA 2.0 원문",
+      "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "Aurélio A. Heckert · © 2003 Free Software Foundation · CC BY-SA 2.0 · 원본 이미지 사용",
+      "note": "CC BY-SA 2.0"
+    },
+    {
+      "id": "oss-dotnet-cc",
+      "title": "CC0 1.0 원문",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "Microsoft · CC0 1.0 · 원본 이미지 사용",
+      "note": "CC0 1.0"
+    },
+    {
+      "id": "oss-dotnet-terms",
+      "title": ".NET 브랜드 저장소 배포 조건",
+      "url": "https://github.com/dotnet/brand/blob/main/LICENSE",
+      "publisher": "Microsoft",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "공식 저장소의 CC0 1.0 고지",
+      "note": "CC0 1.0"
+    },
+    {
+      "id": "oss-zig-cc",
+      "title": "CC BY-SA 4.0 원문",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "Zig 프로젝트 · CC BY-SA 4.0 · 원본 이미지 사용",
+      "note": "CC BY-SA 4.0"
+    },
+    {
+      "id": "oss-jenkins-cc",
+      "title": "CC BY-SA 3.0 원문",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "Frontside · Jenkins project (https://jenkins.io/) · CC BY-SA 3.0 · 원본 이미지 사용",
+      "note": "CC BY-SA 3.0"
+    },
+    {
+      "id": "oss-jenkins-project",
+      "title": "Jenkins project",
+      "url": "https://jenkins.io/",
+      "publisher": "Jenkins project",
+      "language": "en",
+      "checked_at": "2026-12-10",
+      "scope": "page",
+      "observation": "Jenkins 프로젝트의 집사 로고",
+      "note": "CC BY-SA 3.0"
     }
   ]
 }

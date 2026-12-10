@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-09T00:11:42.748Z",
+  "built_at": "2026-12-10T10:37:03.918Z",
   "catalog_version": "0.1.0",
-  "catalog_sha256": "bffc86cd43adefcec441889602ba95816146c466d435a4db520ee5aacbf6a4bb",
+  "catalog_sha256": "c1d4ae2ea4875fb5d26b8db74766c15e8913f97299bf5d75c18128e48950fde9",
   "canonical_base_url": "https://letsum.app/mascots/",
   "html_pages": [
     {
@@ -119,6 +119,10 @@
     {
       "file": "brands/mc-q50352/index.html",
       "route": "/brand/mc-q50352"
+    },
+    {
+      "file": "brands/mc-go-gopher/index.html",
+      "route": "/brand/mc-go-gopher"
     },
     {
       "file": "brands/mc-q50258/index.html",
@@ -387,6 +391,10 @@
     {
       "file": "brands/mc-q50239/index.html",
       "route": "/brand/mc-q50239"
+    },
+    {
+      "file": "brands/mc-dotnet-bot/index.html",
+      "route": "/brand/mc-dotnet-bot"
     },
     {
       "file": "brands/mc-q42089/index.html",
@@ -1313,6 +1321,10 @@
       "route": "/brand/mc-q42141"
     },
     {
+      "file": "brands/mc-zig-zero/index.html",
+      "route": "/brand/mc-zig-zero"
+    },
+    {
       "file": "brands/mc-q114364248/index.html",
       "route": "/brand/mc-q114364248"
     },
@@ -1347,6 +1359,10 @@
     {
       "file": "brands/mc-q50324/index.html",
       "route": "/brand/mc-q50324"
+    },
+    {
+      "file": "brands/mc-zig-ziggy/index.html",
+      "route": "/brand/mc-zig-ziggy"
     },
     {
       "file": "brands/mc-q482661/index.html",
@@ -1437,6 +1453,10 @@
       "route": "/brand/mc-q50334"
     },
     {
+      "file": "brands/mc-zig-carmen/index.html",
+      "route": "/brand/mc-zig-carmen"
+    },
+    {
       "file": "brands/mw-998e5b1b90/index.html",
       "route": "/brand/mw-998e5b1b90"
     },
@@ -1505,6 +1525,10 @@
       "route": "/brand/mw-39a33fbb12"
     },
     {
+      "file": "brands/mc-krita-kiki/index.html",
+      "route": "/brand/mc-krita-kiki"
+    },
+    {
       "file": "brands/mc-q42150/index.html",
       "route": "/brand/mc-q42150"
     },
@@ -1543,6 +1567,10 @@
     {
       "file": "brands/mw-2717c70cca/index.html",
       "route": "/brand/mw-2717c70cca"
+    },
+    {
+      "file": "brands/mc-rust-ferris/index.html",
+      "route": "/brand/mc-rust-ferris"
     },
     {
       "file": "brands/mw-d9f7df90f0/index.html",
@@ -2021,7 +2049,7 @@
       "route": "/brand/mw-689b1c2153"
     }
   ],
-  "public_records": 502,
+  "public_records": 509,
   "warnings": [
     "record mc-q104099625: needs review; research metadata does not authorize publication",
     "record mc-q11232850: needs review; research metadata does not authorize publication",
