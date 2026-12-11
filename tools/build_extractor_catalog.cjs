@@ -18,6 +18,7 @@ for (const [alias, id] of Object.entries(aliases)) {
 }
 const ofl = json('tools/state/extractor_google_ofl.json');
 const official = {
+  ...json("tools/state/extractor_onpok.json"),
   "k-pretendard": {
     "base": "https://raw.githubusercontent.com/orioncactus/pretendard/5c41199ea0024a9e0b2cb31735265056e5472d76/",
     "files": {
@@ -43,9 +44,9 @@ const catalogue = data.fonts.map(f => {
   const eligible = google && f.status === 'verified' && !f.intro && /OFL/i.test(f.license) && ofl.families[key];
   if (eligible && source?.startsWith("https://fonts.google.com/download")) source = "https://fonts.google.com/specimen/" + encodeURIComponent(f.en || f.name);
   const direct = official[f.id] && !f.intro && f.status==="verified" && f.license==="OFL";
-  if (direct) aliases.push(f.en + " Variable");
+  if (direct && Object.keys(official[f.id].files).some(file => /Variable\.ttf$/i.test(file))) aliases.push(f.en + " Variable");
   return {id:f.id, name:f.name, aliases, license:f.license, verified:f.status === 'verified',
-    detail:'/font/'+f.id+'.html', source, note:f.introReason || data.licenses[f.license]?.note,
+    detail:'/font/'+f.id+'.html', source, note:f.introReason || f.licenseNote || data.licenses[f.license]?.note,
     ...(direct ? {bundle:f.id} : eligible ? {bundle:key} : {})};
 });
 for (const m of multilingual) {

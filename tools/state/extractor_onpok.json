@@ -1,0 +1,43 @@
+{
+  "k-onpok-myeongjo": {
+    "base": "https://raw.githubusercontent.com/napurrin/onpok-fonts/c46a1e2f8e367b8a4c43461586482d269da3600b/",
+    "files": {
+      "fonts/ttf/OnPok-Myeongjo.ttf": 10880868,
+      "LICENSE": 4756,
+      "LICENSES/rhwp-MIT.txt": 1072
+    }
+  },
+  "k-onpok-ttogothic": {
+    "base": "https://raw.githubusercontent.com/napurrin/onpok-fonts/c46a1e2f8e367b8a4c43461586482d269da3600b/",
+    "files": {
+      "fonts/ttf/OnPok-Ttogothic.ttf": 4234256,
+      "fonts/ttf/OnPok-TtogothicBold.ttf": 4230948,
+      "LICENSE": 4756,
+      "LICENSES/rhwp-MIT.txt": 1072
+    }
+  },
+  "k-onpok-gothic": {
+    "base": "https://raw.githubusercontent.com/napurrin/onpok-fonts/c46a1e2f8e367b8a4c43461586482d269da3600b/",
+    "files": {
+      "fonts/ttf/OnPok-Gothic.ttf": 4242492,
+      "LICENSE": 4756,
+      "LICENSES/rhwp-MIT.txt": 1072
+    }
+  },
+  "k-onpok-sae-myeongjo-2": {
+    "base": "https://raw.githubusercontent.com/napurrin/onpok-fonts/c46a1e2f8e367b8a4c43461586482d269da3600b/",
+    "files": {
+      "fonts/ttf/OnPok-SaeMyeongjo2.ttf": 10882700,
+      "LICENSE": 4756,
+      "LICENSES/rhwp-MIT.txt": 1072
+    }
+  },
+  "k-onpok-title-gothic": {
+    "base": "https://raw.githubusercontent.com/napurrin/onpok-fonts/c46a1e2f8e367b8a4c43461586482d269da3600b/",
+    "files": {
+      "fonts/ttf/OnPok-TitleGothic.ttf": 4227088,
+      "LICENSE": 4756,
+      "LICENSES/rhwp-MIT.txt": 1072
+    }
+  }
+}

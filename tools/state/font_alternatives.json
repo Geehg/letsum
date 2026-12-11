@@ -1,6 +1,76 @@
 {
-  "checked": "2026-11-18",
+  "checked": "2026-12-11",
   "groups": [
+    {
+      "id": "onpok-myeongjo",
+      "re": "^(?:휴먼명조|humanmyungjo|humanmyeongjo|hmkmm)(?:체)?(?:regular|medium|light|semibold|bold|italic|black|보통|굵게|폰트|font|ttf|otf|m)?$",
+      "title": "휴먼명조 대체",
+      "title_en": "Alternatives to Human Myungjo",
+      "ids": [
+        "k-onpok-myeongjo",
+        "noto-serif-kr",
+        "nanum-myeongjo"
+      ],
+      "reason": "온폭 명조는 휴먼명조의 글자 폭에 맞춘 무료 서체입니다. 글자 모양과 문서의 줄·쪽 나눔은 달라질 수 있습니다.",
+      "reason_en": "OnPok Myeongjo targets the character widths of Human Myungjo. Letter shapes, line breaks and pagination can vary.",
+      "source": "https://github.com/napurrin/onpok-fonts"
+    },
+    {
+      "id": "onpok-gothic",
+      "re": "^(?:휴먼고딕|humangothic)(?:체)?(?:regular|medium|light|semibold|bold|italic|black|보통|굵게|폰트|font|ttf|otf|m)?$",
+      "title": "휴먼고딕 대체",
+      "title_en": "Alternatives to Human Gothic",
+      "ids": [
+        "k-onpok-gothic",
+        "k-pretendard",
+        "noto-sans-kr"
+      ],
+      "reason": "온폭 고딕는 휴먼고딕의 글자 폭에 맞춘 무료 서체입니다. 글자 모양과 문서의 줄·쪽 나눔은 달라질 수 있습니다.",
+      "reason_en": "OnPok Gothic targets the character widths of Human Gothic. Letter shapes, line breaks and pagination can vary.",
+      "source": "https://github.com/napurrin/onpok-fonts"
+    },
+    {
+      "id": "onpok-ttogothic",
+      "re": "^(?:맑은고딕|malgungothic)(?:체)?(?:regular|medium|light|semibold|bold|italic|black|보통|굵게|폰트|font|ttf|otf|m)?$",
+      "title": "맑은 고딕 대체",
+      "title_en": "Alternatives to Malgun Gothic",
+      "ids": [
+        "k-onpok-ttogothic",
+        "k-pretendard",
+        "noto-sans-kr"
+      ],
+      "reason": "온폭 또고딕는 맑은 고딕의 글자 폭에 맞춘 무료 서체입니다. 글자 모양과 문서의 줄·쪽 나눔은 달라질 수 있습니다.",
+      "reason_en": "OnPok Ttogothic targets the character widths of Malgun Gothic. Letter shapes, line breaks and pagination can vary.",
+      "source": "https://github.com/napurrin/onpok-fonts"
+    },
+    {
+      "id": "onpok-sae-myeongjo-2",
+      "re": "^(?:hy신명조|hys(?:in|hin)?m(?:yeong|yung)jo)(?:체)?(?:regular|medium|light|semibold|bold|italic|black|보통|굵게|폰트|font|ttf|otf|m)?$",
+      "title": "HY신명조 대체",
+      "title_en": "Alternatives to HY Shin Myeongjo",
+      "ids": [
+        "k-onpok-sae-myeongjo-2",
+        "noto-serif-kr",
+        "nanum-myeongjo"
+      ],
+      "reason": "온폭 새명조 2는 HY신명조의 글자 폭에 맞춘 무료 서체입니다. 글자 모양과 문서의 줄·쪽 나눔은 달라질 수 있습니다.",
+      "reason_en": "OnPok SaeMyeongjo 2 targets the character widths of HY Shin Myeongjo. Letter shapes, line breaks and pagination can vary.",
+      "source": "https://github.com/napurrin/onpok-fonts"
+    },
+    {
+      "id": "onpok-title-gothic",
+      "re": "^(?:hy(?:헤드라인|headline)(?:medium|m)?)(?:체)?(?:regular|medium|light|semibold|bold|italic|black|보통|굵게|폰트|font|ttf|otf|m)?$",
+      "title": "HY헤드라인M 대체",
+      "title_en": "Alternatives to HY Headline M",
+      "ids": [
+        "k-onpok-title-gothic",
+        "do-hyeon",
+        "stylish"
+      ],
+      "reason": "온폭 제목고딕는 HY헤드라인M의 글자 폭에 맞춘 무료 서체입니다. 글자 모양과 문서의 줄·쪽 나눔은 달라질 수 있습니다.",
+      "reason_en": "OnPok Title Gothic targets the character widths of HY Headline M. Letter shapes, line breaks and pagination can vary.",
+      "source": "https://github.com/napurrin/onpok-fonts"
+    },
     {
       "id": "arial",
       "re": "^arial",

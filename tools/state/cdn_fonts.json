@@ -4301,5 +4301,103 @@
   },
   "source": "LETSUM 미러 원본 · jsDelivr 고정 커밋",
   "license": "https://cdn.jsdelivr.net/gh/Geehg/letsum-mirror@2e6593007c5f8acd363450310a9fd7b995bac4ba/webfonts/k-jamoweave-hangul-weight/LICENSE.txt"
+ },
+ "k-onpok-myeongjo": {
+  "page": "https://github.com/napurrin/onpok-fonts",
+  "files": {
+   "400": "https://raw.githubusercontent.com/napurrin/onpok-fonts/c46a1e2f8e367b8a4c43461586482d269da3600b/fonts/woff2/OnPok-Myeongjo.woff2"
+  },
+  "source": "제작자 공식 WOFF2 원본",
+  "license": "https://github.com/napurrin/onpok-fonts/blob/c46a1e2f8e367b8a4c43461586482d269da3600b/LICENSE"
+ },
+ "k-onpok-ttogothic": {
+  "page": "https://github.com/napurrin/onpok-fonts",
+  "files": {
+   "400": "https://raw.githubusercontent.com/napurrin/onpok-fonts/c46a1e2f8e367b8a4c43461586482d269da3600b/fonts/woff2/OnPok-Ttogothic.woff2",
+   "700": "https://raw.githubusercontent.com/napurrin/onpok-fonts/c46a1e2f8e367b8a4c43461586482d269da3600b/fonts/woff2/OnPok-TtogothicBold.woff2"
+  },
+  "source": "제작자 공식 WOFF2 원본",
+  "license": "https://github.com/napurrin/onpok-fonts/blob/c46a1e2f8e367b8a4c43461586482d269da3600b/LICENSE"
+ },
+ "k-naemkung-typewriter": {
+  "page": "https://naemkung-company.github.io/naemkung-typewriter/",
+  "files": {
+   "400": "https://raw.githubusercontent.com/naemkung-company/naemkung-typewriter/acc62c2331121cefa1b1428664811488e4ec01c3/fonts/NaemkungTypewriter-Regular.ttf",
+   "700": "https://raw.githubusercontent.com/naemkung-company/naemkung-typewriter/acc62c2331121cefa1b1428664811488e4ec01c3/fonts/NaemkungTypewriter-Bold.ttf"
+  },
+  "source": "제작자 공식 TTF 원본",
+  "license": "https://github.com/naemkung-company/naemkung-typewriter/blob/acc62c2331121cefa1b1428664811488e4ec01c3/OFL.txt"
+ },
+ "k-folded-dot": {
+  "page": "https://github.com/foldedpress/folded-dot",
+  "files": {
+   "200": "https://raw.githubusercontent.com/foldedpress/folded-dot/d9d8727950af04bd3bdd8449f3211da183f4c37f/web/FoldedDot%5Bwght%5D.woff2",
+   "300": "https://raw.githubusercontent.com/foldedpress/folded-dot/d9d8727950af04bd3bdd8449f3211da183f4c37f/web/FoldedDot%5Bwght%5D.woff2",
+   "400": "https://raw.githubusercontent.com/foldedpress/folded-dot/d9d8727950af04bd3bdd8449f3211da183f4c37f/web/FoldedDot%5Bwght%5D.woff2",
+   "500": "https://raw.githubusercontent.com/foldedpress/folded-dot/d9d8727950af04bd3bdd8449f3211da183f4c37f/web/FoldedDot%5Bwght%5D.woff2",
+   "600": "https://raw.githubusercontent.com/foldedpress/folded-dot/d9d8727950af04bd3bdd8449f3211da183f4c37f/web/FoldedDot%5Bwght%5D.woff2",
+   "700": "https://raw.githubusercontent.com/foldedpress/folded-dot/d9d8727950af04bd3bdd8449f3211da183f4c37f/web/FoldedDot%5Bwght%5D.woff2",
+   "800": "https://raw.githubusercontent.com/foldedpress/folded-dot/d9d8727950af04bd3bdd8449f3211da183f4c37f/web/FoldedDot%5Bwght%5D.woff2"
+  },
+  "source": "제작자 공식 WOFF2 원본",
+  "license": "https://github.com/foldedpress/folded-dot/blob/d9d8727950af04bd3bdd8449f3211da183f4c37f/OFL.txt"
+ },
+ "k-gyun-gothic": {
+  "page": "https://github.com/ssayuz/gyun-fonts",
+  "files": {
+   "400": "https://raw.githubusercontent.com/ssayuz/gyun-fonts/c8d339b2fa3c576a19af470d6d3298bf52bb47d5/docs/fonts/GyunGothic-Regular.woff2",
+   "700": "https://raw.githubusercontent.com/ssayuz/gyun-fonts/c8d339b2fa3c576a19af470d6d3298bf52bb47d5/docs/fonts/GyunGothic-Bold.woff2"
+  },
+  "source": "제작자 공식 WOFF2 원본",
+  "license": "https://github.com/ssayuz/gyun-fonts/blob/c8d339b2fa3c576a19af470d6d3298bf52bb47d5/LICENSE.md"
+ },
+ "k-gyun-myeongjo": {
+  "page": "https://github.com/ssayuz/gyun-fonts",
+  "files": {
+   "400": "https://raw.githubusercontent.com/ssayuz/gyun-fonts/c8d339b2fa3c576a19af470d6d3298bf52bb47d5/docs/fonts/GyunMyeongjo-Regular.woff2",
+   "700": "https://raw.githubusercontent.com/ssayuz/gyun-fonts/c8d339b2fa3c576a19af470d6d3298bf52bb47d5/docs/fonts/GyunMyeongjo-Bold.woff2"
+  },
+  "source": "제작자 공식 WOFF2 원본",
+  "license": "https://github.com/ssayuz/gyun-fonts/blob/c8d339b2fa3c576a19af470d6d3298bf52bb47d5/LICENSE.md"
+ },
+ "k-thin-mulmaru": {
+  "page": "https://github.com/BinRecycle/ThinMulmaru",
+  "files": {
+   "500": "https://raw.githubusercontent.com/BinRecycle/ThinMulmaru/49f93289e4e41cc0c20f0dde102921bfa9af520c/fonts/ThinMulmaru.ttf"
+  },
+  "source": "제작자 공식 TTF 원본",
+  "license": "https://github.com/BinRecycle/ThinMulmaru/blob/49f93289e4e41cc0c20f0dde102921bfa9af520c/LICENSE"
+ },
+ "k-thin-mulmaru-mono": {
+  "page": "https://github.com/BinRecycle/ThinMulmaru",
+  "files": {
+   "500": "https://raw.githubusercontent.com/BinRecycle/ThinMulmaru/49f93289e4e41cc0c20f0dde102921bfa9af520c/fonts/ThinMulmaru%20Mono.ttf"
+  },
+  "source": "제작자 공식 TTF 원본",
+  "license": "https://github.com/BinRecycle/ThinMulmaru/blob/49f93289e4e41cc0c20f0dde102921bfa9af520c/LICENSE"
+ },
+ "k-onpok-gothic": {
+  "page": "https://github.com/napurrin/onpok-fonts",
+  "files": {
+   "400": "https://raw.githubusercontent.com/napurrin/onpok-fonts/c46a1e2f8e367b8a4c43461586482d269da3600b/fonts/woff2/OnPok-Gothic.woff2"
+  },
+  "source": "제작자 공식 WOFF2 원본",
+  "license": "https://github.com/napurrin/onpok-fonts/blob/c46a1e2f8e367b8a4c43461586482d269da3600b/LICENSE"
+ },
+ "k-onpok-sae-myeongjo-2": {
+  "page": "https://github.com/napurrin/onpok-fonts",
+  "files": {
+   "400": "https://raw.githubusercontent.com/napurrin/onpok-fonts/c46a1e2f8e367b8a4c43461586482d269da3600b/fonts/woff2/OnPok-SaeMyeongjo2.woff2"
+  },
+  "source": "제작자 공식 WOFF2 원본",
+  "license": "https://github.com/napurrin/onpok-fonts/blob/c46a1e2f8e367b8a4c43461586482d269da3600b/LICENSE"
+ },
+ "k-onpok-title-gothic": {
+  "page": "https://github.com/napurrin/onpok-fonts",
+  "files": {
+   "400": "https://raw.githubusercontent.com/napurrin/onpok-fonts/c46a1e2f8e367b8a4c43461586482d269da3600b/fonts/woff2/OnPok-TitleGothic.woff2"
+  },
+  "source": "제작자 공식 WOFF2 원본",
+  "license": "https://github.com/napurrin/onpok-fonts/blob/c46a1e2f8e367b8a4c43461586482d269da3600b/LICENSE"
  }
 }

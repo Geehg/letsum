@@ -46,6 +46,7 @@ const PICKS = [
     suggest: ["휴먼명조", "휴먼명조체", "humanmyungjo", "hmkmm", "신명조"],
     lines: ["제2장 연구 방법과 자료의 수집", "표 3. 응답자의 37.5%가 산책을 선택했다.", "김하늘(2026), 도시의 기록, 12–15쪽."],
     picks: {
+      "k-onpok-myeongjo": "휴먼명조로 작성한 보고서의 글자 폭과 표 안의 줄바꿈을 비교할 때",
       "noto-serif-kr": "한 가족 안에서 표제와 본문의 굵기를 달리할 때",
       "nanum-myeongjo": "보통 굵기로 본문을 쓰고 장 제목만 진하게 잡을 때",
       "k-hakgyoansim-bareonbatang": "본문과 강조문을 두 굵기로 구분할 때",
@@ -62,6 +63,7 @@ const PICKS = [
     suggest: ["맑은고딕", "malgungothic"],
     lines: ["결제 금액 18,800원 · 10% 적립", "읽지 않은 알림 8개", "좌석 I-01 · 입장 18시 30분"],
     picks: {
+      "k-onpok-ttogothic": "맑은 고딕으로 만든 표의 숫자와 한글을 보통·굵게로 비교할 때",
       "k-kakao-small-sans": "가격 밑에 붙는 단위와 작은 주석",
       "k-suit": "버튼과 메뉴의 글자 굵기 비교",
       "k-pretendard": "한글·숫자·영문이 섞이는 가격표와 목록",

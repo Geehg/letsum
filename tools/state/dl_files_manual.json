@@ -305,5 +305,125 @@
     "file": "SUIT-Variable-woff2.zip"
    }
   ]
+ },
+ "k-onpok-ttogothic": {
+  "keep_re": [
+   "^https://raw\\.githubusercontent\\.com/napurrin/onpok\\-fonts/c46a1e2f8e367b8a4c43461586482d269da3600b/fonts/ttf/OnPok\\-Ttogothic\\.ttf$"
+  ],
+  "add": [
+   {
+    "url": "https://raw.githubusercontent.com/napurrin/onpok-fonts/c46a1e2f8e367b8a4c43461586482d269da3600b/fonts/ttf/OnPok-Ttogothic.ttf",
+    "fmt": "TTF",
+    "file": "OnPok-Ttogothic.ttf",
+    "w": "400"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/napurrin/onpok-fonts/c46a1e2f8e367b8a4c43461586482d269da3600b/fonts/ttf/OnPok-TtogothicBold.ttf",
+    "fmt": "TTF",
+    "file": "OnPok-TtogothicBold.ttf",
+    "w": "700"
+   }
+  ]
+ },
+ "k-naemkung-typewriter": {
+  "keep_re": [
+   "^https://raw\\.githubusercontent\\.com/naemkung\\-company/naemkung\\-typewriter/acc62c2331121cefa1b1428664811488e4ec01c3/fonts/NaemkungTypewriter\\-Regular\\.ttf$"
+  ],
+  "add": [
+   {
+    "url": "https://raw.githubusercontent.com/naemkung-company/naemkung-typewriter/acc62c2331121cefa1b1428664811488e4ec01c3/fonts/NaemkungTypewriter-Regular.ttf",
+    "fmt": "TTF",
+    "file": "NaemkungTypewriter-Regular.ttf",
+    "w": "400"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/naemkung-company/naemkung-typewriter/acc62c2331121cefa1b1428664811488e4ec01c3/fonts/NaemkungTypewriter-Bold.ttf",
+    "fmt": "TTF",
+    "file": "NaemkungTypewriter-Bold.ttf",
+    "w": "700"
+   }
+  ]
+ },
+ "k-gyun-gothic": {
+  "keep_re": [
+   "^https://raw\\.githubusercontent\\.com/ssayuz/gyun\\-fonts/c8d339b2fa3c576a19af470d6d3298bf52bb47d5/fonts/GyunGothic\\-Regular\\.otf$"
+  ],
+  "add": [
+   {
+    "url": "https://raw.githubusercontent.com/ssayuz/gyun-fonts/c8d339b2fa3c576a19af470d6d3298bf52bb47d5/fonts/GyunGothic-Regular.otf",
+    "fmt": "OTF",
+    "file": "GyunGothic-Regular.otf",
+    "w": "400"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/ssayuz/gyun-fonts/c8d339b2fa3c576a19af470d6d3298bf52bb47d5/fonts/GyunGothic-Bold.otf",
+    "fmt": "OTF",
+    "file": "GyunGothic-Bold.otf",
+    "w": "700"
+   }
+  ]
+ },
+ "k-gyun-myeongjo": {
+  "keep_re": [
+   "^https://raw\\.githubusercontent\\.com/ssayuz/gyun\\-fonts/c8d339b2fa3c576a19af470d6d3298bf52bb47d5/fonts/GyunMyeongjo\\-Regular\\.otf$"
+  ],
+  "add": [
+   {
+    "url": "https://raw.githubusercontent.com/ssayuz/gyun-fonts/c8d339b2fa3c576a19af470d6d3298bf52bb47d5/fonts/GyunMyeongjo-Regular.otf",
+    "fmt": "OTF",
+    "file": "GyunMyeongjo-Regular.otf",
+    "w": "400"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/ssayuz/gyun-fonts/c8d339b2fa3c576a19af470d6d3298bf52bb47d5/fonts/GyunMyeongjo-Bold.otf",
+    "fmt": "OTF",
+    "file": "GyunMyeongjo-Bold.otf",
+    "w": "700"
+   }
+  ]
+ },
+ "k-folded-dot": {
+  "keep_re": [
+   "^https://raw\\.githubusercontent\\.com/foldedpress/folded\\-dot/d9d8727950af04bd3bdd8449f3211da183f4c37f/TTF/FoldedDot\\-Regular\\.ttf$"
+  ],
+  "add": [
+   {
+    "url": "https://raw.githubusercontent.com/foldedpress/folded-dot/d9d8727950af04bd3bdd8449f3211da183f4c37f/TTF/FoldedDot-Regular.ttf",
+    "fmt": "TTF",
+    "file": "FoldedDot-Regular.ttf",
+    "w": "400"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/foldedpress/folded-dot/d9d8727950af04bd3bdd8449f3211da183f4c37f/TTF/FoldedDot%5Bwght%5D.ttf",
+    "fmt": "TTF",
+    "w": "가변 200–800",
+    "file": "FoldedDot[wght].ttf"
+   }
+  ]
+ },
+ "e-junction": {
+  "keep_re": [
+   "^https://raw\\.githubusercontent\\.com/theleagueof/junction/fb73260e86dd301b383cf6cc9ca8e726ef806535/Junction\\-regular\\.otf$"
+  ],
+  "add": [
+   {
+    "url": "https://raw.githubusercontent.com/theleagueof/junction/fb73260e86dd301b383cf6cc9ca8e726ef806535/Junction-regular.otf",
+    "fmt": "OTF",
+    "file": "Junction-regular.otf",
+    "w": "500"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/theleagueof/junction/fb73260e86dd301b383cf6cc9ca8e726ef806535/Junction-light.otf",
+    "fmt": "OTF",
+    "file": "Junction-light.otf",
+    "w": "300"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/theleagueof/junction/fb73260e86dd301b383cf6cc9ca8e726ef806535/Junction-bold.otf",
+    "fmt": "OTF",
+    "file": "Junction-bold.otf",
+    "w": "700"
+   }
+  ]
  }
 }

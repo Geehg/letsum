@@ -25,8 +25,17 @@ EXT = re.compile(r"\.(ttf|otf|woff2|woff|zip|ttc)(?:[?#][^\"'\s<>]*)?$", re.I)
 
 
 def load_fonts():
-    js = "const vm=require('vm'),fs=require('fs');const c={};vm.createContext(c);vm.runInContext(fs.readFileSync(process.argv[1],'utf8')+';this.o=FONTS',c);process.stdout.write(JSON.stringify(c.o))"
-    return json.loads(subprocess.run(["node", "-e", js, str(ROOT / "html/js/data.js")], capture_output=True, text=True, check=True).stdout)
+    js = """
+    const vm = require('vm'), fs = require('fs');
+    const code = process.argv.slice(1).map(file => fs.readFileSync(file, 'utf8')).join('\\n');
+    const fonts = vm.runInNewContext(code + '\\n;[...FONTS, ...(typeof FONTS_EN === "undefined" ? [] : FONTS_EN)]');
+    process.stdout.write(JSON.stringify(fonts));
+    """
+    files = [ROOT / "html/js/data.js"]
+    english = ROOT / "html/js/data_en.js"
+    if english.exists():
+        files.append(english)
+    return json.loads(subprocess.check_output(["node", "-e", js, *files], text=True))
 
 
 def get(url, timeout=25):
@@ -183,12 +192,13 @@ def assign(group, links):
 
 
 def main():
-    fonts = load_fonts()
+    manual = json.loads(MANUAL.read_text()) if MANUAL.exists() else {}
+    # 영문은 개별 파일을 검수해 직접 지정한 패밀리만 수집한다.
+    fonts = [f for f in load_fonts() if not f["id"].startswith("e-") or manual.get(f["id"], {}).get("add")]
     ALL_FONTS[:] = [f for f in fonts if not f.get("intro")]
     ids = None
     if "--ids" in sys.argv: ids = set(sys.argv[sys.argv.index("--ids") + 1].split(","))
     only = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None
-    manual = json.loads(MANUAL.read_text()) if MANUAL.exists() else {}
     old = json.loads(OUT.read_text()) if OUT.exists() else {}
     pages = {}
     for f in fonts:

@@ -14,7 +14,7 @@
   {
    "id": "humanfont",
    "label": "휴먼 서체",
-   "re": "^(?:휴먼(?:명조|고딕|옛체|엑스포|둥근헤드라인|매직|아미|가는샘|중간샘|굵은샘|각진|모음|편지)|humanmyungjo|hmkmm)",
+   "re": "^(?:휴먼(?:명조|고딕|옛체|엑스포|둥근헤드라인|매직|아미|가는샘|중간샘|굵은샘|각진|모음|편지)|human(?:myungjo|myeongjo|gothic)|hmkmm)",
    "vendor": "휴먼폰트",
    "url": "https://humanfont.com/",
    "bundled": true,
@@ -75,7 +75,7 @@
   {
    "id": "hanyang",
    "label": "HY(한양정보통신) 서체",
-   "re": "^(hy(견|헤드라인|중고딕|신명조|견명조|그래픽|엽서|궁서|얕은샘물|나무|목각|강|동녘|울릉도|태백|바다|수평선|크리스탈|백송|둥근고딕|gothic|headline)|한양정보통신|한양서체)",
+   "re": "^(hy(견|헤드라인|중고딕|신명조|견명조|그래픽|엽서|궁서|얕은샘물|나무|목각|강|동녘|울릉도|태백|바다|수평선|크리스탈|백송|둥근고딕|gothic|headline|s(?:in|hin)?m(?:yeong|yung)jo)|한양정보통신|한양서체)",
    "vendor": "한양정보통신",
    "url": "https://www.hanyang.co.kr/",
    "bundled": true,

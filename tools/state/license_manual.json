@@ -10784,5 +10784,145 @@
   "checked": "2026-12-10",
   "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI)",
   "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/uncialantiqua/OFL.txt"
+ },
+ "k-onpok-myeongjo": {
+  "license": "OFL",
+  "page": "https://github.com/napurrin/onpok-fonts/blob/c46a1e2f8e367b8a4c43461586482d269da3600b/LICENSE",
+  "checked": "2026-12-11",
+  "evidence": "상업적 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 글꼴 파일 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 포함하고 수정본에도 OFL을 적용하세요. 수정본에 예약 이름(Source)을 쓰려면 권리자의 서면 허가가 필요합니다. 재배포할 때 글자 폭 자료의 rhwp MIT 고지도 보존하세요.",
+  "licenseUrl": "https://github.com/napurrin/onpok-fonts/blob/c46a1e2f8e367b8a4c43461586482d269da3600b/LICENSE"
+ },
+ "k-onpok-ttogothic": {
+  "license": "OFL",
+  "page": "https://github.com/napurrin/onpok-fonts/blob/c46a1e2f8e367b8a4c43461586482d269da3600b/LICENSE",
+  "checked": "2026-12-11",
+  "evidence": "상업적 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 글꼴 파일 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 포함하고 수정본에도 OFL을 적용하세요. 수정본에 예약 이름(Source)을 쓰려면 권리자의 서면 허가가 필요합니다. 재배포할 때 글자 폭 자료의 rhwp MIT 고지도 보존하세요.",
+  "licenseUrl": "https://github.com/napurrin/onpok-fonts/blob/c46a1e2f8e367b8a4c43461586482d269da3600b/LICENSE"
+ },
+ "k-naemkung-typewriter": {
+  "license": "OFL",
+  "page": "https://github.com/naemkung-company/naemkung-typewriter/blob/acc62c2331121cefa1b1428664811488e4ec01c3/OFL.txt",
+  "checked": "2026-12-11",
+  "evidence": "상업적 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 글꼴 파일 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 포함하고 수정본에도 OFL을 적용하세요.",
+  "licenseUrl": "https://github.com/naemkung-company/naemkung-typewriter/blob/acc62c2331121cefa1b1428664811488e4ec01c3/OFL.txt"
+ },
+ "k-folded-dot": {
+  "license": "OFL",
+  "page": "https://github.com/foldedpress/folded-dot/blob/d9d8727950af04bd3bdd8449f3211da183f4c37f/OFL.txt",
+  "checked": "2026-12-11",
+  "evidence": "상업적 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 글꼴 파일 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 포함하고 수정본에도 OFL을 적용하세요. 수정본에 예약 이름(Source)을 쓰려면 권리자의 서면 허가가 필요합니다.",
+  "licenseUrl": "https://github.com/foldedpress/folded-dot/blob/d9d8727950af04bd3bdd8449f3211da183f4c37f/OFL.txt"
+ },
+ "k-gyun-gothic": {
+  "license": "균 글꼴 라이선스 1.0",
+  "page": "https://github.com/ssayuz/gyun-fonts/blob/c8d339b2fa3c576a19af470d6d3298bf52bb47d5/LICENSE.md",
+  "checked": "2026-12-11",
+  "evidence": "인쇄·영상·로고·상품 제작과 웹폰트·앱·문서 임베딩을 허용합니다. 글꼴 파일 자체의 유료 배포와 글꼴이 주된 가치인 유료 상품 판매를 금지합니다. 무료 재배포 시 저작권 표시와 라이선스 전문을 동봉하세요. 파생 글꼴에는 다른 이름과 같은 라이선스를 사용해야 합니다. OTF의 문서 임베딩 설정은 미리보기·인쇄용입니다.",
+  "licenseUrl": "https://github.com/ssayuz/gyun-fonts/blob/c8d339b2fa3c576a19af470d6d3298bf52bb47d5/LICENSE.md"
+ },
+ "k-gyun-myeongjo": {
+  "license": "균 글꼴 라이선스 1.0",
+  "page": "https://github.com/ssayuz/gyun-fonts/blob/c8d339b2fa3c576a19af470d6d3298bf52bb47d5/LICENSE.md",
+  "checked": "2026-12-11",
+  "evidence": "인쇄·영상·로고·상품 제작과 웹폰트·앱·문서 임베딩을 허용합니다. 글꼴 파일 자체의 유료 배포와 글꼴이 주된 가치인 유료 상품 판매를 금지합니다. 무료 재배포 시 저작권 표시와 라이선스 전문을 동봉하세요. 파생 글꼴에는 다른 이름과 같은 라이선스를 사용해야 합니다. OTF의 문서 임베딩 설정은 미리보기·인쇄용입니다.",
+  "licenseUrl": "https://github.com/ssayuz/gyun-fonts/blob/c8d339b2fa3c576a19af470d6d3298bf52bb47d5/LICENSE.md"
+ },
+ "k-thin-mulmaru": {
+  "license": "OFL",
+  "page": "https://github.com/BinRecycle/ThinMulmaru/blob/49f93289e4e41cc0c20f0dde102921bfa9af520c/LICENSE",
+  "checked": "2026-12-11",
+  "evidence": "상업적 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 글꼴 파일 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 포함하고 수정본에도 OFL을 적용하세요. 수정본에 예약 이름(물마루, 물마루 Mono, Mulmaru, Mulmaru Mono)을 쓰려면 권리자의 서면 허가가 필요합니다.",
+  "licenseUrl": "https://github.com/BinRecycle/ThinMulmaru/blob/49f93289e4e41cc0c20f0dde102921bfa9af520c/LICENSE"
+ },
+ "k-thin-mulmaru-mono": {
+  "license": "OFL",
+  "page": "https://github.com/BinRecycle/ThinMulmaru/blob/49f93289e4e41cc0c20f0dde102921bfa9af520c/LICENSE",
+  "checked": "2026-12-11",
+  "evidence": "상업적 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 글꼴 파일 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 포함하고 수정본에도 OFL을 적용하세요. 수정본에 예약 이름(물마루, 물마루 Mono, Mulmaru, Mulmaru Mono)을 쓰려면 권리자의 서면 허가가 필요합니다.",
+  "licenseUrl": "https://github.com/BinRecycle/ThinMulmaru/blob/49f93289e4e41cc0c20f0dde102921bfa9af520c/LICENSE"
+ },
+ "k-onpok-gothic": {
+  "license": "OFL",
+  "page": "https://github.com/napurrin/onpok-fonts/blob/c46a1e2f8e367b8a4c43461586482d269da3600b/LICENSE",
+  "checked": "2026-12-11",
+  "evidence": "상업적 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 글꼴 파일 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 포함하고 수정본에도 OFL을 적용하세요. 수정본에 예약 이름(Source)을 쓰려면 권리자의 서면 허가가 필요합니다. 재배포할 때 글자 폭 자료의 rhwp MIT 고지도 보존하세요.",
+  "licenseUrl": "https://github.com/napurrin/onpok-fonts/blob/c46a1e2f8e367b8a4c43461586482d269da3600b/LICENSE"
+ },
+ "k-onpok-sae-myeongjo-2": {
+  "license": "OFL",
+  "page": "https://github.com/napurrin/onpok-fonts/blob/c46a1e2f8e367b8a4c43461586482d269da3600b/LICENSE",
+  "checked": "2026-12-11",
+  "evidence": "상업적 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 글꼴 파일 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 포함하고 수정본에도 OFL을 적용하세요. 수정본에 예약 이름(Source)을 쓰려면 권리자의 서면 허가가 필요합니다. 재배포할 때 글자 폭 자료의 rhwp MIT 고지도 보존하세요.",
+  "licenseUrl": "https://github.com/napurrin/onpok-fonts/blob/c46a1e2f8e367b8a4c43461586482d269da3600b/LICENSE"
+ },
+ "k-onpok-title-gothic": {
+  "license": "OFL",
+  "page": "https://github.com/napurrin/onpok-fonts/blob/c46a1e2f8e367b8a4c43461586482d269da3600b/LICENSE",
+  "checked": "2026-12-11",
+  "evidence": "상업적 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 글꼴 파일 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 포함하고 수정본에도 OFL을 적용하세요. 수정본에 예약 이름(Source)을 쓰려면 권리자의 서면 허가가 필요합니다. 재배포할 때 글자 폭 자료의 rhwp MIT 고지도 보존하세요.",
+  "licenseUrl": "https://github.com/napurrin/onpok-fonts/blob/c46a1e2f8e367b8a4c43461586482d269da3600b/LICENSE"
+ },
+ "e-monaspace-neon": {
+  "license": "OFL",
+  "page": "https://github.com/githubnext/monaspace/blob/f31794b6e9e65698a062262e2f826f679dcb7070/LICENSE",
+  "checked": "2026-12-11",
+  "evidence": "상업적 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 글꼴 파일 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 포함하고 수정본에도 OFL을 적용하세요. 수정본에 예약 이름(Monaspace, Argon, Neon, Xenon, Radon, Krypton)을 쓰려면 권리자의 서면 허가가 필요합니다.",
+  "licenseUrl": "https://github.com/githubnext/monaspace/blob/f31794b6e9e65698a062262e2f826f679dcb7070/LICENSE"
+ },
+ "e-monaspace-argon": {
+  "license": "OFL",
+  "page": "https://github.com/githubnext/monaspace/blob/f31794b6e9e65698a062262e2f826f679dcb7070/LICENSE",
+  "checked": "2026-12-11",
+  "evidence": "상업적 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 글꼴 파일 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 포함하고 수정본에도 OFL을 적용하세요. 수정본에 예약 이름(Monaspace, Argon, Neon, Xenon, Radon, Krypton)을 쓰려면 권리자의 서면 허가가 필요합니다.",
+  "licenseUrl": "https://github.com/githubnext/monaspace/blob/f31794b6e9e65698a062262e2f826f679dcb7070/LICENSE"
+ },
+ "e-monaspace-xenon": {
+  "license": "OFL",
+  "page": "https://github.com/githubnext/monaspace/blob/f31794b6e9e65698a062262e2f826f679dcb7070/LICENSE",
+  "checked": "2026-12-11",
+  "evidence": "상업적 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 글꼴 파일 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 포함하고 수정본에도 OFL을 적용하세요. 수정본에 예약 이름(Monaspace, Argon, Neon, Xenon, Radon, Krypton)을 쓰려면 권리자의 서면 허가가 필요합니다.",
+  "licenseUrl": "https://github.com/githubnext/monaspace/blob/f31794b6e9e65698a062262e2f826f679dcb7070/LICENSE"
+ },
+ "e-monaspace-radon": {
+  "license": "OFL",
+  "page": "https://github.com/githubnext/monaspace/blob/f31794b6e9e65698a062262e2f826f679dcb7070/LICENSE",
+  "checked": "2026-12-11",
+  "evidence": "상업적 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 글꼴 파일 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 포함하고 수정본에도 OFL을 적용하세요. 수정본에 예약 이름(Monaspace, Argon, Neon, Xenon, Radon, Krypton)을 쓰려면 권리자의 서면 허가가 필요합니다.",
+  "licenseUrl": "https://github.com/githubnext/monaspace/blob/f31794b6e9e65698a062262e2f826f679dcb7070/LICENSE"
+ },
+ "e-monaspace-krypton": {
+  "license": "OFL",
+  "page": "https://github.com/githubnext/monaspace/blob/f31794b6e9e65698a062262e2f826f679dcb7070/LICENSE",
+  "checked": "2026-12-11",
+  "evidence": "상업적 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 글꼴 파일 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 포함하고 수정본에도 OFL을 적용하세요. 수정본에 예약 이름(Monaspace, Argon, Neon, Xenon, Radon, Krypton)을 쓰려면 권리자의 서면 허가가 필요합니다.",
+  "licenseUrl": "https://github.com/githubnext/monaspace/blob/f31794b6e9e65698a062262e2f826f679dcb7070/LICENSE"
+ },
+ "e-chunk-five": {
+  "license": "OFL",
+  "page": "https://github.com/theleagueof/chunk/blob/12a243f3fb7c7a68844901023f7d95d6eaf14104/Open%20Font%20License.markdown",
+  "checked": "2026-12-11",
+  "evidence": "상업적 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 글꼴 파일 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 포함하고 수정본에도 OFL을 적용하세요. 수정본에 예약 이름(Chunk)을 쓰려면 권리자의 서면 허가가 필요합니다.",
+  "licenseUrl": "https://github.com/theleagueof/chunk/blob/12a243f3fb7c7a68844901023f7d95d6eaf14104/Open%20Font%20License.markdown"
+ },
+ "e-junction": {
+  "license": "OFL",
+  "page": "https://github.com/theleagueof/junction/blob/fb73260e86dd301b383cf6cc9ca8e726ef806535/Open%20Font%20License.markdown",
+  "checked": "2026-12-11",
+  "evidence": "상업적 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 글꼴 파일 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 포함하고 수정본에도 OFL을 적용하세요. 수정본에 예약 이름(Junction)을 쓰려면 권리자의 서면 허가가 필요합니다. OTF의 문서 임베딩 설정은 미리보기·인쇄용입니다.",
+  "licenseUrl": "https://github.com/theleagueof/junction/blob/fb73260e86dd301b383cf6cc9ca8e726ef806535/Open%20Font%20License.markdown"
+ },
+ "e-ostrich-sans": {
+  "license": "OFL",
+  "page": "https://github.com/theleagueof/ostrich-sans/blob/a949d40d0576d12ba26e2a45e19c91fd0228c964/Open%20Font%20License.markdown",
+  "checked": "2026-12-11",
+  "evidence": "상업적 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 글꼴 파일 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 포함하고 수정본에도 OFL을 적용하세요. 수정본에 예약 이름(Ostrich Sans)을 쓰려면 권리자의 서면 허가가 필요합니다.",
+  "licenseUrl": "https://github.com/theleagueof/ostrich-sans/blob/a949d40d0576d12ba26e2a45e19c91fd0228c964/Open%20Font%20License.markdown"
+ },
+ "e-format-1452": {
+  "license": "OFL",
+  "page": "https://github.com/velvetyne/Format_1452/blob/2ec54c3e070225266956ed1406e5e089d3c49fe8/LICENSE.txt",
+  "checked": "2026-12-11",
+  "evidence": "상업적 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 글꼴 파일 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 포함하고 수정본에도 OFL을 적용하세요. 제작자 저작권 표시는 배포처의 COPYRIGHT.md에서 확인하세요.",
+  "licenseUrl": "https://github.com/velvetyne/Format_1452/blob/2ec54c3e070225266956ed1406e5e089d3c49fe8/LICENSE.txt"
  }
 }

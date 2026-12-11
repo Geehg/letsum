@@ -104,7 +104,7 @@ def fontshare_ofl(old):
 
 def entry_js(e):
     ks = ["id", "name", "en", "family", "designer", "holder", "category", "tags", "mood", "weights", "formats", "cov", "glyphs", "subsets", "variable",
-          "webfont", "webfontSrc", "dl", "license", "matrix", "verified", "status", "released", "releasedSrc", "releasedUrl", "pair", "pop", "added", "fontshare", "desc", "manual", "manualSource", "searchAliases", "intro", "old", "hanja"]
+          "webfont", "webfontSrc", "dl", "license", "licenseUrl", "licenseNote", "matrix", "verified", "status", "released", "releasedSrc", "releasedUrl", "pair", "pop", "added", "fontshare", "desc", "manual", "manualSource", "searchAliases", "intro", "old", "hanja"]
     parts = []
     for k in ks:
         if k not in e: continue

@@ -166,8 +166,8 @@ def catalog(mirror, cdn_dir, hosted, references):
     return rows, faces, frequency
 
 
-def glyph_descriptors(source, weight, supported, skip_broken=False):
-    font = ImageFont.truetype(source, 48, layout_engine=ImageFont.Layout.BASIC)
+def glyph_descriptors(source, weight, supported, skip_broken=False, *, size=48):
+    font = ImageFont.truetype(source, size, layout_engine=ImageFont.Layout.BASIC)
     try:
         axes = font.get_variation_axes()
     except OSError:
@@ -205,9 +205,12 @@ def render_face(face):
     with TTFont(path, lazy=True) as original:
         supported = set(original.getBestCmap() or {})
     try:
-        native = glyph_descriptors(path, weight, supported)
-        if native:
-            return native
+        # Thin dots can fall entirely below the ink threshold at 48 px.
+        # Retry only empty faces. Descriptor cells are normalized to the ink bounds.
+        for size in (48, 96):
+            native = glyph_descriptors(path, weight, supported, size=size)
+            if native:
+                return native
     except OSError:
         pass
     try:

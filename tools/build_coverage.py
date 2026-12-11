@@ -81,7 +81,9 @@ for f in FONTS:
             # This is the local raster generator's decoded copy, never a served font.
             # It retains outlines; that generator only removes bitmap/hinting tables.
             if cached_font.getBestCmap() == cmap and cached_font["name"].getDebugName(6) == font["name"].getDebugName(6) and cached_font["name"].getDebugName(5) == font["name"].getDebugName(5):
-                font.close(); font = cached_font
+                font.close()
+                font = cached_font
+                p = decoded  # 옛한글 조합 검사도 같은 검증된 파일 사용
             else:
                 cached_font.close()
     gs = font.getGlyphSet()

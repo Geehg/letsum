@@ -6,7 +6,7 @@ const ROOT = path.join(__dirname, "..", "html");
 const ctx = {}; vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(path.join(ROOT, "js", "data.js"), "utf8") + "\n" + (fs.existsSync(path.join(ROOT, "js", "data_en.js")) ? fs.readFileSync(path.join(ROOT, "js", "data_en.js"), "utf8") : "const FONTS_EN=[];")
   + "\n" + (fs.existsSync(path.join(ROOT, "js", "data_db.js")) ? fs.readFileSync(path.join(ROOT, "js", "data_db.js"), "utf8") : "const FONTS_DB=[];")
-  + "\nthis.FONTS=FONTS;this.FONTS_EN=FONTS_EN;this.FONTS_DB=FONTS_DB;this.LICENSE_CATS=LICENSE_CATS;this.LICENSE_INFO=LICENSE_INFO;", ctx);
+  + "\nthis.FONTS=FONTS;this.FONTS_EN=FONTS_EN;this.FONTS_DB=FONTS_DB;this.LICENSE_CATS=LICENSE_CATS;this.LICENSE_INFO=LICENSE_INFO;this.licInfo=licInfo;", ctx);
 const { FONTS, FONTS_EN, FONTS_DB, LICENSE_CATS, LICENSE_INFO } = ctx; // FONTS_DB: 딩벳 폰트(/dingbat/) — 상세 페이지는 d- 접두사 // FONTS_EN: 영문 폰트(/en/) — 상세 페이지는 같은 font/ 폴더에 e- 접두사로
 // 추천 이유(사람이 견본을 보고 쓴 문장) — tools/state/reasons.json → html/data/reasons.json
 // 설치 후 보이는 이름(폰트 파일 이름표) — tools/build_names.py → html/data/names.json
@@ -83,13 +83,14 @@ function page(f, en, db) {
   const dl = Object.assign(gf ? { zip: `https://fonts.google.com/download?family=${gfam}`, page: `https://fonts.google.com/specimen/${gfam}`, srcName: "Google Fonts" } : { zip: null, srcName: "공유마당" }, f.dl || {}); // 원 배포처 링크 우선
   const famName = f.family.split(",")[0].replace(/['"]/g, "").trim();
   const faceCss = !f.webfont ? "" : Object.entries(f.webfont).map(([w, u]) => `@font-face{font-family:"${famName}";src:url("${u}") format("${((v) => /\.otf$/.test(v) ? "opentype" : /\.ttf$/.test(v) ? "truetype" : /\.woff$/.test(v) ? "woff" : "woff2")(u.split("?")[0])}");font-weight:${w};font-display:swap}`).join("");
+  const terms = ctx.licInfo(f);
   const allOk = LICENSE_CATS.every((c) => f.matrix[c.key] === "ok");
   const commercial = (f.matrix || {}).print === "ok" || (f.matrix || {}).web === "ok"; // 상업 이용이 원문으로 확인된 폰트만 '상업용 무료'
   const title = Object.hasOwn(searchTitles, f.id) ? searchTitles[f.id] + " | 렛섬" : `${f.name}${db ? " 딩벳" : ""} 폰트 — ${f.intro ? "견본·사용 조건" : "미리보기·라이선스"}·다운로드 | 렛섬`;
   const desc = `${f.name}${f.en !== f.name ? `(${f.en})` : ""}. ${f.desc} ${f.intro ? "견본과 사용 제한" : "미리보기와 사용 조건"}을 확인하고 공식 배포처에서 다운로드하세요.`;
   const ld = { "@context": "https://schema.org", "@type": "WebPage", name: title, description: desc, url: `${SITE}/font/${f.id}.html`,
     mainEntity: { "@type": "CreativeWork", name: f.name, alternateName: [...new Set([f.en, NAMES[f.id]?.fam, NAMES[f.id]?.famEn].filter(n => n && n !== f.name))], author: { "@type": "Organization", name: f.designer }, copyrightHolder: { "@type": "Organization", name: f.holder },
-      license: (LICENSE_INFO[f.license] || {}).url || dl.page, isAccessibleForFree: true, inLanguage: en || db ? "en" : "ko", keywords: [f.category, ...f.tags, ...f.mood].join(", ") } };
+      license: terms.url || dl.page, isAccessibleForFree: true, inLanguage: en || db ? "en" : "ko", keywords: [f.category, ...f.tags, ...f.mood].join(", ") } };
   return assetURLs(`<!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -142,7 +143,7 @@ function page(f, en, db) {
   </div>
   <p class="note" style="margin-top:8px">파일은 LETSUM이 아니라 원 배포처에서 내려받습니다. ${f.downloadNote ? esc(f.downloadNote) : "이용 조건은 배포처 원문을 따릅니다."}${dl.mirror ? ` 배포처 링크가 열리지 않으면 <a href="${esc(dl.mirror)}" class="linklike">LETSUM 보관본(원본 그대로)</a>을 받을 수 있습니다.` : ""} 설치·PPT 적용 방법은 홈의 상세 보기에 있습니다.</p>
   <h2>사용 범위 (라이선스 매트릭스)</h2>
-  <p>${allOk ? "<b>상업용 무료</b> · " : ""}<span>${esc((LICENSE_INFO[f.license] || { full: f.license }).full)}</span> — <span>${esc((LICENSE_INFO[f.license] || { note: "원문 확인 필요" }).note)}</span>${f.attribution ? ` · 출처 표시 예: ${esc(f.attribution)}` : ""} · 검토 상태 ${f.status === "verified" ? "원문 대조 완료" : "확인 중"} (최근 확인일 ${f.verified})</p>
+  <p>${allOk ? "<b>상업용 무료</b> · " : ""}<span>${esc(terms.full)}</span> — <span>${esc(terms.note)}</span>${f.attribution ? ` · 출처 표시 예: ${esc(f.attribution)}` : ""} · 검토 상태 ${f.status === "verified" ? "원문 대조 완료" : "확인 중"} (최근 확인일 ${f.verified})</p>
   <table class="matrix"><tr><th style="width:90px">카테고리</th><th>사용 범위</th><th style="width:92px">허용 여부</th></tr>
   ${LICENSE_CATS.map((c) => `<tr><td><b>${c.label}</b></td><td>${esc(c.desc)}</td><td>${st(f.matrix[c.key])}</td></tr>`).join("\n  ")}</table>
   ${namesHTML(f)}
@@ -158,7 +159,7 @@ ${!en && !db ? `<tr><th>한자 지원 여부</th><td>${taxonomy.hanja(f, coverag
   </table>
   ${f.intro ? "" : gf || (en && f.dl && f.dl.srcName === "Google Fonts") ? `<h2>웹폰트</h2>
   <pre class="code">&lt;link href="https://fonts.googleapis.com/css2?family=${gfam}:wght@${f.weights.join(";")}&amp;display=swap" rel="stylesheet"&gt;
-font-family: ${esc(f.family)};</pre>` : `<h2>웹사이트·앱에 쓸 때</h2><p>${f.matrix.embed === "ok" ? "원 배포처에서 받은 파일을 직접 호스팅하세요(라이선스상 웹 임베딩 허용)." : f.matrix.embed === "no" ? "<b>이 폰트는 웹폰트·앱 임베딩이 허용되지 않습니다.</b> 이미지·인쇄물·영상 등 위 표에서 허용된 방식으로만 쓰세요." : "<b>웹폰트·앱 임베딩은 조건부입니다.</b> " + esc((LICENSE_INFO[f.license] || {}).note || "") + " — 직접 호스팅하기 전에 라이선스 원문을 확인하세요."} 이 페이지의 미리보기 웹폰트는 LETSUM 미리보기 전용입니다.</p>`}
+font-family: ${esc(f.family)};</pre>` : `<h2>웹사이트·앱에 쓸 때</h2><p>${f.matrix.embed === "ok" ? "원 배포처에서 받은 파일을 직접 호스팅하세요(라이선스상 웹 임베딩 허용)." : f.matrix.embed === "no" ? "<b>이 폰트는 웹폰트·앱 임베딩이 허용되지 않습니다.</b> 이미지·인쇄물·영상 등 위 표에서 허용된 방식으로만 쓰세요." : "<b>웹폰트·앱 임베딩은 조건부입니다.</b> " + esc(terms.note || "") + " — 직접 호스팅하기 전에 라이선스 원문을 확인하세요."} 이 페이지의 미리보기 웹폰트는 LETSUM 미리보기 전용입니다.</p>`}
   <p class="disclaimer">※ 위 사용 범위는 참고용으로, 정확한 사용 범위는 이용 전 폰트 저작권자에게 확인하시기 바랍니다. 모든 폰트의 저작권은 각 저작권자에게 있으며, 다운로드는 원 배포처로 연결합니다.</p>
 </section>
 <nav class="font-discovery" aria-label="관련 폰트와 주제">

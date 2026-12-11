@@ -8153,5 +8153,71 @@
   "ok": true,
   "code": 200,
   "checked": "2026-12-10"
+ },
+ "k-onpok-myeongjo": {
+  "url": "https://raw.githubusercontent.com/napurrin/onpok-fonts/c46a1e2f8e367b8a4c43461586482d269da3600b/fonts/ttf/OnPok-Myeongjo.ttf",
+  "checked": "2026-12-11",
+  "ok": true,
+  "code": 206
+ },
+ "k-onpok-ttogothic": {
+  "url": "https://raw.githubusercontent.com/napurrin/onpok-fonts/c46a1e2f8e367b8a4c43461586482d269da3600b/fonts/ttf/OnPok-Ttogothic.ttf",
+  "checked": "2026-12-11",
+  "ok": true,
+  "code": 206
+ },
+ "k-naemkung-typewriter": {
+  "url": "https://raw.githubusercontent.com/naemkung-company/naemkung-typewriter/acc62c2331121cefa1b1428664811488e4ec01c3/fonts/NaemkungTypewriter-Regular.ttf",
+  "checked": "2026-12-11",
+  "ok": true,
+  "code": 206
+ },
+ "k-folded-dot": {
+  "url": "https://raw.githubusercontent.com/foldedpress/folded-dot/d9d8727950af04bd3bdd8449f3211da183f4c37f/TTF/FoldedDot-Regular.ttf",
+  "checked": "2026-12-11",
+  "ok": true,
+  "code": 206
+ },
+ "k-gyun-gothic": {
+  "url": "https://raw.githubusercontent.com/ssayuz/gyun-fonts/c8d339b2fa3c576a19af470d6d3298bf52bb47d5/fonts/GyunGothic-Regular.otf",
+  "checked": "2026-12-11",
+  "ok": true,
+  "code": 206
+ },
+ "k-gyun-myeongjo": {
+  "url": "https://raw.githubusercontent.com/ssayuz/gyun-fonts/c8d339b2fa3c576a19af470d6d3298bf52bb47d5/fonts/GyunMyeongjo-Regular.otf",
+  "checked": "2026-12-11",
+  "ok": true,
+  "code": 206
+ },
+ "k-thin-mulmaru": {
+  "url": "https://raw.githubusercontent.com/BinRecycle/ThinMulmaru/49f93289e4e41cc0c20f0dde102921bfa9af520c/fonts/ThinMulmaru.ttf",
+  "checked": "2026-12-11",
+  "ok": true,
+  "code": 206
+ },
+ "k-thin-mulmaru-mono": {
+  "url": "https://raw.githubusercontent.com/BinRecycle/ThinMulmaru/49f93289e4e41cc0c20f0dde102921bfa9af520c/fonts/ThinMulmaru%20Mono.ttf",
+  "checked": "2026-12-11",
+  "ok": true,
+  "code": 206
+ },
+ "k-onpok-gothic": {
+  "url": "https://raw.githubusercontent.com/napurrin/onpok-fonts/c46a1e2f8e367b8a4c43461586482d269da3600b/fonts/ttf/OnPok-Gothic.ttf",
+  "checked": "2026-12-11",
+  "ok": true,
+  "code": 206
+ },
+ "k-onpok-sae-myeongjo-2": {
+  "url": "https://raw.githubusercontent.com/napurrin/onpok-fonts/c46a1e2f8e367b8a4c43461586482d269da3600b/fonts/ttf/OnPok-SaeMyeongjo2.ttf",
+  "checked": "2026-12-11",
+  "ok": true,
+  "code": 206
+ },
+ "k-onpok-title-gothic": {
+  "url": "https://raw.githubusercontent.com/napurrin/onpok-fonts/c46a1e2f8e367b8a4c43461586482d269da3600b/fonts/ttf/OnPok-TitleGothic.ttf",
+  "checked": "2026-12-11",
+  "ok": true,
+  "code": 206
  }
 }
