@@ -25,7 +25,7 @@
         "k-pretendard",
         "noto-sans-kr"
       ],
-      "reason": "온폭 고딕는 휴먼고딕의 글자 폭에 맞춘 무료 서체입니다. 글자 모양과 문서의 줄·쪽 나눔은 달라질 수 있습니다.",
+      "reason": "온폭 고딕은 휴먼고딕의 글자 폭에 맞춘 무료 서체입니다. 글자 모양과 문서의 줄·쪽 나눔은 달라질 수 있습니다.",
       "reason_en": "OnPok Gothic targets the character widths of Human Gothic. Letter shapes, line breaks and pagination can vary.",
       "source": "https://github.com/napurrin/onpok-fonts"
     },
@@ -39,7 +39,7 @@
         "k-pretendard",
         "noto-sans-kr"
       ],
-      "reason": "온폭 또고딕는 맑은 고딕의 글자 폭에 맞춘 무료 서체입니다. 글자 모양과 문서의 줄·쪽 나눔은 달라질 수 있습니다.",
+      "reason": "온폭 또고딕은 맑은 고딕의 글자 폭에 맞춘 무료 서체입니다. 글자 모양과 문서의 줄·쪽 나눔은 달라질 수 있습니다.",
       "reason_en": "OnPok Ttogothic targets the character widths of Malgun Gothic. Letter shapes, line breaks and pagination can vary.",
       "source": "https://github.com/napurrin/onpok-fonts"
     },
@@ -67,7 +67,7 @@
         "do-hyeon",
         "stylish"
       ],
-      "reason": "온폭 제목고딕는 HY헤드라인M의 글자 폭에 맞춘 무료 서체입니다. 글자 모양과 문서의 줄·쪽 나눔은 달라질 수 있습니다.",
+      "reason": "온폭 제목고딕은 HY헤드라인M의 글자 폭에 맞춘 무료 서체입니다. 글자 모양과 문서의 줄·쪽 나눔은 달라질 수 있습니다.",
       "reason_en": "OnPok Title Gothic targets the character widths of HY Headline M. Letter shapes, line breaks and pagination can vary.",
       "source": "https://github.com/napurrin/onpok-fonts"
     },
