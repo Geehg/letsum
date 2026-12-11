@@ -24,7 +24,7 @@ fs.writeFileSync(path.join(ROOT, "data", "reasons.json"), JSON.stringify(REASONS
 const taxonomy = require("../html/js/font-taxonomy.js");
 const coverageData = JSON.parse(fs.readFileSync(path.join(ROOT,"data/coverage.json"),"utf8"));
 const SITE = "https://letsum.app";
-const DETAIL_ASSETS = ['js/main.js','js/data.js','js/data_en.js','js/data_db.js','js/reviews.js','js/shot.js','css/font-detail-page.css'];
+const DETAIL_ASSETS = ['js/main.js','js/pv.js','css/style.css','js/data.js','js/data_en.js','js/data_db.js','js/reviews.js','js/shot.js','css/font-detail-page.css'];
 const assetHashes = Object.fromEntries(DETAIL_ASSETS.map(f => [f,require('crypto').createHash('sha256').update(fs.readFileSync(path.join(ROOT,f))).digest('hex').slice(0,10)]));
 const assetURLs = h => h.replace(/((?:src|href)="(?:\.\.\/|\/)?)([^"?]+)\?v=[^" ]+/g,(all,prefix,file) => assetHashes[file] ? prefix+file+'?v='+assetHashes[file] : all);
 // 주제별 소개 페이지(검색어 맞춤 목록) — tools/seo_topics.js. 3종 미만인 주제는 만들지 않는다.
@@ -107,7 +107,7 @@ function page(f, en, db) {
 <link rel="stylesheet" href="/css/style.css?v=98">
 <link rel="stylesheet" href="/css/font-detail-page.css?v=1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?${gf ? `family=${gfam}:wght@${f.weights.join(";")}&` : ""}family=Hahmlet:wght@700;800&display=swap" rel="stylesheet">${faceCss ? `\n<style>${faceCss}</style>` : ""}
+<link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@700;800&display=swap" rel="stylesheet">${faceCss ? `\n<noscript><style>${faceCss}</style></noscript>` : ""}${gf ? `<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=${gfam}:wght@${f.weights.join(";")}&display=swap"></noscript>` : ""}
 </head>
 <body class="font-detail-page" data-font-detail="${esc(f.id)}">
 <header>
@@ -123,6 +123,7 @@ function page(f, en, db) {
 <main class="wrap fp font-detail-layout">
   <nav class="crumb" aria-label="현재 위치"><a href="${home}">홈</a>${topicsOf(f)[0] ? ` › <a href="/topics/${topicsOf(f)[0].slug}.html">${esc(topicsOf(f)[0].short)}</a>` : ""} › <span>${esc(f.name)}</span></nav>
   <div class="detail-preview-editor" hidden><label for="previewText">내 문장으로 미리보기</label><input id="previewText" type="text" maxlength="200" placeholder="문장을 입력해 보세요" autocomplete="off"></div>
+  ${jsonData("detailPreviewData", {id:f.id, names:NAMES[f.id], coverage:coverageData[f.id]})}
   ${en ? searchData("en") : ""}<article id="fontDetail" class="font-detail" hidden aria-label="${esc(f.name)} 상세"></article>
   <section id="fontFallback">
   <p class="k">${esc(f.category)} · ${esc(f.designer)} · ${f.weightsUnknown ? "굵기 배포처 확인" : `굵기 ${f.weights.length}종`} · ${esc(f.glyphs)}</p>

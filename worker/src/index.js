@@ -1,7 +1,7 @@
 import { adSettingsGet, adSettingsSave } from './ad-settings.js';
 import { scanBoard } from './scan-board.js';
 import { contact } from './contact.js';
-import { failureStatement, failureReport } from './preview-diagnostics.js';
+import { failureStatement, failureReport, previewEvent } from './preview-diagnostics.js';
 // LETSUM API — 좋아요 수·댓글. 로그인 없음, 개인정보 최소화(IP는 해시로만), AI 없음.
 // 필사독서 회원·동기화(type.letsum.app/api/auth/*, /api/me, /api/sync …)는 account.js
 // 경로: GET  /api/stats?ids=a,b,c        → { a: { likes, comments, liked } }
@@ -204,13 +204,17 @@ async function shotImage(n, env, any) {
 const kstDay = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
 async function track(req, env) {
   let b = await body(req); if (!Array.isArray(b)) b = [b];
-  const day = kstDay(); const st = [];
+  const day = kstDay(); const st = [], preview = new Map();
   for (const x of b.slice(0, 20)) {
+    const counter = previewEvent(x);
+    if (counter) preview.set(counter.name,(preview.get(counter.name) || 0)+counter.n);
     if (!x || !EVENTS.has(x.e)) continue;
     const v = typeof x.v === "string" && /^[a-z0-9][a-z0-9-]{0,63}$/.test(x.v) ? x.v : "";
     st.push(env.DB.prepare("INSERT INTO events (day, name, font, n) VALUES (?, ?, ?, 1) ON CONFLICT(day, name, font) DO UPDATE SET n = n + 1").bind(day, x.e, v));
     if (x.e === "ffail" && v) { const detail = failureStatement(req, env.DB, v, x.diagnostic); if (detail) st.push(detail); }
   }
+  for (const [name,n] of preview)
+    st.push(env.DB.prepare("INSERT INTO events (day,name,font,n) VALUES (?,?,'',?) ON CONFLICT(day,name,font) DO UPDATE SET n=n+excluded.n").bind(day,name,n));
   if (st.length) await env.DB.batch(st);
   return new Response(null, { status: 204 });
 }
@@ -437,7 +441,8 @@ async function admin(url, req, env) {
     const days = Math.min(90, Math.max(1, parseInt(url.searchParams.get("days") || "28", 10)));
     const from = new Date(Date.now() + 9 * 3600e3 - (days - 1) * 86400e3).toISOString().slice(0, 10);
     const r = await env.DB.prepare("SELECT day, name, font, n FROM events WHERE day >= ? ORDER BY day").bind(from).all();
-    return json({ from, rows: r.results, diagnostics: await failureReport(env.DB, from) });
+    const preview = r.results.filter(r=>r.name.startsWith('pf_'));
+    return json({ from, rows:r.results.filter(r=>!r.name.startsWith('pf_')), preview, diagnostics:await failureReport(env.DB,from) });
   }
   if (req.method === "GET" && url.pathname === "/api/admin/ad-report-config") return json({clientId:env.ADSENSE_REPORT_CLIENT_ID || env.GOOGLE_CLIENT_ID || ""},200,{"cache-control":"no-store"});
   if (req.method === "GET" && url.pathname === "/api/admin/ad-settings") return adSettingsGet(env, true);

@@ -1,4 +1,12 @@
 {
+  "글꼴을 불러온 뒤 측정합니다.": "Metrics will appear after the font loads.",
+  "측정할 수 없습니다.": "Metrics unavailable.",
+  "Datatype은 원본에서 일부 영문과 숫자의 모양이 굵기에 따라 달라지지 않습니다.": "Some letters and digits have the same shape across weights in the original Datatype font.",
+  "고정 견본 · 입력 문장과 선택 굵기는 적용되지 않습니다": "Static sample · custom text and weight do not apply",
+  "연결을 기다리는 중입니다. 연결되면 자동으로 다시 시도합니다.": "Waiting for a connection. The preview will retry automatically.",
+  "선택한 굵기를 불러오지 못했습니다.": "Could not load the selected weight.",
+  "글꼴을 불러오는 중입니다.": "Loading font…",
+  "다시 시도": "Retry",
   "렛섬(LETSUM) | 무료 한글 폰트 검색·미리보기": "LETSUM | Find and preview free Korean fonts",
   "여기에 이미지 놓기": "Drop an image here",
   "이미지 한 장을 여기에 놓으세요": "Drop one image here",

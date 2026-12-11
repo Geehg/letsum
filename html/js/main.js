@@ -8,6 +8,13 @@
   const $ = (s) => document.querySelector(s);
   const $$ = (s) => [...document.querySelectorAll(s)];
   const DETAIL_ID = document.body.dataset.fontDetail || "";
+  // The detail page embeds only this font's names and character map. Older cached pages
+  // keep using the catalogue endpoints until they have the new markup.
+  const detailData = (() => {
+    if (!DETAIL_ID) return null;
+    try { const row=JSON.parse($('#detailPreviewData')?.textContent || 'null'); return row?.id === DETAIL_ID ? row : null; }
+    catch (_) { return null; }
+  })();
   const LS = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } };
   const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
   const EN = window.LS_LANG === "en"; if (EN) document.documentElement.classList.add("lang-en"); const G1 = EN ? "Aa" : "가"; // /en/ — 영문 폰트 모드(한글 전용 기능: 한글 글자 검사·옛한글·한자 끔)
@@ -27,7 +34,7 @@
 
   // ---------- 폰트 로딩: data.js의 굵기 정보로 Google Fonts 링크 생성 ----------
   // 스타일시트가 도착하기 전에 document.fonts.load를 부르면 폰트가 없는 것으로 판정되므로, 링크 로드를 기다린다
-  // 웹폰트 두 종류: Google Fonts(한 번에 CSS 링크) / LETSUM 미리보기 웹폰트(f.webfont — 화면에 보일 때만 @font-face 선언)
+  // Google Fonts는 폰트별 CSS, 직접 연결한 웹폰트는 필요한 파일만 받아 FontFace로 등록한다.
   const isGF = (f) => !f.webfont && !f.intro;
   // 소개 전용(intro): 라이선스상 미리보기 웹폰트를 만들 수 없는 폰트 — 견본 이미지(specimen)가 있으면 그것만, 없으면 안내 상자
   // outline: 브라우저가 웹폰트로 열지 못하는 원본 파일 — 원본 글자 윤곽으로 입력 문장을 그린다(outline-preview.js, 파일 수정 없음)
@@ -40,17 +47,49 @@
     : `<div class="intro-pv none${cls ? " " + cls : ""}"><b>${esc(f.name)}</b><span class="i-cap">미리보기 미제공 · 배포처에서 생김새 확인</span></div>`;
   // 출시일 표기: 확인된 정밀도까지만 (2009 → 2009년, 2016-10 → 2016년 10월, 2014-07-15 → 2014.07.15)
   const fmtRel = (d) => !d ? "" : d.length === 4 ? d + "년" : d.length === 7 ? `${d.slice(0, 4)}년 ${+d.slice(5)}월` : d.replace(/-/g, ".");
-  // Preview faces are loaded by requested weight, with one job per font/weight.
-  // Keep nearby cards and open dialogs, then evict least-recently-used faces over the budget.
-  const faceState = {}, faceEntries = new Map(), faceQueue = [], nearFaces = new Set(), googleSheets = new Map();
-  let faceActive = 0, faceClock = 0;
+  // One queue entry per family/file. All weights mapped to one variable font share one face.
+  const faceState = {}, faceEntries = new Map(), faceQueue = [], nearFaces = new Set(), visibleFaces = new Set(), googleSheets = new Map();
+  let faceActive = 0, faceClock = 0, detailWeights, relatedPreviews, updateFaceMetrics;
   const FACE_MAX = 6, FACE_CACHE_MAX = 96;
-  const fmtOf = (u) => { u = u.split("?")[0]; return /\.otf$/.test(u) ? "opentype" : /\.ttf$/.test(u) ? "truetype" : /\.woff$/.test(u) ? "woff" : "woff2"; };
-  const shownW = (f) => { const ws = Object.keys(f.webfont).map(Number); const w = state.weight; return ws.includes(w) ? w : ws.reduce((p, c) => Math.abs(c - w) < Math.abs(p - w) ? c : p); };
+  const shownW = (f) => {
+    const ws = f.webfont ? Object.keys(f.webfont).map(Number) : f.weights;
+    const w = f.id === DETAIL_ID && $('#tW') ? Number($('#tW').value) : state.weight;
+    return ws.reduce((p,c) => Math.abs(c-w) < Math.abs(p-w) ? c : p);
+  };
   const idOf = (el) => FONTS.find((x) => x.id === el.dataset.id);
+  const faceKey = (f, w) => f.id + ':' + (f.webfont ? f.webfont[w] : w);
+  const currentFace = f => faceEntries.get(faceKey(f, shownW(f)));
+  const isShown = f => f.id === DETAIL_ID || Array.from(visibleFaces).some(el => el.isConnected && el.dataset.id === f.id)
+    || document.querySelector('#nbTrack .sp.on')?.dataset.id === f.id;
+  const trPreview = s => window.LSUI ? window.LSUI.t(s) : s;
+  function showSpecimen(box, id) {
+    if (box.querySelector('.fl-specimen') || box.dataset.noSample || navigator.onLine === false) return;
+    const img = document.createElement('img');
+    img.className = 'fl-specimen'; img.alt = trPreview('고정 견본 · 입력 문장과 선택 굵기는 적용되지 않습니다');
+    img.decoding = 'async'; img.hidden = true;
+    img.onload = () => { img.hidden = false; };
+    img.onerror = () => { img.remove(); box.dataset.noSample = '1'; };
+    box.appendChild(img); img.src = '/img/og/' + id + '.png';
+  }
   function markFace(id, st) {
     faceState[id] = st;
-    document.querySelectorAll(`[data-id="${id}"]`).forEach((el) => { if (st === "ok") el.removeAttribute("data-fl"); else el.setAttribute("data-fl", st); });
+    document.querySelectorAll('[data-id="' + id + '"]').forEach(el => {
+      if (st === 'ok') el.removeAttribute('data-fl'); else el.setAttribute('data-fl', st);
+      const media = el.querySelector('.ig-media');
+      if (st === 'fail' && media && visibleFaces.has(el)) showSpecimen(media,id);
+      else media?.querySelector('.fl-specimen')?.remove();
+    });
+    if (id !== DETAIL_ID) return;
+    const box = $('#previewNotice'), pv = $('#pvBig');
+    if (!box || !pv) return;
+    const failed = st === 'fail' || st === 'offline';
+    pv.hidden = failed; pv.setAttribute('aria-busy',String(st === 'wait' || st === 'slow'));
+    box.hidden = !failed && st !== 'slow';
+    box.querySelector('button').hidden = !failed;
+    box.querySelector('span').textContent = trPreview(st === 'offline' ? '연결을 기다리는 중입니다. 연결되면 자동으로 다시 시도합니다.'
+      : st === 'fail' ? '선택한 굵기를 불러오지 못했습니다.' : st === 'slow' ? '글꼴을 불러오는 중입니다.' : '');
+    if (st === 'fail' && document.querySelector('meta[property="og:image"][content$="/' + id + '.png"]')) showSpecimen(box,id);
+    else box.querySelector('.fl-specimen')?.remove();
   }
   function pinnedFaces() {
     const ids = new Set([...nearFaces].filter(el => el.isConnected).map(el => el.dataset.id));
@@ -63,19 +102,22 @@
     return ids;
   }
   function trimFaces() {
+    if (faceEntries.size <= FACE_CACHE_MAX && googleSheets.size <= 24) return;
     const pinned = pinnedFaces();
-    for (const [id, sheet] of [...googleSheets].sort((a, b) => a[1].used - b[1].used)) {
+    for (const [id, sheet] of [...googleSheets].sort((a,b) => a[1].used - b[1].used)) {
       if (googleSheets.size <= 24) break;
-      if (pinned.has(id) || sheet.status === 'loading') continue;
+      if (pinned.has(id) || sheet.status === 'loading' || [...faceEntries.values()].some(e=>e.f.id===id && e.status==='loading')) continue;
       sheet.link.remove(); googleSheets.delete(id);
+      for (const e of faceEntries.values()) if (e.f.id === id) faceEntries.delete(e.key);
+      delete faceState[id];
     }
-    const loaded = [...faceEntries.values()].filter(e => e.status === 'loaded');
-    let excess = loaded.length - FACE_CACHE_MAX; if (excess <= 0) return;
-    for (const e of loaded.sort((a, b) => a.used - b.used)) {
+    let excess = faceEntries.size - FACE_CACHE_MAX;
+    for (const e of [...faceEntries.values()].sort((a,b) => a.used - b.used)) {
       if (excess <= 0) break;
-      if (pinned.has(e.f.id)) continue;
-      document.fonts.delete(e.face); faceEntries.delete(e.key); excess--;
-      delete faceState[e.f.id];
+      if (pinned.has(e.f.id) || e.status === 'loading' || e.status === 'queued') continue;
+      if (e.face) document.fonts.delete(e.face);
+      faceEntries.delete(e.key); excess--;
+      if (!currentFace(e.f)) delete faceState[e.f.id];
     }
   }
   function ensureGoogleFont(f, priority) {
@@ -95,98 +137,209 @@
     document.head.appendChild(link);
     return sheet.promise;
   }
+  // Same files already published in the mirror repository. Never send restricted /fonts-hosted/
+  // or other vendor URLs to a proxy. The CEF alternate is pinned to the same verified commit.
+  function alternatePreview(url) {
+    const prefix = 'https://geehg.github.io/letsum-mirror/webfonts/';
+    if (url.startsWith(prefix) && /^[a-z0-9-]+\/[\w.-]+\.(?:ttf|otf|woff2?)$/i.test(url.slice(prefix.length)))
+      return 'https://raw.githubusercontent.com/geehg/letsum-mirror/main/webfonts/' + url.slice(prefix.length);
+    if (url === 'https://raw.githubusercontent.com/Partyb0ssishere/cef-fonts-cjk/f6377c860fad7a466cfd9273649a797ae7a0272d/CEFFontsCJK-Regular.ttf')
+      return 'https://cdn.jsdelivr.net/gh/Partyb0ssishere/cef-fonts-cjk@f6377c860fad7a466cfd9273649a797ae7a0272d/CEFFontsCJK-Regular.ttf';
+    return '';
+  }
+  const pendingFiles = new Map();
+  function readFont(url, reload, priority) {
+    const existing = pendingFiles.get(url);
+    if (existing) return existing;
+    const ctl = new AbortController();
+    // Large CJK originals need more time on mobile. A stalled transfer must release its slot.
+    const timeout = setTimeout(() => ctl.abort(), /CEFFontsCJK|\.otf$|\.ttf$/i.test(url) ? 45000 : 16000);
+    const immutable = /^https:\/\/fonts\.gstatic\.com\/s\/|\/[0-9a-f]{40}\/|@\d+\.\d+\.\d+\//.test(url);
+    const file = fetch(url,{signal:ctl.signal, credentials:'omit', mode:'cors',
+      priority:priority ? 'high' : 'low', cache:reload ? 'reload' : immutable || navigator.onLine === false ? 'force-cache' : 'default'})
+      .then(r => {
+        if (!r.ok) throw Object.assign(new Error(),{reason:r.status >= 500 ? 'http-5xx' : r.status >= 400 ? 'http-4xx' : 'http-other'});
+        return r.arrayBuffer();
+      }).finally(() => { clearTimeout(timeout); pendingFiles.delete(url); });
+    pendingFiles.set(url,file); return file;
+  }
+  function withDeadline(p) {
+    let timer;
+    return Promise.race([p,new Promise((_,reject) => {
+      timer = setTimeout(() => reject(Object.assign(new Error(), {reason:'load-timeout',name:'AbortError'})),16000);
+    })]).finally(() => clearTimeout(timer));
+  }
+  async function attemptFace(e, retry) {
+    const f = e.f, fam = f.family.split(',')[0].replace(/['"]/g,'').trim();
+    if (!f.webfont) {
+      if ((retry || e.manual || e.retried) && googleSheets.get(f.id)?.status === 'loaded' && ![...faceEntries.values()].some(job => job.f === f && job.status === 'loaded')) {
+        // Browsers keep the failed CSS face in an error state until it is re-registered.
+        googleSheets.get(f.id).link.remove(); googleSheets.delete(f.id);
+      }
+      if (!await ensureGoogleFont(f,true)) throw Object.assign(new Error(),{reason:'stylesheet'});
+      const match = await withDeadline(document.fonts.load(e.w + ' 32px "' + fam + '"','가'));
+      if (!match.length) throw Object.assign(new Error(),{reason:'unknown'});
+      return;
+    }
+    const first = f.webfont[e.w], backup = retry && alternatePreview(first);
+    const bytes = await readFont(backup || first, (retry || e.manual) && !backup, e.priority);
+    const weights = Object.keys(f.webfont).filter(w => f.webfont[w] === first).map(Number);
+    const weight = weights.length > 1 ? Math.min(...weights) + ' ' + Math.max(...weights) : String(e.w);
+    try {
+      const face = new FontFace(fam, bytes, {weight,display:'swap'});
+      await withDeadline(face.load());
+      document.fonts.add(face); e.face = face;
+    } catch (error) {
+      throw Object.assign(new Error(),{name:error.name,reason:error.reason || 'load-rejected-url-reachable'});
+    }
+  }
+  // Count only the selected, visible preview once per job. Prefetch and secondary
+  // weights never become incidents. A manual retry after a final failure is a new job.
+  function reflectFace(e) {
+    if (currentFace(e.f) !== e) return;
+    const st = e.status === 'loaded' ? 'ok' : e.status === 'failed' ? 'fail' : e.status === 'offline' ? 'offline' : e.slow ? 'slow' : 'wait';
+    markFace(e.f.id,st);
+    if (DETAIL_ID && e.f.id === DETAIL_ID && (st === 'ok' || st === 'fail' || st === 'offline')) updateFaceMetrics?.(st);
+    if (e.counted || !isShown(e.f) || document.hidden || noTrack) return;
+    if (st === 'offline' && !e.waitCounted) { e.waitCounted = true; previewCount('pf_wait'); }
+    if (st !== 'ok' && st !== 'fail') return;
+    e.counted = true;
+    if (st === 'ok') previewCount(e.retried ? 'pf_retry' : 'pf_ok');
+    else ev('ffail',e.f.id,{version:1, result:'final',weight:shownW(e.f),reason:e.reason,error:e.error});
+  }
   async function loadFace(e) {
     e.status = 'loading';
-    const fam = e.f.family.split(',')[0].replace(/['"]/g, '').trim();
-    let ok = false, failureName = "unknown";
-    const slow = setTimeout(() => { if (faceState[e.f.id] === 'wait') markFace(e.f.id, 'slow'); }, 8000);
+    const slow = setTimeout(() => { e.slow = true; reflectFace(e); },4000);
     try {
-      for (let retry = 0; retry < 2; retry++) {
-        const url = e.f.webfont[e.w];
-        const face = new FontFace(fam, `url("${url}${retry ? (url.includes('?') ? '&' : '?') + 'r=1' : ''}") format("${fmtOf(url)}")`, { weight: String(e.w), display: 'swap' });
-        e.face = face; document.fonts.add(face);
-        try { await face.load(); ok = true; break; }
-        catch (error) { failureName = error.name || "unknown"; document.fonts.delete(face); e.face = null; }
+      for (let i=0; i<2; i++) {
+        try {
+          await attemptFace(e,i === 1);
+          e.status = 'loaded'; break;
+        } catch (error) {
+          e.error = error.name || 'unknown';
+          e.reason = error.reason || (error.name === 'AbortError' ? 'load-timeout' : 'network-or-cors');
+          if (navigator.onLine === false) { e.status='offline'; break; }
+          if (i || (e.reason === 'http-4xx' && !alternatePreview(e.f.webfont?.[e.w] || ''))) { e.status='failed'; break; }
+          if (!isShown(e.f) && !e.priority) { e.status='deferred'; break; }
+          e.retried = true;
+          await new Promise(resolve => setTimeout(resolve,350+Math.random()*250));
+          if (navigator.onLine === false) { e.status='offline'; break; }
+        }
       }
-      e.status = ok ? 'loaded' : 'failed';
-      if (e.w === shownW(e.f)) markFace(e.f.id, ok ? 'ok' : 'fail');
-      if (!ok) reportFaceFailure(e, failureName);
-    } catch (_) {
-      reportFaceFailure(e, 'loader-exception');
-      e.status = 'failed'; if (e.face) document.fonts.delete(e.face); e.face = null;
-      if (e.w === shownW(e.f)) markFace(e.f.id, 'fail');
-    } finally {
-      clearTimeout(slow); e.resolve(ok); trimFaces();
+    } catch (_) { e.status='failed'; e.error='loader-exception'; e.reason='unknown'; }
+    finally {
+      clearTimeout(slow); e.slow = false;
+      e.resolve(e.status === 'loaded'); reflectFace(e); trimFaces();
     }
-  }
-  async function reportFaceFailure(e, error) {
-    if (noTrack) return;
-    let reason = navigator.onLine === false ? 'offline' : 'network-or-cors';
-    // A failed FontFace does not expose HTTP status. Probe only after both attempts fail.
-    // Successful HEAD means only that the URL is reachable, not proof of a decoding error.
-    if (reason !== 'offline') {
-      const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), 3000);
-      try {
-        const response = await fetch(e.f.webfont[e.w], { method:'HEAD', signal:ctl.signal, credentials:'omit' });
-        reason = response.ok ? 'load-rejected-url-reachable' : response.status >= 500 ? 'http-5xx' : response.status >= 400 ? 'http-4xx' : 'http-other';
-      } catch (x) { if (x.name === 'AbortError') reason = 'probe-timeout'; }
-      finally { clearTimeout(timer); }
-    }
-    ev('ffail', e.f.id, { version:1, weight:Number(e.w), reason, error });
   }
   function pumpFaces() {
-    while (faceActive < FACE_MAX && faceQueue.length) {
+    // Reserve two slots for visible cards and user changes during speculative loading.
+    while (faceQueue.length && faceActive < (faceQueue[0].priority ? FACE_MAX : FACE_MAX-2)) {
       const e = faceQueue.shift(); faceActive++;
       loadFace(e).finally(() => { faceActive--; pumpFaces(); });
     }
   }
-  function ensureFace(f, priority, weights) {
+  function ensureFace(f, priority, weights, manual = false) {
     if (!f || f.intro) return Promise.resolve(false);
-    if (!f.webfont) return ensureGoogleFont(f, priority);
-    const wanted = Array.isArray(weights) ? weights : [shownW(f)];
-    const jobs = wanted.filter(w => f.webfont[w]).map(w => {
-      const key = f.id + ':' + w;
-      let e = faceEntries.get(key);
-      if (e && e.status === 'failed' && priority) { faceEntries.delete(key); e = null; }
-      if (!e) {
-        e = { key, f, w, status:'queued', face:null, used:++faceClock };
+    const primary = shownW(f), wanted = Array.isArray(weights) ? weights : [primary];
+    const jobs = new Set();
+    for (const w of wanted) {
+      if (f.webfont ? !f.webfont[w] : !f.weights.includes(w)) continue;
+      const key = faceKey(f,w);
+      let e = faceEntries.get(key), resumed = false;
+      if (e && (e.status === 'offline' && (navigator.onLine !== false || manual) ||
+          e.status === 'deferred' && priority || e.status === 'failed' && (manual || (priority && !e.counted && !e.priority)))) {
+        resumed = e.status !== 'failed';
+        faceEntries.delete(key);
+      }
+      if (!faceEntries.has(key)) {
+        e = {key,f,w,manual,priority:!!priority && key === faceKey(f,primary),status:'queued',used:++faceClock,
+          retried:resumed,waitCounted:resumed && e.waitCounted};
         e.promise = new Promise(resolve => { e.resolve = resolve; });
-        faceEntries.set(key, e); priority ? faceQueue.unshift(e) : faceQueue.push(e);
+        faceEntries.set(key,e); e.priority ? faceQueue.unshift(e) : faceQueue.push(e);
       } else {
         e.used = ++faceClock;
-        if (priority && e.status === 'queued') { const i = faceQueue.indexOf(e); if (i > 0) faceQueue.unshift(faceQueue.splice(i, 1)[0]); }
+        if (priority && key === faceKey(f,primary)) {
+          e.priority = true;
+          if (e.status === 'queued') {
+            const i = faceQueue.indexOf(e); if (i>0) faceQueue.unshift(faceQueue.splice(i,1)[0]);
+          }
+        }
       }
-      return e;
-    });
-    const primary = faceEntries.get(f.id + ':' + shownW(f));
-    if (primary) markFace(f.id, primary.status === 'loaded' ? 'ok' : primary.status === 'failed' ? 'fail' : 'wait');
+      jobs.add(e);
+    }
+    const current = currentFace(f);
+    if (current && jobs.has(current)) reflectFace(current);
     pumpFaces();
-    return Promise.all(jobs.map(e => e.promise)).then(results => results.length > 0 && results.every(Boolean));
+    return Promise.all([...jobs].map(e => e.promise)).then(results => results.length > 0 && results.every(Boolean));
   }
+  function resumePreviews() {
+    if (document.hidden) return;
+    for (const e of [...faceEntries.values()]) {
+      if (currentFace(e.f) !== e || !isShown(e.f)) continue;
+      if (e.status === 'offline' && navigator.onLine !== false) {
+        ensureFace(e.f,true).then(ok=>{ if (ok && e.f.id === DETAIL_ID && isGF(e.f)) scheduleCoverage(); });
+      }
+      else reflectFace(e);
+    }
+  }
+  addEventListener('online',resumePreviews);
+  addEventListener('pageshow',resumePreviews);
+  document.addEventListener('visibilitychange',resumePreviews);
   const faceNear = 'IntersectionObserver' in window ? new IntersectionObserver(ents => {
     for (const e of ents) {
-      if (e.isIntersecting) { nearFaces.add(e.target); const f = idOf(e.target); ensureFace(f, false, state.view === 'list' ? f?.weights : undefined); }
-      else nearFaces.delete(e.target);
+      if (e.isIntersecting) {
+        nearFaces.add(e.target);
+        const f = idOf(e.target);
+        if (!navigator.connection?.saveData && navigator.onLine !== false && !/cef-fonts-cjk/.test(f?.id)) ensureFace(f,false);
+      } else nearFaces.delete(e.target);
     }
     trimFaces();
-  }, { rootMargin:'50% 0px' }) : null;
+  }, {rootMargin:'30% 0px'}) : null;
   const faceSeen = 'IntersectionObserver' in window ? new IntersectionObserver(ents => {
-    for (const e of ents) if (e.isIntersecting) ensureFace(idOf(e.target), true);
+    for (const e of ents) {
+      if (!e.isIntersecting) { visibleFaces.delete(e.target); continue; }
+      visibleFaces.add(e.target);
+      const f = idOf(e.target);
+      ensureFace(f,true).then(ok => {
+        if (ok && visibleFaces.has(e.target) && state.view === 'list' && matchMedia('(hover:none)').matches)
+          ensureFace(f,false,f.weights);
+      });
+    }
   }) : null;
   function observeFaces(root) {
     (root || document).querySelectorAll('[data-id]').forEach(el => {
       const f = idOf(el); if (!f || f.intro) return;
-      if (faceState[f.id] && faceState[f.id] !== 'ok') el.setAttribute('data-fl', faceState[f.id]);
-      if (faceNear) { faceNear.observe(el); faceSeen.observe(el); } else ensureFace(f);
+      if (faceState[f.id] && faceState[f.id] !== 'ok') el.setAttribute('data-fl',faceState[f.id]);
+      if (el.classList.contains('row') && !el.dataset.flBound) {
+        el.dataset.flBound = '1';
+        const weights = () => ensureFace(f,true).then(ok => { if (ok && el.isConnected) ensureFace(f,false,f.weights); });
+        el.addEventListener('mouseenter',weights); el.addEventListener('focusin',weights);
+      }
+      if (faceNear) { faceNear.observe(el); faceSeen.observe(el); } else { visibleFaces.add(el); ensureFace(f,true); }
     });
   }
+  function observeDetailPreviews(host,f) {
+    detailWeights?.disconnect(); relatedPreviews?.disconnect();
+    const strip = host.querySelector('.r-weights');
+    const extras = () => ensureFace(f,false,f.weights);
+    const related = el => ensureFace(FONTS.find(x=>x.id===el.dataset.open),false);
+    if (!('IntersectionObserver' in window)) { if (strip) extras(); host.querySelectorAll('.simcard').forEach(related); return; }
+    detailWeights = new IntersectionObserver(entries => {
+      if (entries.some(x=>x.isIntersecting)) { detailWeights.disconnect(); extras(); }
+    },{rootMargin:'160px'});
+    if (strip) detailWeights.observe(strip);
+    relatedPreviews = new IntersectionObserver(entries => {
+      for (const x of entries) if (x.isIntersecting) { relatedPreviews.unobserve(x.target); related(x.target); }
+    },{rootMargin:'160px'});
+    host.querySelectorAll('.simcard').forEach(el=>relatedPreviews.observe(el));
+  }
   function resetFaceObservers() {
-    faceNear?.disconnect(); faceSeen?.disconnect(); nearFaces.clear();
-    // A replaced result set no longer needs queued prefetches. Running loads settle normally.
+    faceNear?.disconnect(); faceSeen?.disconnect(); nearFaces.clear(); visibleFaces.clear();
     const keep = pinnedFaces();
-    for (let i = faceQueue.length - 1; i >= 0; i--) {
+    for (let i=faceQueue.length-1; i>=0; i--) {
       const e = faceQueue[i]; if (keep.has(e.f.id)) continue;
-      faceQueue.splice(i, 1); faceEntries.delete(e.key); e.resolve(false);
+      faceQueue.splice(i,1); faceEntries.delete(e.key); e.resolve(false);
     }
   }
   // KS X 1001 완성형 2,350자 집합 — 2,350자 폰트의 누락 글자를 폰트를 받지 않고도 판정
@@ -327,12 +480,15 @@
   // · LETSUM 미리보기 폰트: 빌드 때 폰트 파일에서 '실제로 그려진' 글자 목록(data/coverage.json)으로 판정
   // · Google Fonts: 폰트를 받은 뒤 브라우저 캔버스로 글자마다 대조
   const covState = {}; let covData = null; let covChars = [];
-  const covLoad = LAT ? Promise.resolve((covData = {})) : fetch("data/coverage.json?v=1").then((r) => (r.ok ? r.json() : {})).then((j) => (covData = j || {})).catch(() => (covData = {}));
+  const covLoad = LAT ? Promise.resolve((covData = {})) :
+    detailData ? Promise.resolve((covData = detailData.coverage ? {[DETAIL_ID]:detailData.coverage} : {})) : fetch("data/coverage.json?v=1").then((r) => (r.ok ? r.json() : {})).then((j) => (covData = j || {})).catch(() => (covData = {}));
   const covHas = (rec, ch) => { const i = ch.charCodeAt(0) - 0xAC00; return !rec.h || ((covBits[rec.h] || (covBits[rec.h] = Uint8Array.from(atob(rec.h), (c) => c.charCodeAt(0))))[i >> 3] >> (i & 7)) & 1; };
   const covBits = {};
   // 실제 글자 데이터가 오면 옛한글·한자 표시와 '완성형 11,172자' 필터를 그 기준으로 다시 그린다
   covLoad.then(() => { Object.entries(covData).forEach(([id, c]) => { if (detect[id] || FONTS.some((x) => x.id === id)) detect[id] = { old: c.old, hanja: c.hanja }; }); render(); });
+  let coverageGeneration = 0;
   async function runCoverage() {
+    const generation = ++coverageGeneration;
     const fonts = DETAIL_ID ? FONTS.filter(f => f.id === DETAIL_ID) : FONTS;
     if (LAT) { fonts.forEach((f) => { coverage[f.id] = []; covState[f.id] = "ok"; }); return; }
     const chars = covChars = [...new Set([...state.text])].filter(isCJK).slice(0, 80);
@@ -341,6 +497,7 @@
     fonts.forEach((f) => { covState[f.id] = f.intro ? "na" : "pending"; coverage[f.id] = []; });
     ($("#coverNote") || {}).textContent = `· 확인 중… (${scope})`; render();
     await covLoad;
+    if (generation !== coverageGeneration) return;
     fonts.filter((f) => f.webfont).forEach((f) => {
       const rec = covData[f.id]; if (!rec) return; // 목록이 없으면 확인 중으로 둔다
       coverage[f.id] = chars.filter((ch) => {
@@ -352,9 +509,12 @@
       });
       covState[f.id] = coverage[f.id].length ? "miss" : "ok";
     });
-    await fontsCssReady();
     const txt = chars.join(""); const gf = fonts.filter(isGF);
+    if (gf.length && DETAIL_ID) {
+      if (!await ensureFace(gf[0],true)) { updateDetailCoverage(); return; }
+    } else if (gf.length) await fontsCssReady();
     await Promise.all(gf.map((f) => document.fonts.load(`400 44px "${f.en}"`, txt).catch(() => {})));
+    if (generation !== coverageGeneration) return;
     gf.forEach((f) => {
       if (!document.fonts.check(`400 44px "${f.en}"`, "가")) return; // 폰트를 못 받았으면 판정 보류
       coverage[f.id] = chars.filter((ch) => !probe(f.en, ch)); covState[f.id] = coverage[f.id].length ? "miss" : "ok";
@@ -374,7 +534,8 @@
   let NAMES = {}; const nameIdx = {};
   const WN = { 100: "Thin", 200: "ExtraLight", 300: "Light", 350: "SemiLight", 400: "Regular", 500: "Medium", 600: "SemiBold", 700: "Bold", 800: "ExtraBold", 900: "Black" };
   const nk = (s) => String(s || "").toLowerCase().replace(/[\s\-_.·,()]/g, "");
-  const namesLoad = fetch("data/names.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})).then((j) => {
+  const namesLoad = (detailData ? Promise.resolve(detailData.names ? {[DETAIL_ID]:detailData.names} : {}) :
+    fetch("data/names.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : {})).catch(() => ({}))).then((j) => {
     NAMES = j || {};
     Object.entries(NAMES).forEach(([id, n]) => {
       const parts = [n.fam, n.famEn, n.file]; Object.values(n.w || {}).forEach((v) => parts.push(v.win, v.winEn, v.ps, v.fam + v.sty, v.famEn + v.sty));
@@ -401,7 +562,7 @@
 
   // ---------- 검색 보조: 유료 폰트 안내 · 다른 표기·오타 제안 (규칙·브라우저 계산만, data/paid_fonts.json) ----------
   let PAID = [], SEARCH_NOTICES = [], BUNDLE_GUIDANCE = [], FONT_ALTERNATIVES = [];
-  const paidLoad = Promise.all(["data/paid_fonts.json", "data/font_alternatives.json"].map(url => fetch(url, { cache: "no-cache" }).then(r => r.ok ? r.json() : {}).catch(() => ({})))).then(([j, alternatives]) => {
+  const paidLoad = DETAIL_ID ? Promise.resolve() : Promise.all(["data/paid_fonts.json", "data/font_alternatives.json"].map(url => fetch(url, { cache: "no-cache" }).then(r => r.ok ? r.json() : {}).catch(() => ({})))).then(([j, alternatives]) => {
     FONT_ALTERNATIVES = (alternatives.groups || []).map(g => ({...g, rx: g.re ? new RegExp(g.re) : null}));
     BUNDLE_GUIDANCE = ((j && j.bundleGuidance && j.bundleGuidance.patterns) || []).map((r) => { try { return { ...r, rx: new RegExp(r.re) }; } catch (e) { return null; } }).filter(Boolean);
     SEARCH_NOTICES = ((j && j.notices) || []).map((r) => { try { return { ...r, rx: new RegExp(r.re) }; } catch (e) { return null; } }).filter(Boolean);
@@ -592,7 +753,7 @@
   if (LAT && !DETAIL_ID) { const r = $("#sizeRange"); r.max = 200; r.value = state.size; $("#sizeV").textContent = state.size + "px"; }
   $("#sizeRange")?.addEventListener("input", (e) => { state.size = +e.target.value; $("#sizeV").textContent = state.size + "px"; renderPreviews(); });
   $$("#weightSeg button").forEach((b) => b.addEventListener("click", () => { state.weight = +b.dataset.w; $$("#weightSeg button").forEach((x) => x.classList.toggle("on", x === b)); renderPreviews();
-    $$("[data-id]").forEach((el) => { const r = el.getBoundingClientRect(); if (r.bottom > 0 && r.top < innerHeight * 2) ensureFace(idOf(el)); }); })); // 화면 근처 카드의 새 굵기를 바로 받기
+    $$("[data-id]").forEach((el) => { const r = el.getBoundingClientRect(); if (r.bottom > 0 && r.top < innerHeight * 2) ensureFace(idOf(el), r.top < innerHeight); }); })); // 화면 근처 카드의 새 굵기를 바로 받기
   // 기울임: 미리보기 글자만 기울여 본다(폰트 파일은 그대로, 이탤릭 글꼴이 없으면 브라우저가 기울여 그림)
   { const ib = $("#italicBtn"); if (ib) ib.addEventListener("click", () => { const on = !ib.classList.contains("on"); ib.classList.toggle("on", on); ib.setAttribute("aria-pressed", String(on)); document.documentElement.toggleAttribute("data-pv-italic", on); }); }
   $$("#viewSeg button").forEach((b) => b.addEventListener("click", () => setView(b.dataset.v)));
@@ -900,12 +1061,31 @@
   // IP·방문자 식별값·검색어·입력 문장은 보내지 않는다. 브라우저 '추적 안 함'·GPC가 켜져 있으면 보내지 않는다.
   const evQ = []; let evT = null;
   const noTrack = navigator.doNotTrack === "1" || window.doNotTrack === "1" || navigator.globalPrivacyControl === true;
-  function flushEv() {
-    if (!evQ.length) return; const body = JSON.stringify(evQ.splice(0, 20));
-    try { if (!navigator.sendBeacon || !navigator.sendBeacon("/api/e", new Blob([body], { type: "application/json" }))) fetch("/api/e", { method: "POST", headers: { "content-type": "application/json" }, body, keepalive: true }).catch(() => {}); } catch (e) {}
+  // Aggregate in memory, never one request per card. No text, URL or visitor ID.
+  const previewCounts = Object.create(null);
+  let countTimer;
+  function previewCount(name) {
+    if (noTrack || location.origin !== 'https://letsum.app') return;
+    previewCounts[name] = Math.min(10000,(previewCounts[name] || 0)+1);
+    if (!countTimer) countTimer = setTimeout(flushEv,15000);
   }
+  function flushEv() {
+    clearTimeout(countTimer); countTimer = null;
+    if (navigator.onLine === false) return;
+    for (const name of Object.keys(previewCounts)) {
+      while (previewCounts[name] > 0) {
+        const n = Math.min(100,previewCounts[name]); evQ.push({e:name,n}); previewCounts[name] -= n;
+      }
+    }
+    while (evQ.length) {
+      const body = JSON.stringify(evQ.splice(0,20));
+      try { if (!navigator.sendBeacon || !navigator.sendBeacon("/api/e", new Blob([body], {type:"application/json"}))) fetch("/api/e",{method:"POST",headers:{"content-type":"application/json"},body,keepalive:true}).catch(()=>{}); } catch (_) {}
+    }
+  }
+  addEventListener('online',flushEv);
   function ev(e, v, diagnostic) {
     if (noTrack || !/^https:\/\/letsum\.app$/.test(location.origin)) return;
+    if (evQ.length >= 100 && navigator.onLine === false) return;
     evQ.push(v ? { e, v: String(v), ...(diagnostic ? { diagnostic } : {}) } : { e }); clearTimeout(evT); evT = setTimeout(flushEv, 3000);
     if (evQ.length >= 20) flushEv();
   }
@@ -1088,7 +1268,7 @@
   }
   // 배포 주체 아이콘(빌드 때 받은 파비콘·로고) — 없으면 글자 아바타
   let avatars = {};
-  fetch("data/avatars.json?v=2").then((r) => (r.ok ? r.json() : {})).then((j) => { avatars = j || {}; if (state.view === "feed") $$(".ig[data-id]").forEach((c) => { const a = avatars[c.dataset.id]; const el = c.querySelector(".ig-av"); if (a && el && !el.querySelector("img")) { el.innerHTML = `<img src="${a.icon}" alt="">`; el.classList.add("img"); const s = c.querySelector(".ig-who small"); if (s) s.textContent = a.label; } }); }).catch(() => {});
+  if (!DETAIL_ID) fetch("data/avatars.json?v=2").then((r) => (r.ok ? r.json() : {})).then((j) => { avatars = j || {}; if (state.view === "feed") $$(".ig[data-id]").forEach((c) => { const a = avatars[c.dataset.id]; const el = c.querySelector(".ig-av"); if (a && el && !el.querySelector("img")) { el.innerHTML = `<img src="${a.icon}" alt="">`; el.classList.add("img"); const s = c.querySelector(".ig-who small"); if (s) s.textContent = a.label; } }); }).catch(() => {});
   const avHTML = (f) => { const a = avatars[f.id]; return a ? `<span class="ig-av img" aria-hidden="true"><img src="${a.icon}" alt=""></span>` : `<span class="ig-av" aria-hidden="true">${esc([...(f.holder || f.designer)][0] || "L")}</span>`; };
   function feedHTML(f, i) {
     const sl = feedSlides(f, i); const dl = dlFor(f); const av = avatars[f.id];
@@ -1133,7 +1313,7 @@
     let disposed = false, t = null, t0 = null, se = null, fade = null;
     const stop = () => { clearInterval(t); clearTimeout(t0); clearTimeout(se); clearTimeout(fade); t = t0 = se = fade = null; };
     carouselDisposers.set(m, () => { disposed = true; stop(); });
-    const loadWeights = () => { const card = m.closest('[data-id]'); if (card) { const f = idOf(card); ensureFace(f, true, f?.weights); } };
+    const loadWeights = () => { const card = m.closest('[data-id]'); if (card) { const f = idOf(card); ensureFace(f,true).then(ok => { if (ok && card.isConnected) ensureFace(f,false,f.weights); }); } };
     m.addEventListener('pointerdown', loadWeights, { passive: true });
     m.addEventListener('mouseenter', loadWeights);
     // 마우스를 올리면 1.6초마다 다음 이미지로 — 마지막 뒤에 첫 장 복제를 붙여 계속 왼쪽으로 넘어가는 무한 반복(되감기 없음)
@@ -1624,8 +1804,8 @@
     if (overlay.classList.contains("open")) closeModal();
     const f = FONTS.find((x) => x.id === id); if (!f) return;
     if (evDetail !== id) { ev("detail", id); evDetail = id; }
-    ensureFace(f, true, f.weights);
-    const measurement = !f.intro && !metrics[f.id] && !DB ? measureLazy(f) : null;
+    updateFaceMetrics = null;
+    ensureFace(f, true);
     const gfam = f.en.replace(/ /g, "+");
     const gfont = `https://fonts.googleapis.com/css2?family=${gfam}:wght@${f.weights.join(";")}&display=swap`;
     const specimen = "https://fonts.google.com/specimen/" + gfam;
@@ -1641,7 +1821,7 @@
       <div class="font-modal-body">
       <div class="m-head"><h1>${esc(f.name)}</h1><span class="en">${esc(f.en)}</span><span class="badge">${f.category}</span>${(f.matrix || {}).print === "ok" || (f.matrix || {}).web === "ok" ? `<span class="badge free">상업용 무료 · ${esc(licInfo(f).short)}</span>` : `<span class="badge check">무료 배포 · 상업 이용은 원문 확인 필요</span>`}${f.status !== "verified" ? '<span class="badge check">확인 중</span>' : ""}</div>
       <p class="m-sub">저작권자 ${esc(f.holder)} · 제작 <button class="linklike" id="dsgBtn">${esc(f.designer)}</button> · ${f.mood.join(" · ")}</p>
-      ${f.intro ? `${introBox(f, "big")}<div class="intro-why"><b>소개 전용 폰트</b> — ${esc(f.introReason || "")} 우상단 받기 버튼으로 원 배포처에서 받을 수 있습니다.</div>` : `<div class="pv-big" id="pvBig" style="font-family:${f.family};font-size:44px;font-weight:${wOf(f)}${f.previewLineHeight ? `;line-height:${f.previewLineHeight}` : ""}">${pvText(f)}</div>
+      ${f.intro ? `${introBox(f, "big")}<div class="intro-why"><b>소개 전용 폰트</b> — ${esc(f.introReason || "")} 우상단 받기 버튼으로 원 배포처에서 받을 수 있습니다.</div>` : `<div id="previewNotice" class="fl-notice" role="status" hidden><span></span><button type="button" class="btn ghost">다시 시도</button><small>고정 견본 · 입력 문장과 선택 굵기는 적용되지 않습니다</small></div><div class="pv-big" id="pvBig" style="font-family:${f.family};font-size:44px;font-weight:${wOf(f)}${f.previewLineHeight ? `;line-height:${f.previewLineHeight}` : ""}">${pvText(f)}</div>
       <div class="tester">
         <div class="t-row"><span>크기</span><input type="range" id="tSize" min="12" max="110" value="44"><b id="tSizeV">44px</b>
           <span>굵기</span><select id="tW">${f.weights.map((w) => `<option value="${w}"${w === wOf(f) ? " selected" : ""}>${w}</option>`).join("")}</select></div>
@@ -1671,7 +1851,7 @@
         <p class="note" style="margin-top:8px">${esc(f.category)}·분위기에 어울리는 효과를 골라 이 글꼴로 바로 그렸습니다. 포토샵·피그마·캔바의 외곽선·그림자·그라데이션 설정으로 비슷하게 만들 수 있습니다.</p></div>
 
       <div class="m-sec"><h3>비슷한 분위기</h3>
-        <div class="simrow">${similar(f, 3).map((r) => (ensureFace(r.x), r)).map(({ x: s, why }) => `<button class="simcard" data-open="${s.id}"><span class="r-pv" style="font-family:${s.family};font-weight:${wOf(s)};font-size:26px">${DB ? esc((s.icons || []).slice(0, 4).map((x) => x[0]).join(s.liga ? " " : "") || s.sample) : esc(state.text || s.name)}</span><span class="r-name">${esc(s.name)}<span class="en">${s.category}</span></span><span class="sim-why">${why.slice(0, 4).map((w) => `<i>${esc(w)}</i>`).join("")}</span></button>`).join("") || '<span class="note">겹치는 태그가 충분한 폰트가 없습니다.</span>'}</div>
+        <div class="simrow">${similar(f, 3).map(({ x: s, why }) => `<button class="simcard" data-open="${s.id}"><span class="r-pv" style="font-family:${s.family};font-weight:${wOf(s)};font-size:26px">${DB ? esc((s.icons || []).slice(0, 4).map((x) => x[0]).join(s.liga ? " " : "") || s.sample) : esc(state.text || s.name)}</span><span class="r-name">${esc(s.name)}<span class="en">${s.category}</span></span><span class="sim-why">${why.slice(0, 4).map((w) => `<i>${esc(w)}</i>`).join("")}</span></button>`).join("") || '<span class="note">겹치는 태그가 충분한 폰트가 없습니다.</span>'}</div>
         <p class="note" style="margin-top:8px">LETSUM이 정리한 분류·모양·분위기·용도 태그가 많이 겹치는 순입니다(같은 제작사는 1종만). 글자 모양이 똑같다는 뜻은 아닙니다.</p></div>`}
 
       ${f.intro || DB ? "" : namesSec(f)}
@@ -1752,10 +1932,17 @@ import "@fontsource/${f.id}/400.css";</pre>
     updateDetailCoverage();
     const pv = $("#pvBig"); const base = () => state.text || f.name;
     const metricCell = $('#fontMetrics');
-    if (measurement) measurement.then(() => {
-      const m = metrics[f.id]; if (!m || !metricCell?.isConnected) return;
+    let measuring = false;
+    updateFaceMetrics = async st => {
+      if (!metricCell?.isConnected || metrics[f.id] || measuring) return;
+      if (st !== 'ok') { metricCell.textContent = trPreview('글꼴을 불러온 뒤 측정합니다.'); return; }
+      measuring = true;
+      try { await measureLazy(f); } catch (_) {} finally { measuring = false; }
+      if (!metricCell.isConnected) return;
+      const m = metrics[f.id];
+      if (!m) { metricCell.textContent = trPreview('측정할 수 없습니다.'); return; }
       metricCell.innerHTML = `굵기 밀도 ${(m.density * 100).toFixed(0)}% · 너비 ${m.width.toFixed(2)}em · 획 대비 ${m.contrast.toFixed(2)} <span class="note">(브라우저 측정)</span>`;
-    });
+    };
     const whyBox = $("#whyBox"), evBox = $("#evBox");
     reasonsLoad.then((Rz) => { const r = Rz[f.id]; const b = whyBox; if (!r || !b?.isConnected) return; b.hidden = false;
       b.innerHTML = `<b>추천 이유</b><p>${esc(r.why)}</p><p class="note">잘 맞는 곳: ${r.good.map(esc).join(" · ")}${r.caution ? `<br>주의: ${esc(r.caution)}` : ""}</p>`; });
@@ -1772,7 +1959,19 @@ import "@fontsource/${f.id}/400.css";</pre>
     if (f.intro) { commonBind(); return; }
     const LONG = BODY;
     $("#tSize").addEventListener("input", (e) => { pv.style.fontSize = e.target.value + "px"; $("#tSizeV").textContent = e.target.value + "px"; });
-    $("#tW").addEventListener("change", (e) => (pv.style.fontWeight = e.target.value));
+    const requestWeight = (manual=false) => {
+      pv.style.fontWeight = $("#tW").value;
+      ensureFace(f,true,[Number($("#tW").value)],manual);
+    };
+    $("#tW").addEventListener("change", () => requestWeight());
+    $("#previewNotice button").addEventListener("click", () => requestWeight(true));
+    if (f.id === 'e-datatype') {
+      const note = document.createElement('p'); note.className = 'note';
+      note.textContent = trPreview('Datatype은 원본에서 일부 영문과 숫자의 모양이 굵기에 따라 달라지지 않습니다.');
+      $('#tW').closest('.t-row').after(note);
+    }
+    observeDetailPreviews(detailHost,f);
+    requestWeight();
     $("#tLs").addEventListener("input", (e) => { pv.style.letterSpacing = e.target.value + "px"; $("#tLsV").textContent = e.target.value + "px"; });
     $("#tLh").addEventListener("input", (e) => { pv.style.lineHeight = e.target.value + "%"; $("#tLhV").textContent = e.target.value + "%"; });
     const tgl = (id, fn) => $(id).addEventListener("click", (e) => { e.currentTarget.classList.toggle("on"); fn(e.currentTarget.classList.contains("on")); });
@@ -1807,7 +2006,7 @@ import "@fontsource/${f.id}/400.css";</pre>
     const grid = $("#shotGrid"), form = $("#shotForm"), msg = $("#shotMsg"); if (!grid) return;
     const j = await api("shots?id=" + f.id);
     if (!grid.isConnected) return;
-    if (!j || j.error) { $("#shotSec").style.display = "none"; return; }
+    if (!j || j.error || !Array.isArray(j.items)) { $("#shotSec").style.display = "none"; return; }
     $("#shotCount").textContent = j.items.length ? `${j.items.length}장` : "";
     grid.innerHTML = j.items.length ? j.items.map((x) => `<figure><a href="/api/shot/${x.id}" target="_blank" rel="noopener"><img src="/api/shot/${x.id}" alt="${esc(x.caption || "사용 사례")}" loading="lazy"></a><figcaption>${esc(x.caption)} <span class="note">— ${esc(x.name)}</span></figcaption></figure>`).join("")
       : '<p class="note">아직 사용 사례가 없습니다. 이 폰트로 만든 작업을 처음으로 공유해 주세요.</p>';
@@ -2382,6 +2581,8 @@ import "@fontsource/${f.id}/400.css";</pre>
       }
     } catch (_) {}
     previewInput.placeholder = sampleText || emptyHint;
+    // Start the requested file immediately, including when loading older cached HTML.
+    ensureFace(FONTS.find(f=>f.id===DETAIL_ID),true);
     const updateHeader = () => document.documentElement.style.setProperty('--detail-header-height', Math.ceil(document.querySelector('body > header').getBoundingClientRect().height) + 'px');
     new ResizeObserver(updateHeader).observe(document.querySelector('body > header')); updateHeader();
     Promise.allSettled([namesLoad,covLoad]).then(async () => {
@@ -2418,7 +2619,10 @@ import "@fontsource/${f.id}/400.css";</pre>
   const q0 = new URLSearchParams(location.search).get("q");
   if (q0) { $("#qTop").value = q0; state.q = q0.trim(); render(); if (window.lsSearch) window.lsSearch(state.q, filtered().length); setTimeout(() => $("#results")?.scrollIntoView({ block: "start" }), 50); }
   if (location.hash === "#vault") { try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {} openProjects(); }
-  // 옛한글·한자·글자 지원 검사는 첫 화면을 다 그린 뒤에 시작한다(Google Fonts 한글 38종 검사용 CSS가 크다)
-  const kickDetect = () => setTimeout(() => detectAll().then(() => { render(); runCoverage(); }), 0);
-  if (document.readyState === "complete") kickDetect(); else addEventListener("load", kickDetect, { once: true });
+  // Do not download and measure 38 unrelated Korean families on every first visit.
+  // Catalogue character maps are local. Run the additional probes on filter demand.
+  let detectJob;
+  const detectOnDemand = () => detectJob || (detectJob = detectAll().then(render).catch(()=>{ detectJob=null; }));
+  $$('[data-cov="old"],[data-cov="hanja"]').forEach(el=>el.addEventListener('click',detectOnDemand));
+  $('#coverOnly')?.addEventListener('change',()=>{ if (state.coverOnly) runCoverage(); });
 })();

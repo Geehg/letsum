@@ -8,9 +8,9 @@
     const b = JSON.stringify(o);
     try { if (!(navigator.sendBeacon && navigator.sendBeacon("/api/pv", new Blob([b], { type: "application/json" })))) fetch("/api/pv", { method: "POST", headers: { "content-type": "application/json" }, body: b, keepalive: true }).catch(() => {}); } catch (e) {}
   };
-  // Static font detail pages use CSS FontFace rather than the home preview loader.
+  // Legacy CSS-only details only. The interactive detail loader records its own outcome.
   const detailFont = location.pathname.match(/^\/font\/([a-z0-9-]+)\.html$/);
-  if (detailFont && document.fonts) {
+  if (detailFont && document.fonts && !document.body?.dataset.fontDetail) {
     const reported = new Set();
     const inspectFailures = () => {
       for (const face of document.fonts) {

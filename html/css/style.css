@@ -734,8 +734,16 @@ body.feed-mode{--feed-bg:#eeeeeb;--card:#ffffff;--card-sh:0 1px 2px rgba(20,20,1
 [data-fl] .r-pv,[data-fl] .sm-t,[data-fl] .fp-t,[data-fl] .ii-n,[data-fl] .sp-title,[data-fl] .wc-pv,[data-fl] .s-pv{transition:opacity .4s}
 [data-fl="wait"] .r-pv,[data-fl="wait"] .sm-t,[data-fl="wait"] .fp-t,[data-fl="wait"] .sp-title,[data-fl="wait"] .ii-n{opacity:.28}
 [data-fl="slow"] .r-pv,[data-fl="slow"] .sm-t,[data-fl="slow"] .sp-title{opacity:.5}
-[data-fl="slow"]::before{content:"글꼴 파일이 커서 불러오는 중…";position:absolute;z-index:3;margin:8px;font:600 11px var(--mono);background:var(--ink);color:var(--paper);padding:3px 7px;border-radius:4px;pointer-events:none}
+[data-fl="slow"]::before{content:"글꼴을 불러오는 중…";position:absolute;z-index:3;margin:8px;font:600 11px var(--mono);background:var(--ink);color:var(--paper);padding:3px 7px;border-radius:4px;pointer-events:none}
 [data-fl="fail"]::before{content:"미리보기를 불러오지 못했습니다 · 상세에서 다시 시도";position:absolute;z-index:3;margin:8px;font:600 11px var(--mono);background:var(--no);color:#fff;padding:3px 7px;border-radius:4px;pointer-events:none}
+[data-fl="offline"]::before{content:"연결 대기 · 자동 재시도";position:absolute;z-index:3;margin:8px;font:600 11px var(--mono);background:var(--ink);color:var(--paper);padding:3px 7px;border-radius:4px;pointer-events:none}
+.ig-media>.fl-specimen:not([hidden]){position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--paper);pointer-events:none;z-index:1}
+.ig[data-fl="fail"]:has(.fl-specimen:not([hidden]))::before{content:"고정 견본 · 상세에서 다시 시도"}
+[data-fl="fail"] .r-pv,[data-fl="offline"] .r-pv,[data-fl="offline"] .ig-track,[data-fl="fail"] .ig-track{opacity:.18}
+html[lang="en"] [data-fl="offline"]::before{content:"Offline · will retry"}
+html[lang="en"] [data-fl="slow"]::before{content:"Loading font…"}
+html[lang="en"] [data-fl="fail"]::before{content:"Preview unavailable · retry in details"}
+html[lang="en"] .ig[data-fl="fail"]:has(.fl-specimen:not([hidden]))::before{content:"Static sample · retry in details"}
 .card[data-fl],.row[data-fl],.ig[data-fl],.ctxcard[data-fl]{position:relative}
 .rec-note{flex-basis:100%;margin:6px 0 0;font-size:12.5px;color:var(--ink2);line-height:1.5}
 

@@ -9,8 +9,46 @@ try{const saved=JSON.parse(localStorage.getItem('letsum-ml-view')||'{}');if(['li
 function applyView(){document.body.classList.toggle('feed-mode',prefs.view==='feed');grid.classList.toggle('igrid',prefs.view==='feed');grid.dataset.view=prefs.view;grid.dataset.context=prefs.context;grid.style.setProperty('--ml-cols',prefs.cols==='0'?'3':prefs.cols);viewButtons.forEach(b=>{const on=b.dataset.mlView===prefs.view;b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on))});colButtons.forEach(b=>{const on=b.dataset.mlCols===prefs.cols;b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on))});document.getElementById('ml-columns').hidden=prefs.view==='list';document.getElementById('ml-context-control').hidden=prefs.view!=='ctx';document.getElementById('ml-context').value=prefs.context;document.getElementById('ml-view-hint').textContent={list:'많은 후보를 빠르게 훑기',grid:'같은 문장으로 여러 폰트 비교',ctx:'쓰임새에 적용해 보기',feed:'적용 예시를 넘겨 보며 발견'}[prefs.view];try{localStorage.setItem('letsum-ml-view',JSON.stringify(prefs))}catch(e){}}
 viewButtons.forEach(b=>b.addEventListener('click',()=>{prefs.view=b.dataset.mlView;applyView()}));colButtons.forEach(b=>b.addEventListener('click',()=>{prefs.cols=b.dataset.mlCols;applyView()}));document.getElementById('ml-context').addEventListener('change',e=>{prefs.context=e.target.value;applyView()});
 const feed=window.LSMultilingualFeed({cards,data,css,weight});applyView();
-function css(f){if(styles.has(f.id))return styles.get(f.id);const promise=new Promise((resolve,reject)=>{const link=document.createElement('link');link.rel='stylesheet';link.href=f.css;link.onload=resolve;link.onerror=()=>reject(Error('stylesheet'));document.head.append(link)});styles.set(f.id,promise);return promise;}
-async function preview(card){const f=byId.get(card.dataset.font),sample=card.querySelector('.ml-specimen'),state=card.querySelector('.ml-load'),stamp=(card._stamp||0)+1;card._stamp=stamp;const text=sample.textContent,w=weight.value;state.textContent='미리보기 불러오는 중';card.dataset.preview='loading';try{await css(f);const loaded=await document.fonts.load(`${w} 36px "${f.name}"`,text);if(card._stamp!==stamp)return;if(!loaded.length)throw Error('no matching face');feed.loaded(card,f);sample.style.fontFamily=`"${f.name}", sans-serif`;state.textContent='공식 웹폰트 미리보기';card.dataset.preview='loaded';}catch(e){if(card._stamp!==stamp)return;state.textContent='미리보기를 불러오지 못했습니다. 공식 배포처에서 확인해 주세요.';card.dataset.preview='failed';card.querySelector('.ml-feed-status').textContent=state.textContent;}}
+function css(f) {
+  if (styles.has(f.id)) return styles.get(f.id);
+  const promise=new Promise((resolve,reject)=>{
+    const link=document.createElement('link');
+    link.rel='stylesheet'; link.href=f.css;
+    const timer=setTimeout(()=>fail(),12000);
+    const fail=()=>{ clearTimeout(timer); link.onload=link.onerror=null; link.remove(); styles.delete(f.id); reject(Error('stylesheet')); };
+    link.onload=()=>{clearTimeout(timer); link.onerror=null; resolve();};
+    link.onerror=fail; document.head.append(link);
+  });
+  styles.set(f.id,promise); return promise;
+}
+async function preview(card) {
+  const f=byId.get(card.dataset.font),sample=card.querySelector('.ml-specimen'),state=card.querySelector('.ml-load');
+  const stamp=card._stamp=(card._stamp||0)+1, text=sample.textContent,w=weight.value;
+  state.textContent='미리보기 불러오는 중'; card.dataset.preview='loading';
+  for(let i=0;i<2 && stamp===card._stamp;i++) {
+    let timer;
+    try {
+      await css(f);
+      if(stamp!==card._stamp)return;
+      const loaded=await Promise.race([document.fonts.load(w+' 36px "'+f.name+'"',text),
+        new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error('timeout')),18000);})]);
+      if(stamp!==card._stamp)return;
+      if(!loaded.length)throw Error('no matching face');
+      feed.loaded(card,f); sample.style.fontFamily='"'+f.name+'", sans-serif';
+      state.textContent='공식 웹폰트 미리보기'; card.dataset.preview='loaded'; return;
+    } catch(e) {
+      if(stamp!==card._stamp)return;
+      const offline=navigator.onLine===false;
+      if(!offline && !i && e.message!=='no matching face') {await new Promise(resolve=>setTimeout(resolve,500)); continue;}
+      state.textContent=offline?'연결을 기다리는 중입니다. 연결되면 자동으로 다시 시도합니다.':'미리보기를 불러오지 못했습니다. 공식 배포처에서 확인해 주세요.';
+      card.dataset.preview=offline?'offline':'failed'; card.querySelector('.ml-feed-status').textContent=state.textContent;
+    } finally {clearTimeout(timer);}
+    break;
+  }
+}
+addEventListener('online',()=>cards.forEach(card=>{
+  if(!card.hidden && card.dataset.preview==='offline')observer.observe(card);
+}));
 const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting&&!e.target.hidden){observer.unobserve(e.target);preview(e.target)}}),{rootMargin:'160px'});
 function render() {
   const selected = data.tabs.find(tab => tab.id === active);
