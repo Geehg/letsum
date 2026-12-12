@@ -87,11 +87,12 @@
   pointer-events:none;
   background:linear-gradient(to bottom,transparent,#061b259e 44%,#071c25ef 100%);
 }
-.font-detail-page .detail-station .m-head{gap:6px 12px;align-items:baseline}
+.font-detail-page .detail-station .m-head{gap:6px 12px;align-items:baseline;padding-right:0}
 .font-detail-page .detail-station .m-head h1{
   font-family:var(--station-family);
   font-size:40px;
-  font-weight:700;
+  font-weight:var(--station-weight);
+  font-synthesis:none;
   line-height:1.25;
   letter-spacing:-.035em;
 }
@@ -118,3 +119,31 @@
   .detail-station .m-mood{display:block}
   .detail-station .m-mood > span{display:none}
 }
+
+/* These two panoramas are 3:1. Keep the sign and its live lettering in the
+   same coordinate system, and blend the photo edge into the caption. */
+.detail-station :is(.sp-corridor-photo,.hw-scene){
+  z-index:-1;
+  top:0;
+  left:0;
+  width:100%;
+  height:auto;
+  transform:none;
+  mask-image:linear-gradient(#000 66%,transparent);
+}
+.detail-station .hw-scene{
+  --hw-face:var(--station-family);
+  --hw-weight:var(--station-weight);
+}
+@media(max-width:700px){
+  .detail-station .sp-corridor-photo{width:156%;left:-42%}
+  .detail-station .hw-scene{width:120%;left:-4%}
+  .detail-station:has(.hw-scene){padding-top:32%}
+  .detail-station:has(.hw-scene) .m-mood{display:block}
+  .detail-station:has(.hw-scene) .m-mood > span{display:none}
+}
+@media(max-width:360px){
+  .detail-station:has(.hw-scene) .m-creator{display:block}
+  .detail-station:has(.hw-scene) .m-creator > span{display:none}
+}
+.detail-station .detail-badges{display:inline-flex;flex-wrap:wrap;gap:6px 8px;align-items:baseline}
