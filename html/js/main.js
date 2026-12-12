@@ -1843,14 +1843,22 @@
     const miss = coverage[f.id] || [];
     const dl = dlFor(f);
     const detailHost = $("#fontDetail");
+    const station = f.id === "k-busan-dandi-gothic";
+    if (station) ensureFace(f, true, [700]);
+    const identity = `
+      <div class="m-head"><h1>${esc(f.name)}</h1><span class="en">${esc(f.en)}</span><span class="badge">${f.category}</span>${(f.matrix || {}).print === "ok" || (f.matrix || {}).web === "ok" ? `<span class="badge free">상업용 무료 · ${esc(licInfo(f).short)}</span>` : `<span class="badge check">무료 배포 · 상업 이용은 원문 확인 필요</span>`}${f.status !== "verified" ? '<span class="badge check">확인 중</span>' : ""}</div>
+      <p class="m-sub">저작권자 ${esc(f.holder)} · 제작 <button class="linklike" id="dsgBtn">${esc(f.designer)}</button><span class="m-mood"><span> · </span>${f.mood.join(" · ")}</span></p>`;
     detailHost.innerHTML = `
       <div class="font-modal-toolbar">
         <span class="font-modal-name" translate="no">${esc(f.name)}</span>
         <div class="font-modal-actions"><div id="fontDownload" data-fid="${f.id}">${detailDownload(f, dl)}</div><a class="detail-back" href="${detailBackURL()}" aria-label="폰트 목록으로 돌아가기">목록으로</a></div>
       </div>
+      ${station ? `<div class="detail-station" style="--station-family:${f.family}">
+        ${stationArt(f)}
+        <div class="detail-station-info">${identity}</div>
+      </div>` : ""}
       <div class="font-modal-body">
-      <div class="m-head"><h1>${esc(f.name)}</h1><span class="en">${esc(f.en)}</span><span class="badge">${f.category}</span>${(f.matrix || {}).print === "ok" || (f.matrix || {}).web === "ok" ? `<span class="badge free">상업용 무료 · ${esc(licInfo(f).short)}</span>` : `<span class="badge check">무료 배포 · 상업 이용은 원문 확인 필요</span>`}${f.status !== "verified" ? '<span class="badge check">확인 중</span>' : ""}</div>
-      <p class="m-sub">저작권자 ${esc(f.holder)} · 제작 <button class="linklike" id="dsgBtn">${esc(f.designer)}</button> · ${f.mood.join(" · ")}</p>
+      ${station ? "" : identity}
       ${f.intro ? `${introBox(f, "big")}<div class="intro-why"><b>소개 전용 폰트</b> — ${esc(f.introReason || "")} 우상단 받기 버튼으로 원 배포처에서 받을 수 있습니다.</div>` : `<div id="previewNotice" class="fl-notice" role="status" hidden><span></span><button type="button" class="btn ghost">다시 시도</button><small>고정 견본 · 입력 문장과 선택 굵기는 적용되지 않습니다</small></div><div class="pv-big" id="pvBig" style="font-family:${f.family};font-size:44px;font-weight:${wOf(f)}${f.previewLineHeight ? `;line-height:${f.previewLineHeight}` : ""}">${pvText(f)}</div>
       <div class="tester">
         <div class="t-row"><span>크기</span><input type="range" id="tSize" min="12" max="110" value="44"><b id="tSizeV">44px</b>
@@ -2230,6 +2238,9 @@ import "@fontsource/${f.id}/400.css";</pre>
     for (const y of [90, 110, 130, 150]) { let run = 0; for (let i = 0; i < 260; i++) { if (d[(y * 260 + i) * 4 + 3] > 128) { run++; best = Math.max(best, run); } else run = 0; } }
     return (stemCache[k] = best ? (best / 200) * 100 : null);
   }
+  function stationArt(f) {
+    return `<div class="sp-station-art"><img class="sp-station-photo" src="img/hero/busan-dandi-station-blank-v2.webp" width="1672" height="941" alt="바다를 뒤로한 부산 단디 고딕 역. 사람들이 기다리는 승강장 앞으로 오래된 열차가 오른쪽에서 왼쪽으로 들어오는 창작 장면." decoding="async"><span class="sp-station-sign" style="font-family:${f.family};font-weight:700">부산 단디 고딕 역</span></div>`;
+  }
   function spotHTML(f, k, week) {
     const lay = SPOT_LAYOUT[f.category] || "grid";
     const B = themeOf(f);
@@ -2257,7 +2268,7 @@ import "@fontsource/${f.id}/400.css";</pre>
     }
     if (f.id === "k-busan-dandi-gothic") {
       return `<article class="sp sp-station${k === 0 ? " on" : ""}" data-id="${f.id}" data-k="${k}" style="--bg:#132c35;--fg:#fff;--ac:#f3dfad" aria-roledescription="slide" aria-label="${k + 1} / ${spotList.length}: ${esc(f.name)}">
-        <div class="sp-station-art"><img class="sp-station-photo" src="img/hero/busan-dandi-station-blank-v2.webp" width="1672" height="941" alt="바다를 뒤로한 부산 단디 고딕 역. 사람들이 기다리는 승강장 앞으로 오래된 열차가 오른쪽에서 왼쪽으로 들어오는 창작 장면." decoding="async"><span class="sp-station-sign" style="font-family:${f.family};font-weight:700">부산 단디 고딕 역</span></div>
+        ${stationArt(f)}
         <div class="wrap sp-station-caption">
           <div><div class="sp-kick">부산의 바다 곁, 잠시 머무는 글자</div>
             <h2 class="sp-station-title" style="font-family:${f.family};font-weight:700">부산단디고딕</h2>

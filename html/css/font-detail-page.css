@@ -34,3 +34,87 @@
 .fl-notice small{display:none;width:100%;color:var(--ink2);text-align:center}
 .fl-notice .fl-specimen{display:block;width:min(100%,460px);height:auto;margin:auto;order:1}
 .fl-notice:has(img:not([hidden])) small{display:block;order:2}
+
+/* The article, review panel and creative share the first line of row 3.
+   Keep the label outside the ad rectangle. The breadcrumb spans an unused editor row. */
+.font-detail-page .font-detail-layout:has(> #fontDetail:not([hidden])){
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  grid-template-rows:auto auto [detail-start] auto [detail-end];
+  align-content:start;
+  gap:0;
+}
+.font-detail-layout > .crumb{grid-row:1}
+.font-detail-layout:has(> .detail-preview-editor[hidden]) > .crumb{grid-row:1 / detail-start}
+.font-detail-page .font-detail-layout:has(> .detail-preview-editor:not([hidden])) > .crumb{margin-bottom:0}
+.font-detail-layout > .detail-preview-editor{grid-row:2}
+.font-detail-layout > #fontDetail{grid-row:detail-start / detail-end}
+.font-detail-layout:has(> #fontDetail:not([hidden])) > :is(.ls-ad--rail,.rv-side){
+  grid-row:detail-start / detail-end;
+  top:0;
+}
+.font-detail-layout:has(> #fontDetail:not([hidden])) > .ls-ad--rail > small{
+  position:absolute;
+  inset:auto 0 100%;
+}
+
+/* The homepage station sign is live type and stays registered to the
+   original photograph. The caption grows with translated / wrapped text. */
+.detail-station{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  color:#fff;
+  background:#0a2028;
+  padding-top:26%;
+}
+.detail-station .sp-station-art{
+  top:0;
+  transform:none;
+  margin-top:-9.5%;
+  z-index:-1;
+}
+.detail-station-info{
+  position:relative;
+  padding:0 32px 22px;
+  text-shadow:0 1px 4px #04172070;
+}
+.detail-station-info::before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:-80px 0 0;
+  pointer-events:none;
+  background:linear-gradient(to bottom,transparent,#061b259e 44%,#071c25ef 100%);
+}
+.font-detail-page .detail-station .m-head{gap:6px 12px;align-items:baseline}
+.font-detail-page .detail-station .m-head h1{
+  font-family:var(--station-family);
+  font-size:40px;
+  font-weight:700;
+  line-height:1.25;
+  letter-spacing:-.035em;
+}
+.detail-station .m-head .en{color:#fff;font-size:13px}
+.detail-station .badge{border-color:#ffffff99;color:#fff;background:#071c2559}
+.detail-station .badge.free{border-color:#f7e6bc;color:#f7e6bc}
+.font-detail-page .detail-station .m-sub{color:#f5f6f4;word-break:keep-all}
+.detail-station .m-sub .linklike{color:inherit}
+.detail-station + .font-modal-body{padding-top:0}
+@media(max-width:700px){
+  .detail-station{padding-top:37%}
+  .detail-station .sp-station-art{width:115%;left:-6%;margin-top:-4%}
+  .detail-station-info{padding:0 16px 16px}
+  .detail-station-info::before{inset-block-start:-44px;background:linear-gradient(transparent,#071c25cf 34%,#0a2028 72%)}
+  .font-detail-page .detail-station .m-head h1{font-size:30px}
+  .detail-station .m-head .en{font-size:12px}
+  .font-detail-page .detail-station .m-sub{font-size:13px;margin-top:9px}
+}
+@media(max-width:540px){
+  .font-detail-page .detail-station .m-head{gap:6px 8px}
+  .detail-station .m-head .en{flex-basis:100%;margin:-4px 0 3px}
+}
+@media(max-width:375px){
+  .detail-station .m-mood{display:block}
+  .detail-station .m-mood > span{display:none}
+}

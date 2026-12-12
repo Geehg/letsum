@@ -3,6 +3,24 @@
 // html/js/data.js를 읽어 html/font/<id>.html, html/sitemap.xml, html/robots.txt를 만든다. 빌드 시 1회, 서버·AI 없음.
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const ROOT = path.join(__dirname, "..", "html");
+const DETAIL_ASSETS = ['js/main.js','js/pv.js','css/style.css','js/data.js','js/data_en.js','js/data_db.js','js/reviews.js','js/shot.js','css/font-detail-page.css'];
+const assetHashes = Object.fromEntries(DETAIL_ASSETS.map(f => [f,require('crypto').createHash('sha256').update(fs.readFileSync(path.join(ROOT,f))).digest('hex').slice(0,10)]));
+const assetURLs = h => h.replace(/((?:src|href)="(?:\.\.\/|\/)?)([^"?]+)\?v=[^" ]+/g,(all,prefix,file) => assetHashes[file] ? prefix+file+'?v='+assetHashes[file] : all);
+
+// Asset-only releases must not rebuild catalog content, dates or sitemaps.
+if (process.argv.includes("--detail-assets-only")) {
+  const dir = path.join(ROOT, "font");
+  let updates = 0;
+  for (const name of fs.readdirSync(dir)) {
+    if (!name.endsWith(".html")) continue;
+    const file = path.join(dir, name), before = fs.readFileSync(file, "utf8");
+    if (!before.includes('class="font-detail-page"')) continue;
+    const after = assetURLs(before);
+    if (after !== before) { fs.writeFileSync(file, after); updates++; }
+  }
+  console.log("Updated detail asset versions:", updates);
+  process.exit(0);
+}
 const ctx = {}; vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(path.join(ROOT, "js", "data.js"), "utf8") + "\n" + (fs.existsSync(path.join(ROOT, "js", "data_en.js")) ? fs.readFileSync(path.join(ROOT, "js", "data_en.js"), "utf8") : "const FONTS_EN=[];")
   + "\n" + (fs.existsSync(path.join(ROOT, "js", "data_db.js")) ? fs.readFileSync(path.join(ROOT, "js", "data_db.js"), "utf8") : "const FONTS_DB=[];")
@@ -24,9 +42,6 @@ fs.writeFileSync(path.join(ROOT, "data", "reasons.json"), JSON.stringify(REASONS
 const taxonomy = require("../html/js/font-taxonomy.js");
 const coverageData = JSON.parse(fs.readFileSync(path.join(ROOT,"data/coverage.json"),"utf8"));
 const SITE = "https://letsum.app";
-const DETAIL_ASSETS = ['js/main.js','js/pv.js','css/style.css','js/data.js','js/data_en.js','js/data_db.js','js/reviews.js','js/shot.js','css/font-detail-page.css'];
-const assetHashes = Object.fromEntries(DETAIL_ASSETS.map(f => [f,require('crypto').createHash('sha256').update(fs.readFileSync(path.join(ROOT,f))).digest('hex').slice(0,10)]));
-const assetURLs = h => h.replace(/((?:src|href)="(?:\.\.\/|\/)?)([^"?]+)\?v=[^" ]+/g,(all,prefix,file) => assetHashes[file] ? prefix+file+'?v='+assetHashes[file] : all);
 // 주제별 소개 페이지(검색어 맞춤 목록) — tools/seo_topics.js. 3종 미만인 주제는 만들지 않는다.
 const { TOPICS, TOPICS_EN, Q } = require("./seo_topics");
 const byPop = (a, b) => (b.pop || 0) - (a.pop || 0) || String(a.name).localeCompare(String(b.name), "ko");
