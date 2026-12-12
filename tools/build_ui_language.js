@@ -9,11 +9,13 @@ const dictionaryVersion = crypto.createHash("sha256").update(dictionaryJSON).dig
 const runtime = fs.readFileSync(path.join(__dirname, "i18n", "runtime.js"), "utf8").replace("/* UI_DICTIONARY_URL */", `/js/ui-language-en.json?v=${dictionaryVersion}`);
 fs.writeFileSync(path.join(root, "js", "ui-language.js"), runtime);
 const version = crypto.createHash("sha256").update(runtime).update(fs.readFileSync(path.join(root, "css", "ui-language.css"))).digest("hex").slice(0, 10);
+// A scoped detail refresh updates its own page references without rewriting unrelated pages.
+if (process.argv.includes("--dictionary-only")) process.exit(0);
 const files = ["multilingual/index.html", "mascots/index.html", "pairing.html", "submit.html", "contact.html", "about.html", "index.html", "en/index.html", "dingbat/index.html", "guide.html", "font-extractor.html", "subset.html", "symbols.html", "typing.html", "notice.html", "privacy.html", "terms.html", "404.html"];
 for (const directory of ["font", "fonts", "topics"]) for (const name of fs.readdirSync(path.join(root, directory))) if (!name.startsWith(".") && name.endsWith(".html")) files.push(directory + "/" + name);
 const hook = `<!--UI_LANGUAGE--><link rel="stylesheet" href="/css/ui-language.css?v=${version}"><script src="/js/ui-language.js?v=${version}"></script><!--/UI_LANGUAGE-->`;
 const styleVersion = crypto.createHash("sha256").update(fs.readFileSync(path.join(root, "css/style.css"))).digest("hex").slice(0, 10);
-const scriptVersions = Object.fromEntries(["main", "common", "reviews", "subset", "symbols", "shot", "data", "data_en", "data_db"].map(name => [name,
+const scriptVersions = Object.fromEntries(["main", "common", "reviews", "subset", "symbols", "shot", "data", "data_en", "data_db", "report"].map(name => [name,
   crypto.createHash("sha256").update(fs.readFileSync(path.join(root, "js", name + ".js"))).digest("hex").slice(0, 10)]));
 for (const name of files) {
   const file = path.join(root, name);

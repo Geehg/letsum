@@ -975,16 +975,24 @@
     cond: '<svg class="lic-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg>',
     no: '<svg class="lic-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>',
   };
-  const LIC_WORD = { ok: "가능", cond: "조건부", no: "불가" };
+  const licenseHint = (f, key) => {
+    const translate = text => window.LSUI ? LSUI.t(text) : text;
+    const rule = licenseCondition(f, key);
+    const hint = rule ? `${translate(rule.label)} — ${translate(rule.reason)}` : translate(f.matrix[key] === "ok" ? "가능" : "불가");
+    return esc(translate(LIC_SHORT[key] || key) + " · " + hint);
+  };
   const licIc = (v) => LIC_IC[v] || LIC_IC.cond;
-  const pillOf = (f, k, key) => `<span class="pill ${f.matrix[k]}${key ? " key" : ""}" title="${LIC_SHORT[k]} ${LIC_WORD[f.matrix[k]] || ""}">${LIC_SHORT[k]}${licIc(f.matrix[k])}</span>`;
+  const pillOf = (f, k, key) => {
+    const hint = licenseHint(f, k);
+    return `<span class="pill ${f.matrix[k]}${key ? " key" : ""}" title="${hint}" aria-label="${hint}">${LIC_SHORT[k]}${licIc(f.matrix[k])}</span>`;
+  };
   const pills = (f) => {
     const keys = focusKeys(); const all = Object.keys(LIC_SHORT);
     let h;
     if (!keys.length) h = all.map((k) => pillOf(f, k)).join("");
     else {
       const rest = all.filter((k) => !keys.includes(k)); const no = rest.filter((k) => f.matrix[k] === "no").length, cond = rest.filter((k) => f.matrix[k] === "cond").length;
-      h = keys.map((k) => pillOf(f, k, true)).join("") + (rest.length ? `<span class="pill rest" title="${rest.map((k) => LIC_SHORT[k] + " " + ({ ok: "가능", no: "불가", cond: "조건부" }[f.matrix[k]])).join(" · ")}">그 외 ${no || cond ? [cond ? `조건부 ${cond}` : "", no ? `불가 ${no}` : ""].filter(Boolean).join("·") : "모두 가능"}</span>` : "");
+      h = keys.map((k) => pillOf(f, k, true)).join("") + (rest.length ? `<span class="pill rest" title="${rest.map(k => licenseHint(f, k)).join(" · ")}">그 외 ${no || cond ? [cond ? `조건부 ${cond}` : "", no ? `불가 ${no}` : ""].filter(Boolean).join("·") : "모두 가능"}</span>` : "");
     }
     return h + (f.status === "verified" ? "" : `<span class="pill chk">확인 중</span>`) + (f.intro ? `<span class="pill intro" title="${esc(f.introReason || "")}">소개 전용</span>` : "");
   };
@@ -1738,6 +1746,10 @@
         <li class="note">${gf ? "Google Fonts에서 받은 파일 기준입니다. 같은 폰트라도 다른 배포처 파일은 이름이 다를 수 있습니다. " : ""}폰트 파일 속 이름표에서 읽은 값입니다. Mac 이름은 macOS(한국어)로 확인했고, Windows·Adobe 표시는 일반적인 규칙 기준입니다.</li>
       </ul></div>`;
   }
+  function usageSummary(f, key) {
+    const condition = licenseCondition(f, key);
+    return condition ? `${condition.label} — ${condition.reason}` : "배포처에서 이용 범위를 확인하세요.";
+  }
   function proofLines(f, dl, E, note) {
     const L = licInfo(f);
     return [
@@ -1748,7 +1760,7 @@
       `검토 상태: ${stText(f)} · LETSUM 최근 확인일 ${f.verified}`,
       ...(E.ev ? [`확인 근거: ${E.ev}`] : []), ...(E.pg ? [`근거 자료: ${E.pg}`] : []),
       ...(E.src ? [`원본 파일 출처: ${E.src}`] : []), ...(E.ver ? [`폰트 버전(LETSUM 확인 파일 기준): ${E.ver}`] : []), "",
-      "사용 범위(LETSUM 정리):", ...LICENSE_CATS.map((c) => `  - ${c.label}: ${f.matrix[c.key] === "ok" ? "사용 가능" : f.matrix[c.key] === "no" ? "사용 불가" : "조건부 — 원문 확인 필요"}`), "",
+      "사용 범위(LETSUM 정리):", ...LICENSE_CATS.map((c) => `  - ${c.label}: ${f.matrix[c.key] === "ok" ? "사용 가능" : f.matrix[c.key] === "no" ? "사용 불가" : usageSummary(f, c.key)}`), "",
       `원 배포처: ${dl.page}`,
       dl.zip ? `직접 다운로드: ${dl.zip}` : "직접 다운로드: 제공 안 함 — 원 배포처에서 받으세요",
       `LETSUM 페이지: https://letsum.app/font/${f.id}.html`,
@@ -1775,7 +1787,7 @@
       family: f.family, weight: f.weights.includes(700) ? 700 : hv,
       licFull: L.full, licNote: L.note, licUrl: L.url || "", attribution: f.attribution || "",
       verified: f.status === "verified", checked: f.verified, ev: E.ev || "", pg: E.pg || "", ver: E.ver || "",
-      matrix: LICENSE_CATS.map((c) => ({ key: c.key, label: c.label, desc: c.desc, v: f.matrix[c.key] })),
+      matrix: LICENSE_CATS.map(c => licenseRow(f, c)),
       page: dl.page, zip: dl.zip || "", letsum: `https://letsum.app/font/${f.id}.html`, note: note || "",
       names: n ? { fam: n.fam, famEn: n.famEn, file: n.file || "", rows: Object.entries(n.w || {}).map(([w, v]) => ({ label: WN[w] || w, win: v.win, ps: v.ps })) } : null,
     };
@@ -1794,13 +1806,14 @@
   // 웹사이트·앱에 쓸 때의 안내 — 라이선스의 임베딩 칸에 따라 다르게(공통 안내로 잘못 안내하지 않도록)
   function webUseNote(f) {
     const m = f.matrix.embed, L = licInfo(f);
+    if (m === "cond") return ["web", "embed"].map(key => licenseCondition(f, key))
+      .filter(Boolean).map(c => esc(c.reason)).filter((s, i, a) => a.indexOf(s) === i).join("<br>");
     if (f.intro) return "이 폰트는 소개 전용입니다. 웹·앱 사용 가능 여부는 원 배포처의 라이선스 원문을 확인하세요.";
     if (m === "ok") return `웹사이트에 쓰려면 원 배포처에서 받은 파일을 직접 호스팅하세요(${esc(L.short)} — 웹 임베딩 허용).`;
     if (m === "no") return `<b>이 폰트는 웹폰트·앱 임베딩이 허용되지 않습니다.</b> 이미지·인쇄물·영상 등 사용 범위 표에서 허용된 방식으로만 쓰세요.`;
-    return `<b>웹폰트·앱 임베딩은 조건부입니다.</b> ${esc(L.note)} — 직접 호스팅하기 전에 라이선스 원문을 확인하세요.`;
+    return esc(L.note);
   }
   // ---------- 상세 모달 ----------
-  const st = (v) => v === "ok" ? `<span class="st-ok">${licIc("ok")}사용 가능</span>` : v === "no" ? `<span class="st-no">${licIc("no")}사용 금지</span>` : `<span class="st-cond">${licIc("cond")}조건부</span>`;
   let evDetail = "";
   // 폰트 한 종 견본 이미지(이미지로 저장·공유) — 정사각형, 견본은 그 폰트로 직접 그림
   function shotFont(f) {
@@ -1911,10 +1924,7 @@
         </table></div>
 
       <div class="m-sec" id="licSec"><h3>사용 범위 (라이선스 매트릭스)</h3>
-        <table class="matrix">
-          <tr><th style="width:90px">카테고리</th><th>사용 범위</th><th style="width:92px">허용 여부</th></tr>
-          ${LICENSE_CATS.map((c) => `<tr><td><b>${c.label}</b></td><td>${c.key === "ofl" ? esc(licInfo(f).note) : c.desc}</td><td>${st(f.matrix[c.key])}</td></tr>`).join("")}
-        </table>
+        ${licenseTable(f, esc, licIc)}
         ${!f.intro && f.matrix.embed !== "no" ? `<p class="note" style="margin-top:8px"><a class="linklike" href="subset.html?f=${f.id}">이 폰트를 내 웹사이트에 넣는 코드 만들기 →</a></p>` : ""}</div>
 
       <div class="m-sec"><h3>받기</h3>
@@ -2337,7 +2347,7 @@ import "@fontsource/${f.id}/400.css";</pre>
             <dt>라이선스</dt><dd>${esc(licInfo(f).short)}</dd>
             ${instName(f) ? `<dt>설치 후 이름</dt><dd>${esc(instName(f))}</dd>` : ""}
           </dl>
-          <div class="sp-lic">${L.map((c) => `<span class="${f.matrix[c.key]}">${c.label}${licIc(f.matrix[c.key])}</span>`).join("")}</div>
+          <div class="sp-lic">${L.map((c) => `<span class="${f.matrix[c.key]}" title="${licenseHint(f, c.key)}">${c.label}${licIc(f.matrix[c.key])}</span>`).join("")}</div>
           <div class="sp-tags">${f.mood.map((m) => `#${esc(m)}`).join(" ")} · #${esc(f.category)}</div>
         </aside>
       </div>

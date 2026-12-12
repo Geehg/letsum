@@ -3,7 +3,7 @@
 // html/js/data.js를 읽어 html/font/<id>.html, html/sitemap.xml, html/robots.txt를 만든다. 빌드 시 1회, 서버·AI 없음.
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const ROOT = path.join(__dirname, "..", "html");
-const DETAIL_ASSETS = ['js/main.js','js/pv.js','css/style.css','js/data.js','js/data_en.js','js/data_db.js','js/reviews.js','js/shot.js','css/font-detail-page.css'];
+const DETAIL_ASSETS = ['js/main.js','js/report.js','js/pv.js','css/style.css','js/data.js','js/data_en.js','js/data_db.js','js/reviews.js','js/shot.js','css/font-detail-page.css'];
 const assetHashes = Object.fromEntries(DETAIL_ASSETS.map(f => [f,require('crypto').createHash('sha256').update(fs.readFileSync(path.join(ROOT,f))).digest('hex').slice(0,10)]));
 const assetURLs = h => h.replace(/((?:src|href)="(?:\.\.\/|\/)?)([^"?]+)\?v=[^" ]+/g,(all,prefix,file) => assetHashes[file] ? prefix+file+'?v='+assetHashes[file] : all);
 
@@ -24,8 +24,35 @@ if (process.argv.includes("--detail-assets-only")) {
 const ctx = {}; vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(path.join(ROOT, "js", "data.js"), "utf8") + "\n" + (fs.existsSync(path.join(ROOT, "js", "data_en.js")) ? fs.readFileSync(path.join(ROOT, "js", "data_en.js"), "utf8") : "const FONTS_EN=[];")
   + "\n" + (fs.existsSync(path.join(ROOT, "js", "data_db.js")) ? fs.readFileSync(path.join(ROOT, "js", "data_db.js"), "utf8") : "const FONTS_DB=[];")
-  + "\nthis.FONTS=FONTS;this.FONTS_EN=FONTS_EN;this.FONTS_DB=FONTS_DB;this.LICENSE_CATS=LICENSE_CATS;this.LICENSE_INFO=LICENSE_INFO;this.licInfo=licInfo;", ctx);
-const { FONTS, FONTS_EN, FONTS_DB, LICENSE_CATS, LICENSE_INFO } = ctx; // FONTS_DB: 딩벳 폰트(/dingbat/) — 상세 페이지는 d- 접두사 // FONTS_EN: 영문 폰트(/en/) — 상세 페이지는 같은 font/ 폴더에 e- 접두사로
+  + "\nthis.FONTS=FONTS;this.FONTS_EN=FONTS_EN;this.FONTS_DB=FONTS_DB;this.LICENSE_CATS=LICENSE_CATS;this.LICENSE_INFO=LICENSE_INFO;this.licInfo=licInfo;this.licenseTable=licenseTable;this.licenseCondition=licenseCondition;", ctx);
+const { FONTS, FONTS_EN, FONTS_DB, LICENSE_CATS, LICENSE_INFO, licenseTable, licenseCondition } = ctx; // FONTS_DB: 딩벳 폰트(/dingbat/) — 상세 페이지는 d- 접두사 // FONTS_EN: 영문 폰트(/en/) — 상세 페이지는 같은 font/ 폴더에 e- 접두사로
+const esc = (s) => String(s).replace(/[&<>"']/g, (m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
+
+// Regenerate just the usage table and its assets, without changing release data or topic pages.
+if (process.argv.includes("--detail-usage-only")) {
+  const ui = require("crypto").createHash("sha256").update(fs.readFileSync(path.join(ROOT, "js/ui-language.js")))
+    .update(fs.readFileSync(path.join(ROOT, "css/ui-language.css"))).digest("hex").slice(0, 10);
+  const refresh = html => assetURLs(html).replace(/((?:js|css)\/ui-language\.(?:js|css)\?v=)[\w]+/g, (_, prefix) => prefix + ui);
+  let updates = 0;
+  for (const f of [...FONTS, ...FONTS_EN, ...FONTS_DB]) {
+    const file = path.join(ROOT, "font", f.id + ".html");
+    const before = fs.readFileSync(file, "utf8");
+    const table = /<table class="matrix(?: usage-matrix)?">[\s\S]*?<\/table>(?:<div class="usage-sources">[\s\S]*?<\/div>)?/;
+    if (!table.test(before)) throw Error("Missing usage table: " + file);
+    let after = refresh(before).replace(table, () => licenseTable(f, esc));
+    const embed = licenseCondition(f, "embed");
+    if (embed) after = after.replace(/<b>웹폰트·앱 임베딩은 조건부입니다\.<\/b> [^<]*? — 직접 호스팅하기 전에 라이선스 원문을 확인하세요\./, () => esc(embed.reason));
+    if (after !== before) { fs.writeFileSync(file, after); updates++; }
+  }
+  for (const page of ["index.html", "en/index.html", "dingbat/index.html"]) {
+    const file = path.join(ROOT, page), before = fs.readFileSync(file, "utf8");
+    const after = refresh(before);
+    if (after !== before) fs.writeFileSync(file, after);
+  }
+  console.log("Updated detail usage tables and assets:", updates);
+  process.exit(0);
+}
+
 // 추천 이유(사람이 견본을 보고 쓴 문장) — tools/state/reasons.json → html/data/reasons.json
 // 설치 후 보이는 이름(폰트 파일 이름표) — tools/build_names.py → html/data/names.json
 const NAMES = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, "data", "names.json"), "utf8")); } catch (e) { return {}; } })();
@@ -79,8 +106,6 @@ const relatedOf = (f, list) => {
   for (const { g } of scored) { if (out.length >= RELATED_N) break; const k = g.holder || ""; if ((perHolder[k] || 0) >= RELATED_SAME_HOLDER) continue; perHolder[k] = (perHolder[k] || 0) + 1; out.push(g); }
   return out;
 };
-const esc = (s) => String(s).replace(/[&<>"']/g, (m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
-const st = (v) => (v === "ok" ? '<span class="st-ok">사용 가능</span>' : v === "no" ? '<span class="st-no">사용 금지</span>' : '<span class="st-cond">조건부</span>');
 
 // 한글 글자수 칸에 덧붙이는 "빠진 글자의 예": 완성형 2,350자에 없지만 실제 글에서 만나는 글자 가운데,
 // 폰트 파일에서 읽은 글자 목록(coverage.json)에 실제로 없는 것만 보여 준다. 목록이 없거나 다 있으면 아무것도 쓰지 않는다.
@@ -159,8 +184,7 @@ function page(f, en, db) {
   <p class="note" style="margin-top:8px">파일은 LETSUM이 아니라 원 배포처에서 내려받습니다. ${f.downloadNote ? esc(f.downloadNote) : "이용 조건은 배포처 원문을 따릅니다."}${dl.mirror ? ` 배포처 링크가 열리지 않으면 <a href="${esc(dl.mirror)}" class="linklike">LETSUM 보관본(원본 그대로)</a>을 받을 수 있습니다.` : ""} 설치·PPT 적용 방법은 홈의 상세 보기에 있습니다.</p>
   <h2>사용 범위 (라이선스 매트릭스)</h2>
   <p>${allOk ? "<b>상업용 무료</b> · " : ""}<span>${esc(terms.full)}</span> — <span>${esc(terms.note)}</span>${f.attribution ? ` · 출처 표시 예: ${esc(f.attribution)}` : ""} · 검토 상태 ${f.status === "verified" ? "원문 대조 완료" : "확인 중"} (최근 확인일 ${f.verified})</p>
-  <table class="matrix"><tr><th style="width:90px">카테고리</th><th>사용 범위</th><th style="width:92px">허용 여부</th></tr>
-  ${LICENSE_CATS.map((c) => `<tr><td><b>${c.label}</b></td><td>${esc(c.desc)}</td><td>${st(f.matrix[c.key])}</td></tr>`).join("\n  ")}</table>
+  ${licenseTable(f, esc)}
   ${namesHTML(f)}
   <h2>사양</h2>
   <table class="spec">
@@ -174,7 +198,7 @@ ${!en && !db ? `<tr><th>한자 지원 여부</th><td>${taxonomy.hanja(f, coverag
   </table>
   ${f.intro ? "" : gf || (en && f.dl && f.dl.srcName === "Google Fonts") ? `<h2>웹폰트</h2>
   <pre class="code">&lt;link href="https://fonts.googleapis.com/css2?family=${gfam}:wght@${f.weights.join(";")}&amp;display=swap" rel="stylesheet"&gt;
-font-family: ${esc(f.family)};</pre>` : `<h2>웹사이트·앱에 쓸 때</h2><p>${f.matrix.embed === "ok" ? "원 배포처에서 받은 파일을 직접 호스팅하세요(라이선스상 웹 임베딩 허용)." : f.matrix.embed === "no" ? "<b>이 폰트는 웹폰트·앱 임베딩이 허용되지 않습니다.</b> 이미지·인쇄물·영상 등 위 표에서 허용된 방식으로만 쓰세요." : "<b>웹폰트·앱 임베딩은 조건부입니다.</b> " + esc(terms.note || "") + " — 직접 호스팅하기 전에 라이선스 원문을 확인하세요."} 이 페이지의 미리보기 웹폰트는 LETSUM 미리보기 전용입니다.</p>`}
+font-family: ${esc(f.family)};</pre>` : `<h2>웹사이트·앱에 쓸 때</h2><p>${f.matrix.embed === "ok" ? "원 배포처에서 받은 파일을 직접 호스팅하세요(라이선스상 웹 임베딩 허용)." : f.matrix.embed === "no" ? "<b>이 폰트는 웹폰트·앱 임베딩이 허용되지 않습니다.</b> 이미지·인쇄물·영상 등 위 표에서 허용된 방식으로만 쓰세요." : esc(licenseCondition(f, "embed")?.reason || terms.note)} 이 페이지의 미리보기 웹폰트는 LETSUM 미리보기 전용입니다.</p>`}
   <p class="disclaimer">※ 위 사용 범위는 참고용으로, 정확한 사용 범위는 이용 전 폰트 저작권자에게 확인하시기 바랍니다. 모든 폰트의 저작권은 각 저작권자에게 있으며, 다운로드는 원 배포처로 연결합니다.</p>
 </section>
 <nav class="font-discovery" aria-label="관련 폰트와 주제">

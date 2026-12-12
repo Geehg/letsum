@@ -147,3 +147,21 @@
   .detail-station:has(.hw-scene) .m-creator > span{display:none}
 }
 .detail-station .detail-badges{display:inline-flex;flex-wrap:wrap;gap:6px 8px;align-items:baseline}
+
+/* 용도와 조건을 같은 행에서 읽고, 작은 화면에서는 설명에 한 줄 전체를 쓴다. */
+.font-detail-page .usage-matrix{table-layout:fixed;line-height:1.6;overflow-wrap:anywhere;word-break:keep-all}
+.font-detail-page .usage-matrix thead th:first-child{width:100px}
+.font-detail-page .usage-matrix thead th:last-child{width:150px}
+.font-detail-page .usage-matrix tbody th{font:inherit;font-weight:700;letter-spacing:normal;text-transform:none;color:var(--ink)}
+.font-detail-page .usage-matrix tbody :is(th,td){padding-block:12px}
+.font-detail-page .usage-matrix tr>:last-child{text-align:right}
+.font-detail-page .usage-matrix .st-cond{display:inline-block;background:color-mix(in srgb,var(--cond) 9%,transparent);padding:2px 7px;border-radius:5px;font-size:13px}
+.font-detail-page .usage-sources{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px 18px;font-size:13px;margin-top:12px}
+@media(max-width:640px){
+  .font-detail-page .usage-matrix,.font-detail-page .usage-matrix tbody{display:block}
+  .font-detail-page .usage-matrix thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  .font-detail-page .usage-matrix tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:5px 8px;border-bottom:1px solid var(--rule);padding:13px 0}
+  .font-detail-page .usage-matrix tbody :is(th,td){padding:0;border:0}
+  .font-detail-page .usage-matrix tbody td:first-of-type{grid-column:1/-1;grid-row:2;color:var(--ink2)}
+  .font-detail-page .usage-matrix tbody td:last-child{grid-column:2;grid-row:1;max-width:48vw}
+}

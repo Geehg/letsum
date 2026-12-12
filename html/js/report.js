@@ -116,21 +116,26 @@
     kv(P, [["라이선스", d.licFull], ["요약", d.licNote], ["원문", d.licUrl, true], ["저작권자", d.holder], ["제작", d.designer], ["출처 표시", d.attribution], ["폰트 버전", d.ver, true]]);
 
     section(P, "2. 사용 범위");
-    const colW = (W - 2 * M - 24) / 2, rowH = 112;
+    const colW = (W - 2 * M - 24) / 2;
     const rows = d.matrix;
     for (let i = 0; i < rows.length; i += 2) {
+      const pair = rows.slice(i, i + 2);
+      font(x, 400, 20, UI);
+      const lines = pair.map(r => wrap(x, r.condition?.reason || r.desc, colW - 110));
+      const rowH = 112 + (Math.max(...lines.map(l => l.length)) - 1) * 30;
       P.need(rowH + 14);
-      [rows[i], rows[i + 1]].forEach((r, j) => {
-        if (!r) return; const bx = M + j * (colW + 24), by = P.y;
+      pair.forEach((r, j) => {
+        const bx = M + j * (colW + 24), by = P.y;
         x.fillStyle = r.v === "ok" ? C.okBg : r.v === "no" ? C.noBg : C.condBg; rrect(x, bx, by, colW, rowH, 14); x.fill();
         icon(x, r.v, bx + 44, by + 44, 22);
         font(x, 800, 28, UI); x.fillStyle = C.ink; x.fillText(r.label, bx + 84, by + 52);
-        font(x, 800, 25, UI); x.fillStyle = r.v === "ok" ? C.ok : r.v === "no" ? C.no : C.cond; x.textAlign = "right"; x.fillText(WORD[r.v] || "확인 필요", bx + colW - 26, by + 52); x.textAlign = "left";
-        font(x, 400, 20, UI); x.fillStyle = C.ink2; const dl = wrap(x, r.desc, colW - 110)[0] || ""; x.fillText(dl, bx + 84, by + 88);
+        font(x, 800, 25, UI); x.fillStyle = r.v === "ok" ? C.ok : r.v === "no" ? C.no : C.cond; x.textAlign = "right"; x.fillText(r.condition?.label || WORD[r.v] || "확인 필요", bx + colW - 26, by + 52); x.textAlign = "left";
+        font(x, 400, 20, UI); x.fillStyle = C.ink2;
+        lines[j].forEach((text, n) => x.fillText(text, bx + 84, by + 88 + n * 30));
       });
       P.y += rowH + 14;
     }
-    if (rows.some((r) => r.v !== "ok")) para(P, "‘조건부’·‘불가’ 범위는 라이선스 원문의 조건을 따르며, 필요하면 저작권자에게 직접 확인하세요.", { s: 22, c: C.ink3 });
+    if (rows.some(r => r.v !== "ok")) para(P, "이용 전 라이선스 원문을 확인하고, 허용 범위가 불분명한 경우 저작권자에게 문의하세요.", { s: 22, c: C.ink3 });
 
     if (d.names) {
       section(P, "3. 설치 후 보이는 이름");
