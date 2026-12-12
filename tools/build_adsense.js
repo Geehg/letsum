@@ -15,6 +15,7 @@ function build(root, files) {
   if (!/^ca-pub-\d{16}$/.test(c.publisher)) throw new Error('Invalid AdSense publisher');
   if (c.adsEnabled && !canServe(c)) throw new Error('Approval, CMP and privacy notice gates must be complete before ads');
   const hash = crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'js/adsense.js'))).update(fs.readFileSync(path.join(root,'css/adsense.css'))).update(fs.readFileSync(path.join(root,'js/ad-settings.js'))).digest('hex').slice(0,10);
+  const feedHash = crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'css/feed-ads.css'))).digest('hex').slice(0,10);
   const feeds={'index.html':'feedHome','en/index.html':'feedEnglish','dingbat/index.html':'feedDingbat',
     'multilingual/index.html':'feedMultilingual','logos/index.html':'feedLogos','mascots/index.html':'feedMascots'};
   for (const name of files) {
@@ -28,7 +29,7 @@ function build(root, files) {
     const feed=feeds[name];
     if (canServe(c) && (feed || slot || (listing && sideSlot))) {
       const group = directory || listing || ( name === 'guide.html' ? 'guide' : name.startsWith('topics/') ? 'topics' : 'fonts');
-      const extra=feed?'<link rel="stylesheet" href="/css/feed-ads.css?v=1">':'';
+      const extra=feed?`<link rel="stylesheet" href="/css/feed-ads.css?v=${feedHash}">`:'';
       const attr=feed?' data-ls-feed="'+feed+'"':'';
       s = s.replace('</head>', `<!--ADSENSE--><link rel="stylesheet" href="/css/adsense.css?v=${hash}">${extra}<style>.ls-ad[hidden]{display:none!important}</style><script type="module" src="/js/adsense.js?v=${hash}"${attr}></script><!--/ADSENSE--></head>`);
       if (listing && sideSlot) {

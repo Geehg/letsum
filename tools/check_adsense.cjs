@@ -33,7 +33,7 @@ function checkDir(dir) {
     if(feeds[name]){
       feedPages.push(name);
       assert.equal((source.match(/src="\/js\/adsense.js/g)||[]).length,1,name);
-      assert(source.includes('/css/feed-ads.css?'),name);
+      assert(source.includes('/css/feed-ads.css?v='+feedHash+'"'), name+' stale in-feed style');
       if(!expected.length)continue;
     }
     if (!expected.length) {assert(!/\/(?:js|css)\/adsense\.(?:js|css)/.test(source),name+' unexpected ad asset');continue;}
@@ -55,6 +55,7 @@ function checkDir(dir) {
     }
   }
 }
+const feedHash = require('node:crypto').createHash('sha256').update(fs.readFileSync(path.join(html,'css/feed-ads.css'))).digest('hex').slice(0,10);
 checkDir(html);
 assert.equal(feedPages.length,6);
 assert.equal(active.filter(n=>! /^(logos|mascots)\//.test(n)).length, Object.keys(config.placements).length+3);
@@ -64,7 +65,7 @@ for (const name of Object.keys(config.sidePlacements || {})) assert(listing[name
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'letsum-side-ad-'));
 try {
   for (const dir of ['js','css','font','topics','en','multilingual']) fs.mkdirSync(path.join(tmp,dir));
-  for (const file of ['js/adsense.js','js/ad-settings.js','css/adsense.css']) fs.copyFileSync(path.join(html,file),path.join(tmp,file));
+  for (const file of ['js/adsense.js','js/ad-settings.js','css/adsense.css','css/feed-ads.css']) fs.copyFileSync(path.join(html,file),path.join(tmp,file));
   const files = ['guide.html','font/noto-serif-kr.html','topics/commercial-free-korean-fonts.html','font/unlisted-font.html','index.html','admin.html','en.html','multilingual.html','dingbat.html','en/index.html','multilingual/index.html'];
   for (const file of files) fs.writeFileSync(path.join(tmp,file),'<html><head></head><body><main class="wrap"><p>Article</p></main><footer>Footer</footer></body></html>');
   fs.writeFileSync(path.join(tmp,'index.html'),'<html><head></head><body><header>Search</header><div class="wrap body"><main>Fonts</main></div></body></html>');
