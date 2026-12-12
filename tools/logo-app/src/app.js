@@ -297,6 +297,17 @@ import { renderReview, bindReview } from './review.js';
       app.innerHTML = directoryHTML;
     }
     document.title = '로고·CI 찾기 | LETSUM 로고';
+    const cards = app.querySelector('.results-section > .brand-grid:not(.list-view)');
+    if (cards) {
+      let end = shown.length;
+      cards.feedPage = {base: end, total: records.length, appendTo(next) {
+        cards.insertAdjacentHTML('beforeend', records.slice(end, next).map(renderCard).join(''));
+        end = next;
+        const more = app.querySelector('#show-more');
+        if (end === records.length) more.parentElement.remove();
+        else more.querySelector('span').textContent = (records.length - end) + '개 남음';
+      }};
+    }
     bindDirectory();
     boot.renderDirectoryLayout?.(app.firstElementChild, f);
   }

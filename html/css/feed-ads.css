@@ -58,8 +58,29 @@
   border-radius:7px;
   box-shadow:0 0 0 4px #fff,0 0 0 5px var(--feed-ad-line);
 }
-.ls-feed-card:not([data-filled]) .ls-feed-space{min-height:210px}
-.ls-feed-card.ls-feed-wide{grid-column:1 / -1;width:min(100%,460px);justify-self:center}
+.ls-feed-card.ls-feed-wide{grid-column:span 2}
+.ls-feed-card:not([data-filled],[data-optimized]) .ls-feed-space{
+  min-height:210px;
+  --loading-tint:rgba(115,120,109,.09);
+  background:
+    linear-gradient(var(--loading-tint),var(--loading-tint)) center 14px/92% 54% no-repeat,
+    linear-gradient(var(--loading-tint),var(--loading-tint)) 16% 72%/75% 10px no-repeat,
+    linear-gradient(var(--loading-tint),var(--loading-tint)) 9% 84%/55% 8px no-repeat;
+  background-color:#f6f6f4;
+  box-shadow:inset 0 0 0 1px var(--feed-ad-line);
+}
+.ls-feed-card:not([data-filled],[data-optimized]) > small::after{
+  content:"불러오는 중…";
+  background:none;
+  height:auto;
+  font-size:11px;
+  font-weight:400;
+  text-align:right;
+  color:var(--ink2,#666);
+}
+:root[data-theme="dark"] .ls-feed-card:not([data-filled],[data-optimized]) .ls-feed-space{background-color:#252524;--loading-tint:#ffffff0d}
+.igrid > .ig.ls-feed-expanded .ig-media,
+#ml-grid[data-view="feed"] > .ml-card.ls-feed-expanded .ig-media{max-height:340px}
 .brand-grid > .ls-feed-card{border-radius:8px;box-shadow:inset 0 0 0 1px #8885}
 :root[data-theme="dark"] .ls-feed-card{
   --feed-ad-paper:#1c1c19;

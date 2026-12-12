@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {feedRoute} from '../html/js/feed-ads.js';
+import {feedRoute,planRows} from '../html/js/feed-ads.js';
 import {FEED_UNITS,feedDefaults,normalizeFeed} from '../html/js/feed-settings.js';
 import {ACCOUNT,CLIENT,positionMap} from '../html/js/adsense-report.js';
 import {copyDefaults} from '../html/js/ad-settings.js';
@@ -25,4 +25,41 @@ test('unique reporting units and validation, no arbitrary HTML or slots',()=>{
   for(const bad of [null,{...feed,enabled:1},{...feed,interval:0},{...feed,interval:5.5},{...feed,interval:101},{...feed,script:'no'}])
     assert.throws(()=>normalizeFeed(bad));
   feed.placements.feedMascots.slot='bad';assert.throws(()=>normalizeFeed(feed));
+});
+
+function sequence(n, interval, adWidth, skip=[]) {
+  const slots=[];
+  for(let i=1;i<=n;i++) {
+    slots.push(0);
+    if(i%interval===0&&!skip.includes(i))slots.push(adWidth);
+  }
+  return slots;
+}
+
+test('48 results with six 8-card placements leave two real cards to append on desktop',()=>{
+  assert.equal(planRows(sequence(48,8,1),4,7).append,2);
+  assert.equal(planRows(sequence(48,8,1,[16,32,48]),4,7).append,1);
+  assert.equal(planRows(sequence(50,8,1,[16,32,48]),4,5).append,3);
+  assert.equal(planRows(sequence(48,8,1),1,7).append,0);
+  assert.equal(planRows(sequence(48,8,1),3,7).append,0);
+  assert.equal(planRows([],4,3).append,0);
+});
+
+test('complete rows without stretching ads, including double units, short searches and the final page',()=>{
+  for(let cols=1;cols<=5;cols++)for(const every of [4,7,8,25,100]){
+    for(let n=1;n<=105;n++)for(let w=1;w<=Math.min(2,cols);w++){
+      const input=sequence(n,every,w,[every*2,every*5]);
+      for(const left of [0,1,cols-1]){
+        const {spans,append}=planRows(input,cols,left);
+        assert(append>=0&&append<=left);
+        let used=0;
+        spans.forEach((span,i)=>{
+          if(input[i])assert.equal(span,input[i]);
+          assert(span>0 && used+span<=cols);
+          used=(used+span)%cols;
+        });
+        assert.equal((used+append)%cols,0);
+      }
+    }
+  }
 });

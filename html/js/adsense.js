@@ -6,19 +6,24 @@ const SLOP=1; // CSS px tolerance for subpixel layout
 export async function initAds({document=globalThis.document, window=globalThis.window, location=globalThis.location, navigator=globalThis.navigator, fetch=globalThis.fetch}={}) {
   if (!document || location.hostname !== 'letsum.app') return;
   const key=document.querySelector('script[data-ls-feed]')?.dataset?.lsFeed;
+  function mountLayout(options){
+    if(!key||!window.IntersectionObserver||!window.ResizeObserver)return;
+    import('./feed-ads.js?v=2').then(({mountFeed})=>mountFeed({key,...options}))
+      .catch(()=>{/* Feed failures must not disable the existing banners. */});
+  }
   const plainURL=!location.search&&!location.hash;
   if(!plainURL&&!key)return;
   const privacy=adPrivacy(navigator,readAdPreference(window));
-  if(privacy.blocked) return;
+  if(privacy.blocked) return mountLayout();
   const placements=Array.from(document.querySelectorAll('.ls-ad[data-page-group]'));
   if (!placements.length&&!key) return;
   let config,feed;
   const controller=new AbortController(), timeout=setTimeout(()=>controller.abort(),8000);
   try {
     const response=await fetch('/api/ad-settings',{cache:'no-store',credentials:'same-origin',signal:controller.signal});
-    if(!response.ok) return;
+    if(!response.ok) return mountLayout();
     const data=await response.json();config=normalize(data.config);feed=data.feed;
-  } catch (_) { return; } // Fail closed: an unavailable/invalid setting never enables an ad.
+  } catch (_) { return mountLayout(); } // Fail closed: an unavailable/invalid setting never enables an ad.
   finally { clearTimeout(timeout); }
   let scriptStarted=false,failed=false,loaded=false;
   const onFailure=new Set();
@@ -41,10 +46,7 @@ export async function initAds({document=globalThis.document, window=globalThis.w
     }
     (window.adsbygoogle=window.adsbygoogle||[]).push({});
   }
-  if(key&&feed&&window.IntersectionObserver&&window.ResizeObserver){
-    import('./feed-ads.js?v=1').then(({mountFeed})=>mountFeed({key,config,feed,request}))
-      .catch(()=>{/* Feed failures must not disable the existing banners. */});
-  }
+  mountLayout({config,feed,request});
   if(!placements.length||!plainURL)return;
   const group=placements[0].dataset.pageGroup;
   if(!PAGE_GROUPS.includes(group)) return;

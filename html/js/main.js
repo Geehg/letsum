@@ -1425,7 +1425,26 @@
       paintSocial();
     }
     renderedN = Math.min(list.length, state.view === 'feed' ? state.feedN || 24 : shownN);
-    $('#feedMore')?.addEventListener('click', () => { state.feedN = (state.feedN || 24) + 24; render(true); });
+    const feedMore = $('#feedMore');
+    if (feedMore) {
+      const grid = host.querySelector(':scope > .igrid');
+      // Row completion borrows the next sorted results. Leave the page size
+      // unchanged and advance the append cursor past every borrowed card.
+      grid.feedPage = {base: renderedN, total: list.length, appendTo(end) {
+        const extra = document.createElement('div');
+        extra.innerHTML = list.slice(renderedN, end).map((f, i) => feedHTML(f, renderedN + i)).join("");
+        bind(extra); observeFaces(extra); bindFeed(extra);
+        grid.append(...extra.childNodes);
+        renderedN = end;
+        paintSocial();
+        if (end === list.length) feedMore.parentElement.remove();
+        else feedMore.querySelector('small').textContent = end + ' / ' + list.length + '종';
+      }};
+      feedMore.addEventListener('click', () => { state.feedN = (state.feedN || 24) + 24; render(true); });
+    } else if (state.view === 'feed') {
+      const grid = host.querySelector(':scope > .igrid');
+      if (grid) delete grid.feedPage;
+    }
     const sen = $("#moreSentinel");
     if (sen) {
       const grow = () => { const y = scrollY; shownN += STEP; render(true); scrollTo(0, y); };
