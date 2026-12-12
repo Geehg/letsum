@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-10T10:37:03.918Z",
+  "built_at": "2026-12-12T07:05:30.898Z",
   "catalog_version": "0.1.0",
-  "catalog_sha256": "c1d4ae2ea4875fb5d26b8db74766c15e8913f97299bf5d75c18128e48950fde9",
+  "catalog_sha256": "b6efa73763bab0b8f5562da2590bbbd2dff330823a768d5b00ac0c5d5358b7cc",
   "canonical_base_url": "https://letsum.app/mascots/",
   "html_pages": [
     {
@@ -565,6 +565,10 @@
       "route": "/brand/mw-fbd0ba117e"
     },
     {
+      "file": "brands/mc-cncf-linky/index.html",
+      "route": "/brand/mc-cncf-linky"
+    },
+    {
       "file": "brands/mw-ff6df24b2e/index.html",
       "route": "/brand/mw-ff6df24b2e"
     },
@@ -1013,6 +1017,10 @@
       "route": "/brand/mc-q50206"
     },
     {
+      "file": "brands/mc-cncf-owlina/index.html",
+      "route": "/brand/mc-cncf-owlina"
+    },
+    {
       "file": "brands/mc-q491082/index.html",
       "route": "/brand/mc-q491082"
     },
@@ -1107,6 +1115,10 @@
     {
       "file": "brands/mc-q625852/index.html",
       "route": "/brand/mc-q625852"
+    },
+    {
+      "file": "brands/mc-cncf-obee/index.html",
+      "route": "/brand/mc-cncf-obee"
     },
     {
       "file": "brands/mc-q50309/index.html",
@@ -1249,6 +1261,10 @@
       "route": "/brand/mc-q50319"
     },
     {
+      "file": "brands/mc-cncf-izzy/index.html",
+      "route": "/brand/mc-cncf-izzy"
+    },
+    {
       "file": "brands/mc-q42136/index.html",
       "route": "/brand/mc-q42136"
     },
@@ -1361,6 +1377,10 @@
       "route": "/brand/mc-q50324"
     },
     {
+      "file": "brands/mc-cncf-zee/index.html",
+      "route": "/brand/mc-cncf-zee"
+    },
+    {
       "file": "brands/mc-zig-ziggy/index.html",
       "route": "/brand/mc-zig-ziggy"
     },
@@ -1469,12 +1489,24 @@
       "route": "/brand/mw-1d8ccc593f"
     },
     {
+      "file": "brands/mc-cncf-cappy/index.html",
+      "route": "/brand/mc-cncf-cappy"
+    },
+    {
+      "file": "brands/mc-cncf-captain-kube/index.html",
+      "route": "/brand/mc-cncf-captain-kube"
+    },
+    {
       "file": "brands/mw-d1e4d98c82/index.html",
       "route": "/brand/mw-d1e4d98c82"
     },
     {
       "file": "brands/mw-a83f17c5ea/index.html",
       "route": "/brand/mw-a83f17c5ea"
+    },
+    {
+      "file": "brands/mc-cncf-keddy/index.html",
+      "route": "/brand/mc-cncf-keddy"
     },
     {
       "file": "brands/mc-q12623242/index.html",
@@ -1529,6 +1561,10 @@
       "route": "/brand/mc-krita-kiki"
     },
     {
+      "file": "brands/mc-cncf-tai/index.html",
+      "route": "/brand/mc-cncf-tai"
+    },
+    {
       "file": "brands/mc-q42150/index.html",
       "route": "/brand/mc-q42150"
     },
@@ -1551,6 +1587,10 @@
     {
       "file": "brands/mw-1e993a56ed/index.html",
       "route": "/brand/mw-1e993a56ed"
+    },
+    {
+      "file": "brands/mc-cncf-tiago/index.html",
+      "route": "/brand/mc-cncf-tiago"
     },
     {
       "file": "brands/mc-q42093/index.html",
@@ -1651,6 +1691,10 @@
     {
       "file": "brands/mw-4bd4fe94ec/index.html",
       "route": "/brand/mw-4bd4fe94ec"
+    },
+    {
+      "file": "brands/mc-cncf-phippy/index.html",
+      "route": "/brand/mc-cncf-phippy"
     },
     {
       "file": "brands/mw-918aaaba48/index.html",
@@ -1953,6 +1997,10 @@
       "route": "/brand/mc-q11626082"
     },
     {
+      "file": "brands/mc-cncf-hazel/index.html",
+      "route": "/brand/mc-cncf-hazel"
+    },
+    {
       "file": "brands/mw-7092324fb7/index.html",
       "route": "/brand/mw-7092324fb7"
     },
@@ -2049,7 +2097,7 @@
       "route": "/brand/mw-689b1c2153"
     }
   ],
-  "public_records": 509,
+  "public_records": 521,
   "warnings": [
     "record mc-q104099625: needs review; research metadata does not authorize publication",
     "record mc-q11232850: needs review; research metadata does not authorize publication",

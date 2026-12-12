@@ -30,5 +30,8 @@ exports.build=function(){
  // Auto-surveyed records without a written description are noindex (tools/build_directory.mjs) and stay out of the sitemap.
  const described=JSON.parse(fs.readFileSync(path.join(__dirname,'logo-app/data/descriptions.json'),'utf8')).descriptions;
  const urls=['https://letsum.app/logos/',...catalog.records.filter(r=>!['draft','archived'].includes(r.review.status)&&(r.review.status!=='needs-review'||(described[r.id]&&described[r.id].lead.length+described[r.id].body.join('').length>=150))).map(r=>'https://letsum.app/logos/brands/'+r.id+'/')];
+ // The mascot directory has no descriptions file. Only page-reviewed records are indexable.
+ const mascots=JSON.parse(fs.readFileSync(path.join(__dirname,'mascot-app/data/catalog.json'),'utf8'));
+ urls.push('https://letsum.app/mascots/',...mascots.records.filter(r=>r.review.status==='source-reviewed'&&r.review.source_scope==='page').map(r=>'https://letsum.app/mascots/brands/'+r.id+'/'));
  xml=xml.replace('</urlset>',urls.map(url=>`  <url><loc>${url}</loc></url>`).join('\n')+'\n</urlset>');fs.writeFileSync(map,xml);
 };

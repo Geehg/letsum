@@ -2509,6 +2509,174 @@
     "bytes": 107728,
     "filename": "carmen.svg"
    }
+  ],
+  "mc-cncf-phippy": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/phippy_full.png",
+    "bytes": 131614,
+    "filename": "phippy_full.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/phippy_full.svg",
+    "bytes": 44502,
+    "filename": "phippy_full.svg"
+   }
+  ],
+  "mc-cncf-captain-kube": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/captain_kube_full.png",
+    "bytes": 67183,
+    "filename": "captain_kube_full.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/captain_kube_full.svg",
+    "bytes": 25787,
+    "filename": "captain_kube_full.svg"
+   }
+  ],
+  "mc-cncf-zee": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/zee_full.png",
+    "bytes": 138956,
+    "filename": "zee_full.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/zee_full.svg",
+    "bytes": 71445,
+    "filename": "zee_full.svg"
+   }
+  ],
+  "mc-cncf-linky": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/linky_full.png",
+    "bytes": 131618,
+    "filename": "linky_full.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/linky_full.svg",
+    "bytes": 43244,
+    "filename": "linky_full.svg"
+   }
+  ],
+  "mc-cncf-hazel": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/hazel_full.png",
+    "bytes": 93730,
+    "filename": "hazel_full.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/hazel_full.svg",
+    "bytes": 53127,
+    "filename": "hazel_full.svg"
+   }
+  ],
+  "mc-cncf-cappy": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/cappy_full.png",
+    "bytes": 99728,
+    "filename": "cappy_full.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/cappy_full.svg",
+    "bytes": 36040,
+    "filename": "cappy_full.svg"
+   }
+  ],
+  "mc-cncf-izzy": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/izzy_full.png",
+    "bytes": 94986,
+    "filename": "izzy_full.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/izzy_full.svg",
+    "bytes": 27264,
+    "filename": "izzy_full.svg"
+   }
+  ],
+  "mc-cncf-keddy": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/keddy_full.png",
+    "bytes": 127081,
+    "filename": "keddy_full.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/keddy_full.svg",
+    "bytes": 50069,
+    "filename": "keddy_full.svg"
+   }
+  ],
+  "mc-cncf-owlina": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/owlina_full.png",
+    "bytes": 79170,
+    "filename": "owlina_full.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/owlina_full.svg",
+    "bytes": 33189,
+    "filename": "owlina_full.svg"
+   }
+  ],
+  "mc-cncf-obee": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/obee_full.png",
+    "bytes": 113597,
+    "filename": "obee_full.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/obee_full.svg",
+    "bytes": 40570,
+    "filename": "obee_full.svg"
+   }
+  ],
+  "mc-cncf-tai": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/tai_full.png",
+    "bytes": 149148,
+    "filename": "tai_full.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/tai_full.svg",
+    "bytes": 65770,
+    "filename": "tai_full.svg"
+   }
+  ],
+  "mc-cncf-tiago": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/tiago_full.png",
+    "bytes": 146694,
+    "filename": "tiago_full.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/cncf/artwork/main/other/phippy-and-friends/tiago_full.svg",
+    "bytes": 48069,
+    "filename": "tiago_full.svg"
+   }
   ]
  }
 }

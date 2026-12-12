@@ -10924,5 +10924,82 @@
   "checked": "2026-12-11",
   "evidence": "상업적 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 글꼴 파일 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 포함하고 수정본에도 OFL을 적용하세요. 제작자 저작권 표시는 배포처의 COPYRIGHT.md에서 확인하세요.",
   "licenseUrl": "https://github.com/velvetyne/Format_1452/blob/2ec54c3e070225266956ed1406e5e089d3c49fe8/LICENSE.txt"
+ },
+ "e-viaoda-libre": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Viaoda+Libre",
+  "checked": "2026-12-12",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2020 The Viaodalibre Project Authors (https://github.com/bettergui/ViaodaLibre)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/viaodalibre/OFL.txt"
+ },
+ "e-fresca": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Fresca",
+  "checked": "2026-12-12",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2011 Fontstage , with Reserved Font Names, 'Fresca'",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/fresca/OFL.txt"
+ },
+ "e-licorice": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Licorice",
+  "checked": "2026-12-12",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2004 The Licorice Project Authors (https://github.com/googlefonts/licorice)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/licorice/OFL.txt"
+ },
+ "e-bona-nova": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Bona+Nova",
+  "checked": "2026-12-12",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2020 The Bona Nova Project Authors (https://github.com/kosmynkab/Brygada-1918)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/bonanova/OFL.txt"
+ },
+ "e-windsong": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/WindSong",
+  "checked": "2026-12-12",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2013 The WindSong Project Authors (https://github.com/googlefonts/windsong)",
+  "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/windsong/OFL.txt"
+ },
+ "e-allan": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Allan",
+  "checked": "2026-12-12",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2010-2012, Anton Koovit , with Reserved Font Name 'Allan'",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/allan/OFL.txt"
+ },
+ "e-brawler": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Brawler",
+  "checked": "2026-12-12",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2011 The Brawler Project Authors (https://github.com/cyrealtype/Brawler)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/brawler/OFL.txt"
+ },
+ "e-salsa": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Salsa",
+  "checked": "2026-12-12",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2011 by John Vargas Beltrán , ",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/salsa/OFL.txt"
+ },
+ "e-alike-angular": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Alike+Angular",
+  "checked": "2026-12-12",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2009 The Alike Angular Project Authors (https://github.com/cyrealtype/Alike-Angular) with Reserved Font Name \"Alike\" and \"Alike Angular\".",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/alikeangular/OFL.txt"
+ },
+ "e-sue-ellen-francisco": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Sue+Ellen+Francisco",
+  "checked": "2026-12-12",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright (c) 2010, Kimberly Geswein (kimberlygeswein.com)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/sueellenfrancisco/OFL.txt"
+ },
+ "e-ballet": {
+  "license": "OFL",
+  "page": "https://fonts.google.com/specimen/Ballet",
+  "checked": "2026-12-12",
+  "evidence": "Google Fonts 배포 원본·OFL 1.1·라틴 웹폰트를 확인했습니다. Copyright 2020 The Ballet Project Authors (https://github.com/Omnibus-Type/Ballet)",
+  "licenseUrl": "https://github.com/google/fonts/blob/main/ofl/ballet/OFL.txt"
  }
 }

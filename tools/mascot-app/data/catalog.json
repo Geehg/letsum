@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "version": "0.1.0",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-12",
   "scope_note": "기관·기업·행사의 공식 캐릭터·마스코트 안내를 모은 자료입니다. 이미지는 식별용 미리보기이며 이용 조건은 공식 출처 원문을 따릅니다.",
   "records": [
     {
@@ -21718,6 +21718,603 @@
       "review": {
         "status": "source-reviewed",
         "checked_at": "2026-12-10",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-cncf-phippy",
+      "organization_id": "mc-cncf-phippy",
+      "organization_name": "CNCF · Phippy & Friends",
+      "name": "피피",
+      "name_en": "Phippy",
+      "aliases": [
+        "PHP",
+        "기린",
+        "핍피",
+        "Phippy and Friends",
+        "피피와 친구들",
+        "CNCF",
+        "Cloud Native Computing Foundation"
+      ],
+      "category": "business",
+      "kind": "mascot",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "PHP 애플리케이션을 상징하는 기린으로, 모험심과 책임감을 갖춘 친구들의 대장입니다.",
+      "source_ids": [
+        "mc-cncf-phippy-src",
+        "cncf-phippy-and-friends-policy"
+      ],
+      "source_url": "https://phippy.io",
+      "guideline_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-12",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-cncf-captain-kube",
+      "organization_id": "mc-cncf-captain-kube",
+      "organization_name": "CNCF · Phippy & Friends",
+      "name": "캡틴 큐브",
+      "name_en": "Captain Kube",
+      "aliases": [
+        "Kubernetes",
+        "K8s",
+        "쿠버네티스",
+        "캡틴 쿠베",
+        "부엉이",
+        "Phippy and Friends",
+        "피피와 친구들",
+        "CNCF",
+        "Cloud Native Computing Foundation"
+      ],
+      "category": "business",
+      "kind": "mascot",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "모자를 쓴 쿠버네티스 부엉이입니다. 눈썹 때문에 화난 것처럼 보이기도 합니다.",
+      "source_ids": [
+        "mc-cncf-captain-kube-src",
+        "cncf-phippy-and-friends-policy"
+      ],
+      "source_url": "https://phippy.io",
+      "guideline_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-12",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-cncf-zee",
+      "organization_id": "mc-cncf-zee",
+      "organization_name": "CNCF · Phippy & Friends",
+      "name": "지",
+      "name_en": "Zee",
+      "aliases": [
+        "etcd",
+        "얼룩말",
+        "지이",
+        "이티시디",
+        "Phippy and Friends",
+        "피피와 친구들",
+        "CNCF",
+        "Cloud Native Computing Foundation"
+      ],
+      "category": "business",
+      "kind": "mascot",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "동물원에서 실습하는 얼룩말로, 너구리 인형을 좋아하는 etcd 캐릭터입니다.",
+      "source_ids": [
+        "mc-cncf-zee-src",
+        "cncf-phippy-and-friends-policy"
+      ],
+      "source_url": "https://phippy.io",
+      "guideline_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-12",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-cncf-linky",
+      "organization_id": "mc-cncf-linky",
+      "organization_name": "CNCF · Phippy & Friends",
+      "name": "링키",
+      "name_en": "Linky",
+      "aliases": [
+        "Linkerd",
+        "링커디",
+        "바닷가재",
+        "랍스터",
+        "Phippy and Friends",
+        "피피와 친구들",
+        "CNCF",
+        "Cloud Native Computing Foundation"
+      ],
+      "category": "business",
+      "kind": "mascot",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "Linkerd의 바닷가재입니다. 두 집게에 인증과 권한 부여를 뜻하는 글자가 하나씩 있습니다.",
+      "source_ids": [
+        "mc-cncf-linky-src",
+        "cncf-phippy-and-friends-policy"
+      ],
+      "source_url": "https://phippy.io",
+      "guideline_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-12",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-cncf-hazel",
+      "organization_id": "mc-cncf-hazel",
+      "organization_name": "CNCF · Phippy & Friends",
+      "name": "헤이즐",
+      "name_en": "Hazel",
+      "aliases": [
+        "Helm",
+        "헬름",
+        "고슴도치",
+        "Phippy and Friends",
+        "피피와 친구들",
+        "CNCF",
+        "Cloud Native Computing Foundation"
+      ],
+      "category": "business",
+      "kind": "mascot",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "헬름을 상징하는 고슴도치로, 몸을 둥글게 웅크리고 영화 보는 일을 좋아합니다.",
+      "source_ids": [
+        "mc-cncf-hazel-src",
+        "cncf-phippy-and-friends-policy"
+      ],
+      "source_url": "https://phippy.io",
+      "guideline_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-12",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-cncf-cappy",
+      "organization_id": "mc-cncf-cappy",
+      "organization_name": "CNCF · Phippy & Friends",
+      "name": "캐피",
+      "name_en": "Cappy",
+      "aliases": [
+        "Cluster API",
+        "클러스터 API",
+        "거북이",
+        "카피",
+        "Phippy and Friends",
+        "피피와 친구들",
+        "CNCF",
+        "Cloud Native Computing Foundation"
+      ],
+      "category": "business",
+      "kind": "mascot",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "친구들과 옹기종기 모이기를 좋아하는 거북이입니다. 클러스터 API를 상징합니다.",
+      "source_ids": [
+        "mc-cncf-cappy-src",
+        "cncf-phippy-and-friends-policy"
+      ],
+      "source_url": "https://phippy.io",
+      "guideline_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-12",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-cncf-izzy",
+      "organization_id": "mc-cncf-izzy",
+      "organization_name": "CNCF · Phippy & Friends",
+      "name": "이지",
+      "name_en": "Izzy",
+      "aliases": [
+        "Istio",
+        "이스티오",
+        "돌고래",
+        "이찌",
+        "Phippy and Friends",
+        "피피와 친구들",
+        "CNCF",
+        "Cloud Native Computing Foundation"
+      ],
+      "category": "business",
+      "kind": "mascot",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "바닷속 분위기를 좋아하는 부지런한 남방큰돌고래로, 이스티오를 상징합니다.",
+      "source_ids": [
+        "mc-cncf-izzy-src",
+        "cncf-phippy-and-friends-policy"
+      ],
+      "source_url": "https://phippy.io",
+      "guideline_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-12",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-cncf-keddy",
+      "organization_id": "mc-cncf-keddy",
+      "organization_name": "CNCF · Phippy & Friends",
+      "name": "케디",
+      "name_en": "Keddy",
+      "aliases": [
+        "KEDA",
+        "케다",
+        "코디악곰",
+        "불곰",
+        "Phippy and Friends",
+        "피피와 친구들",
+        "CNCF",
+        "Cloud Native Computing Foundation"
+      ],
+      "category": "business",
+      "kind": "mascot",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "경보가 울리면 재빨리 움직이는 코디악곰입니다. 이벤트에 반응하는 KEDA의 특징을 보여 줍니다.",
+      "source_ids": [
+        "mc-cncf-keddy-src",
+        "cncf-phippy-and-friends-policy"
+      ],
+      "source_url": "https://phippy.io",
+      "guideline_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-12",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-cncf-owlina",
+      "organization_id": "mc-cncf-owlina",
+      "organization_name": "CNCF · Phippy & Friends",
+      "name": "아울리나",
+      "name_en": "Owlina",
+      "aliases": [
+        "OPA",
+        "Open Policy Agent",
+        "오픈 폴리시 에이전트",
+        "부엉이",
+        "Phippy and Friends",
+        "피피와 친구들",
+        "CNCF",
+        "Cloud Native Computing Foundation"
+      ],
+      "category": "business",
+      "kind": "mascot",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "정책 관리 도구인 오픈 폴리시 에이전트를 상징하는 영리한 부엉이입니다.",
+      "source_ids": [
+        "mc-cncf-owlina-src",
+        "cncf-phippy-and-friends-policy"
+      ],
+      "source_url": "https://phippy.io",
+      "guideline_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-12",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-cncf-obee",
+      "organization_id": "mc-cncf-obee",
+      "organization_name": "CNCF · Phippy & Friends",
+      "name": "오비",
+      "name_en": "Obee",
+      "aliases": [
+        "Cilium",
+        "실리움",
+        "꿀벌",
+        "오비이",
+        "Phippy and Friends",
+        "피피와 친구들",
+        "CNCF",
+        "Cloud Native Computing Foundation"
+      ],
+      "category": "business",
+      "kind": "mascot",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "실리움을 대표하는 꿀벌입니다. 커다란 더듬이를 세우고 바쁘게 날아다닙니다.",
+      "source_ids": [
+        "mc-cncf-obee-src",
+        "cncf-phippy-and-friends-policy"
+      ],
+      "source_url": "https://phippy.io",
+      "guideline_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-12",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-cncf-tai",
+      "organization_id": "mc-cncf-tai",
+      "organization_name": "CNCF · Phippy & Friends",
+      "name": "타이",
+      "name_en": "Tai",
+      "aliases": [
+        "TUF",
+        "The Update Framework",
+        "코끼리",
+        "Phippy and Friends",
+        "피피와 친구들",
+        "CNCF",
+        "Cloud Native Computing Foundation"
+      ],
+      "category": "business",
+      "kind": "mascot",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "소프트웨어 업데이트를 보호하는 프로젝트 TUF의 코끼리입니다. 패키지를 지키는 역할을 맡습니다.",
+      "source_ids": [
+        "mc-cncf-tai-src",
+        "cncf-phippy-and-friends-policy"
+      ],
+      "source_url": "https://phippy.io",
+      "guideline_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-12",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-cncf-tiago",
+      "organization_id": "mc-cncf-tiago",
+      "organization_name": "CNCF · Phippy & Friends",
+      "name": "티아고",
+      "name_en": "Tiago",
+      "aliases": [
+        "TiKV",
+        "호랑이",
+        "티아구",
+        "Phippy and Friends",
+        "피피와 친구들",
+        "CNCF",
+        "Cloud Native Computing Foundation"
+      ],
+      "category": "business",
+      "kind": "mascot",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "TiKV의 호랑이입니다. 티타늄보다 단단한 발톱을 코딩할 때만 쓴다는 설정이 있습니다.",
+      "source_ids": [
+        "mc-cncf-tiago-src",
+        "cncf-phippy-and-friends-policy"
+      ],
+      "source_url": "https://phippy.io",
+      "guideline_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-12",
         "source_scope": "page"
       },
       "related_fonts": []

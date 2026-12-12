@@ -1134,6 +1134,10 @@
   "oss-gnu": "business/it",
   "oss-dotnet": "business/it",
   "oss-zig": "business/it",
-  "oss-jenkins": "business/it"
+  "oss-jenkins": "business/it",
+  "oss-css": "business/it",
+  "oss-html5": "business/it",
+  "oss-markdown": "business/it",
+  "oss-python": "business/it"
  }
 }

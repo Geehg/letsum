@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-12",
   "sources": [
     {
       "id": "gok-symbol",
@@ -10142,6 +10142,72 @@
       "scope": "page",
       "observation": "Jenkins 프로젝트의 집사 로고",
       "note": "CC BY-SA 3.0"
+    },
+    {
+      "id": "oss-css-src",
+      "title": "CSS 배포 안내",
+      "url": "https://github.com/CSS-Next/logo.css",
+      "publisher": "CSS-Next Community Group",
+      "language": "en",
+      "checked_at": "2026-12-12",
+      "scope": "page",
+      "observation": "웹 문서의 스타일을 정하는 CSS를 나타내는 보라색 정사각형 로고입니다.",
+      "note": "CSS-Next Community Group · CC0 1.0 · 저작권상 출처 표시 없이 상업 이용·수정·배포가 가능합니다. 공식 로고를 표시할 때에는 저장소 원본과 비율을 유지하고 충분한 대비를 확보하세요."
+    },
+    {
+      "id": "oss-html5-src",
+      "title": "HTML5 배포 안내",
+      "url": "https://www.w3.org/html/logo/",
+      "publisher": "W3C",
+      "language": "en",
+      "checked_at": "2026-12-12",
+      "scope": "page",
+      "observation": "주황색 방패에 숫자 5를 넣고 위에 HTML을 적은 웹 표준 로고입니다.",
+      "note": "HTML5 Logo by W3C · CC BY 3.0 · 상업 이용·수정·배포가 가능합니다. HTML5 Logo by W3C로 출처를 밝히고 원본과 라이선스 링크를 포함하세요. 수정 시 변경 내용을 명시하고 W3C의 보증을 암시하지 마세요."
+    },
+    {
+      "id": "oss-markdown-src",
+      "title": "마크다운 마크 배포 안내",
+      "url": "https://github.com/dcurtis/markdown-mark",
+      "publisher": "Dustin Curtis",
+      "language": "en",
+      "checked_at": "2026-12-12",
+      "scope": "page",
+      "observation": "모서리가 둥근 직사각형 안에 M과 아래쪽 화살표를 나란히 넣은 마크다운 지원 표시입니다.",
+      "note": "Dustin Curtis · Mac Tyler · 퍼블릭 도메인 헌정 · 제작자가 이 마크를 퍼블릭 도메인에 기증했습니다. 마크다운 지원을 알릴 때 쓸 수 있으며 다른 브랜드의 권리까지 포함하지 않습니다."
+    },
+    {
+      "id": "oss-python-src",
+      "title": "파이썬 배포 안내",
+      "url": "https://www.python.org/community/logos/",
+      "publisher": "Python Software Foundation",
+      "language": "en",
+      "checked_at": "2026-12-12",
+      "scope": "page",
+      "observation": "파란색과 노란색 뱀이 서로 맞물리는 프로그래밍 언어 파이썬의 로고입니다.",
+      "note": "Python Software Foundation · PSF 상표 정책 · Python 및 로고는 Python Software Foundation의 상표입니다. 언어를 식별할 때는 제휴·보증으로 오인되지 않게 원본을 쓰세요. 상품 판매, 색상·글꼴 변경 등은 재단의 사전 허가가 필요합니다."
+    },
+    {
+      "id": "oss-html5-policy",
+      "title": "HTML5 이용 조건",
+      "url": "https://creativecommons.org/licenses/by/3.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-12",
+      "scope": "page",
+      "observation": "CC BY 3.0 · 상업 이용·수정·배포가 가능합니다. HTML5 Logo by W3C로 출처를 밝히고 원본과 라이선스 링크를 포함하세요. 수정 시 변경 내용을 명시하고 W3C의 보증을 암시하지 마세요.",
+      "note": "공식 이용 지침과 원본 파일 대조"
+    },
+    {
+      "id": "oss-python-policy",
+      "title": "파이썬 이용 조건",
+      "url": "https://www.python.org/psf/trademarks/",
+      "publisher": "Python Software Foundation",
+      "language": "en",
+      "checked_at": "2026-12-12",
+      "scope": "page",
+      "observation": "PSF 상표 정책 · Python 및 로고는 Python Software Foundation의 상표입니다. 언어를 식별할 때는 제휴·보증으로 오인되지 않게 원본을 쓰세요. 상품 판매, 색상·글꼴 변경 등은 재단의 사전 허가가 필요합니다.",
+      "note": "공식 이용 지침과 원본 파일 대조"
     }
   ]
 }

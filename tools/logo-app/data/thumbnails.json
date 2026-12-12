@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "updated_at": "2026-12-10",
+ "updated_at": "2026-12-12",
  "thumbnails": {
   "adobe-brand": {
    "mode": "image",
@@ -12030,6 +12030,66 @@
    "file": "/logos/thumbs/oss-jenkins.svg",
    "sha256": "5afd00080797a0568f7305696775e53a2d1fb88c59c054ebc554b3d284b5d230",
    "bytes": 29809
+  },
+  "oss-css": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://raw.githubusercontent.com/CSS-Next/logo.css/main/css.svg",
+   "page_url": "https://github.com/CSS-Next/logo.css",
+   "license": "CC0 1.0",
+   "author": "CSS-Next Community Group",
+   "fetched_at": "2026-12-12",
+   "tone": "normal",
+   "file": "/logos/thumbs/oss-css.svg",
+   "sha256": "28dceb38651b6d3d43119bae6f56dc6dd76415cfedd4a718afcd61fc7bec8ba3",
+   "bytes": 1971
+  },
+  "oss-html5": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://www.w3.org/html/logo/downloads/HTML5_Logo.svg",
+   "page_url": "https://www.w3.org/html/logo/",
+   "license": "CC BY 3.0",
+   "author": "HTML5 Logo by W3C",
+   "fetched_at": "2026-12-12",
+   "tone": "normal",
+   "file": "/logos/thumbs/oss-html5.svg",
+   "sha256": "62dde6bb0cfcea107e69baa702f6af272253d2c59648c725765d4e4726510113",
+   "bytes": 1449
+  },
+  "oss-markdown": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://raw.githubusercontent.com/dcurtis/markdown-mark/master/svg/markdown-mark.svg",
+   "page_url": "https://github.com/dcurtis/markdown-mark",
+   "license": "퍼블릭 도메인 헌정",
+   "author": "Dustin Curtis · Mac Tyler",
+   "fetched_at": "2026-12-12",
+   "tone": "normal",
+   "file": "/logos/thumbs/oss-markdown.svg",
+   "sha256": "1b287c8c0693bc8ea39146531fdb4e31ecbe10d23ac4bae01fc725e9b720e625",
+   "bytes": 496
+  },
+  "oss-python": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://www.python.org/static/community_logos/python-logo-generic.svg",
+   "page_url": "https://www.python.org/community/logos/",
+   "license": "PSF 상표 정책",
+   "author": "Python Software Foundation",
+   "fetched_at": "2026-12-12",
+   "tone": "normal",
+   "file": "/logos/thumbs/oss-python.svg",
+   "sha256": "0305d6b2bb2e2761502d072e8e2db1248dbd1a99f51fb4b4bcb9e43c486ef6b2",
+   "bytes": 15301
   }
  }
 }

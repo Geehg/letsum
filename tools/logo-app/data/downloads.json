@@ -14970,6 +14970,50 @@
     "bytes": 23788,
     "filename": "jenkins.png"
    }
+  ],
+  "oss-css": [
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/CSS-Next/logo.css/main/css.svg",
+    "bytes": 1971,
+    "filename": "css.svg"
+   }
+  ],
+  "oss-html5": [
+   {
+    "format": "SVG",
+    "url": "https://www.w3.org/html/logo/downloads/HTML5_Logo.svg",
+    "bytes": 1449,
+    "filename": "HTML5_Logo.svg"
+   },
+   {
+    "format": "PNG",
+    "url": "https://www.w3.org/html/logo/downloads/HTML5_Logo_512.png",
+    "bytes": 8562,
+    "filename": "HTML5_Logo_512.png"
+   }
+  ],
+  "oss-markdown": [
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/dcurtis/markdown-mark/master/svg/markdown-mark.svg",
+    "bytes": 496,
+    "filename": "markdown-mark.svg"
+   }
+  ],
+  "oss-python": [
+   {
+    "format": "SVG",
+    "url": "https://www.python.org/static/community_logos/python-logo-generic.svg",
+    "bytes": 15301,
+    "filename": "python-logo-generic.svg"
+   },
+   {
+    "format": "PNG",
+    "url": "https://www.python.org/static/community_logos/python-logo-master-v3-TM.png",
+    "bytes": 83564,
+    "filename": "python-logo-master-v3-TM.png"
+   }
   ]
  }
 }

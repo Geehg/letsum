@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-12",
   "sources": [
     {
       "id": "mc-q20714-src",
@@ -5742,6 +5742,149 @@
       "scope": "page",
       "observation": "Zig 프로젝트 · CC BY 4.0 · 원본 이미지 사용",
       "note": "CC BY 4.0"
+    },
+    {
+      "id": "mc-cncf-phippy-src",
+      "title": "피피 배포 안내",
+      "url": "https://phippy.io",
+      "publisher": "CNCF · Phippy & Friends",
+      "language": "en",
+      "checked_at": "2026-12-12",
+      "scope": "page",
+      "observation": "PHP 애플리케이션을 상징하는 기린으로, 모험심과 책임감을 갖춘 친구들의 대장입니다.",
+      "note": "CNCF · phippy.io · CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요."
+    },
+    {
+      "id": "mc-cncf-captain-kube-src",
+      "title": "캡틴 큐브 배포 안내",
+      "url": "https://phippy.io",
+      "publisher": "CNCF · Phippy & Friends",
+      "language": "en",
+      "checked_at": "2026-12-12",
+      "scope": "page",
+      "observation": "모자를 쓴 쿠버네티스 부엉이입니다. 눈썹 때문에 화난 것처럼 보이기도 합니다.",
+      "note": "CNCF · phippy.io · CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요."
+    },
+    {
+      "id": "mc-cncf-zee-src",
+      "title": "지 배포 안내",
+      "url": "https://phippy.io",
+      "publisher": "CNCF · Phippy & Friends",
+      "language": "en",
+      "checked_at": "2026-12-12",
+      "scope": "page",
+      "observation": "동물원에서 실습하는 얼룩말로, 너구리 인형을 좋아하는 etcd 캐릭터입니다.",
+      "note": "CNCF · phippy.io · CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요."
+    },
+    {
+      "id": "mc-cncf-linky-src",
+      "title": "링키 배포 안내",
+      "url": "https://phippy.io",
+      "publisher": "CNCF · Phippy & Friends",
+      "language": "en",
+      "checked_at": "2026-12-12",
+      "scope": "page",
+      "observation": "Linkerd의 바닷가재입니다. 두 집게에 인증과 권한 부여를 뜻하는 글자가 하나씩 있습니다.",
+      "note": "CNCF · phippy.io · CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요."
+    },
+    {
+      "id": "mc-cncf-hazel-src",
+      "title": "헤이즐 배포 안내",
+      "url": "https://phippy.io",
+      "publisher": "CNCF · Phippy & Friends",
+      "language": "en",
+      "checked_at": "2026-12-12",
+      "scope": "page",
+      "observation": "헬름을 상징하는 고슴도치로, 몸을 둥글게 웅크리고 영화 보는 일을 좋아합니다.",
+      "note": "CNCF · phippy.io · CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요."
+    },
+    {
+      "id": "mc-cncf-cappy-src",
+      "title": "캐피 배포 안내",
+      "url": "https://phippy.io",
+      "publisher": "CNCF · Phippy & Friends",
+      "language": "en",
+      "checked_at": "2026-12-12",
+      "scope": "page",
+      "observation": "친구들과 옹기종기 모이기를 좋아하는 거북이입니다. 클러스터 API를 상징합니다.",
+      "note": "CNCF · phippy.io · CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요."
+    },
+    {
+      "id": "mc-cncf-izzy-src",
+      "title": "이지 배포 안내",
+      "url": "https://phippy.io",
+      "publisher": "CNCF · Phippy & Friends",
+      "language": "en",
+      "checked_at": "2026-12-12",
+      "scope": "page",
+      "observation": "바닷속 분위기를 좋아하는 부지런한 남방큰돌고래로, 이스티오를 상징합니다.",
+      "note": "CNCF · phippy.io · CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요."
+    },
+    {
+      "id": "mc-cncf-keddy-src",
+      "title": "케디 배포 안내",
+      "url": "https://phippy.io",
+      "publisher": "CNCF · Phippy & Friends",
+      "language": "en",
+      "checked_at": "2026-12-12",
+      "scope": "page",
+      "observation": "경보가 울리면 재빨리 움직이는 코디악곰입니다. 이벤트에 반응하는 KEDA의 특징을 보여 줍니다.",
+      "note": "CNCF · phippy.io · CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요."
+    },
+    {
+      "id": "mc-cncf-owlina-src",
+      "title": "아울리나 배포 안내",
+      "url": "https://phippy.io",
+      "publisher": "CNCF · Phippy & Friends",
+      "language": "en",
+      "checked_at": "2026-12-12",
+      "scope": "page",
+      "observation": "정책 관리 도구인 오픈 폴리시 에이전트를 상징하는 영리한 부엉이입니다.",
+      "note": "CNCF · phippy.io · CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요."
+    },
+    {
+      "id": "mc-cncf-obee-src",
+      "title": "오비 배포 안내",
+      "url": "https://phippy.io",
+      "publisher": "CNCF · Phippy & Friends",
+      "language": "en",
+      "checked_at": "2026-12-12",
+      "scope": "page",
+      "observation": "실리움을 대표하는 꿀벌입니다. 커다란 더듬이를 세우고 바쁘게 날아다닙니다.",
+      "note": "CNCF · phippy.io · CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요."
+    },
+    {
+      "id": "mc-cncf-tai-src",
+      "title": "타이 배포 안내",
+      "url": "https://phippy.io",
+      "publisher": "CNCF · Phippy & Friends",
+      "language": "en",
+      "checked_at": "2026-12-12",
+      "scope": "page",
+      "observation": "소프트웨어 업데이트를 보호하는 프로젝트 TUF의 코끼리입니다. 패키지를 지키는 역할을 맡습니다.",
+      "note": "CNCF · phippy.io · CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요."
+    },
+    {
+      "id": "mc-cncf-tiago-src",
+      "title": "티아고 배포 안내",
+      "url": "https://phippy.io",
+      "publisher": "CNCF · Phippy & Friends",
+      "language": "en",
+      "checked_at": "2026-12-12",
+      "scope": "page",
+      "observation": "TiKV의 호랑이입니다. 티타늄보다 단단한 발톱을 코딩할 때만 쓴다는 설정이 있습니다.",
+      "note": "CNCF · phippy.io · CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요."
+    },
+    {
+      "id": "cncf-phippy-and-friends-policy",
+      "title": "Phippy & Friends 이용 조건",
+      "url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md",
+      "publisher": "CNCF · Phippy & Friends",
+      "language": "en",
+      "checked_at": "2026-12-12",
+      "scope": "page",
+      "observation": "CC BY · 상업 이용·수정·재배포 시 phippy.io를 표시하고 온라인에서는 해당 사이트로 연결하세요. 출처와 라이선스를 밝히고 변경 시 표시하세요. CNCF의 보증이나 제휴를 암시하지 마세요.",
+      "note": "공식 이용 지침과 원본 파일 대조"
     }
   ]
 }

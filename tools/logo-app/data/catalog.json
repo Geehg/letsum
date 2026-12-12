@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "version": "0.1.0",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-12",
   "scope_note": "공식 페이지 본문을 확인한 초기 안내 데이터입니다. source-reviewed는 출처 검토 상태이며 최신 로고·이용허락·실제 파일 다운로드 검증을 뜻하지 않습니다. 제3자 로고 이미지는 포함하지 않았고 모든 파일 메타데이터 및 직접 다운로드 URL은 미검증으로 null입니다.",
   "records": [
     {
@@ -43298,6 +43298,192 @@
       "review": {
         "status": "source-reviewed",
         "checked_at": "2026-12-10",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-css",
+      "organization_id": "oss-css",
+      "organization_name": "CSS-Next Community Group",
+      "name": "CSS",
+      "name_en": "CSS",
+      "aliases": [
+        "씨에스에스",
+        "캐스케이딩 스타일 시트",
+        "CSS Next",
+        "Cascading Style Sheets",
+        "CSS 로고"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "웹 문서의 스타일을 정하는 CSS를 나타내는 보라색 정사각형 로고입니다.",
+      "source_ids": [
+        "oss-css-src"
+      ],
+      "source_url": "https://github.com/CSS-Next/logo.css",
+      "guideline_url": "https://github.com/CSS-Next/logo.css",
+      "assets": [],
+      "usage": {
+        "summary": "CC0 1.0 · 저작권상 출처 표시 없이 상업 이용·수정·배포가 가능합니다. 공식 로고를 표시할 때에는 저장소 원본과 비율을 유지하고 충분한 대비를 확보하세요.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://github.com/CSS-Next/logo.css"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-12",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-html5",
+      "organization_id": "oss-html5",
+      "organization_name": "W3C",
+      "name": "HTML5",
+      "name_en": "HTML5",
+      "aliases": [
+        "에이치티엠엘",
+        "HTML 5",
+        "HTML",
+        "월드 와이드 웹 컨소시엄",
+        "HTML5 로고"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "주황색 방패에 숫자 5를 넣고 위에 HTML을 적은 웹 표준 로고입니다.",
+      "source_ids": [
+        "oss-html5-src",
+        "oss-html5-policy"
+      ],
+      "source_url": "https://www.w3.org/html/logo/",
+      "guideline_url": "https://creativecommons.org/licenses/by/3.0/",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY 3.0 · 상업 이용·수정·배포가 가능합니다. HTML5 Logo by W3C로 출처를 밝히고 원본과 라이선스 링크를 포함하세요. 수정 시 변경 내용을 명시하고 W3C의 보증을 암시하지 마세요.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-12",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-markdown",
+      "organization_id": "oss-markdown",
+      "organization_name": "Dustin Curtis",
+      "name": "마크다운 마크",
+      "name_en": "Markdown Mark",
+      "aliases": [
+        "마크다운",
+        "마크다운 로고",
+        "Markdown",
+        "The Markdown Mark",
+        "더스틴 커티스"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "모서리가 둥근 직사각형 안에 M과 아래쪽 화살표를 나란히 넣은 마크다운 지원 표시입니다.",
+      "source_ids": [
+        "oss-markdown-src"
+      ],
+      "source_url": "https://github.com/dcurtis/markdown-mark",
+      "guideline_url": "https://github.com/dcurtis/markdown-mark",
+      "assets": [],
+      "usage": {
+        "summary": "퍼블릭 도메인 헌정 · 제작자가 이 마크를 퍼블릭 도메인에 기증했습니다. 마크다운 지원을 알릴 때 쓸 수 있으며 다른 브랜드의 권리까지 포함하지 않습니다.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://github.com/dcurtis/markdown-mark"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-12",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-python",
+      "organization_id": "oss-python",
+      "organization_name": "Python Software Foundation",
+      "name": "파이썬",
+      "name_en": "Python",
+      "aliases": [
+        "파이선",
+        "파이썬 로고",
+        "PSF",
+        "파이썬 소프트웨어 재단",
+        "Python Logo"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "파란색과 노란색 뱀이 서로 맞물리는 프로그래밍 언어 파이썬의 로고입니다.",
+      "source_ids": [
+        "oss-python-src",
+        "oss-python-policy"
+      ],
+      "source_url": "https://www.python.org/community/logos/",
+      "guideline_url": "https://www.python.org/psf/trademarks/",
+      "assets": [],
+      "usage": {
+        "summary": "PSF 상표 정책 · Python 및 로고는 Python Software Foundation의 상표입니다. 언어를 식별할 때는 제휴·보증으로 오인되지 않게 원본을 쓰세요. 상품 판매, 색상·글꼴 변경 등은 재단의 사전 허가가 필요합니다.",
+        "approval": "conditional",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://www.python.org/psf/trademarks/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-12",
         "source_scope": "page"
       },
       "related_fonts": []
