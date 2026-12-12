@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12",
+ "updated_at": "2026-12-13",
  "thumbnails": {
   "mc-q20714": {
    "mode": "image",
@@ -5610,6 +5610,36 @@
    "file": "/mascots/thumbs/mc-cncf-tiago.png",
    "sha256": "e97a64e34e1bac624091a34cdfc750320cabd2a4487dc50e887c5a917d239896",
    "bytes": 146694
+  },
+  "mc-yuescript-xiaoyu": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://yuescript.org/image/mascot/electrichearts_20260211A_yuescript_xiaoyu_trans.png",
+   "page_url": "https://yuescript.org/doc/extras/mascot/",
+   "license": "CC BY-SA 4.0 또는 MIT",
+   "author": "Tyson Tan",
+   "fetched_at": "2026-12-13",
+   "tone": "normal",
+   "file": "/mascots/thumbs/mc-yuescript-xiaoyu.png",
+   "sha256": "355293aa4a7ab7adca9abd0f7853cadcf580c12854bcabf529750863629b15df",
+   "bytes": 3199600
+  },
+  "mc-kate-woodpecker": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://kate-editor.org/images/mascot/electrichearts_20210103_kate_transparent.png",
+   "page_url": "https://kate-editor.org/mascot/",
+   "license": "CC BY-SA 또는 LGPL",
+   "author": "Tyson Tan",
+   "fetched_at": "2026-12-13",
+   "tone": "normal",
+   "file": "/mascots/thumbs/mc-kate-woodpecker.png",
+   "sha256": "8176787107b35115c55c3aba3f5302d8277e6706222bbd670bfc18b408532db9",
+   "bytes": 1962051
   }
  }
 }

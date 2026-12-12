@@ -2677,6 +2677,22 @@
     "bytes": 48069,
     "filename": "tiago_full.svg"
    }
+  ],
+  "mc-yuescript-xiaoyu": [
+   {
+    "format": "PNG",
+    "url": "https://yuescript.org/image/mascot/electrichearts_20260211A_yuescript_xiaoyu_trans.png",
+    "bytes": 3199600,
+    "filename": "electrichearts_20260211A_yuescript_xiaoyu_trans.png"
+   }
+  ],
+  "mc-kate-woodpecker": [
+   {
+    "format": "PNG",
+    "url": "https://kate-editor.org/images/mascot/electrichearts_20210103_kate_transparent.png",
+    "bytes": 1962051,
+    "filename": "electrichearts_20210103_kate_transparent.png"
+   }
   ]
  }
 }

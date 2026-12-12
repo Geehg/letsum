@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-12T07:05:30.898Z",
+  "built_at": "2026-12-12T23:24:12.588Z",
   "catalog_version": "0.1.0",
-  "catalog_sha256": "b6efa73763bab0b8f5562da2590bbbd2dff330823a768d5b00ac0c5d5358b7cc",
+  "catalog_sha256": "4775f03560890e426179e8ad1cd24a14776817b0ba6f7ae79844100e63c7c1ea",
   "canonical_base_url": "https://letsum.app/mascots/",
   "html_pages": [
     {
@@ -493,6 +493,10 @@
       "route": "/brand/mc-q42092"
     },
     {
+      "file": "brands/mc-kate-woodpecker/index.html",
+      "route": "/brand/mc-kate-woodpecker"
+    },
+    {
       "file": "brands/mc-q42100/index.html",
       "route": "/brand/mc-q42100"
     },
@@ -827,6 +831,10 @@
     {
       "file": "brands/mc-q42147/index.html",
       "route": "/brand/mc-q42147"
+    },
+    {
+      "file": "brands/mc-yuescript-xiaoyu/index.html",
+      "route": "/brand/mc-yuescript-xiaoyu"
     },
     {
       "file": "brands/mc-q50404/index.html",
@@ -2097,7 +2105,7 @@
       "route": "/brand/mw-689b1c2153"
     }
   ],
-  "public_records": 521,
+  "public_records": 523,
   "warnings": [
     "record mc-q104099625: needs review; research metadata does not authorize publication",
     "record mc-q11232850: needs review; research metadata does not authorize publication",

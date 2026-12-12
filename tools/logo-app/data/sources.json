@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "sources": [
     {
       "id": "gok-symbol",
@@ -10208,6 +10208,50 @@
       "scope": "page",
       "observation": "PSF 상표 정책 · Python 및 로고는 Python Software Foundation의 상표입니다. 언어를 식별할 때는 제휴·보증으로 오인되지 않게 원본을 쓰세요. 상품 판매, 색상·글꼴 변경 등은 재단의 사전 허가가 필요합니다.",
       "note": "공식 이용 지침과 원본 파일 대조"
+    },
+    {
+      "id": "oss-nixos-src",
+      "title": "닉스OS 배포 안내",
+      "url": "https://nixos.org/branding/",
+      "publisher": "NixOS",
+      "language": "en",
+      "checked_at": "2026-12-13",
+      "scope": "page",
+      "observation": "리눅스 배포판 NixOS의 눈송이 심벌과 영문 이름을 가로로 배치한 공식 로고입니다.",
+      "note": "Simon Frankau, Tim Cuthbertson, Daniel Baker · NixOS Marketing Team · CC BY 4.0 · NixOS Logo by Simon Frankau, Tim Cuthbertson, Daniel Baker · NixOS Marketing Team · https://github.com/NixOS/branding · 원본 그대로. 상업 이용·수정·재배포 시 저자, 출처, 라이선스 링크와 변경 여부를 표시하세요. 공식 제휴나 보증을 암시하지 마세요."
+    },
+    {
+      "id": "oss-kate-editor-src",
+      "title": "케이트 편집기 배포 안내",
+      "url": "https://kate-editor.org/post/2020/2020-01-25-new-kate-icon/",
+      "publisher": "KDE · Kate",
+      "language": "en",
+      "checked_at": "2026-12-13",
+      "scope": "page",
+      "observation": "KDE의 텍스트 편집기 Kate를 나타내는 앱 아이콘입니다.",
+      "note": "Tyson Tan · CC BY-SA 4.0 · Tyson Tan의 원작을 변경 없이 표시합니다. CC BY-SA에 따라 사용 시 작가와 출처, 라이선스, 변경 여부를 표시하고 변경본은 동일 조건으로 공유하세요. 다른 앱의 아이콘으로 사용하지 마세요."
+    },
+    {
+      "id": "oss-nixos-license",
+      "title": "닉스OS 라이선스",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-13",
+      "scope": "page",
+      "observation": "CC BY 4.0 · NixOS Logo by Simon Frankau, Tim Cuthbertson, Daniel Baker · NixOS Marketing Team · https://github.com/NixOS/branding · 원본 그대로. 상업 이용·수정·재배포 시 저자, 출처, 라이선스 링크와 변경 여부를 표시하세요. 공식 제휴나 보증을 암시하지 마세요.",
+      "note": "공식 배포 페이지에서 지정한 라이선스 조건을 대조했습니다."
+    },
+    {
+      "id": "oss-kate-editor-license",
+      "title": "케이트 편집기 라이선스",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-13",
+      "scope": "page",
+      "observation": "CC BY-SA 4.0 · Tyson Tan의 원작을 변경 없이 표시합니다. CC BY-SA에 따라 사용 시 작가와 출처, 라이선스, 변경 여부를 표시하고 변경본은 동일 조건으로 공유하세요. 다른 앱의 아이콘으로 사용하지 마세요.",
+      "note": "공식 배포 페이지에서 지정한 라이선스 조건을 대조했습니다."
     }
   ]
 }

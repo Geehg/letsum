@@ -388,5 +388,20 @@
   "date": "2026-12-09",
   "src": "장곡고등학교 배포 공지",
   "url": "https://janggok-h.goesh.kr/janggok-h/na/ntt/selectNttInfo.do?mi=4973&bbsId=3242&nttSn=543252"
+ },
+ "k-frytyranno": {
+  "date": "2026-12-11",
+  "src": "제작자 GitHub v1.000 배포일(한국 시간)",
+  "url": "https://github.com/FryTyranno/FryTyranno-font/releases/tag/v1.000"
+ },
+ "k-damso": {
+  "date": "2026-12-04",
+  "src": "제작자 GitHub v1.000 배포일(한국 시간)",
+  "url": "https://github.com/jsiksn/damso-font/releases/tag/v1.000"
+ },
+ "k-folded-myeongjo": {
+  "date": "2026-12-10",
+  "src": "제작자 GitHub v1.300 배포일(한국 시간)",
+  "url": "https://github.com/foldedpress/folded-myeongjo/releases/tag/v1.300"
  }
 }

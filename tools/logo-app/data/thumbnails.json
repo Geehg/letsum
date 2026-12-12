@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "updated_at": "2026-12-12",
+ "updated_at": "2026-12-13",
  "thumbnails": {
   "adobe-brand": {
    "mode": "image",
@@ -12090,6 +12090,36 @@
    "file": "/logos/thumbs/oss-python.svg",
    "sha256": "0305d6b2bb2e2761502d072e8e2db1248dbd1a99f51fb4b4bcb9e43c486ef6b2",
    "bytes": 15301
+  },
+  "oss-nixos": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://brand.nixos.org/logos/nixos-logo-default-gradient-black-regular-horizontal-recommended.svg",
+   "page_url": "https://nixos.org/branding/",
+   "license": "CC BY 4.0",
+   "author": "Simon Frankau, Tim Cuthbertson, Daniel Baker · NixOS Marketing Team",
+   "fetched_at": "2026-12-13",
+   "tone": "normal",
+   "file": "/logos/thumbs/oss-nixos.svg",
+   "sha256": "2f0ed3ffc98827d44137a7f9790156a90a83164f71d656efba370badd258d251",
+   "bytes": 6538
+  },
+  "oss-kate-editor": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://kate-editor.org/images/kate-source-original.svg",
+   "page_url": "https://kate-editor.org/post/2020/2020-01-25-new-kate-icon/",
+   "license": "CC BY-SA 4.0",
+   "author": "Tyson Tan",
+   "fetched_at": "2026-12-13",
+   "tone": "normal",
+   "file": "/logos/thumbs/oss-kate-editor.svg",
+   "sha256": "6e0cfb9c0944227cea071bc12a0ac7680d6981470f1270a72eed292573443fa2",
+   "bytes": 11605
   }
  }
 }

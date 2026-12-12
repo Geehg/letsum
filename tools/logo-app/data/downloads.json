@@ -15014,6 +15014,22 @@
     "bytes": 83564,
     "filename": "python-logo-master-v3-TM.png"
    }
+  ],
+  "oss-nixos": [
+   {
+    "format": "SVG",
+    "url": "https://brand.nixos.org/logos/nixos-logo-default-gradient-black-regular-horizontal-recommended.svg",
+    "bytes": 6538,
+    "filename": "nixos-logo-default-gradient-black-regular-horizontal-recommended.svg"
+   }
+  ],
+  "oss-kate-editor": [
+   {
+    "format": "SVG",
+    "url": "https://kate-editor.org/images/kate-source-original.svg",
+    "bytes": 11605,
+    "filename": "kate-source-original.svg"
+   }
   ]
  }
 }

@@ -1050,6 +1050,86 @@
     ]
    ],
    "kind": "mascot"
+  },
+  {
+   "id": "mc-yuescript-xiaoyu",
+   "organization": "YueScript",
+   "name": "샤오위",
+   "name_en": "Xiaoyu the Cyber Rabbit",
+   "aliases": [
+    "Xiaoyu",
+    "小玉",
+    "机兔小玉",
+    "위에스크립트",
+    "사이버 토끼"
+   ],
+   "group": "business/tech",
+   "country": null,
+   "region": null,
+   "summary": "YueScript를 대표하는 사이버 토끼 샤오위(小玉)는 초승달 위에 앉아 노트북으로 코드를 씁니다.",
+   "page": "https://yuescript.org/doc/extras/mascot/",
+   "image": {
+    "mode": "image",
+    "bg": null,
+    "ink": null,
+    "source": "official-page-image",
+    "source_url": "https://yuescript.org/image/mascot/electrichearts_20260211A_yuescript_xiaoyu_trans.png",
+    "page_url": "https://yuescript.org/doc/extras/mascot/",
+    "license": "CC BY-SA 4.0 또는 MIT",
+    "author": "Tyson Tan",
+    "fetched_at": "2026-12-13",
+    "tone": "normal",
+    "file": "/mascots/thumbs/mc-yuescript-xiaoyu.png",
+    "sha256": "355293aa4a7ab7adca9abd0f7853cadcf580c12854bcabf529750863629b15df",
+    "bytes": 3199600
+   },
+   "files": [
+    [
+     "https://yuescript.org/image/mascot/electrichearts_20260211A_yuescript_xiaoyu_trans.png",
+     "PNG"
+    ]
+   ],
+   "kind": "mascot"
+  },
+  {
+   "id": "mc-kate-woodpecker",
+   "organization": "KDE · Kate",
+   "name": "딱따구리 케이트",
+   "name_en": "Kate the Cyber Woodpecker",
+   "aliases": [
+    "Kate",
+    "케이트",
+    "사이버 딱따구리",
+    "KDE Kate",
+    "케이트 에디터"
+   ],
+   "group": "business/tech",
+   "country": null,
+   "region": null,
+   "summary": "텍스트 편집기 Kate의 마스코트인 사이버 딱따구리입니다. 타이슨 탄이 디자인한 2021년 모습입니다.",
+   "page": "https://kate-editor.org/mascot/",
+   "image": {
+    "mode": "image",
+    "bg": null,
+    "ink": null,
+    "source": "official-page-image",
+    "source_url": "https://kate-editor.org/images/mascot/electrichearts_20210103_kate_transparent.png",
+    "page_url": "https://kate-editor.org/mascot/",
+    "license": "CC BY-SA 또는 LGPL",
+    "author": "Tyson Tan",
+    "fetched_at": "2026-12-13",
+    "tone": "normal",
+    "file": "/mascots/thumbs/mc-kate-woodpecker.png",
+    "sha256": "8176787107b35115c55c3aba3f5302d8277e6706222bbd670bfc18b408532db9",
+    "bytes": 1962051
+   },
+   "files": [
+    [
+     "https://kate-editor.org/images/mascot/electrichearts_20210103_kate_transparent.png",
+     "PNG"
+    ]
+   ],
+   "kind": "mascot"
   }
  ]
 }

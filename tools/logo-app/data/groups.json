@@ -1138,6 +1138,8 @@
   "oss-css": "business/it",
   "oss-html5": "business/it",
   "oss-markdown": "business/it",
-  "oss-python": "business/it"
+  "oss-python": "business/it",
+  "oss-nixos": "business/it",
+  "oss-kate-editor": "business/it"
  }
 }

@@ -4399,5 +4399,29 @@
   },
   "source": "제작자 공식 WOFF2 원본",
   "license": "https://github.com/napurrin/onpok-fonts/blob/c46a1e2f8e367b8a4c43461586482d269da3600b/LICENSE"
+ },
+ "k-frytyranno": {
+  "page": "https://github.com/FryTyranno/FryTyranno-font/releases/tag/v1.000",
+  "files": {
+   "400": "https://raw.githubusercontent.com/FryTyranno/FryTyranno-font/v1.000/fonts/webfonts/FryTyranno-Regular.woff2"
+  },
+  "source": "제작자 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/FryTyranno/FryTyranno-font/v1.000/OFL.txt"
+ },
+ "k-folded-myeongjo": {
+  "page": "https://github.com/foldedpress/folded-myeongjo/releases/tag/v1.300",
+  "files": {
+   "100": "https://raw.githubusercontent.com/foldedpress/folded-myeongjo/v1.300/FoldedMyeongjo%5Bwght%5D.woff2",
+   "200": "https://raw.githubusercontent.com/foldedpress/folded-myeongjo/v1.300/FoldedMyeongjo%5Bwght%5D.woff2",
+   "300": "https://raw.githubusercontent.com/foldedpress/folded-myeongjo/v1.300/FoldedMyeongjo%5Bwght%5D.woff2",
+   "400": "https://raw.githubusercontent.com/foldedpress/folded-myeongjo/v1.300/FoldedMyeongjo%5Bwght%5D.woff2",
+   "500": "https://raw.githubusercontent.com/foldedpress/folded-myeongjo/v1.300/FoldedMyeongjo%5Bwght%5D.woff2",
+   "600": "https://raw.githubusercontent.com/foldedpress/folded-myeongjo/v1.300/FoldedMyeongjo%5Bwght%5D.woff2",
+   "700": "https://raw.githubusercontent.com/foldedpress/folded-myeongjo/v1.300/FoldedMyeongjo%5Bwght%5D.woff2",
+   "800": "https://raw.githubusercontent.com/foldedpress/folded-myeongjo/v1.300/FoldedMyeongjo%5Bwght%5D.woff2",
+   "900": "https://raw.githubusercontent.com/foldedpress/folded-myeongjo/v1.300/FoldedMyeongjo%5Bwght%5D.woff2"
+  },
+  "source": "제작자 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/foldedpress/folded-myeongjo/v1.300/OFL.txt"
  }
 }

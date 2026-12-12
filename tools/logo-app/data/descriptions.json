@@ -2257,6 +2257,24 @@
    ],
    "source_url": "https://www.python.org/community/logos/",
    "checked_at": "2026-12-12"
+  },
+  "oss-nixos": {
+   "lead": "NixOS의 눈송이 로고와 가로형 워드마크를 공식 브랜드 자료실에서 확인하고 원본 SVG를 내려받을 수 있습니다.",
+   "body": [
+    "파란색 띠가 여섯 방향으로 뻗는 심벌과 검은 글자로 구성한 조합입니다.",
+    "CC BY 4.0 · NixOS Logo by Simon Frankau, Tim Cuthbertson, Daniel Baker · NixOS Marketing Team · https://github.com/NixOS/branding · 원본 그대로. 상업 이용·수정·재배포 시 저자, 출처, 라이선스 링크와 변경 여부를 표시하세요. 공식 제휴나 보증을 암시하지 마세요."
+   ],
+   "source_url": "https://nixos.org/branding/",
+   "checked_at": "2026-12-13"
+  },
+  "oss-kate-editor": {
+   "lead": "KDE의 코드 편집기 Kate가 2020년 공개한 앱 아이콘입니다. 작가가 제공한 SVG 원본과 사용 조건을 확인할 수 있습니다.",
+   "body": [
+    "2020년 Kate 프로젝트가 공개한 아이콘입니다. 제작자는 다른 앱의 아이콘으로 사용하지 않도록 요청했습니다.",
+    "CC BY-SA 4.0 · Tyson Tan의 원작을 변경 없이 표시합니다. CC BY-SA에 따라 사용 시 작가와 출처, 라이선스, 변경 여부를 표시하고 변경본은 동일 조건으로 공유하세요. 다른 앱의 아이콘으로 사용하지 마세요."
+   ],
+   "source_url": "https://kate-editor.org/post/2020/2020-01-25-new-kate-icon/",
+   "checked_at": "2026-12-13"
   }
  }
 }
