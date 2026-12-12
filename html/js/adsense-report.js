@@ -4,7 +4,8 @@ export const SCOPE='https://www.googleapis.com/auth/adsense.readonly';
 export const ACCOUNT='accounts/'+PUBLISHER.replace(/^ca-/,'');
 export const CLIENT=PUBLISHER;
 const API='https://adsense.googleapis.com/v2/';
-export const POSITIONS={guide:'가이드 하단',topics:'주제별 모음 하단',fonts:'폰트 상세 하단',logos:'로고 상세 하단',mascots:'캐릭터 상세 하단',side:'본문 PC 옆 여백',home:'메인 홈 PC 옆 여백',english:'영문 폰트 PC 옆 여백',multilingual:'다국어 폰트 PC 옆 여백'};
+import {FEED_KEYS,FEED_UNITS,feedDefaults} from './feed-settings.js?v=1';
+export const POSITIONS={...Object.fromEntries(FEED_KEYS.map(k=>[k,FEED_UNITS[k].label+' 인피드'])),guide:'가이드 하단',topics:'주제별 모음 하단',fonts:'폰트 상세 하단',logos:'로고 상세 하단',mascots:'캐릭터 상세 하단',side:'본문 PC 옆 여백',home:'메인 홈 PC 옆 여백',english:'영문 폰트 PC 옆 여백',multilingual:'다국어 폰트 PC 옆 여백'};
 const KEYS=['IMPRESSIONS','CLICKS','ESTIMATED_EARNINGS'];
 const DAY=86400000;
 export function isoDay(value) {
@@ -106,10 +107,10 @@ export function parseReport(report) {
 // Exact API reportingDimensionId -> saved slot, never a name/fuzzy match.
 export function positionMap(settings,units) {
   const owners=new Map();
-  for(const c of [settings.config,...(settings.history||[]).map(h=>h.config),copyDefaults()]) {
+  for(const {config:c,feed} of [settings,...(settings.history||[]),{config:copyDefaults(),feed:feedDefaults()}]) {
     for(const key of Object.keys(POSITIONS)) {
       if(['logos','mascots'].includes(key)&&!c?.placements?.[key]?.enabled)continue;
-      const slot=c?.placements?.[key]?.slot;if(!/^\d{10}$/.test(slot||''))continue;
+      const slot=(c?.placements?.[key]??feed?.placements?.[key])?.slot;if(!/^\d{10}$/.test(slot||''))continue;
       if(!owners.has(slot))owners.set(slot,new Set());owners.get(slot).add(key);
     }
   }

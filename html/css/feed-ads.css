@@ -1,0 +1,32 @@
+/* The Google unit owns its contents and height. Never crop its frame or put
+   interactive catalog controls on the advertising surface. */
+.ls-feed-card {
+  box-sizing:border-box;
+  min-width:0;
+  width:100%;
+  align-self:stretch;
+  display:flex;
+  flex-direction:column;
+  padding:12px;
+  gap:10px;
+  border-radius:16px;
+  background:var(--card,#fff);
+  box-shadow:var(--card-sh,0 1px 3px #15141215,0 5px 20px #1514120b);
+  cursor:default;
+}
+.ls-feed-card[hidden]{display:none!important}
+.ls-feed-card > small{
+  align-self:flex-start;
+  font:600 12px/18px system-ui,sans-serif;
+  padding:1px 7px;
+  color:#525751;
+  background:#f0f1ee;
+  border:1px solid #d9dcd7;
+  border-radius:5px;
+}
+.ls-feed-card .ls-feed-space{width:100%;min-width:0;margin-block:auto;background:white}
+.ls-feed-card:not([data-filled]) .ls-feed-space{min-height:210px}
+.ls-feed-card.ls-feed-wide{grid-column:1 / -1;width:min(100%,460px);justify-self:center}
+.brand-grid > .ls-feed-card{border-radius:8px;box-shadow:inset 0 0 0 1px #8885}
+:root[data-theme="dark"] .ls-feed-card{background:#1c1c19}
+:root[data-theme="dark"] .ls-feed-card > small{color:#eee;background:#383935;border-color:#595b54}

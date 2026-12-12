@@ -43,7 +43,7 @@ export function fallbackHtml(catalog, route, taxonomy) {
   return `<section class="static-fallback" id="main-content" tabindex="-1"><h1>LETSUM 로고·CI</h1><p>공공기관·기업·대학의 공식 로고와 사용 안내를 찾는 디렉터리입니다.</p><p>${escapeHtml(catalog.scope_note)}</p><ul>${records.map(record => `<li><h2>${escapeHtml(record.name)}</h2><p>${escapeHtml(record.summary)}</p>${officialLink(record.source_url, '공식 자료 보기')}</li>`).join('')}</ul></section>`;
 }
 
-export async function buildSite({ root = PROJECT_ROOT, srcRoot = root, output = path.join(root, 'dist'), baseUrl = null } = {}) {
+export async function buildSite({ root = PROJECT_ROOT, srcRoot = root, output = path.join(root, 'dist'), baseUrl = null, listingOnly = false } = {}) {
   // srcRoot: where src/ lives (the mascot directory reuses the logo app's source with its own data/).
   assertInside(root, output);
   const { catalog, sources, taxonomy } = await loadData(root);
@@ -66,7 +66,7 @@ export async function buildSite({ root = PROJECT_ROOT, srcRoot = root, output = 
     { file: 'review.html', route: '/review', title: '자료 검수 — LETSUM 로고', description: '공식 출처와 사용 안내의 로컬 검수 화면입니다.' },
     ...publicRecords.map(record => ({ file: `brands/${record.id}/index.html`, route: `/brand/${record.id}`, title: `${record.name} — LETSUM 로고`, description: record.summary }))
   ];
-  const rendered = pages.map(page => {
+  const rendered = (listingOnly ? pages.filter(p=>p.file==='index.html') : pages).map(page => {
     const canonicalTarget = baseUrl ? new URL(page.file === 'index.html' ? './' : page.file, baseUrl.endsWith('/') ? baseUrl : `${baseUrl}/`).href : null;
     const replacements = {
       '__TITLE__': escapeHtml(page.title), '__DESCRIPTION__': escapeHtml(page.description), '__STYLE__': css,
@@ -77,6 +77,7 @@ export async function buildSite({ root = PROJECT_ROOT, srcRoot = root, output = 
     let html = shell.replace(/__(?:TITLE|DESCRIPTION|STYLE|DATA|SCRIPT|FALLBACK|CANONICAL)__/g, key => replacements[key]);
     return { ...page, html };
   });
+  if (listingOnly) return { html_pages: rendered, public_records: publicRecords.length };
   await rm(output, { recursive: true, force: true });
   await mkdir(path.join(output, 'data'), { recursive: true });
   for (const page of rendered) {

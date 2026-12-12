@@ -1,6 +1,10 @@
-import {mountReports} from './admin-ad-reports.js?v=4732454dc3';
+import {mountReports} from './admin-ad-reports.js?v=e2535ed7cf';
 import {PUBLISHER, GROUPS, LISTING_GROUPS, LABELS, SIZES, copyDefaults, normalize, servingReason, eligible, sideMinWidth, dimensions, CONTENT_WIDTH, sideSettings, sideContentWidth, sideContentLeft, readAdPreference, adPrivacy, AD_PREFERENCE_KEY} from './ad-settings.js?v=7';
 
+import {FEED_KEYS,FEED_UNITS,feedDefaults,normalizeFeed} from './feed-settings.js?v=20d58d1bf3';
+function withFeed({feed,...config},fallback=feedDefaults()){
+  return {...normalize(config),feed:normalizeFeed(feed===undefined?fallback:feed)};
+}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const date=ms=>ms?new Intl.DateTimeFormat('ko-KR',{dateStyle:'medium',timeStyle:'medium',timeZone:'Asia/Seoul'}).format(ms)+' KST':'초기 배포 설정';
 const localTime=value=>value?new Date(Date.parse(value)+9*3600e3).toISOString().slice(0,16):'';
@@ -37,7 +41,20 @@ export async function mount(root, call) {
         <p class="note">승인·동의 메시지는 AdSense에서 확인한 사실을 기록하는 항목입니다. 여기서 체크해도 Google의 승인이나 동의 설정이 바뀌지는 않습니다.</p>
         <div class="aa-grid aa-three">${field('privacyEffectiveAt','개인정보 공지 시행 (한국 시간)','datetime-local','required')}${field('startsAt','시작 예약 (한국 시간, 비우면 즉시)','datetime-local')}${field('endsAt','종료 예약 (한국 시간, 비우면 계속)','datetime-local')}</div>
       </section>
-      <section class="aa-card"><h3>위치별 광고</h3><p class="note">가이드·주제별 모음·폰트·로고·캐릭터 상세에는 하단 1개와 PC 측면 1개, 한글·영문·다국어 목록에는 페이지별로 PC 측면 1개만 표시합니다. 검색·미리보기 영역과 분리됩니다. 폰트·로고·캐릭터 하단은 같은 광고 단위를 공유하며, 성과 화면에는 합산값으로 표시됩니다.</p>
+      <section class="aa-card" id="aaFeeds"><h3>인피드 광고</h3>
+        <p class="note">한글·영문·다국어·딩벳은 피드 보기, 로고·캐릭터는 카드 보기에 표시합니다. 검색과 필터를 적용한 뒤 보이는 콘텐츠만 셉니다. 광고 폭이 250px 미만이면 한 행을 사용합니다.</p>
+        <div class="aa-grid aa-three">
+          ${check('feed.enabled','인피드 전체 사용')}
+          ${field('feed.interval','광고 사이 콘텐츠 수','number','min="4" max="100" required')}
+          <p id="aaFeedExample" class="aa-hint" role="status"></p>
+        </div>
+        <div class="aa-placement-grid">${FEED_KEYS.map(k=>`<div class="aa-placement"><h4>${FEED_UNITS[k].label}</h4>
+          <div class="aa-checks">${check('feed.placements.'+k+'.enabled','사용')}${check('feed.placements.'+k+'.desktop','PC')}${check('feed.placements.'+k+'.mobile','모바일')}</div>
+          ${field('feed.placements.'+k+'.slot','인피드 광고 단위 ID','text','inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required')}
+        </div>`).join('')}</div>
+        <p class="note">상단 이미지 템플릿과 동일한 레이아웃 키로 발급된 인피드 단위만 사용하세요. 여러 메뉴가 ID를 공유하면 실적이 합산됩니다. 전체 광고 중지와 기기별 개인정보 설정이 우선합니다.</p>
+      </section>
+      <section class="aa-card"><h3>위치별 광고</h3><p class="note">가이드·주제별 모음·폰트·로고·캐릭터 상세에는 하단 1개와 PC 측면 1개, 한글·영문·다국어 목록에는 페이지별로 PC 측면 1개를 추가할 수 있습니다. 검색·미리보기 영역과 분리됩니다. 폰트·로고·캐릭터 하단은 같은 광고 단위를 공유하며, 성과 화면에는 합산값으로 표시됩니다.</p>
         <div class="aa-placement-grid">${GROUPS.map(k=>`<div class="aa-placement"><h4>${LABELS[k]}</h4><div class="aa-checks">${check('placements.'+k+'.enabled','사용')}</div>${field('placements.'+k+'.slot','광고 단위 ID','text','inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required')}<div class="aa-checks">${check('placements.'+k+'.desktop','PC (800px 이상)')}${check('placements.'+k+'.mobile','모바일·태블릿')}</div></div>`).join('')}</div>
       </section>
       <section class="aa-card"><h3>PC 옆 여백</h3><div class="aa-checks">${check('placements.side.enabled','측면 광고 사용')}${GROUPS.map(k=>check('placements.side.'+k,{guide:'가이드',topics:'주제 모음',fonts:'폰트 상세',logos:'로고 상세',mascots:'캐릭터 상세'}[k])).join('')}</div>
@@ -77,14 +94,14 @@ export async function mount(root, call) {
   let saved=null,revision=null,history=[],busy=false;
   const message=(text,error=false)=>{$('#aaMessage').textContent=text;$('#aaMessage').classList.toggle('error',error);};
   function readForm() {
-    const c=copyDefaults();
+    const c={...copyDefaults(),feed:feedDefaults()};
     for(const el of controls) {
       let value=el.type==='checkbox'?el.checked:el.type==='number'?Number(el.value):el.value;
       if(el.type==='datetime-local') value=iso(el.value);
       if(el.name==='excludedPaths') value=value.split(/\r?\n/).map(s=>s.trim()).filter(Boolean);
       set(c,el.name,value);
     }
-    return normalize(c);
+    return withFeed(c);
   }
   function fill(c) {
     for(const el of controls) {
@@ -103,7 +120,9 @@ export async function mount(root, call) {
   function preview() {
     $('#aaDirty').textContent=differs()?'저장하지 않은 변경 있음':'저장된 설정';
     try {
-      const c=readForm(),group=$('#aaPreviewGroup').value,width=Number($('#aaPreviewWidth').value);
+      const c=readForm(), n=c.feed.interval;
+      $('#aaFeedExample').textContent=servingReason(c)||(!c.feed.enabled?'인피드 중지':n+'·'+(2*n)+'·'+(3*n)+'번째 콘텐츠 뒤에 광고 한 칸');
+      const group=$('#aaPreviewGroup').value,width=Number($('#aaPreviewWidth').value);
       $('#aaSafeWidth').textContent=`현재 크기에 필요한 최소 폭: 가이드 ${sideMinWidth(c,'guide')}px · 폰트 상세 ${sideMinWidth(c,'fonts')}px · 주제 모음 ${sideMinWidth(c,'topics')}px${['logos','mascots',...LISTING_GROUPS].map(k=>' · '+LABELS[k].replace(' 하단','')+' '+sideMinWidth(c,k)+'px').join('')}`;
       const example={home:'/',english:'/en/',multilingual:'/multilingual/',guide:'/guide.html',topics:'/topics/commercial-free-korean-fonts.html',fonts:'/font/noto-serif-kr.html',logos:'/logos/brands/adobe-brand/',mascots:'/mascots/brands/mm-linefriends/'}[group];
       const side=eligible(c,group,'side',example,width),bottom=eligible(c,group,'bottom',example,width),reason=servingReason(c);
@@ -118,7 +137,7 @@ export async function mount(root, call) {
     }catch(e) {$('#aaPreviewText').textContent=e.message;}
   }
   function accept(data) {
-    saved=normalize(data.config);revision=data.revision;history=data.history||[];
+    saved=withFeed({...data.config,feed:data.feed});revision=data.revision;history=data.history||[];
     $('#aaStatus').textContent=servingReason(saved)||'운영 중';
     $('#aaUpdated').textContent='마지막 저장: '+date(data.updated);
     $('#aaHistory').innerHTML=history.length?history.map((h,i)=>`<div class="aa-history-row"><span>${esc(date(h.updated))} · ${esc(servingReason(h.config)||'광고 사용')}</span><button type="button" class="btn sm" data-restore="${i}">이 설정 불러오기</button></div>`).join(''):'<p class="note">아직 이전 설정이 없습니다.</p>';
@@ -134,7 +153,8 @@ export async function mount(root, call) {
     if(busy||!saved)return;
     lock(true);message('서버에 저장 중…');
     try {
-      const data=await call('ad-settings',{config:c,expectedRevision:revision});
+      const {feed,...config}=c;
+      const data=await call('ad-settings',{config,feed,expectedRevision:revision});
       accept(data);message(stop?'전체 중지를 저장했습니다. 새로 열거나 새로고침한 페이지부터 광고 요청을 중지합니다.':'저장 완료. 새로 열거나 새로고침한 페이지부터 적용됩니다.');
       root.dispatchEvent(new CustomEvent('letsum:ad-settings-saved'));
     }catch(e){message('저장 확인 실패: '+e.message+' 저장 설정을 다시 불러와 반영 여부를 확인해 주세요.',true);}finally{lock(false);}
@@ -147,18 +167,18 @@ export async function mount(root, call) {
     if(!window.confirm('저장된 배치 설정을 유지하고 광고 전체를 중지할까요? 중지 상태는 바로 저장됩니다.'))return;
     save({...saved,enabled:false},true);
   });
-  $('#aaDefaults').addEventListener('click',()=>{if(differs()&&!window.confirm('편집값을 초기 배치 설정으로 바꿀까요?'))return;fill(normalize(copyDefaults()));message('초기 배치를 편집값으로 불러왔습니다. 확인 후 저장해 주세요.');});
+  $('#aaDefaults').addEventListener('click',()=>{if(differs()&&!window.confirm('편집값을 초기 배치 설정으로 바꿀까요?'))return;fill(withFeed(copyDefaults()));message('초기 배치를 편집값으로 불러왔습니다. 확인 후 저장해 주세요.');});
   $('#aaHistory').addEventListener('click',e=>{
     const b=e.target.closest('[data-restore]');if(!b||busy)return;
     if(differs()&&!window.confirm('현재 편집값을 선택한 이력으로 바꿀까요?'))return;
-    try{fill(normalize(history[Number(b.dataset.restore)].config));message('이전 설정을 편집값으로 불러왔습니다. 확인 후 저장해 주세요.');}catch(x){message(x.message,true);}
+    try{const old=history[Number(b.dataset.restore)];fill(withFeed({...old.config,feed:old.feed},saved.feed));message('이전 설정을 편집값으로 불러왔습니다. 확인 후 저장해 주세요.');}catch(x){message(x.message,true);}
   });
   $('#aaExport').addEventListener('click',()=>{
     try{const c=readForm(),url=URL.createObjectURL(new Blob([JSON.stringify(c,null,2)],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='letsum-ad-settings-'+new Date(Date.now()+9*3600e3).toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}catch(e){message(e.message,true);}
   });
   $('#aaImport').addEventListener('change',async e=>{
     const file=e.target.files[0];if(!file)return;
-    try{if(file.size>64000)throw new Error('설정 파일은 64KB 이하여야 합니다.');const c=normalize(JSON.parse(await file.text()));if(differs()&&!window.confirm('현재 편집값을 가져온 설정으로 바꿀까요?'))return;fill(c);message('설정을 가져왔습니다. 미리보기 확인 후 저장해 주세요.');}catch(x){message('가져오기 실패: '+x.message,true);}finally{e.target.value='';}
+    try{if(file.size>64000)throw new Error('설정 파일은 64KB 이하여야 합니다.');const c=withFeed(JSON.parse(await file.text()),saved.feed);if(differs()&&!window.confirm('현재 편집값을 가져온 설정으로 바꿀까요?'))return;fill(c);message('설정을 가져왔습니다. 미리보기 확인 후 저장해 주세요.');}catch(x){message('가져오기 실패: '+x.message,true);}finally{e.target.value='';}
   });
   window.addEventListener('beforeunload',e=>{if(saved&&differs()){e.preventDefault();e.returnValue='';}});
   await reload();

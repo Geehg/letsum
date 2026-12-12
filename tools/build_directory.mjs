@@ -13,7 +13,8 @@ const {project,srcRoot=path.join(root,'logo-app'),base,out,label,menuLabel,right
 // Every swap must match somewhere (a renamed string in the app fails the build instead of silently showing logo text).
 const used=new Set();
 function applySwaps(text,where,optional=false){for(const [i,[from,to]] of swaps.entries()){const next=text.split(from).join(to);if(next!==text)used.add(i);text=next;}return text;}
-const result=await buildSite({root:project,srcRoot,baseUrl:`https://letsum.app${base}`});
+const listingOnly=process.argv.includes('--listing-only');
+const result=await buildSite({root:project,srcRoot,listingOnly,baseUrl:`https://letsum.app${base}`});
 await fs.mkdir(out,{recursive:true});
 const shared=new Map();
 function asset(text,extension){const name=`shared-${createHash('sha256').update(text).digest('hex').slice(0,12)}.${extension}`;shared.set(name,text);return base+name;}
@@ -81,9 +82,11 @@ const noindexIds=new Set();
 // descriptions file (mascots) keep every auto-surveyed record out of search results.
 const described=d=>Boolean(d)&&d.lead.length+d.body.join('').length>=150;
 for(const r of JSON.parse(await fs.readFile(path.join(project,'data/catalog.json'),'utf8')).records)if(r.review.status==='needs-review'&&!described(descriptions?.[r.id]))noindexIds.add(r.id);
+// Listing changes can ship without rewriting every static detail URL.
 for(const page of result.html_pages){
+ if(listingOnly&&page.file!=='index.html')continue;
  if(page.route==='/review')continue;
- let html=await fs.readFile(path.join(project,'dist',page.file),'utf8'),bootSrc='',appSrc='';
+ let html=page.html??await fs.readFile(path.join(project,'dist',page.file),'utf8'),bootSrc='',appSrc='';
  html=html.split(`https://letsum.app${base}brands/`).map((part,i)=>i?part.replace(/^([^"]+\/)index.html/,'$1'):part).join(`https://letsum.app${base}brands/`);
  html=html.replace(/\s*<meta name="color-scheme" content="light">/,'');
  html=swap(html,/<style>([\s\S]*?)<\/style>/,(_,css)=>`${siteHead}\n<link rel="stylesheet" href="${asset(scopedCss(css),'css')}">`,'inline style');
@@ -122,8 +125,8 @@ for(const page of result.html_pages){
 const unused=swaps.filter((_,i)=>!used.has(i)).map(([from])=>from);if(unused.length)throw new Error(`build_directory(${base}): swap text not found: ${unused.join(' | ')}`);
 for(const [name,text] of shared)await fs.writeFile(path.join(out,name),text);
 // Retain previously published hashed assets for cached HTML during subsequent deployments.
-await fs.rm(path.join(out,'review.html'),{force:true});
-adBuilder.build(path.join(root,'../html'),result.html_pages.filter(p=>p.route.startsWith('/brand/')).map(p=>base.slice(1)+p.file));
+if(!listingOnly)await fs.rm(path.join(out,'review.html'),{force:true});
+adBuilder.build(path.join(root,'../html'),result.html_pages.filter(p=>p.file==='index.html'||(!listingOnly&&p.route.startsWith('/brand/'))).map(p=>base.slice(1)+p.file));
 console.log(`${label}: ${result.public_records} records, ${shared.size} shared assets`);
 return result;
 }

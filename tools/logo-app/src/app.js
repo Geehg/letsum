@@ -269,7 +269,25 @@ import { renderReview, bindReview } from './review.js';
     ${`<section class="contribute-banner"><div><span class="eyebrow">BUILD THE DIRECTORY</span><h2>아직 찾는 로고가 없나요?</h2><p>공식 링크를 문의 폼으로 보내주시면 확인 후 반영하겠습니다.</p></div><a class="button dark" href="/contact.html">링크 제보 작성 ${icon('right', 18)}</a></section>`}</div>`;
     // Keep an opt-in feature (including its live iframe) mounted when only the list filters change.
     const feature = app.firstElementChild?.querySelector(':scope > [data-directory-feature]');
-    if (feature) {
+    const grid = app.querySelector('.results-section > .brand-grid:not(.list-view)');
+    if (grid?.replaceFeedCards && f.view === 'grid' && records.length) {
+      // Retain both the live ad frames and the optional character feature.
+      const next = document.createElement('template');
+      next.innerHTML = directoryHTML;
+      const page = app.firstElementChild, fresh = next.content.firstElementChild;
+      const results = grid.parentElement, incoming = fresh.querySelector('.results-section');
+      function updateAround(parent, kept, newParent, marker, fixed) {
+        for (const node of Array.from(parent.childNodes)) if(node!==kept && node!==fixed)node.remove();
+        while (marker.previousSibling) kept.before(newParent.firstChild);
+        marker.remove();
+        kept.after(...newParent.childNodes);
+      }
+      if (feature) fresh.firstElementChild.remove();
+      const newGrid = incoming.querySelector('.brand-grid');
+      grid.replaceFeedCards(newGrid);
+      updateAround(results,grid,incoming,newGrid);
+      updateAround(page,results,fresh,incoming,feature);
+    } else if (feature) {
       const next = document.createElement('template');
       next.innerHTML = directoryHTML;
       const sections = Array.from(next.content.firstElementChild.children).slice(1);

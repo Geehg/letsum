@@ -1384,7 +1384,9 @@
       if (restore && restore.sig === sig) { shownN = Math.max(STEP, restore.n | 0); const y = restore.y; restore = null; setTimeout(() => scrollTo(0, y), 60); }
     }
     if (!append) { disposeCarousels(); resetFaceObservers(); renderedN = 0; }
-    const mount = append ? document.createElement('div') : host;
+    const retained = !append && list.length && state.view === 'feed' && host.querySelector(':scope > .igrid');
+    const keep = typeof retained?.replaceFeedCards === 'function';
+    let mount = append || keep ? document.createElement('div') : host;
     const start = append ? renderedN : 0;
     const part = list.slice(start, shownN);
     const more = list.length > shownN ? `<div class="more-sentinel" id="moreSentinel"><button class="btn ghost" id="moreBtn">더 보기 <small>${shownN} / ${list.length}종</small></button>${shownN >= AUTO_MAX ? `<p class="more-help">찾는 폰트가 따로 있나요? <button class="linklike" data-more="wiz">용도로 고르기</button> · <button class="linklike" data-more="filter">필터로 좁히기</button> · <button class="linklike" data-more="search">이름으로 검색</button></p>` : ""}</div>` : "";
@@ -1403,6 +1405,15 @@
     else mount.innerHTML = `<div class="ctxgrid">${part.map(ctxHTML).join("")}</div>` + more;
     if (hitBar && !append) mount.insertAdjacentHTML("afterbegin", hitBar);
     if (assist && list.length) mount.insertAdjacentHTML("afterbegin", assist);
+    if (keep) {
+      const fresh = mount.querySelector(':scope > .igrid');
+      for (const node of Array.from(host.childNodes)) if (node !== retained) node.remove();
+      while (fresh.previousSibling) retained.before(mount.firstChild);
+      retained.replaceFeedCards(fresh);
+      fresh.remove();
+      host.append(...mount.childNodes);
+      mount = host;
+    }
     if (assist) mount.querySelectorAll("[data-sq]").forEach((b) => b.addEventListener("click", () => { $("#qTop").value = b.dataset.sq; state.q = b.dataset.sq; render(); }));
     if (!append) renderActive(); bind(mount); observeFaces(mount);
     if (state.view === "feed") bindFeed(mount);

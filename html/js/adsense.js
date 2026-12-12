@@ -4,24 +4,53 @@ const SLOP=1; // CSS px tolerance for subpixel layout
 
 // Only explicit, build-approved pages contain these inert placements.
 export async function initAds({document=globalThis.document, window=globalThis.window, location=globalThis.location, navigator=globalThis.navigator, fetch=globalThis.fetch}={}) {
-  if (!document || location.hostname !== 'letsum.app' || location.search || location.hash) return;
+  if (!document || location.hostname !== 'letsum.app') return;
+  const key=document.querySelector('script[data-ls-feed]')?.dataset?.lsFeed;
+  const plainURL=!location.search&&!location.hash;
+  if(!plainURL&&!key)return;
   const privacy=adPrivacy(navigator,readAdPreference(window));
   if(privacy.blocked) return;
   const placements=Array.from(document.querySelectorAll('.ls-ad[data-page-group]'));
-  if (!placements.length) return;
-  let config;
+  if (!placements.length&&!key) return;
+  let config,feed;
   const controller=new AbortController(), timeout=setTimeout(()=>controller.abort(),8000);
   try {
     const response=await fetch('/api/ad-settings',{cache:'no-store',credentials:'same-origin',signal:controller.signal});
     if(!response.ok) return;
-    config=normalize((await response.json()).config);
+    const data=await response.json();config=normalize(data.config);feed=data.feed;
   } catch (_) { return; } // Fail closed: an unavailable/invalid setting never enables an ad.
   finally { clearTimeout(timeout); }
+  let scriptStarted=false,failed=false,loaded=false;
+  const onFailure=new Set();
+  function request(collapse){
+    if(failed){collapse?.();return;}
+    if(collapse&&!loaded)onFailure.add(collapse);
+    if(!scriptStarted) {
+      scriptStarted=true;
+      if(privacy.nonPersonalized) (window.adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=1;
+      const script=document.createElement('script');script.async=true;script.crossOrigin='anonymous';
+      script.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+config.publisher;
+      // Google's published CMP handles applicable consent. No homemade consent bypass.
+      script.addEventListener?.('error',()=>{
+        failed=true;
+        for(const collapse of onFailure)collapse();
+        onFailure.clear();
+      });
+      script.addEventListener?.('load',()=>{loaded=true;onFailure.clear();});
+      document.head.appendChild(script);
+    }
+    (window.adsbygoogle=window.adsbygoogle||[]).push({});
+  }
+  if(key&&feed&&window.IntersectionObserver&&window.ResizeObserver){
+    import('./feed-ads.js?v=1').then(({mountFeed})=>mountFeed({key,config,feed,request}))
+      .catch(()=>{/* Feed failures must not disable the existing banners. */});
+  }
+  if(!placements.length||!plainURL)return;
   const group=placements[0].dataset.pageGroup;
   if(!PAGE_GROUPS.includes(group)) return;
   const style=document.createElement('style');
   style.textContent=layoutCSS(config,group);document.head.appendChild(style);
-  const started=new Set();let scriptStarted=false;
+  const started=new Set();
   const isSide=p=>p.classList.contains('ls-ad--rail');
   const listing=LISTING_GROUPS.includes(group);
   function listingRailOccupied() {
@@ -68,15 +97,7 @@ export async function initAds({document=globalThis.document, window=globalThis.w
     unit.dataset.adClient=config.publisher;
     unit.dataset.adSlot=config.placements[listing?group:isSide(p)?'side':group].slot;
     template.replaceWith(unit);started.add(p);
-    if(!scriptStarted) {
-      scriptStarted=true;
-      if(privacy.nonPersonalized) (window.adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=1;
-      const script=document.createElement('script');script.async=true;script.crossOrigin='anonymous';
-      script.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+config.publisher;
-      // Google's published CMP handles applicable consent. No homemade consent bypass.
-      document.head.appendChild(script);
-    }
-    (window.adsbygoogle=window.adsbygoogle||[]).push({});
+    request();
   }
   visibility();
   if('IntersectionObserver' in window) {

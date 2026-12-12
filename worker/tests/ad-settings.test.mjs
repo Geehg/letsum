@@ -177,3 +177,19 @@ test('directory rails use one safe gutter without narrowing content, on either s
   s.minArticle=2100;assert.equal(sideMinWidth(c,group),2100);
  }
 });
+
+test('feed controls survive legacy writes and share the banner revision and history',async t=>{
+  const {read,request,post}=setup(t);
+  const {config,feed}=await(await request('/api/ad-settings')).json();
+  assert.equal(feed.interval,8);
+  assert.equal(Object.keys(feed.placements).length,6);
+  const save=()=>request('/api/admin/ad-settings',{method:'POST',headers:{origin,'content-type':'application/json',authorization:'Bearer '+key},body:JSON.stringify({config,feed,expectedRevision:0})});
+  feed.interval=2;assert.equal((await save()).status,400);
+  feed.interval=12;feed.placements.feedLogos.desktop=1;assert.equal((await save()).status,400);
+  feed.placements.feedLogos.desktop=false;
+  const saved=await(await save()).json();assert.deepEqual(saved.feed,feed);
+  assert.equal(saved.history[0].feed.interval,8);
+  assert.equal((await save()).status,409);
+  assert.equal((await post(config,saved.revision)).status,200);
+  assert.deepEqual((await(await read()).json()).feed,feed);
+});

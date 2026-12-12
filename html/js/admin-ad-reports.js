@@ -1,6 +1,6 @@
-import {SCOPE,POSITIONS,dateRange,validateRange,previousRange,reportURL,googleJSON,loadMetadata,parseReport,positionMap,aggregate,toCSV} from './adsense-report.js?v=41d610ed7a';
-import {observationRequest,buildObservation} from './ad-observation.js?v=b39a1d273b';
-import {mountObservation} from './admin-ad-observation.js?v=41aa148c9c';
+import {SCOPE,POSITIONS,dateRange,validateRange,previousRange,reportURL,googleJSON,loadMetadata,parseReport,positionMap,aggregate,toCSV} from './adsense-report.js?v=0d74099366';
+import {observationRequest,buildObservation} from './ad-observation.js?v=d3ccc23e40';
+import {mountObservation} from './admin-ad-observation.js?v=1717671b3c';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const count=n=>new Intl.NumberFormat('ko-KR').format(n);
 const percent=n=>n===null?'—':new Intl.NumberFormat('ko-KR',{style:'percent',maximumFractionDigits:2}).format(n);
@@ -67,7 +67,7 @@ export async function mountReports(root,call) {
     $('#arComparison').textContent=`직전 동일 기간 비교: ${prior.start} ~ ${prior.end}${compareError?' · 비교 자료 조회 실패: '+compareError:''}`;
     $('#arMeta').textContent=`${range.start} ~ ${range.end} · ${metadata.timeZone} · 통화 ${currency} · 최근 집계 행 ${current.latestDay||'없음'} · 조회 ${time(fetched)}${cached?' · 5분 이내 조회 결과':''}`;
     $('#arRows').innerHTML=current.groups.map(g=>{
-      const configured=settings.config.placements[g.key];
+      const configured=settings.config.placements[g.key]??settings.feed?.placements?.[g.key];
       const unitText=g.units.length?g.units.map(u=>`${u.slot||u.id}${u.name?' · '+u.name:''}`).join(' / '):configured?.slot||'';
       const cells=g.records?[count(g.impressions),count(g.clicks),percent(g.ctr),money(g.earnings,currency),g.rpm===null?'—':money(g.rpm,currency)]:Array(5).fill('—');
       return `<tr><th scope="row">${esc(g.label)}<small>${esc(unitText)}</small>${!g.records?'<small>집계 행 없음</small>':''}</th>${cells.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`;

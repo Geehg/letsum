@@ -14,7 +14,9 @@ assert(!canServe({...config, privacyEffectiveAt:'unknown'}, now));
 
 // Validate every emitted placement, including all unrelated pages, and keep the three bottom slots intact.
 const listing={'index.html':['home','1031974978'],'en/index.html':['english','3038804174'],'multilingual/index.html':['multilingual','6885890708']};
-const active = [];
+const feeds={'index.html':'feedHome','en/index.html':'feedEnglish','multilingual/index.html':'feedMultilingual',
+  'dingbat/index.html':'feedDingbat','logos/index.html':'feedLogos','mascots/index.html':'feedMascots'};
+const active = [],feedPages=[];
 const directoryFiles=new Set(['logos','mascots'].flatMap(k=>JSON.parse(fs.readFileSync(path.join(root,'tools',k==='logos'?'logo-app':'mascot-app','dist/build-report.json'))).html_pages.filter(p=>p.route.startsWith('/brand/')).map(p=>k+'/'+p.file)));
 function checkDir(dir) {
   for (const entry of fs.readdirSync(dir, {withFileTypes:true})) {
@@ -26,6 +28,14 @@ function checkDir(dir) {
     const directory=directoryFiles.has(name);
     const expected = directory?['5771110425','4846262752']:[config.sidePlacements?.[name], config.placements[name]].filter(Boolean);
     assert.deepEqual(slots, expected, name);
+    const markers=[...source.matchAll(/data-ls-feed="([^"]+)"/g)].map(m=>m[1]);
+    assert.deepEqual(markers,feeds[name]?[feeds[name]]:[],name);
+    if(feeds[name]){
+      feedPages.push(name);
+      assert.equal((source.match(/src="\/js\/adsense.js/g)||[]).length,1,name);
+      assert(source.includes('/css/feed-ads.css?'),name);
+      if(!expected.length)continue;
+    }
     if (!expected.length) {assert(!/\/(?:js|css)\/adsense\.(?:js|css)/.test(source),name+' unexpected ad asset');continue;}
     active.push(name);
     const bottom = source.indexOf('class="ls-ad ls-ad--bottom"');
@@ -46,6 +56,7 @@ function checkDir(dir) {
   }
 }
 checkDir(html);
+assert.equal(feedPages.length,6);
 assert.equal(active.filter(n=>! /^(logos|mascots)\//.test(n)).length, Object.keys(config.placements).length+3);
 for (const name of Object.keys(config.sidePlacements || {})) assert(listing[name]||config.placements[name], name);
 

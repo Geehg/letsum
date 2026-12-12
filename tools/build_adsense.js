@@ -15,6 +15,8 @@ function build(root, files) {
   if (!/^ca-pub-\d{16}$/.test(c.publisher)) throw new Error('Invalid AdSense publisher');
   if (c.adsEnabled && !canServe(c)) throw new Error('Approval, CMP and privacy notice gates must be complete before ads');
   const hash = crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'js/adsense.js'))).update(fs.readFileSync(path.join(root,'css/adsense.css'))).update(fs.readFileSync(path.join(root,'js/ad-settings.js'))).digest('hex').slice(0,10);
+  const feeds={'index.html':'feedHome','en/index.html':'feedEnglish','dingbat/index.html':'feedDingbat',
+    'multilingual/index.html':'feedMultilingual','logos/index.html':'feedLogos','mascots/index.html':'feedMascots'};
   for (const name of files) {
     const file = path.join(root,name); if (!fs.existsSync(file)) continue;
     let s = fs.readFileSync(file,'utf8').replace(/<!--ADSENSE-->[\s\S]*?<!--\/ADSENSE-->/g,'');
@@ -23,14 +25,17 @@ function build(root, files) {
     const slot = c.placements[name] || (directory ? '4846262752' : null), sideSlot = (c.sidePlacements || {})[name] || (directory ? '5771110425' : null);
     const listing = {'index.html':'home','en/index.html':'english','multilingual/index.html':'multilingual'}[name];
     if (sideSlot && !listing && !directory && (!slot || !(name === 'guide.html' || /^(font|topics)\/[a-z0-9-]+\.html$/.test(name)))) throw new Error('Side placement requires an approved editorial page: ' + name);
-    if (canServe(c) && (slot || (listing && sideSlot))) {
+    const feed=feeds[name];
+    if (canServe(c) && (feed || slot || (listing && sideSlot))) {
       const group = directory || listing || ( name === 'guide.html' ? 'guide' : name.startsWith('topics/') ? 'topics' : 'fonts');
-      s = s.replace('</head>', `<!--ADSENSE--><link rel="stylesheet" href="/css/adsense.css?v=${hash}"><style>.ls-ad[hidden]{display:none!important}</style><script type="module" src="/js/adsense.js?v=${hash}"></script><!--/ADSENSE--></head>`);
-      if (listing) {
+      const extra=feed?'<link rel="stylesheet" href="/css/feed-ads.css?v=1">':'';
+      const attr=feed?' data-ls-feed="'+feed+'"':'';
+      s = s.replace('</head>', `<!--ADSENSE--><link rel="stylesheet" href="/css/adsense.css?v=${hash}">${extra}<style>.ls-ad[hidden]{display:none!important}</style><script type="module" src="/js/adsense.js?v=${hash}"${attr}></script><!--/ADSENSE--></head>`);
+      if (listing && sideSlot) {
         const anchor=group==='multilingual'?'<section class="wrap ml-directory" aria-label="다국어 폰트 찾기">':'<div class="wrap body">';
         if(!s.includes(anchor)) throw new Error('Listing ad requires the font-list wrapper');
         s=s.replace(anchor,anchor+placement(c.publisher,sideSlot,'rail',group));
-      } else {
+      } else if (slot) {
         if (sideSlot) s = s.replace(/<main\b[^>]*>/, opening => opening + placement(c.publisher, sideSlot, 'rail', group));
         s = s.replace('</main>', placement(c.publisher, slot, 'bottom', group) + '</main>');
       }

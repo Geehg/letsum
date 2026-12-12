@@ -193,7 +193,7 @@ if os.path.exists(DB_DATA):
 
 # 사이트 스크립트 문법 검사(html/js/*.js) — 문법 오류가 있으면 그 페이지 전체가 멈추므로 커밋을 막는다
 JSDIR = os.path.join(ROOT, "html", "js")
-jsc = "const fs=require('fs'),path=require('path'),vm=require('vm');const modules=new Set(['ad-settings.js','adsense.js','admin-ads.js','adsense-report.js','admin-ad-reports.js','ad-observation.js','admin-ad-observation.js']),bad=[];for(const f of process.argv.slice(1)){try{const source=fs.readFileSync(f,'utf8');if(modules.has(path.basename(f)))new vm.SourceTextModule(source,{identifier:f});else new Function(source)}catch(e){bad.push(path.basename(f)+': '+e.message)}}process.stdout.write(JSON.stringify(bad))"
+jsc = "const fs=require('fs'),path=require('path'),vm=require('vm');const modules=new Set(['ad-settings.js','feed-settings.js','feed-ads.js','adsense.js','admin-ads.js','adsense-report.js','admin-ad-reports.js','ad-observation.js','admin-ad-observation.js']),bad=[];for(const f of process.argv.slice(1)){try{const source=fs.readFileSync(f,'utf8');if(modules.has(path.basename(f)))new vm.SourceTextModule(source,{identifier:f});else new Function(source)}catch(e){bad.push(path.basename(f)+': '+e.message)}}process.stdout.write(JSON.stringify(bad))"
 try:
     for b in json.loads(subprocess.run(["node", "--experimental-vm-modules", "-e", jsc] + sorted(os.path.join(JSDIR, f) for f in os.listdir(JSDIR) if f.endswith(".js")), capture_output=True, text=True, check=True).stdout):
         err("스크립트 문법 오류 — " + b)
