@@ -4465,5 +4465,13 @@
   },
   "source": "Sancreek 1.100 공식 WOFF2 원본",
   "license": "https://raw.githubusercontent.com/googlefonts/sancreek/6a26130542b916d49c5ed3e06ec5edfe68743d8a/OFL.txt"
+ },
+ "e-clicker-script": {
+  "page": "https://fonts.google.com/specimen/Clicker+Script",
+  "files": {
+   "400": "https://fonts.gstatic.com/s/clickerscript/v14/raxkHiKPvt8CMH6ZWP8PdlEq71rf0Tu2Krfu.woff2"
+  },
+  "source": "Google Fonts 공식 웹폰트(라틴 구간)",
+  "license": "https://github.com/google/fonts/blob/main/ofl/clickerscript/OFL.txt"
  }
 }

@@ -11193,5 +11193,23 @@
   "page": "https://www.kogl.or.kr/recommend/recommendDivView.do?recommendIdx=178171&division=font",
   "checked": "2026-12-13",
   "evidence": "화성시문화관광재단이 공공누리 제0유형으로 공개했습니다. 출처 표시 의무 없이 상업적 이용, 변경, 재배포가 가능합니다. 공식 ZIP의 .ttf와 .otf는 모두 TrueType 윤곽을 사용하며 한글 2,780자의 획이 같습니다. 내부 저작권 표기는 송산도서관, 버전은 1.00이며, 파일에 무단 복제·변경·배포·재판매 금지와 문서 삽입 시 미리보기·인쇄 설정이 있습니다."
+ },
+ "e-clicker-script": {
+  "license": "OFL",
+  "page": "https://github.com/google/fonts/blob/main/ofl/clickerscript/OFL.txt",
+  "checked": "2026-12-13",
+  "evidence": "Google Fonts METADATA.pb, TTF, 공식 웹폰트와 OFL.txt의 라이선스 일치. 고정 버전의 TTF·OFL·FONTLOG는 현행 저장소와 동일. 공식 웹폰트 그대로 사용. 원본은 SIL OFL 1.1로 상업용 제작물에 쓸 수 있습니다. 글꼴만 따로 판매할 수 없습니다. 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 예약 이름이 글꼴 내부에는 Clicker Script, 동봉 OFL.txt에는 Mouse Memoirs로 다르게 적혀 있습니다. 수정본에는 두 이름을 모두 피하세요."
+ },
+ "k-intendard": {
+  "license": "코딩 글꼴과 아이콘 이용조건",
+  "page": "https://github.com/cmygray/intendard/blob/v0.1.0/LICENSE",
+  "checked": "2026-12-13",
+  "evidence": "공식 v0.1.0 ZIP 해시 및 LICENSE 대조, TTF 8개 검사. 한글 11,172자. 일반 글자 견본만 사용. 아이콘별 확인 자료 https://github.com/ryanoasis/nerd-fonts/blob/v3.4.0/license-audit.md 일반 글자는 SIL OFL 1.1에 따라 상업용 인쇄물·영상·로고·포장에 쓸 수 있습니다. Nerd Fonts 아이콘과 상표는 이 안내에서 제외합니다. 아이콘마다 출처 표시 등 별도 조건을 확인하세요. 파일 단독 판매는 금지됩니다. 수정·재배포 시 저작권 고지와 OFL 전문을 포함하고 수정본에는 예약 이름(Intel, Intel One Mono, Pretendard, Jetendard)을 쓰지 마세요."
+ },
+ "k-caskoding": {
+  "license": "코딩 글꼴과 아이콘 이용조건",
+  "page": "https://github.com/kimmojae/caskoding/blob/0c75bf437249a46a2d319824bbde3210c8539456/LICENSE",
+  "checked": "2026-12-13",
+  "evidence": "제작자 소스 0c75bf437249a46a2d319824bbde3210c8539456 및 고정한 원본 2종 해시 검증 후 TTF 4개 빌드 검사. 완성 파일 배포 없음. 한글 11,172자. 일반 글자 견본만 사용. 아이콘별 확인 자료 https://github.com/ryanoasis/nerd-fonts/blob/v3.5.1/license-audit.md 일반 글자는 SIL OFL 1.1에 따라 상업용 인쇄물·영상·로고·포장에 쓸 수 있습니다. Nerd Fonts 아이콘과 상표는 이 안내에서 제외합니다. 아이콘마다 출처 표시 등 별도 조건을 확인하세요. 파일 단독 판매는 금지됩니다. 수정·재배포 시 저작권 고지와 OFL 전문을 포함하고 수정본에는 예약 이름(Cascadia Code, D2Coding)을 쓰지 마세요."
  }
 }

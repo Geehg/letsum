@@ -1427,5 +1427,19 @@
   "문서 삽입 제한": "Document embedding limits",
   "문서에 삽입한 글꼴은 파일 설정상 미리보기와 인쇄용으로만 쓸 수 있습니다.": "Embedded fonts are limited to preview and print by the font file settings.",
   "출처와 OFL 동봉": "Include attribution and OFL",
-  "국립공원공단 꼬미의 출처와 저작권 고지, OFL 전문을 함께 제공하세요. 수정본도 OFL로 배포하고 예약 이름을 피하세요.": "Credit KNPS Kkomi and include copyright notices and the full OFL. Distribute modified versions under the OFL and avoid reserved names."
+  "국립공원공단 꼬미의 출처와 저작권 고지, OFL 전문을 함께 제공하세요. 수정본도 OFL로 배포하고 예약 이름을 피하세요.": "Credit KNPS Kkomi and include copyright notices and the full OFL. Distribute modified versions under the OFL and avoid reserved names.",
+  "빌드 안내 ↗": "Build instructions ↗",
+  "소스 빌드 견본": "Sample built from source",
+  "빌드 방법": "Build instructions",
+  "제작자 저장소 ↗": "Project repository ↗",
+  "일반 글자 OFL 1.1 · 아이콘 별도": "OFL 1.1 for text · separate icon terms",
+  "일반 글자 OFL · 아이콘 별도 확인": "Text under OFL · check icon terms",
+  "수정본 이름 변경": "Rename modified fonts",
+  "저작권 고지와 OFL 전문을 포함하고 수정본에는 Clicker Script와 Mouse Memoirs를 모두 피하세요.": "Include the copyright and OFL text. Avoid both Clicker Script and Mouse Memoirs for modified fonts.",
+  "웹폰트 조건 확인": "Check webfont terms",
+  "글자를 이미지로 쓰는 경우와 달리 웹폰트 파일을 제공할 때는 포함된 아이콘의 재배포 조건도 확인하세요.": "For webfont delivery, check redistribution terms for bundled icons as well as the font.",
+  "아이콘 조건 확인": "Check icon terms",
+  "앱이나 전자책에 글꼴 파일을 넣을 때는 포함된 아이콘의 이용 조건과 표시 의무도 확인하세요.": "Check the terms and credit requirements of bundled icons before embedding the file in an app or e-book.",
+  "고지와 아이콘 조건": "Notices and icon terms",
+  "저작권 고지와 OFL 전문을 포함하고 수정본의 예약 이름과 아이콘별 배포 조건을 확인하세요.": "Include copyright notices and the OFL text. Check reserved names and each icon set’s redistribution terms."
 }

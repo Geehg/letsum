@@ -43,7 +43,7 @@
   const introBox = (f, cls) => f.outline
     ? `<div class="intro-pv ol${cls ? " " + cls : ""}" data-ol-url="${esc(f.outline[olWeight(f)])}" data-ol-text="${esc(state.text || f.name)}" data-ol-name="${esc(f.name)}" data-ol-size="${(OL_SIZE[cls] || [28, 3])[0]}" data-ol-lines="${(OL_SIZE[cls] || [28, 3])[1]}">${f.specimen ? `<img src="${f.specimen}" alt="${esc(f.name)} 견본" loading="lazy">` : ""}<span class="i-cap">원본 폰트 파일로 그린 미리보기 · 입력 문장 적용</span></div>`
     : f.specimen
-    ? `<div class="intro-pv${cls ? " " + cls : ""}"><img src="${f.specimen}" alt="${esc(f.name)} 견본" loading="lazy"><span class="i-cap">원본 폰트 견본 이미지 · 입력 문장 미적용</span></div>`
+    ? `<div class="intro-pv${cls ? " " + cls : ""}"><img src="${f.specimen}" alt="${esc(f.name)} 견본" loading="lazy"><span class="i-cap">${f.sourceOnly ? "소스 빌드 견본" : "원본 폰트 견본 이미지"} · 입력 문장 미적용</span></div>`
     : `<div class="intro-pv none${cls ? " " + cls : ""}"><b>${esc(f.name)}</b><span class="i-cap">미리보기 미제공 · 배포처에서 생김새 확인</span></div>`;
   // 출시일 표기: 확인된 정밀도까지만 (2009 → 2009년, 2016-10 → 2016년 10월, 2014-07-15 → 2014.07.15)
   const fmtRel = (d) => !d ? "" : d.length === 4 ? d + "년" : d.length === 7 ? `${d.slice(0, 4)}년 ${+d.slice(5)}월` : d.replace(/-/g, ".");
@@ -1107,7 +1107,7 @@
   const OS = (() => { const u = navigator.userAgent; return /iPhone|iPad|iPod/.test(u) || (/Macintosh/.test(u) && navigator.maxTouchPoints > 1) ? "ios" : /Android/.test(u) ? "android" : /Mac/.test(u) ? "mac" : /Windows/.test(u) ? "win" : "etc"; })();
   function installTip(id, kind, path) {
     try { if (localStorage.getItem("ls_noTip") === "1") return; } catch (e) {}
-    const f = FONTS.find((x) => x.id === id); if (!f) return;
+    const f = FONTS.find((x) => x.id === id); if (!f || f.sourceOnly) return;
     const n = NAMES[f.id] || {}; const w4 = (n.w || {})[400] || Object.values(n.w || {})[0] || {};
     const gfPage = !EN ? false : /fonts\.google\.com/.test((f.dl || {}).page || "");
     const steps = {
@@ -1297,7 +1297,7 @@
         <span class="ig-right">
           ${dl.ok ? dlBtn(f, dl, "ig-pill dl", "퀵다운", dl.files.length > 1 ? `${dl.srcName}에서 형식 골라 받기` : `${dl.srcName}에서 파일 바로 받기`) : ""}
           <button class="ig-pill" data-lic-open="${f.id}" title="${esc(licInfo(f).full)} — 사용 범위 보기">라이선스</button>
-          <a class="ig-pill" data-dl="page" data-fid="${f.id}" href="${esc(dl.page)}" target="_blank" rel="noopener" title="원 배포처 페이지(${esc(dl.srcName)})">받기 ↗</a>
+          <a class="ig-pill" data-dl="page" data-fid="${f.id}" href="${esc(dl.page)}" target="_blank" rel="noopener" title="원 배포처 페이지(${esc(dl.srcName)})">${f.sourceOnly ? "빌드 안내 ↗" : "받기 ↗"}</a>
         </span>
       </div>
       <div class="ig-body">
@@ -1713,7 +1713,7 @@
   function detailDownload(f, dl) {
     return dl.ok
       ? dlBtn(f, dl, "btn", "↓ 받기", dl.srcName)
-      : `<a class="btn" data-dl="page" data-fid="${f.id}" href="${esc(dl.page)}" target="_blank" rel="noopener">배포처에서 받기 ↗</a>`;
+      : `<a class="btn" data-dl="page" data-fid="${f.id}" href="${esc(dl.page)}" target="_blank" rel="noopener">${f.sourceOnly ? "빌드 안내 ↗" : "배포처에서 받기 ↗"}</a>`;
   }
   function refreshDetailDownload() {
     const slot = document.getElementById("fontDownload");
@@ -1762,7 +1762,7 @@
       ...(E.src ? [`원본 파일 출처: ${E.src}`] : []), ...(E.ver ? [`폰트 버전(LETSUM 확인 파일 기준): ${E.ver}`] : []), "",
       "사용 범위(LETSUM 정리):", ...LICENSE_CATS.map((c) => `  - ${c.label}: ${f.matrix[c.key] === "ok" ? "사용 가능" : f.matrix[c.key] === "no" ? "사용 불가" : usageSummary(f, c.key)}`), "",
       `원 배포처: ${dl.page}`,
-      dl.zip ? `직접 다운로드: ${dl.zip}` : "직접 다운로드: 제공 안 함 — 원 배포처에서 받으세요",
+      f.sourceOnly ? "빌드 방법 · " + dl.page : dl.zip ? `직접 다운로드: ${dl.zip}` : "직접 다운로드: 제공 안 함 — 원 배포처에서 받으세요",
       `LETSUM 페이지: https://letsum.app/font/${f.id}.html`,
       ...(NAMES[f.id] ? ["", "설치 후 보이는 이름(폰트 파일 기준):", `  - Mac 서체 관리자·포토샵: ${NAMES[f.id].fam}${NAMES[f.id].famEn !== NAMES[f.id].fam ? ` (영문 ${NAMES[f.id].famEn})` : ""}`, ...Object.entries(NAMES[f.id].w || {}).map(([w, v]) => `  - ${WN[w] || w}: Windows 목록 '${v.win}' · PostScript '${v.ps}'`), ...(NAMES[f.id].file ? [`  - 받은 파일 이름: ${NAMES[f.id].file}`] : [])] : []),
       ...(note ? [`선택 이유(메모): ${note}`] : []),
@@ -1876,7 +1876,7 @@
       </div>` : ""}
       <div class="font-modal-body">
       ${art ? "" : identity}
-      ${f.intro ? `${introBox(f, "big")}<div class="intro-why"><b>소개 전용 폰트</b> — ${esc(f.introReason || "")} 우상단 받기 버튼으로 원 배포처에서 받을 수 있습니다.</div>` : `<div id="previewNotice" class="fl-notice" role="status" hidden><span></span><button type="button" class="btn ghost">다시 시도</button><small>고정 견본 · 입력 문장과 선택 굵기는 적용되지 않습니다</small></div><div class="pv-big" id="pvBig" style="font-family:${f.family};font-size:44px;font-weight:${wOf(f)}${f.previewLineHeight ? `;line-height:${f.previewLineHeight}` : ""}">${pvText(f)}</div>
+      ${f.intro ? `${introBox(f, "big")}<div class="intro-why"><b>소개 전용 폰트</b> — ${esc(f.introReason || "")}${f.sourceOnly ? "" : " 우상단 받기 버튼으로 원 배포처에서 받을 수 있습니다."}</div>` : `<div id="previewNotice" class="fl-notice" role="status" hidden><span></span><button type="button" class="btn ghost">다시 시도</button><small>고정 견본 · 입력 문장과 선택 굵기는 적용되지 않습니다</small></div><div class="pv-big" id="pvBig" style="font-family:${f.family};font-size:44px;font-weight:${wOf(f)}${f.previewLineHeight ? `;line-height:${f.previewLineHeight}` : ""}">${pvText(f)}</div>
       <div class="tester">
         <div class="t-row"><span>크기</span><input type="range" id="tSize" min="12" max="110" value="44"><b id="tSizeV">44px</b>
           <span>굵기</span><select id="tW">${f.weights.map((w) => `<option value="${w}"${w === wOf(f) ? " selected" : ""}>${w}</option>`).join("")}</select></div>
@@ -1927,13 +1927,13 @@
         ${licenseTable(f, esc, licIc)}
         ${!f.intro && f.matrix.embed !== "no" ? `<p class="note" style="margin-top:8px"><a class="linklike" href="subset.html?f=${f.id}">이 폰트를 내 웹사이트에 넣는 코드 만들기 →</a></p>` : ""}</div>
 
-      <div class="m-sec"><h3>받기</h3>
+      <div class="m-sec"><h3>${f.sourceOnly ? "빌드 방법" : "받기"}</h3>
         <div class="dlrow">
-          <a class="btn ghost" data-dl="page" data-fid="${f.id}" href="${esc(dl.page)}" target="_blank" rel="noopener">원 배포처 페이지 ↗</a>
+          <a class="btn ghost" data-dl="page" data-fid="${f.id}" href="${esc(dl.page)}" target="_blank" rel="noopener">${f.sourceOnly ? "제작자 저장소 ↗" : "원 배포처 페이지 ↗"}</a>
           ${!dl.ok && dl.mirror ? `<a class="btn ghost" href="${esc(dl.mirror)}" rel="noopener">보관본 받기 <small>배포처 링크 끊김 시 대체 · 원본 그대로</small></a>` : ""}
           <button class="btn ghost" id="proofBtn" title="이 폰트의 라이선스·사용 범위·출처·LETSUM 확인일을 A4 확인서(PDF)로 받습니다">📑 라이선스 확인서 (PDF)</button>
         </div>
-        ${dl.ok ? "" : f.intro ? `<p class="note" style="margin-top:6px">파일은 <b>${esc(dl.srcName)}</b>에서만 받을 수 있습니다. 이용 조건을 그곳에서 확인한 뒤 내려받으세요.</p>` : !isGF(f) ? `<p class="note" style="margin-top:6px">이 폰트는 <b>${esc(dl.srcName)}</b> 페이지에서 이용 범위를 확인한 뒤 내려받습니다. 원 배포처 페이지 버튼을 눌러 주세요.</p>` : `<p class="note" style="margin-top:6px">⚠ 배포처 다운로드 링크가 최근 점검(${esc(dl.checked || "—")})에서 응답하지 않습니다. 배포처 페이지에서 받아 주세요.${dl.mirror ? " 급하면 LETSUM이 보관한 원본 그대로의 ZIP(폰트 파일·라이선스 원문·출처 포함)을 받을 수 있습니다." : ""}</p>`}
+        ${dl.ok || f.sourceOnly ? "" : f.intro ? `<p class="note" style="margin-top:6px">파일은 <b>${esc(dl.srcName)}</b>에서만 받을 수 있습니다. 이용 조건을 그곳에서 확인한 뒤 내려받으세요.</p>` : !isGF(f) ? `<p class="note" style="margin-top:6px">이 폰트는 <b>${esc(dl.srcName)}</b> 페이지에서 이용 범위를 확인한 뒤 내려받습니다. 원 배포처 페이지 버튼을 눌러 주세요.</p>` : `<p class="note" style="margin-top:6px">⚠ 배포처 다운로드 링크가 최근 점검(${esc(dl.checked || "—")})에서 응답하지 않습니다. 배포처 페이지에서 받아 주세요.${dl.mirror ? " 급하면 LETSUM이 보관한 원본 그대로의 ZIP(폰트 파일·라이선스 원문·출처 포함)을 받을 수 있습니다." : ""}</p>`}
         <p class="note" style="margin-top:8px">${dl.ok ? `파일은 LETSUM이 아니라 <b>원 배포처(${esc(dl.srcName)})</b>에서 내려받습니다. ${esc(f.downloadNote || "라이선스 원문은 배포처에서 함께 확인하세요.")}` : ""} 받은 뒤가 막히면 아래 설치 안내를 펼쳐 보세요.</p>
         <details class="howto"><summary>설치 · PPT/한글 적용 안내 (Windows · Mac · 아이폰 · 갤럭시)</summary>
           <div class="howto-body">
@@ -2329,7 +2329,7 @@ import "@fontsource/${f.id}/400.css";</pre>
           <p class="sp-type" style="${f.intro ? "" : `font-family:${f.family}`}" data-line="${esc(f.intro ? f.desc : line)}"></p>
           <div class="sp-cta">
             <button class="sp-btn" data-open="${f.id}">자세히 보기</button>
-            ${dl.ok ? dlBtn(f, dl, "sp-btn ac", "⬇ 퀵다운") : `<a class="sp-btn ac" data-dl="page" data-fid="${f.id}" href="${esc(dl.page)}" target="_blank" rel="noopener">받기 ↗</a>`}
+            ${dl.ok ? dlBtn(f, dl, "sp-btn ac", "⬇ 퀵다운") : `<a class="sp-btn ac" data-dl="page" data-fid="${f.id}" href="${esc(dl.page)}" target="_blank" rel="noopener">${f.sourceOnly ? "빌드 안내 ↗" : "받기 ↗"}</a>`}
             ${f.intro ? '<span class="sp-chip">소개 전용 · 미리보기 미제공</span>' : ""}
           </div>
         </div>
