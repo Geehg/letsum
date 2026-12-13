@@ -11187,5 +11187,11 @@
   "page": "https://raw.githubusercontent.com/googlefonts/sancreek/6a26130542b916d49c5ed3e06ec5edfe68743d8a/OFL.txt",
   "checked": "2026-12-13",
   "evidence": "Sancreek Project 1.100 · 공식 TTF 및 WOFF2와 같은 커밋의 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴을 배포할 때는 저작권 고지와 OFL 전문을 포함하고 수정본도 OFL로 배포하세요."
+ },
+ "k-songsan-eungbong": {
+  "license": "공공누리 제0유형",
+  "page": "https://www.kogl.or.kr/recommend/recommendDivView.do?recommendIdx=178171&division=font",
+  "checked": "2026-12-13",
+  "evidence": "화성시문화관광재단이 공공누리 제0유형으로 공개했습니다. 출처 표시 의무 없이 상업적 이용, 변경, 재배포가 가능합니다. 공식 ZIP의 .ttf와 .otf는 모두 TrueType 윤곽을 사용하며 한글 2,780자의 획이 같습니다. 내부 저작권 표기는 송산도서관, 버전은 1.00이며, 파일에 무단 복제·변경·배포·재판매 금지와 문서 삽입 시 미리보기·인쇄 설정이 있습니다."
  }
 }
