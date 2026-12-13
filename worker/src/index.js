@@ -321,6 +321,7 @@ async function googleToken(sa, scope) {
   const r = await fetch("https://oauth2.googleapis.com/token", { method: "POST", headers: { "content-type": "application/x-www-form-urlencoded" }, body: "grant_type=urn%3Aietf%3Aparams%3Aoauth%3Agrant-type%3Ajwt-bearer&assertion=" + head + "." + claim + "." + b64u(sig) });
   const j = await r.json(); if (!j.access_token) throw new Error("구글 인증 실패: " + (j.error_description || j.error || r.status)); return j.access_token;
 }
+import { inspectDetails } from "./gsc-inspect.js";
 async function gscReport(url, env) {
   if (!env.GSC_SA) return json({ configured: false });
   let sa; try { sa = JSON.parse(env.GSC_SA); } catch { return json({ configured: false, error: "GSC_SA 값이 JSON이 아닙니다" }); }
@@ -451,6 +452,10 @@ async function admin(url, req, env) {
   if (req.method === "POST" && url.pathname === "/api/admin/site-display") return siteDisplaySave(req, env);
   if (req.method === "POST" && url.pathname === "/api/admin/samples") return samplesSave(req, env);
   if (req.method === "GET" && url.pathname === "/api/admin/traffic") return trafficReport(url, env);
+  if (req.method === "POST" && url.pathname === "/api/admin/gsc-inspect") {
+    if (url.hostname !== "letsum.app") return bad("렛섬에서만 사용할 수 있습니다.",403);
+    return json(await inspectDetails(await body(req), env, googleToken));
+  }
   if (req.method === "GET" && url.pathname === "/api/admin/gsc") return gscReport(url, env);
   if (req.method === "GET" && url.pathname === "/api/admin/cfwa") return cfwaReport(url, env);
   if (req.method === "GET" && url.pathname === "/api/admin/summary") {

@@ -35,6 +35,60 @@
     if (r.status === 401) { sessionStorage.removeItem("fm_admin"); sessionStorage.removeItem("ls_admin_key"); alert("로그인 시간이 지났습니다. 다시 로그인해 주세요."); location.reload(); throw new Error("로그인 필요"); }
     if (!r.ok) throw new Error(j.error || "오류"); return j;
   }
+  // 관리자 요청으로만 실행. 인증정보와 Google 응답 원문은 내보내지 않는다.
+  const inspectBox = $("#inspectUrls"), inspectRun = $("#inspectRun"), inspectStop = $("#inspectStop");
+  const inspectMsg = $("#inspectMsg"), inspectSave = $("#inspectSave");
+  let stopping = false, inspectionRows = [];
+  $("#inspectFile").onchange = async e => {
+    const file = e.target.files[0];
+    if (file && file.size < 1500000) inspectBox.value = await file.text();
+  };
+  inspectSave.onclick = () => {
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(new Blob([JSON.stringify(inspectionRows)],{type:"application/json"}));
+    link.download = "letsum-inspection-" + Date.now() + ".json";
+    link.click();
+    setTimeout(()=>URL.revokeObjectURL(link.href),5000);
+  };
+  inspectStop.onclick = () => {stopping = true;};
+  inspectRun.onclick = async () => {
+    const urls = [...new Set(inspectBox.value.split(/\s+/).filter(Boolean))];
+    if (!urls.length || urls.length>2000 || urls.some(u=>!/^https:\/\/letsum\.app\/(?:font\/[A-Za-z0-9_-]+\.html|(?:logos|mascots)\/brands\/[A-Za-z0-9_-]+\/)$/.test(u))) {
+      inspectMsg.textContent = "렛섬 상세 주소를 한 줄에 하나씩 최대 2,000개까지 입력하세요."; return;
+    }
+    inspectRun.disabled = inspectBox.disabled = $("#inspectFile").disabled = true;
+    inspectStop.disabled = stopping = false;
+    inspectSave.disabled = true;
+    inspectionRows = [];
+    const progress = $("#inspectProgress");
+    progress.max = urls.length; progress.value=0;
+    let reason = "";
+    const show = status => {
+      const count = inspectionRows.filter(x=>x.verdict==="PASS").length;
+      inspectMsg.textContent = status + " · 조회 " + inspectionRows.length + " / " + urls.length + " · 색인 확인 " + count + " · 그 외 " + (inspectionRows.length-count);
+    };
+    try {
+      show("검사 중");
+      for (let i=0;i<urls.length && !stopping;i+=30) {
+        const started = Date.now();
+        const res = await call("gsc-inspect",{urls:urls.slice(i,i+30)});
+        if (res.error || !Array.isArray(res.rows)) {reason=res.error || "관리자 API를 확인하세요"; break;}
+        inspectionRows.push(...res.rows);
+        progress.value=inspectionRows.length;
+        inspectSave.disabled = !inspectionRows.length;
+        show("검사 중");
+        if (res.stop) {reason=res.stop; break;}
+        if (i+30<urls.length) await new Promise(done=>setTimeout(done,Math.max(0,3500-(Date.now()-started))));
+      }
+    } catch(e) {reason=e.message;}
+    finally {
+      show(reason || (stopping ? "중지" : "검사 완료"));
+      inspectRun.disabled=inspectBox.disabled=$("#inspectFile").disabled=false;
+      inspectStop.disabled=true;
+    }
+  };
+
+
   let summary = null;
   async function connect() {
     const st = $("#keyState");
