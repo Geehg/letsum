@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-12T23:24:12.588Z",
+  "built_at": "2026-12-13T04:52:05.494Z",
   "catalog_version": "0.1.0",
-  "catalog_sha256": "4775f03560890e426179e8ad1cd24a14776817b0ba6f7ae79844100e63c7c1ea",
+  "catalog_sha256": "29ed261843093dc13a0f31203e954e6924f4cac2effaf831ce6ea5ee8a24d1e0",
   "canonical_base_url": "https://letsum.app/mascots/",
   "html_pages": [
     {
@@ -507,6 +507,10 @@
     {
       "file": "brands/mc-q50416/index.html",
       "route": "/brand/mc-q50416"
+    },
+    {
+      "file": "brands/mc-wdc-busan-rgb/index.html",
+      "route": "/brand/mc-wdc-busan-rgb"
     },
     {
       "file": "brands/mw-cc30fc8d87/index.html",
@@ -2105,7 +2109,7 @@
       "route": "/brand/mw-689b1c2153"
     }
   ],
-  "public_records": 523,
+  "public_records": 524,
   "warnings": [
     "record mc-q104099625: needs review; research metadata does not authorize publication",
     "record mc-q11232850: needs review; research metadata does not authorize publication",

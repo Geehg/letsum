@@ -43609,6 +43609,94 @@
         "source_scope": "page"
       },
       "related_fonts": []
+    },
+    {
+      "id": "oss-numpy",
+      "organization_id": "oss-numpy",
+      "organization_name": "NumPy",
+      "name": "넘파이",
+      "name_en": "NumPy",
+      "aliases": [
+        "NumPy Logo",
+        "넘파이 로고",
+        "NumPy Project"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "파이썬 배열 연산 라이브러리 NumPy의 로고입니다.",
+      "source_ids": [
+        "oss-numpy-src"
+      ],
+      "source_url": "https://numpy.org/press-kit/",
+      "guideline_url": "https://numpy.org/press-kit/",
+      "assets": [],
+      "usage": {
+        "summary": "발표 자료 등 공식 프레스 키트에서 안내한 사용 범위를 확인하세요. 비율과 여백을 유지하고 로고를 변형하거나 다시 그리지 마세요. 상품화와 재배포는 별도 확인이 필요합니다.",
+        "approval": "not-stated",
+        "redistribution": "unknown",
+        "preview": "unknown",
+        "policy_url": "https://numpy.org/press-kit/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-13",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "gov-digital-service-opening",
+      "organization_id": "gov-digital-service-opening",
+      "organization_name": "행정안전부 · 디지털서비스개방",
+      "name": "디지털서비스개방",
+      "name_en": "Digital Service Opening",
+      "aliases": [
+        "디지털서비스개방 BI",
+        "디지털 서비스 개방",
+        "디지털서비스개방 플랫폼"
+      ],
+      "category": "national-government",
+      "kind": "service",
+      "sectors": [
+        "administration"
+      ],
+      "country": "KR",
+      "region": null,
+      "summary": "행정안전부의 디지털서비스개방 사업을 나타내는 브랜드 로고입니다.",
+      "source_ids": [
+        "gov-digital-service-opening-src"
+      ],
+      "source_url": "https://openservice.go.kr/biIntro",
+      "guideline_url": "https://openservice.go.kr/biIntro",
+      "assets": [],
+      "usage": {
+        "summary": "디자인 지침 26쪽에 따라 글자 형태와 조합 비율, 지정 색상을 임의로 바꾸지 마세요. 상업적 이용과 파일 재배포 가능 여부는 운영 기관에 먼저 확인하세요.",
+        "approval": "not-stated",
+        "redistribution": "unknown",
+        "preview": "unknown",
+        "policy_url": "https://openservice.go.kr/biIntro"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-13",
+        "source_scope": "page"
+      },
+      "related_fonts": []
     }
   ]
 }

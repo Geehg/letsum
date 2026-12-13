@@ -22443,6 +22443,53 @@
         "source_scope": "page"
       },
       "related_fonts": []
+    },
+    {
+      "id": "mc-wdc-busan-rgb",
+      "organization_id": "mc-wdc-busan-rgb",
+      "organization_name": "부산광역시 · 2028 세계디자인수도 부산",
+      "name": "라온·가온·바온",
+      "name_en": "RGB",
+      "aliases": [
+        "2028 세계디자인수도 부산",
+        "부산 RGB",
+        "라온 가온 바온",
+        "갈매기 도깨비 라온",
+        "카멜레온 가온",
+        "물방울 도깨비 바온"
+      ],
+      "category": "local-government",
+      "kind": "mascot",
+      "sectors": [
+        "administration"
+      ],
+      "country": "KR",
+      "region": "부산광역시",
+      "summary": "2028 세계디자인수도 부산을 알리는 세 캐릭터입니다. 빨간 갈매기 도깨비 라온, 초록 카멜레온 가온, 파란 물방울 도깨비 바온이 빛의 삼원색을 나타냅니다.",
+      "source_ids": [
+        "mc-wdc-busan-rgb-src"
+      ],
+      "source_url": "https://www.busan.go.kr/nbtnewsBU/1765984",
+      "guideline_url": "https://www.busan.go.kr/nbtnewsBU/1765984",
+      "assets": [],
+      "usage": {
+        "summary": "부산시 게시물에는 공공누리 제4유형이 표시되어 있습니다. 출처 표시가 필요하며 상업적 이용과 변경은 금지됩니다. 캐릭터 자체의 별도 사용은 부산시에 확인하세요.",
+        "approval": "not-stated",
+        "redistribution": "unknown",
+        "preview": "unknown",
+        "policy_url": "https://www.busan.go.kr/nbtnewsBU/1765984"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-13",
+        "source_scope": "page"
+      },
+      "related_fonts": []
     }
   ]
 }

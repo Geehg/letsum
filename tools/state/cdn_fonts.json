@@ -4423,5 +4423,47 @@
   },
   "source": "제작자 공식 WOFF2 원본",
   "license": "https://raw.githubusercontent.com/foldedpress/folded-myeongjo/v1.300/OFL.txt"
+ },
+ "k-yuanqi-mono": {
+  "page": "https://github.com/matthew-pot/Yuanqi-Mono/releases/tag/v1.000",
+  "files": {
+   "400": "https://raw.githubusercontent.com/matthew-pot/Yuanqi-Mono/v1.000/fonts/YuanqiMono.otf",
+   "700": "https://raw.githubusercontent.com/matthew-pot/Yuanqi-Mono/v1.000/fonts/YuanqiMono-Bold.otf"
+  },
+  "source": "제작자 공식 OTF 원본",
+  "license": "https://raw.githubusercontent.com/matthew-pot/Yuanqi-Mono/v1.000/OFL.txt"
+ },
+ "k-genspace": {
+  "page": "https://github.com/matthew-pot/Genspace-font/releases/tag/v2.000",
+  "files": {
+   "400": "https://raw.githubusercontent.com/matthew-pot/Genspace-font/v2.000/fonts/Genspace.otf",
+   "700": "https://raw.githubusercontent.com/matthew-pot/Genspace-font/v2.000/fonts/Genspace-Bold.otf"
+  },
+  "source": "제작자 공식 OTF 원본",
+  "license": "https://raw.githubusercontent.com/matthew-pot/Genspace-font/v2.000/OFL.txt"
+ },
+ "k-knps-kkomi-pen-mono": {
+  "page": "https://github.com/dj-lumiere/kkomi-pen-mono/releases/tag/v1.3.1",
+  "files": {
+   "100": "https://raw.githubusercontent.com/dj-lumiere/kkomi-pen-mono/v1.3.1/fonts/woff2/KNPSKkomiPenMono-Thin.woff2",
+   "200": "https://raw.githubusercontent.com/dj-lumiere/kkomi-pen-mono/v1.3.1/fonts/woff2/KNPSKkomiPenMono-ExtraLight.woff2",
+   "300": "https://raw.githubusercontent.com/dj-lumiere/kkomi-pen-mono/v1.3.1/fonts/woff2/KNPSKkomiPenMono-Light.woff2",
+   "400": "https://raw.githubusercontent.com/dj-lumiere/kkomi-pen-mono/v1.3.1/fonts/woff2/KNPSKkomiPenMono-Regular.woff2",
+   "500": "https://raw.githubusercontent.com/dj-lumiere/kkomi-pen-mono/v1.3.1/fonts/woff2/KNPSKkomiPenMono-Medium.woff2",
+   "600": "https://raw.githubusercontent.com/dj-lumiere/kkomi-pen-mono/v1.3.1/fonts/woff2/KNPSKkomiPenMono-SemiBold.woff2",
+   "700": "https://raw.githubusercontent.com/dj-lumiere/kkomi-pen-mono/v1.3.1/fonts/woff2/KNPSKkomiPenMono-Bold.woff2",
+   "800": "https://raw.githubusercontent.com/dj-lumiere/kkomi-pen-mono/v1.3.1/fonts/woff2/KNPSKkomiPenMono-ExtraBold.woff2",
+   "900": "https://raw.githubusercontent.com/dj-lumiere/kkomi-pen-mono/v1.3.1/fonts/woff2/KNPSKkomiPenMono-Black.woff2"
+  },
+  "source": "제작자 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/dj-lumiere/kkomi-pen-mono/v1.3.1/OFL.txt"
+ },
+ "e-sancreek": {
+  "page": "https://github.com/googlefonts/sancreek/tree/6a26130542b916d49c5ed3e06ec5edfe68743d8a",
+  "files": {
+   "400": "https://raw.githubusercontent.com/googlefonts/sancreek/6a26130542b916d49c5ed3e06ec5edfe68743d8a/fonts/webfonts/Sancreek-Regular.woff2"
+  },
+  "source": "Sancreek 1.100 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/googlefonts/sancreek/6a26130542b916d49c5ed3e06ec5edfe68743d8a/OFL.txt"
  }
 }

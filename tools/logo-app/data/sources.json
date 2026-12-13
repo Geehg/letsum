@@ -10252,6 +10252,28 @@
       "scope": "page",
       "observation": "CC BY-SA 4.0 · Tyson Tan의 원작을 변경 없이 표시합니다. CC BY-SA에 따라 사용 시 작가와 출처, 라이선스, 변경 여부를 표시하고 변경본은 동일 조건으로 공유하세요. 다른 앱의 아이콘으로 사용하지 마세요.",
       "note": "공식 배포 페이지에서 지정한 라이선스 조건을 대조했습니다."
+    },
+    {
+      "id": "oss-numpy-src",
+      "title": "넘파이 공식 안내",
+      "url": "https://numpy.org/press-kit/",
+      "publisher": "NumPy",
+      "language": "en",
+      "checked_at": "2026-12-13",
+      "scope": "page",
+      "observation": "파이썬 배열 연산 라이브러리 NumPy의 로고입니다.",
+      "note": "발표 자료 등 공식 프레스 키트에서 안내한 사용 범위를 확인하세요. 비율과 여백을 유지하고 로고를 변형하거나 다시 그리지 마세요. 상품화와 재배포는 별도 확인이 필요합니다."
+    },
+    {
+      "id": "gov-digital-service-opening-src",
+      "title": "디지털서비스개방 공식 안내",
+      "url": "https://openservice.go.kr/biIntro",
+      "publisher": "행정안전부 · 디지털서비스개방",
+      "language": "ko",
+      "checked_at": "2026-12-13",
+      "scope": "page",
+      "observation": "행정안전부의 디지털서비스개방 사업을 나타내는 브랜드 로고입니다.",
+      "note": "디자인 지침 26쪽에 따라 글자 형태와 조합 비율, 지정 색상을 임의로 바꾸지 마세요. 상업적 이용과 파일 재배포 가능 여부는 운영 기관에 먼저 확인하세요."
     }
   ]
 }

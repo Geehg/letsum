@@ -1140,6 +1140,8 @@
   "oss-markdown": "business/it",
   "oss-python": "business/it",
   "oss-nixos": "business/it",
-  "oss-kate-editor": "business/it"
+  "oss-kate-editor": "business/it",
+  "oss-numpy": "business/it",
+  "gov-digital-service-opening": "government/ministry"
  }
 }

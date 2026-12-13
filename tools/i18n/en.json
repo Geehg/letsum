@@ -1423,5 +1423,9 @@
   "작은 글자를 다시 읽고 있습니다. 첫 사용 시 추가 인식 자료를 받습니다…": "Rereading small text. Additional recognition files download on first use…",
   "↓ 받기": "↓ Download",
   "배포처에서 받기 ↗": "Get from source ↗",
-  "우상단 받기 버튼으로 원 배포처에서 받을 수 있습니다.": "Use the download button at the top right to visit the official source."
+  "우상단 받기 버튼으로 원 배포처에서 받을 수 있습니다.": "Use the download button at the top right to visit the official source.",
+  "문서 삽입 제한": "Document embedding limits",
+  "문서에 삽입한 글꼴은 파일 설정상 미리보기와 인쇄용으로만 쓸 수 있습니다.": "Embedded fonts are limited to preview and print by the font file settings.",
+  "출처와 OFL 동봉": "Include attribution and OFL",
+  "국립공원공단 꼬미의 출처와 저작권 고지, OFL 전문을 함께 제공하세요. 수정본도 OFL로 배포하고 예약 이름을 피하세요.": "Credit KNPS Kkomi and include copyright notices and the full OFL. Distribute modified versions under the OFL and avoid reserved names."
 }
