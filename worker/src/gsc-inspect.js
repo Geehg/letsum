@@ -15,7 +15,7 @@ export async function inspectDetails(payload, env, getToken, fetcher = fetch) {
   async function check(url) {
     try {
       const resp = await fetcher("https://searchconsole.googleapis.com/v1/urlInspection/index:inspect", {
-        method:"POST", redirect:"error", headers:{authorization:"Bearer " + token,"content-type":"application/json"},
+        method:"POST", redirect:"manual", headers:{authorization:"Bearer " + token,"content-type":"application/json"},
         body:JSON.stringify({inspectionUrl:url, siteUrl:prefix, languageCode:"ko-KR"})
       });
       if (!resp.ok) {

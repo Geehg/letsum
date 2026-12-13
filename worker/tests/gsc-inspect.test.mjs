@@ -15,6 +15,7 @@ test("reject invalid submissions before authentication with Google",async()=>{
 });
 test("report only inspection fields",async()=>{
  const result=await inspectDetails({urls},env,login,async (url,opt)=>{
+  assert.equal(opt.redirect,"manual");
   assert.equal(url,"https://searchconsole.googleapis.com/v1/urlInspection/index:inspect");
   const body=JSON.parse(opt.body);assert.equal(body.siteUrl,origin+"/");assert.ok(urls.includes(body.inspectionUrl));
   return Response.json({inspectionResult:{indexStatusResult:{verdict:"PASS",irrelevant:"private"}}});
