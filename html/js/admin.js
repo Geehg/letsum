@@ -69,17 +69,31 @@
     };
     try {
       show("검사 중");
-      for (let i=0;i<urls.length && !stopping;i+=30) {
-        const started = Date.now();
-        const res = await call("gsc-inspect",{urls:urls.slice(i,i+30)});
-        if (res.error || !Array.isArray(res.rows)) {reason=res.error || "관리자 API를 확인하세요"; break;}
-        inspectionRows.push(...res.rows);
-        progress.value=inspectionRows.length;
-        inspectSave.disabled = !inspectionRows.length;
-        show("검사 중");
-        if (res.stop) {reason=res.stop; break;}
-        if (i+30<urls.length) await new Promise(done=>setTimeout(done,Math.max(0,3500-(Date.now()-started))));
+      // Stagger starts globally to stay under both per-minute limits.
+      const running = new Set();
+      let lastStart = 0;
+      async function inspectBatch(batch) {
+        try {
+          const res = await call("gsc-inspect",{urls:batch});
+          if (res.error || !Array.isArray(res.rows)) {reason = res.error || "관리자 API를 확인하세요"; return;}
+          inspectionRows.push(...res.rows);
+          progress.value = inspectionRows.length;
+          inspectSave.disabled = !inspectionRows.length;
+          if (res.stop) reason = res.stop;
+        } catch(e) { reason = e.message; }
+        finally { show(reason || (stopping ? "중지 중" : "검사 중")); }
       }
+      for (let i=0; i<urls.length && !reason && !stopping; i+=30) {
+        if (running.size >= 6) await Promise.race(running);
+        const remaining = lastStart + 3800 - Date.now();
+        if (remaining > 0) await new Promise(done=>setTimeout(done,remaining));
+        if (reason || stopping) break;
+        lastStart = Date.now();
+        const task = inspectBatch(urls.slice(i,i+30));
+        running.add(task);
+        task.then(()=>running.delete(task));
+      }
+      await Promise.all(running);
     } catch(e) {reason=e.message;}
     finally {
       show(reason || (stopping ? "중지" : "검사 완료"));
