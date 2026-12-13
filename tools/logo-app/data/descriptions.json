@@ -2293,6 +2293,15 @@
    ],
    "source_url": "https://openservice.go.kr/biIntro",
    "checked_at": "2026-12-13"
+  },
+  "oss-svg": {
+   "lead": "W3C가 공개한 SVG 심벌 원본과 출처 표시 방법, 변형물을 배포할 때 지켜야 할 조건을 확인하세요.",
+   "body": [
+    "여덟 방향으로 뻗는 주황색 심벌입니다. W3C 글자가 함께 들어간 기술 버튼과 이용 조건이 다릅니다.",
+    "CC BY-SA 4.0 · W3C SVG Logo · Harvey Rayner · W3C · https://www.w3.org/2009/08/svg-logos · 원본 그대로. W3C 글자가 없는 이 심벌은 상업 이용과 재배포 시 작품명과 출처, 라이선스 링크 및 변경 여부를 표시하세요. 변형물을 공유할 때는 같은 조건을 적용하세요. W3C 보증을 암시하지 마세요."
+   ],
+   "source_url": "https://www.w3.org/2009/08/svg-logos",
+   "checked_at": "2026-12-14"
   }
  }
 }

@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-13T04:52:05.494Z",
+  "built_at": "2026-12-13T23:16:25.142Z",
   "catalog_version": "0.1.0",
-  "catalog_sha256": "29ed261843093dc13a0f31203e954e6924f4cac2effaf831ce6ea5ee8a24d1e0",
+  "catalog_sha256": "ddf18f7eee16488ba355df39b0c8d96e8b0797c453f36ff1ef710ae451e3970c",
   "canonical_base_url": "https://letsum.app/mascots/",
   "html_pages": [
     {
@@ -571,6 +571,10 @@
     {
       "file": "brands/mw-fbd0ba117e/index.html",
       "route": "/brand/mw-fbd0ba117e"
+    },
+    {
+      "file": "brands/mc-lisp-alien/index.html",
+      "route": "/brand/mc-lisp-alien"
     },
     {
       "file": "brands/mc-cncf-linky/index.html",
@@ -2109,7 +2113,7 @@
       "route": "/brand/mw-689b1c2153"
     }
   ],
-  "public_records": 524,
+  "public_records": 525,
   "warnings": [
     "record mc-q104099625: needs review; research metadata does not authorize publication",
     "record mc-q11232850: needs review; research metadata does not authorize publication",

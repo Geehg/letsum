@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13",
+ "updated_at": "2026-12-14",
  "thumbnails": {
   "mc-q20714": {
    "mode": "image",
@@ -5640,6 +5640,21 @@
    "file": "/mascots/thumbs/mc-kate-woodpecker.png",
    "sha256": "8176787107b35115c55c3aba3f5302d8277e6706222bbd670bfc18b408532db9",
    "bytes": 1962051
+  },
+  "mc-lisp-alien": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://www.lisperati.com/lisplogo_alien_256.png",
+   "page_url": "https://www.lisperati.com/logo.html",
+   "license": "제작자 퍼블릭 도메인 공개",
+   "author": "Conrad Barski",
+   "fetched_at": "2026-12-14",
+   "tone": "normal",
+   "file": "/mascots/thumbs/mc-lisp-alien.png",
+   "sha256": "192ea46f34cd636e0cb245787f0eff68c353a9f573b5c43c6b64d653604734af",
+   "bytes": 20782
   }
  }
 }

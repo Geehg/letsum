@@ -1142,6 +1142,7 @@
   "oss-nixos": "business/it",
   "oss-kate-editor": "business/it",
   "oss-numpy": "business/it",
-  "gov-digital-service-opening": "government/ministry"
+  "gov-digital-service-opening": "government/ministry",
+  "oss-svg": "business/it"
  }
 }

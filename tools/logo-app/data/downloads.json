@@ -15030,6 +15030,14 @@
     "bytes": 11605,
     "filename": "kate-source-original.svg"
    }
+  ],
+  "oss-svg": [
+   {
+    "format": "SVG",
+    "url": "https://www.w3.org/Icons/SVG/svg-logo.svg",
+    "bytes": 2368,
+    "filename": "svg-logo.svg"
+   }
   ]
  }
 }

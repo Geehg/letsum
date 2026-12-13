@@ -2693,6 +2693,20 @@
     "bytes": 1962051,
     "filename": "electrichearts_20210103_kate_transparent.png"
    }
+  ],
+  "mc-lisp-alien": [
+   {
+    "format": "PNG",
+    "url": "https://www.lisperati.com/lisplogo_alien_256.png",
+    "bytes": 20782,
+    "filename": "lisplogo_alien_256.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://www.lisperati.com/lisplogo_alien.svg",
+    "bytes": 41783,
+    "filename": "lisplogo_alien.svg"
+   }
   ]
  }
 }

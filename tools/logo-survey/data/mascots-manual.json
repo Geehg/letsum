@@ -1152,6 +1152,48 @@
    "image": null,
    "files": [],
    "kind": "mascot"
+  },
+  {
+   "id": "mc-lisp-alien",
+   "organization": "Lisperati · Conrad Barski",
+   "name": "리스프 외계인",
+   "name_en": "Lisp Alien",
+   "aliases": [
+    "Lisp Alien Mascot",
+    "리스프 에일리언",
+    "Lisperati"
+   ],
+   "group": "business/tech",
+   "country": null,
+   "region": null,
+   "summary": "프로그래밍 언어 Lisp의 낯설고 재미있는 면을 표현한 외계인입니다. 콘래드 바스키가 Lisp 사용자들을 위해 그린 마스코트입니다.",
+   "page": "https://www.lisperati.com/logo.html",
+   "image": {
+    "mode": "image",
+    "bg": null,
+    "ink": null,
+    "source": "official-page-image",
+    "source_url": "https://www.lisperati.com/lisplogo_alien_256.png",
+    "page_url": "https://www.lisperati.com/logo.html",
+    "license": "제작자 퍼블릭 도메인 공개",
+    "author": "Conrad Barski",
+    "fetched_at": "2026-12-14",
+    "tone": "normal",
+    "file": "/mascots/thumbs/mc-lisp-alien.png",
+    "sha256": "192ea46f34cd636e0cb245787f0eff68c353a9f573b5c43c6b64d653604734af",
+    "bytes": 20782
+   },
+   "files": [
+    [
+     "https://www.lisperati.com/lisplogo_alien_256.png",
+     "PNG"
+    ],
+    [
+     "https://www.lisperati.com/lisplogo_alien.svg",
+     "SVG"
+    ]
+   ],
+   "kind": "mascot"
   }
  ]
 }

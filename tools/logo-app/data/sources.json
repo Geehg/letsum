@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "sources": [
     {
       "id": "gok-symbol",
@@ -10274,6 +10274,28 @@
       "scope": "page",
       "observation": "행정안전부의 디지털서비스개방 사업을 나타내는 브랜드 로고입니다.",
       "note": "디자인 지침 26쪽에 따라 글자 형태와 조합 비율, 지정 색상을 임의로 바꾸지 마세요. 상업적 이용과 파일 재배포 가능 여부는 운영 기관에 먼저 확인하세요."
+    },
+    {
+      "id": "oss-svg-src",
+      "title": "SVG 로고 배포 안내",
+      "url": "https://www.w3.org/2009/08/svg-logos",
+      "publisher": "W3C",
+      "language": "en",
+      "checked_at": "2026-12-14",
+      "scope": "page",
+      "observation": "W3C에서 채택한 확장 가능한 벡터 그래픽 형식 SVG의 심벌입니다.",
+      "note": "Harvey Rayner · W3C · CC BY-SA 4.0 · W3C SVG Logo · Harvey Rayner · W3C · https://www.w3.org/2009/08/svg-logos · 원본 그대로. W3C 글자가 없는 이 심벌은 상업 이용과 재배포 시 작품명과 출처, 라이선스 링크 및 변경 여부를 표시하세요. 변형물을 공유할 때는 같은 조건을 적용하세요. W3C 보증을 암시하지 마세요."
+    },
+    {
+      "id": "oss-svg-cc-by-sa-4",
+      "title": "Attribution-ShareAlike 4.0 International",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-14",
+      "scope": "page",
+      "observation": "출처와 라이선스 표시, 변경 내역 표시 및 변형물 공유 시 동일조건 적용.",
+      "note": "SVG 독립 심벌에 적용되는 CC BY-SA 4.0 조건"
     }
   ]
 }

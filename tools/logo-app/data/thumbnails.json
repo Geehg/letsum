@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "updated_at": "2026-12-13",
+ "updated_at": "2026-12-14",
  "thumbnails": {
   "adobe-brand": {
    "mode": "image",
@@ -12120,6 +12120,21 @@
    "file": "/logos/thumbs/oss-kate-editor.svg",
    "sha256": "6e0cfb9c0944227cea071bc12a0ac7680d6981470f1270a72eed292573443fa2",
    "bytes": 11605
+  },
+  "oss-svg": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://www.w3.org/Icons/SVG/svg-logo.svg",
+   "page_url": "https://www.w3.org/2009/08/svg-logos",
+   "license": "CC BY-SA 4.0",
+   "author": "Harvey Rayner · W3C",
+   "fetched_at": "2026-12-14",
+   "tone": "normal",
+   "file": "/logos/thumbs/oss-svg.svg",
+   "sha256": "e87e47ce3a815123191ed3cfbb1352e53de7e08704b697af513ad35590bd8994",
+   "bytes": 2368
   }
  }
 }

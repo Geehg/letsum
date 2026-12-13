@@ -4473,5 +4473,21 @@
   },
   "source": "Google Fonts 공식 웹폰트(라틴 구간)",
   "license": "https://github.com/google/fonts/blob/main/ofl/clickerscript/OFL.txt"
+ },
+ "k-paperlokyung": {
+  "page": "https://github.com/AustinKimDev/paperlokyung/releases/tag/v1.0.0",
+  "files": {
+   "100": "https://raw.githubusercontent.com/AustinKimDev/paperlokyung/9d20d3afa4c25cf331acf36fbfee59dad222c79b/web/Paperlokyung-1Thin.woff2",
+   "200": "https://raw.githubusercontent.com/AustinKimDev/paperlokyung/9d20d3afa4c25cf331acf36fbfee59dad222c79b/web/Paperlokyung-2ExtraLight.woff2",
+   "300": "https://raw.githubusercontent.com/AustinKimDev/paperlokyung/9d20d3afa4c25cf331acf36fbfee59dad222c79b/web/Paperlokyung-3Light.woff2",
+   "400": "https://raw.githubusercontent.com/AustinKimDev/paperlokyung/9d20d3afa4c25cf331acf36fbfee59dad222c79b/web/Paperlokyung-4Regular.woff2",
+   "500": "https://raw.githubusercontent.com/AustinKimDev/paperlokyung/9d20d3afa4c25cf331acf36fbfee59dad222c79b/web/Paperlokyung-5Medium.woff2",
+   "600": "https://raw.githubusercontent.com/AustinKimDev/paperlokyung/9d20d3afa4c25cf331acf36fbfee59dad222c79b/web/Paperlokyung-6SemiBold.woff2",
+   "700": "https://raw.githubusercontent.com/AustinKimDev/paperlokyung/9d20d3afa4c25cf331acf36fbfee59dad222c79b/web/Paperlokyung-7Bold.woff2",
+   "800": "https://raw.githubusercontent.com/AustinKimDev/paperlokyung/9d20d3afa4c25cf331acf36fbfee59dad222c79b/web/Paperlokyung-8ExtraBold.woff2",
+   "900": "https://raw.githubusercontent.com/AustinKimDev/paperlokyung/9d20d3afa4c25cf331acf36fbfee59dad222c79b/web/Paperlokyung-9Black.woff2"
+  },
+  "source": "제작자 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/AustinKimDev/paperlokyung/v1.0.0/OFL.txt"
  }
 }
