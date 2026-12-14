@@ -15038,6 +15038,20 @@
     "bytes": 2368,
     "filename": "svg-logo.svg"
    }
+  ],
+  "oss-curl": [
+   {
+    "format": "PNG",
+    "url": "https://curl.se/logo/curl-transparent.png",
+    "bytes": 52549,
+    "filename": "curl-transparent.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://curl.se/logo/curl-logo.svg",
+    "bytes": 1444,
+    "filename": "curl-logo.svg"
+   }
   ]
  }
 }

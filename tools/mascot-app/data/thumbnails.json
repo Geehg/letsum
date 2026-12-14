@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14",
+ "updated_at": "2026-12-15",
  "thumbnails": {
   "mc-q20714": {
    "mode": "image",
@@ -5655,6 +5655,21 @@
    "file": "/mascots/thumbs/mc-lisp-alien.png",
    "sha256": "192ea46f34cd636e0cb245787f0eff68c353a9f573b5c43c6b64d653604734af",
    "bytes": 20782
+  },
+  "mc-wikipe-tan": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Wikipe-tan_full_length.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Wikipe-tan_full_length.png",
+   "license": "CC BY-SA 3.0",
+   "author": "Kasuga",
+   "fetched_at": "2026-12-15",
+   "tone": "normal",
+   "file": "/mascots/thumbs/mc-wikipe-tan.png",
+   "sha256": "5dbe4625375f49fb40a90c71834608c87d6eb75047be4a3a29d55ea29c9ff522",
+   "bytes": 114154
   }
  }
 }

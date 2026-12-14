@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-13T23:16:25.142Z",
+  "built_at": "2026-12-14T23:22:07.548Z",
   "catalog_version": "0.1.0",
-  "catalog_sha256": "ddf18f7eee16488ba355df39b0c8d96e8b0797c453f36ff1ef710ae451e3970c",
+  "catalog_sha256": "435f2696630a69fbf2f54078721930bbdda6b0d57e57ae89567331438c2127cb",
   "canonical_base_url": "https://letsum.app/mascots/",
   "html_pages": [
     {
@@ -359,6 +359,10 @@
     {
       "file": "brands/mc-q11232895/index.html",
       "route": "/brand/mc-q11232895"
+    },
+    {
+      "file": "brands/mc-seoul-nubi/index.html",
+      "route": "/brand/mc-seoul-nubi"
     },
     {
       "file": "brands/mc-q482735/index.html",
@@ -1231,6 +1235,10 @@
     {
       "file": "brands/mm-woori-wibee/index.html",
       "route": "/brand/mm-woori-wibee"
+    },
+    {
+      "file": "brands/mc-wikipe-tan/index.html",
+      "route": "/brand/mc-wikipe-tan"
     },
     {
       "file": "brands/mw-2f98e8e015/index.html",
@@ -2113,7 +2121,7 @@
       "route": "/brand/mw-689b1c2153"
     }
   ],
-  "public_records": 525,
+  "public_records": 527,
   "warnings": [
     "record mc-q104099625: needs review; research metadata does not authorize publication",
     "record mc-q11232850: needs review; research metadata does not authorize publication",

@@ -97,7 +97,7 @@
   "저작자와 출처를 밝히고 CC BY 4.0 링크를 제공하세요. 수정했다면 변경 사실도 표시하세요.": "Credit the author and source, link to CC BY 4.0 and indicate any changes.",
   "장곡고 배포 공지 ↗": "School notice ↗",
   "다온폰트 이용 안내 ↗": "Daonfont terms ↗",
-  "라이선스 원문 ↗": "Original license ↗",
+  "라이선스 원문 ↗": "License text ↗",
   "글꼴을 불러온 뒤 측정합니다.": "Metrics will appear after the font loads.",
   "측정할 수 없습니다.": "Metrics unavailable.",
   "Datatype은 원본에서 일부 영문과 숫자의 모양이 굵기에 따라 달라지지 않습니다.": "Some letters and digits have the same shape across weights in the original Datatype font.",
@@ -1357,7 +1357,6 @@
   "폰트 이름으로 찾기": "Search font names",
   "입력하면 모든 견본에 적용됩니다": "Apply your text to all previews",
   "공식 다운로드 ↗": "Official download ↗",
-  "라이선스 원문 ↗": "License text ↗",
   "상업용 무료 · OFL": "Commercial use · OFL",
   "공식 웹폰트 미리보기": "Official webfont preview",
   "미리보기 불러오는 중": "Loading preview",
@@ -1441,5 +1440,13 @@
   "아이콘 조건 확인": "Check icon terms",
   "앱이나 전자책에 글꼴 파일을 넣을 때는 포함된 아이콘의 이용 조건과 표시 의무도 확인하세요.": "Check the terms and credit requirements of bundled icons before embedding the file in an app or e-book.",
   "고지와 아이콘 조건": "Notices and icon terms",
-  "저작권 고지와 OFL 전문을 포함하고 수정본의 예약 이름과 아이콘별 배포 조건을 확인하세요.": "Include copyright notices and the OFL text. Check reserved names and each icon set’s redistribution terms."
+  "저작권 고지와 OFL 전문을 포함하고 수정본의 예약 이름과 아이콘별 배포 조건을 확인하세요.": "Include copyright notices and the OFL text. Check reserved names and each icon set’s redistribution terms.",
+  "앱 배포 전 허락": "Permission for app distribution",
+  "문서 표시용 포함은 가능합니다. 앱이나 서비스에 파일을 넣어 배포하려면 신식수공업의 허락을 받으세요.": "Embedding for document display is allowed. Obtain permission from Sinsick Works before distributing font files in apps or services.",
+  "사전 허락 필요": "Prior permission required",
+  "파일 수정·이름 변경·일부 글자 추출·형식 변환·재배포·판매는 사전에 허락을 받으세요.": "Obtain permission before editing, renaming, subsetting, converting, redistributing or selling the files.",
+  "편집용 포함 확인": "Check editable embedding",
+  "원본의 임베딩 설정은 미리보기·인쇄용입니다. 편집 가능한 문서나 앱에 파일을 내장할 때는 경주시에 확인하세요.": "The original files specify preview and print embedding. Ask Gyeongju City before embedding fonts in editable documents or apps.",
+  "출처와 변경 표시": "Credit and note changes",
+  "경주시청과 서체명, 원본 주소와 공공누리 제1유형을 밝히고 변경한 경우 변경 사실도 표시하세요.": "Credit Gyeongju City and the typeface, link the original source, state KOGL Type 1 and identify any changes."
 }

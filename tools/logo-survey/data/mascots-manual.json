@@ -1194,6 +1194,64 @@
     ]
    ],
    "kind": "mascot"
+  },
+  {
+   "id": "mc-wikipe-tan",
+   "organization": "Kasuga · Wikimedia Commons",
+   "name": "위키페탄",
+   "name_en": "Wikipe-tan",
+   "aliases": [
+    "위키페땅",
+    "위키피탄",
+    "Wikipedia mascot",
+    "Wikipetan"
+   ],
+   "group": "business/tech",
+   "country": null,
+   "region": null,
+   "summary": "위키백과를 의인화한 비공식 캐릭터입니다. 머리 장식과 앞치마의 퍼즐 조각이 특징입니다. 위키미디어 재단의 공식 마스코트는 아닙니다.",
+   "page": "https://commons.wikimedia.org/wiki/File:Wikipe-tan_full_length.png",
+   "image": {
+    "mode": "image",
+    "bg": null,
+    "ink": null,
+    "source": "official-page-image",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Wikipe-tan_full_length.png",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Wikipe-tan_full_length.png",
+    "license": "CC BY-SA 3.0",
+    "author": "Kasuga",
+    "fetched_at": "2026-12-15",
+    "tone": "normal",
+    "file": "/mascots/thumbs/mc-wikipe-tan.png",
+    "sha256": "5dbe4625375f49fb40a90c71834608c87d6eb75047be4a3a29d55ea29c9ff522",
+    "bytes": 114154
+   },
+   "files": [
+    [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c8/Wikipe-tan_full_length.png",
+     "PNG"
+    ]
+   ],
+   "kind": "mascot"
+  },
+  {
+   "id": "mc-seoul-nubi",
+   "organization": "서울시설공단",
+   "name": "누비",
+   "name_en": "Nubi",
+   "aliases": [
+    "서울시설공단 누비",
+    "누비 캐릭터",
+    "서울시설공단 캐릭터"
+   ],
+   "group": "public/institution",
+   "country": "KR",
+   "region": null,
+   "summary": "서울 곳곳을 누비는 서울시설공단 캐릭터입니다. 푸른 머리 장식과 망토 브로치가 특징입니다.",
+   "page": "https://www.data.go.kr/data/15162322/fileData.do",
+   "image": null,
+   "files": [],
+   "kind": "mascot"
   }
  ]
 }

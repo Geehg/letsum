@@ -1,4 +1,14 @@
 {
+ "k-sinsick-works": {
+  "date": "2026-12-14",
+  "src": "제작자 1.0 배포일(한국 시간)",
+  "url": "https://github.com/sinsickworks/sinsick-font/releases/tag/v1.0.0"
+ },
+ "k-sinsick-works-bonpan": {
+  "date": "2026-12-15",
+  "src": "제작자 0.105 시험판 배포일(한국 시간)",
+  "url": "https://github.com/sinsickworks/sinsick-font/releases/tag/v1.1.2"
+ },
  "k-paperlokyung": {
   "date": "2026-10-30",
   "src": "제작자 v1.0.0 배포일",

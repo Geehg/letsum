@@ -1143,6 +1143,8 @@
   "oss-kate-editor": "business/it",
   "oss-numpy": "business/it",
   "gov-digital-service-opening": "government/ministry",
-  "oss-svg": "business/it"
+  "oss-svg": "business/it",
+  "oss-curl": "business/it",
+  "oss-seoul-facilities": "public/infra"
  }
 }

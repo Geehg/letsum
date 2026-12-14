@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "updated_at": "2026-12-14",
+ "updated_at": "2026-12-15",
  "thumbnails": {
   "adobe-brand": {
    "mode": "image",
@@ -12135,6 +12135,21 @@
    "file": "/logos/thumbs/oss-svg.svg",
    "sha256": "e87e47ce3a815123191ed3cfbb1352e53de7e08704b697af513ad35590bd8994",
    "bytes": 2368
+  },
+  "oss-curl": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://curl.se/logo/curl-transparent.png",
+   "page_url": "https://curl.se/logo/",
+   "license": "curl 프로젝트 로고 사용 안내",
+   "author": "Soft Dreams (Adrian Burcea) · vsz · curl project",
+   "fetched_at": "2026-12-15",
+   "tone": "normal",
+   "file": "/logos/thumbs/oss-curl.png",
+   "sha256": "a3ffd23f2028c571eea3c3e62afc66c81eedbec6661612b1851d3ce55c709c03",
+   "bytes": 52549
   }
  }
 }

@@ -4489,5 +4489,23 @@
   },
   "source": "제작자 공식 WOFF2 원본",
   "license": "https://raw.githubusercontent.com/AustinKimDev/paperlokyung/v1.0.0/OFL.txt"
+ },
+ "k-sinsick-works": {
+  "page": "https://sinsickworks.com/font/",
+  "files": {
+   "400": "https://sinsickworks.github.io/sinsick-font/fonts/SinsickWorks-Regular.woff2",
+   "700": "https://sinsickworks.github.io/sinsick-font/fonts/SinsickWorks-Bold.woff2",
+   "900": "https://sinsickworks.github.io/sinsick-font/fonts/SinsickWorks-Black.woff2"
+  },
+  "source": "신식수공업 공식 WOFF2 원본",
+  "license": "https://github.com/sinsickworks/sinsick-font/blob/main/LICENSE.txt"
+ },
+ "k-sinsick-works-bonpan": {
+  "page": "https://sinsickworks.com/font/bonpan/",
+  "files": {
+   "900": "https://sinsickworks.github.io/sinsick-font/bonpan/fonts/SinsickWorksBonpan-Black.woff2"
+  },
+  "source": "신식수공업 공식 WOFF2 원본",
+  "license": "https://github.com/sinsickworks/sinsick-font/blob/main/bonpan/LICENSE.txt"
  }
 }
