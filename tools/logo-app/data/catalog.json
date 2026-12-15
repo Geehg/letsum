@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "version": "0.1.0",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "scope_note": "공식 페이지 본문을 확인한 초기 안내 데이터입니다. source-reviewed는 출처 검토 상태이며 최신 로고·이용허락·실제 파일 다운로드 검증을 뜻하지 않습니다. 제3자 로고 이미지는 포함하지 않았고 모든 파일 메타데이터 및 직접 다운로드 URL은 미검증으로 null입니다.",
   "records": [
     {
@@ -43875,6 +43875,847 @@
       "review": {
         "status": "source-reviewed",
         "checked_at": "2026-12-15",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-r-connectapi",
+      "organization_id": "rstudio-hex-stickers",
+      "organization_name": "RStudio · Posit",
+      "name": "connectapi 로고",
+      "name_en": "connectapi",
+      "aliases": [
+        "커넥트 API",
+        "Posit Connect API",
+        "커넥트에이피아이"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "Posit Connect 서버와 통신하는 R 패키지 connectapi의 육각형 로고입니다. 푸른 육각형 안에 흰 마름모와 꺾쇠를 두고 아래에 소문자 이름을 넣었습니다.",
+      "source_ids": [
+        "oss-r-connectapi-src",
+        "oss-r-connectapi-license",
+        "oss-r-connectapi-ref1",
+        "oss-r-connectapi-ref2"
+      ],
+      "source_url": "https://github.com/rstudio/hex-stickers",
+      "guideline_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "assets": [
+        {
+          "id": "oss-r-connectapi-png",
+          "label": "connectapi 로고 PNG",
+          "form": "emblem",
+          "listed_formats": [
+            "PNG"
+          ],
+          "verified_format": "PNG",
+          "size_bytes": 93337,
+          "sha256": "57260ca6906a2806eff3ff2408ef106a9b2af43e22a01861552159ee3a39c79b",
+          "download_url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/PNG/connectapi.png",
+          "access": "public",
+          "source_id": "oss-r-connectapi-src",
+          "file_verification": "file-verified"
+        },
+        {
+          "id": "oss-r-connectapi-svg",
+          "label": "connectapi 로고 SVG",
+          "form": "emblem",
+          "listed_formats": [
+            "SVG"
+          ],
+          "verified_format": "SVG",
+          "size_bytes": 5971,
+          "sha256": "9e643e73982ad7771ce2b6523e97d8a0b64004c3d47b54219a63069d1e2f08f2",
+          "download_url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/SVG/connectapi.svg",
+          "access": "public",
+          "source_id": "oss-r-connectapi-src",
+          "file_verification": "file-verified"
+        }
+      ],
+      "usage": {
+        "summary": "CC0 1.0 · 이 스티커 그림은 출처 표시 의무 없이 상업적으로 사용하거나 수정·재배포할 수 있습니다. 상표권은 별도이며 공식 후원이나 인증으로 오인되게 사용할 수 없습니다. 패키지 코드의 이용 조건은 별도로 확인하세요.",
+        "approval": "not-stated",
+        "redistribution": "permitted",
+        "preview": "permitted",
+        "policy_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-16",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-r-ggplot2",
+      "organization_id": "rstudio-hex-stickers",
+      "organization_name": "RStudio · Posit",
+      "name": "ggplot2 로고",
+      "name_en": "ggplot2",
+      "aliases": [
+        "지지플롯2",
+        "지지플롯",
+        "ggplot"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "데이터를 그래프로 그리는 R 패키지 ggplot2의 육각형 로고입니다. 격자 위의 파란 점들을 선으로 이은 그래프가 이름 위에 놓여 있습니다.",
+      "source_ids": [
+        "oss-r-ggplot2-src",
+        "oss-r-ggplot2-license",
+        "oss-r-ggplot2-ref1",
+        "oss-r-ggplot2-ref2"
+      ],
+      "source_url": "https://github.com/rstudio/hex-stickers",
+      "guideline_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "assets": [
+        {
+          "id": "oss-r-ggplot2-png",
+          "label": "ggplot2 로고 PNG",
+          "form": "emblem",
+          "listed_formats": [
+            "PNG"
+          ],
+          "verified_format": "PNG",
+          "size_bytes": 162114,
+          "sha256": "a31d382873a5e0bbc7f6ae1642563eb0470c3e641885a38ecaec43627de3df4e",
+          "download_url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/PNG/ggplot2.png",
+          "access": "public",
+          "source_id": "oss-r-ggplot2-src",
+          "file_verification": "file-verified"
+        },
+        {
+          "id": "oss-r-ggplot2-svg",
+          "label": "ggplot2 로고 SVG",
+          "form": "emblem",
+          "listed_formats": [
+            "SVG"
+          ],
+          "verified_format": "SVG",
+          "size_bytes": 11409,
+          "sha256": "384c1a48ce9f0abc665931adc9b8ffa8e6ce59200fe7f3f21cc0b2c03ff2d903",
+          "download_url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/SVG/ggplot2.svg",
+          "access": "public",
+          "source_id": "oss-r-ggplot2-src",
+          "file_verification": "file-verified"
+        }
+      ],
+      "usage": {
+        "summary": "CC0 1.0 · 이 스티커 그림은 출처 표시 의무 없이 상업적으로 사용하거나 수정·재배포할 수 있습니다. 상표권은 별도이며 공식 후원이나 인증으로 오인되게 사용할 수 없습니다. 패키지 코드의 이용 조건은 별도로 확인하세요.",
+        "approval": "not-stated",
+        "redistribution": "permitted",
+        "preview": "permitted",
+        "policy_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-16",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-r-dplyr",
+      "organization_id": "rstudio-hex-stickers",
+      "organization_name": "RStudio · Posit",
+      "name": "dplyr 로고",
+      "name_en": "dplyr",
+      "aliases": [
+        "디플라이어",
+        "디플라이알",
+        "R dplyr"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "데이터를 걸러 내고 요약하는 R 패키지 dplyr의 육각형 로고입니다. 색이 다른 펜치가 나란히 놓여 있습니다. 도구 이름과 가느다란 배경선이 같은 방향으로 기울어 있습니다.",
+      "source_ids": [
+        "oss-r-dplyr-src",
+        "oss-r-dplyr-license",
+        "oss-r-dplyr-ref1",
+        "oss-r-dplyr-ref2"
+      ],
+      "source_url": "https://github.com/rstudio/hex-stickers",
+      "guideline_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "assets": [
+        {
+          "id": "oss-r-dplyr-png",
+          "label": "dplyr 로고 PNG",
+          "form": "emblem",
+          "listed_formats": [
+            "PNG"
+          ],
+          "verified_format": "PNG",
+          "size_bytes": 378492,
+          "sha256": "0bf54a12bd5f9e63a4a6fb2d8c58408c323b051058c3e630b4a0a9636b6cf4b6",
+          "download_url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/PNG/dplyr.png",
+          "access": "public",
+          "source_id": "oss-r-dplyr-src",
+          "file_verification": "file-verified"
+        },
+        {
+          "id": "oss-r-dplyr-svg",
+          "label": "dplyr 로고 SVG",
+          "form": "emblem",
+          "listed_formats": [
+            "SVG"
+          ],
+          "verified_format": "SVG",
+          "size_bytes": 51552,
+          "sha256": "ba3ca52fb0a329bce44d7f08ac833b2973e5be6fa947946859292f829de4c0e3",
+          "download_url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/SVG/dplyr.svg",
+          "access": "public",
+          "source_id": "oss-r-dplyr-src",
+          "file_verification": "file-verified"
+        }
+      ],
+      "usage": {
+        "summary": "CC0 1.0 · 이 스티커 그림은 출처 표시 의무 없이 상업적으로 사용하거나 수정·재배포할 수 있습니다. 상표권은 별도이며 공식 후원이나 인증으로 오인되게 사용할 수 없습니다. 패키지 코드의 이용 조건은 별도로 확인하세요.",
+        "approval": "not-stated",
+        "redistribution": "permitted",
+        "preview": "permitted",
+        "policy_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-16",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-r-tidyr",
+      "organization_id": "rstudio-hex-stickers",
+      "organization_name": "RStudio · Posit",
+      "name": "tidyr 로고",
+      "name_en": "tidyr",
+      "aliases": [
+        "타이디알",
+        "타이디어",
+        "R tidyr"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "표의 행과 열을 정리하는 R 패키지 tidyr의 육각형 로고입니다. 초록색 빗자루가 여러 색의 평행선을 가지런히 쓸어 모으는 모습입니다.",
+      "source_ids": [
+        "oss-r-tidyr-src",
+        "oss-r-tidyr-license",
+        "oss-r-tidyr-ref1",
+        "oss-r-tidyr-ref2"
+      ],
+      "source_url": "https://github.com/rstudio/hex-stickers",
+      "guideline_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "assets": [
+        {
+          "id": "oss-r-tidyr-png",
+          "label": "tidyr 로고 PNG",
+          "form": "emblem",
+          "listed_formats": [
+            "PNG"
+          ],
+          "verified_format": "PNG",
+          "size_bytes": 445618,
+          "sha256": "6832ac7e489da9bc771ef8e6a3ff9a96e6aec7e06cec16ad2e0d4957b31ebe11",
+          "download_url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/PNG/tidyr.png",
+          "access": "public",
+          "source_id": "oss-r-tidyr-src",
+          "file_verification": "file-verified"
+        },
+        {
+          "id": "oss-r-tidyr-svg",
+          "label": "tidyr 로고 SVG",
+          "form": "emblem",
+          "listed_formats": [
+            "SVG"
+          ],
+          "verified_format": "SVG",
+          "size_bytes": 16500,
+          "sha256": "6a5ae80760738775fd5d37780a11d71b8edcd01d35d84cc7258f5eba10d57ba4",
+          "download_url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/SVG/tidyr.svg",
+          "access": "public",
+          "source_id": "oss-r-tidyr-src",
+          "file_verification": "file-verified"
+        }
+      ],
+      "usage": {
+        "summary": "CC0 1.0 · 이 스티커 그림은 출처 표시 의무 없이 상업적으로 사용하거나 수정·재배포할 수 있습니다. 상표권은 별도이며 공식 후원이나 인증으로 오인되게 사용할 수 없습니다. 패키지 코드의 이용 조건은 별도로 확인하세요.",
+        "approval": "not-stated",
+        "redistribution": "permitted",
+        "preview": "permitted",
+        "policy_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-16",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-r-readr",
+      "organization_id": "rstudio-hex-stickers",
+      "organization_name": "RStudio · Posit",
+      "name": "readr 로고",
+      "name_en": "readr",
+      "aliases": [
+        "리드알",
+        "리더 패키지",
+        "R readr"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "CSV 등 텍스트 파일을 표로 읽는 R 패키지 readr의 육각형 로고입니다. 문서가 깔때기를 통과해 표로 바뀌는 과정을 짙은 파란색 바탕에 담았습니다.",
+      "source_ids": [
+        "oss-r-readr-src",
+        "oss-r-readr-license",
+        "oss-r-readr-ref1",
+        "oss-r-readr-ref2"
+      ],
+      "source_url": "https://github.com/rstudio/hex-stickers",
+      "guideline_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "assets": [
+        {
+          "id": "oss-r-readr-png",
+          "label": "readr 로고 PNG",
+          "form": "emblem",
+          "listed_formats": [
+            "PNG"
+          ],
+          "verified_format": "PNG",
+          "size_bytes": 138386,
+          "sha256": "aaaab0535bdcd39f9c3e1d16d0420fe5ef7d7e5dcf647575755b642de42fe1c9",
+          "download_url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/PNG/readr.png",
+          "access": "public",
+          "source_id": "oss-r-readr-src",
+          "file_verification": "file-verified"
+        },
+        {
+          "id": "oss-r-readr-svg",
+          "label": "readr 로고 SVG",
+          "form": "emblem",
+          "listed_formats": [
+            "SVG"
+          ],
+          "verified_format": "SVG",
+          "size_bytes": 10096,
+          "sha256": "171cb217beef738a7e841cbe7677c7427e5a5ffbe0978037f80b8ad51425a106",
+          "download_url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/SVG/readr.svg",
+          "access": "public",
+          "source_id": "oss-r-readr-src",
+          "file_verification": "file-verified"
+        }
+      ],
+      "usage": {
+        "summary": "CC0 1.0 · 이 스티커 그림은 출처 표시 의무 없이 상업적으로 사용하거나 수정·재배포할 수 있습니다. 상표권은 별도이며 공식 후원이나 인증으로 오인되게 사용할 수 없습니다. 패키지 코드의 이용 조건은 별도로 확인하세요.",
+        "approval": "not-stated",
+        "redistribution": "permitted",
+        "preview": "permitted",
+        "policy_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-16",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-r-purrr",
+      "organization_id": "rstudio-hex-stickers",
+      "organization_name": "RStudio · Posit",
+      "name": "purrr 로고",
+      "name_en": "purrr",
+      "aliases": [
+        "퍼 패키지",
+        "퍼어",
+        "R purrr"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "같은 함수를 여러 값에 차례로 적용하는 R 패키지 purrr의 육각형 로고입니다. 연한 바탕에 눈을 감고 몸을 웅크린 고양이를 그렸습니다.",
+      "source_ids": [
+        "oss-r-purrr-src",
+        "oss-r-purrr-license",
+        "oss-r-purrr-ref1",
+        "oss-r-purrr-ref2"
+      ],
+      "source_url": "https://github.com/rstudio/hex-stickers",
+      "guideline_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "assets": [
+        {
+          "id": "oss-r-purrr-png",
+          "label": "purrr 로고 PNG",
+          "form": "emblem",
+          "listed_formats": [
+            "PNG"
+          ],
+          "verified_format": "PNG",
+          "size_bytes": 1407499,
+          "sha256": "7e48f6988d78cf0143bb84f8896a484bfbe43fe2a4e989b8ab83270da09b2a60",
+          "download_url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/PNG/purrr.png",
+          "access": "public",
+          "source_id": "oss-r-purrr-src",
+          "file_verification": "file-verified"
+        },
+        {
+          "id": "oss-r-purrr-svg",
+          "label": "purrr 로고 SVG",
+          "form": "emblem",
+          "listed_formats": [
+            "SVG"
+          ],
+          "verified_format": "SVG",
+          "size_bytes": 2985533,
+          "sha256": "7681657c342193bf62d5441536f0a6206d4b94734f1a8f4fbaffedc3de87d3b1",
+          "download_url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/SVG/purrr.svg",
+          "access": "public",
+          "source_id": "oss-r-purrr-src",
+          "file_verification": "file-verified"
+        }
+      ],
+      "usage": {
+        "summary": "CC0 1.0 · 이 스티커 그림은 출처 표시 의무 없이 상업적으로 사용하거나 수정·재배포할 수 있습니다. 상표권은 별도이며 공식 후원이나 인증으로 오인되게 사용할 수 없습니다. 패키지 코드의 이용 조건은 별도로 확인하세요.",
+        "approval": "not-stated",
+        "redistribution": "permitted",
+        "preview": "permitted",
+        "policy_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-16",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-r-tibble",
+      "organization_id": "rstudio-hex-stickers",
+      "organization_name": "RStudio · Posit",
+      "name": "tibble 로고",
+      "name_en": "tibble",
+      "aliases": [
+        "티블",
+        "티블 패키지",
+        "R tibble"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "표 형태의 데이터를 다루는 R 패키지 tibble의 육각형 로고입니다. 별이 보이는 어두운 배경에 폭과 색이 다른 칸을 쌓아 작은 표를 만들었습니다.",
+      "source_ids": [
+        "oss-r-tibble-src",
+        "oss-r-tibble-license",
+        "oss-r-tibble-ref1",
+        "oss-r-tibble-ref2"
+      ],
+      "source_url": "https://github.com/rstudio/hex-stickers",
+      "guideline_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "assets": [
+        {
+          "id": "oss-r-tibble-png",
+          "label": "tibble 로고 PNG",
+          "form": "emblem",
+          "listed_formats": [
+            "PNG"
+          ],
+          "verified_format": "PNG",
+          "size_bytes": 636457,
+          "sha256": "b2311d515c87f80877e0785c90d400c9c1f7bd1431e2739dd6c4bacf226ba5c4",
+          "download_url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/PNG/tibble.png",
+          "access": "public",
+          "source_id": "oss-r-tibble-src",
+          "file_verification": "file-verified"
+        },
+        {
+          "id": "oss-r-tibble-svg",
+          "label": "tibble 로고 SVG",
+          "form": "emblem",
+          "listed_formats": [
+            "SVG"
+          ],
+          "verified_format": "SVG",
+          "size_bytes": 1432110,
+          "sha256": "f7cfa99c508967f935cc991cde01bd0fa6f28d3b504626290280928f5c1d5ece",
+          "download_url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/SVG/tibble.svg",
+          "access": "public",
+          "source_id": "oss-r-tibble-src",
+          "file_verification": "file-verified"
+        }
+      ],
+      "usage": {
+        "summary": "CC0 1.0 · 이 스티커 그림은 출처 표시 의무 없이 상업적으로 사용하거나 수정·재배포할 수 있습니다. 상표권은 별도이며 공식 후원이나 인증으로 오인되게 사용할 수 없습니다. 패키지 코드의 이용 조건은 별도로 확인하세요.",
+        "approval": "not-stated",
+        "redistribution": "permitted",
+        "preview": "permitted",
+        "policy_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-16",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-r-stringr",
+      "organization_id": "rstudio-hex-stickers",
+      "organization_name": "RStudio · Posit",
+      "name": "stringr 로고",
+      "name_en": "stringr",
+      "aliases": [
+        "스트링알",
+        "스트링어",
+        "R stringr"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "문자열을 찾고 바꾸는 R 패키지 stringr의 육각형 로고입니다. 녹색 육각형의 한가운데에 현악기를 비스듬히 배치했습니다.",
+      "source_ids": [
+        "oss-r-stringr-src",
+        "oss-r-stringr-license",
+        "oss-r-stringr-ref1",
+        "oss-r-stringr-ref2"
+      ],
+      "source_url": "https://github.com/rstudio/hex-stickers",
+      "guideline_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "assets": [
+        {
+          "id": "oss-r-stringr-png",
+          "label": "stringr 로고 PNG",
+          "form": "emblem",
+          "listed_formats": [
+            "PNG"
+          ],
+          "verified_format": "PNG",
+          "size_bytes": 262464,
+          "sha256": "82f185e86d7ab1ec2e6c177e17191e34bd83d721461870497b99da2a40b6b5e1",
+          "download_url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/PNG/stringr.png",
+          "access": "public",
+          "source_id": "oss-r-stringr-src",
+          "file_verification": "file-verified"
+        },
+        {
+          "id": "oss-r-stringr-svg",
+          "label": "stringr 로고 SVG",
+          "form": "emblem",
+          "listed_formats": [
+            "SVG"
+          ],
+          "verified_format": "SVG",
+          "size_bytes": 283249,
+          "sha256": "ebadb74f0a6465267a34cab27757a8eda4153a8a76729e3d8d9e8be35bcbe977",
+          "download_url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/SVG/stringr.svg",
+          "access": "public",
+          "source_id": "oss-r-stringr-src",
+          "file_verification": "file-verified"
+        }
+      ],
+      "usage": {
+        "summary": "CC0 1.0 · 이 스티커 그림은 출처 표시 의무 없이 상업적으로 사용하거나 수정·재배포할 수 있습니다. 상표권은 별도이며 공식 후원이나 인증으로 오인되게 사용할 수 없습니다. 패키지 코드의 이용 조건은 별도로 확인하세요.",
+        "approval": "not-stated",
+        "redistribution": "permitted",
+        "preview": "permitted",
+        "policy_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-16",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-r-forcats",
+      "organization_id": "rstudio-hex-stickers",
+      "organization_name": "RStudio · Posit",
+      "name": "forcats 로고",
+      "name_en": "forcats",
+      "aliases": [
+        "포캣츠",
+        "포캐츠",
+        "R forcats"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "범주형 데이터의 순서와 이름을 정리하는 R 패키지 forcats의 육각형 로고입니다. 갈색 상자에 모여 있는 검은 고양이들이 패키지 이름과 어우러집니다.",
+      "source_ids": [
+        "oss-r-forcats-src",
+        "oss-r-forcats-license",
+        "oss-r-forcats-ref1",
+        "oss-r-forcats-ref2"
+      ],
+      "source_url": "https://github.com/rstudio/hex-stickers",
+      "guideline_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "assets": [
+        {
+          "id": "oss-r-forcats-png",
+          "label": "forcats 로고 PNG",
+          "form": "emblem",
+          "listed_formats": [
+            "PNG"
+          ],
+          "verified_format": "PNG",
+          "size_bytes": 458208,
+          "sha256": "b34cad9f863f3e7d1222b8104e62e65f2f0275e51839024c61dac575ddce20cf",
+          "download_url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/PNG/forcats.png",
+          "access": "public",
+          "source_id": "oss-r-forcats-src",
+          "file_verification": "file-verified"
+        },
+        {
+          "id": "oss-r-forcats-svg",
+          "label": "forcats 로고 SVG",
+          "form": "emblem",
+          "listed_formats": [
+            "SVG"
+          ],
+          "verified_format": "SVG",
+          "size_bytes": 64003,
+          "sha256": "2a285eeda371b8889e896127e5aeaae91fc54e6f14fd731aa72a5eeff7dfca51",
+          "download_url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/SVG/forcats.svg",
+          "access": "public",
+          "source_id": "oss-r-forcats-src",
+          "file_verification": "file-verified"
+        }
+      ],
+      "usage": {
+        "summary": "CC0 1.0 · 이 스티커 그림은 출처 표시 의무 없이 상업적으로 사용하거나 수정·재배포할 수 있습니다. 상표권은 별도이며 공식 후원이나 인증으로 오인되게 사용할 수 없습니다. 패키지 코드의 이용 조건은 별도로 확인하세요.",
+        "approval": "not-stated",
+        "redistribution": "permitted",
+        "preview": "permitted",
+        "policy_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-16",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-r-lubridate",
+      "organization_id": "rstudio-hex-stickers",
+      "organization_name": "RStudio · Posit",
+      "name": "lubridate 로고",
+      "name_en": "lubridate",
+      "aliases": [
+        "루브리데이트",
+        "루브리데잇",
+        "R lubridate"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "날짜와 시간을 다루는 R 패키지 lubridate의 육각형 로고입니다. 녹색 바탕의 달력에 바늘시계를 겹쳐 날짜와 시간을 함께 표현했습니다.",
+      "source_ids": [
+        "oss-r-lubridate-src",
+        "oss-r-lubridate-license",
+        "oss-r-lubridate-ref1",
+        "oss-r-lubridate-ref2"
+      ],
+      "source_url": "https://github.com/rstudio/hex-stickers",
+      "guideline_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "assets": [
+        {
+          "id": "oss-r-lubridate-png",
+          "label": "lubridate 로고 PNG",
+          "form": "emblem",
+          "listed_formats": [
+            "PNG"
+          ],
+          "verified_format": "PNG",
+          "size_bytes": 149890,
+          "sha256": "a7bcb2fa544bbfdcef58b3055ec0293bb5a5f2dc155ec27e509241025d39a7c1",
+          "download_url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/PNG/lubridate.png",
+          "access": "public",
+          "source_id": "oss-r-lubridate-src",
+          "file_verification": "file-verified"
+        },
+        {
+          "id": "oss-r-lubridate-svg",
+          "label": "lubridate 로고 SVG",
+          "form": "emblem",
+          "listed_formats": [
+            "SVG"
+          ],
+          "verified_format": "SVG",
+          "size_bytes": 25224,
+          "sha256": "f9e83371a82efebc984f3923b686fcf2ece0f277968cb862980c30d6e820cbf0",
+          "download_url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/SVG/lubridate.svg",
+          "access": "public",
+          "source_id": "oss-r-lubridate-src",
+          "file_verification": "file-verified"
+        }
+      ],
+      "usage": {
+        "summary": "CC0 1.0 · 이 스티커 그림은 출처 표시 의무 없이 상업적으로 사용하거나 수정·재배포할 수 있습니다. 상표권은 별도이며 공식 후원이나 인증으로 오인되게 사용할 수 없습니다. 패키지 코드의 이용 조건은 별도로 확인하세요.",
+        "approval": "not-stated",
+        "redistribution": "permitted",
+        "preview": "permitted",
+        "policy_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-16",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-nlcy-dadogi-logo",
+      "organization_id": "oss-nlcy-dadogi-logo",
+      "organization_name": "국립어린이청소년도서관",
+      "name": "다독이 캐릭터 로고",
+      "name_en": "Dadogi Logo",
+      "aliases": [
+        "다독이 로고",
+        "다독이 국문로고",
+        "NLCY Dadogi Logo"
+      ],
+      "category": "public-organization",
+      "kind": "character",
+      "sectors": [
+        "culture-arts"
+      ],
+      "country": "KR",
+      "region": null,
+      "summary": "캐릭터 다독이의 이름을 쓴 글자형 로고입니다. 국문 글자의 획 끝에 캐릭터의 더듬이를 닮은 둥근 점을 넣었습니다.",
+      "source_ids": [
+        "oss-nlcy-dadogi-logo-src",
+        "oss-nlcy-dadogi-logo-license"
+      ],
+      "source_url": "https://www.nlcy.go.kr/NLCY/contents/C50106000000.do",
+      "guideline_url": "https://www.kogl.or.kr/info/licenseType4.do",
+      "assets": [
+        {
+          "id": "oss-nlcy-dadogi-logo-list",
+          "label": "다독이 캐릭터 로고 공식 자료 형식",
+          "form": "wordmark",
+          "listed_formats": [
+            "AI"
+          ],
+          "verified_format": null,
+          "size_bytes": null,
+          "sha256": null,
+          "download_url": null,
+          "access": "information",
+          "source_id": "oss-nlcy-dadogi-logo-src",
+          "file_verification": "page-listed"
+        }
+      ],
+      "usage": {
+        "summary": "공공누리 제4유형 · 출처를 밝히고 비영리 목적으로 원본 그대로 사용하세요. 상업적 이용·변형은 별도 허락이 필요합니다. 렛섬은 소개만 제공합니다. 도서관의 ‘캐릭터 로고’ 다운로드에서 국문·영문·혼합 AI 원본을 확인하세요. 안내와 달리 로고 압축 파일에는 JPG가 없습니다.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.kogl.or.kr/info/licenseType4.do"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-16",
         "source_scope": "page"
       },
       "related_fonts": []

@@ -556,6 +556,7 @@
     ["courgette", "Courgette"], ["courgettefont", "Courgette"],
     ["pacifico", "Pacifico"], ["pacificoregular", "Pacifico"], ["pacificoregular*", "Pacifico"],
     ["architectsdaughter", "Architects Daughter"], ["architectsdauhter", "Architects Daughter"],
+    ["corinthia", "Corinthia"], ["bodoni", "Bodoni"],
     ["permanentmarker", "Permanent Marker"], ["amaticsc", "Amatic SC"], ["kalam", "Kalam"]
   ]);
 
@@ -598,6 +599,7 @@
     .replace(/레귤러|볼드|라이트|미디엄|상업용|무료/g, " ").replace(/(폰트|글꼴|서체|fonts?)\s*$/i, "").replace(/\s+/g, " ").trim().replace(/체$/, "").trim();
   // 같은 뜻 다른 말 → 사이트 분류·태그 이름
   const SYN = [[/^(노토산스|노토산스kr|노토산스한글)$/, "본고딕"], [/^(노토세리프|노토세리프kr)$/, "본명조"],
+    [/^핟교안심$/, "학교안심"], [/^architectsdauhter$/, "Architects Daughter"],
     [/^동햐독도체?$/, "동해독도"], [/^picxel$/, "픽셀"], [/^(필기체|필기|손글씨체|손글씨폰트|손편지체|handwriting|script)$/, "손글씨"], [/^(바탕|바탕체|명조체|세리프|serif)$/, "명조"], [/^(돋움|돋움체|고딕체|산세리프|sans|sansserif)$/, "고딕"],
     [/^(고어|옛글|옛글자|옛한글체|아래아|중세국어)$/, "옛한글"], [/^(날카로운|샤프|sharp|각진체|각진글씨|각진고딕)$/, "각진"], [/^(둥근체|라운드|round|rounded|동글|동글체)$/, "둥근"],
     [/^(도트|도트체|8비트|비트맵|pixel)$/, "픽셀"], [/^(코딩|코딩용|mono|monospace|모노)$/, "고정폭"], [/^(궁서체)$/, "궁서"], [/^(귀여운체|귀염|큐트|cute)$/, "귀여운"], [/^(굵은체|두꺼운|헤비)$/, "굵은"], [/^(얇은|가는체)$/, "가는"]];
@@ -635,9 +637,12 @@
     return "";
   }
   function searchAssist(list) {
-    const q = state.q; if (!q || isChoQuery(q)) return "";
+    const original = state.q; if (!original || isChoQuery(original)) return "";
+    // 검색어 교정은 안내에만 적용한다. 스캐너의 파일명 판별에는 쓰지 않는다.
+    const q = !list.length && /^휴면명조체?(?:폰트|글꼴|서체)?$/.test(nk(original)) ? "휴먼명조" : original;
     const uiEn = /^en/.test(document.documentElement.lang || ""); const T = (ko, en) => (uiEn ? en : ko); // 화면 언어(한국어/English 버튼) 기준
     let html = "";
+    if (q !== original) html += '<div class="sq-note">' + T("‘" + esc(original) + "’ 검색어와 가까운 <b>‘휴먼명조’</b>의 이용 조건을 안내합니다.", "Showing license guidance for <b>휴먼명조</b>, a close match for “" + esc(original) + "”.") + "</div>";
     if (state.qUsed) html += `<div class="sq-note">${T(`‘${esc(q)}’(으)로는 찾은 폰트가 없어 <b>‘${esc(state.qUsed)}’</b>(으)로 찾은 결과입니다.`, `No fonts matched “${esc(q)}”, so these are results for <b>“${esc(state.qUsed)}”</b>.`)}</div>`;
     const bundle = BUNDLE_GUIDANCE.find((r) => r.rx.test(nk(q)));
     if (scannerIntent(q)) {
@@ -649,9 +654,9 @@
     if (pick) html += `<div class="sq-note"><a href="/topics/${esc(pick.slug)}.html"><b>${esc(pick.label)}</b> · ${pick.ids.size}${T("종 비교와 사용 조건 보기 →", " fonts · Compare and check usage terms →")}</a></div>`;
     const rule = paidRule(q);
     const notice = SEARCH_NOTICES.find((r) => r.rx.test(nk(q)));
-    if (!list.length && !rule && notice) html += `<div class="sq-note"><b>${T("이용조건 확인 중", "License not verified")}</b> · ${esc(uiEn ? notice.note_en || notice.note : notice.note)}</div>`;
+    if ((!list.length || state.qUsed) && !rule && notice) html += `<div class="sq-note"><b>${T("이용조건 확인 중", "License not verified")}</b> · ${esc(uiEn ? notice.note_en || notice.note : notice.note)}</div>`;
     if (!LAT) {
-      const latinName = latinSearchLinks.get(nk(q));
+      const latinName = latinSearchLinks.get(nk(q)) || latinSearchLinks.get(nk(relax(q)));
       if (latinName) html += `<div class="sq-note"><b>${esc(latinName)}</b> · <a href="/en/?q=${encodeURIComponent(latinName)}">${T("영문 폰트에서 보기 →", "View Latin font →")}</a></div>`;
     }
     const note = rule ? esc(uiEn ? rule.note_en || rule.note : rule.note) : "";

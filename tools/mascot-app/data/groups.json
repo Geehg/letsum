@@ -651,6 +651,12 @@
   "mc-wdc-busan-rgb": "local/metro",
   "mc-lisp-alien": "business/tech",
   "mc-wikipe-tan": "business/tech",
-  "mc-seoul-nubi": "public/institution"
+  "mc-seoul-nubi": "public/institution",
+  "mc-kagzi": "business/tech",
+  "mc-wikimania-2026-luce": "event/expo",
+  "mc-peach-rinky": "world/other",
+  "mc-peach-frankie": "world/other",
+  "mc-peach-jc": "world/other",
+  "mc-nlcy-dadogi": "public/institution"
  }
 }

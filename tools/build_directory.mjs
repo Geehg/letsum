@@ -117,7 +117,16 @@ for(const page of result.html_pages){
  html=html.replace(/href="#\//g,`href="${base}#/`);
  // Swaps apply to the directory's own text only, never to the shared site header and footer.
  html=html.replace(siteHeader,'\u0000HEADER\u0000').replace(siteFooter,'\u0000FOOTER\u0000');
+ // Keep verified names, credits and legal terms verbatim when adapting the shared template.
+ let detailText;
+ if(page.route.startsWith('/brand/')){
+  html=html.replace(/(<article class="static-fallback"[^>]*>[\s\S]*?<h1>)([\s\S]*?)(<\/article>)/,(_,head,body,end)=>{
+   detailText=body;
+   return head+'\u0000DETAIL\u0000'+end;
+  });
+ }
  html=applySwaps(html,'page',true);
+ if(detailText!==undefined)html=html.replace('\u0000DETAIL\u0000',()=>detailText);
  if(page.file==='index.html'){
   // Keep links outside the hydrated app. Only list records in the public search sitemap.
   const mascot=base==='/mascots/', title=mascot?'캐릭터':'로고';

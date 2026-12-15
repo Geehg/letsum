@@ -2715,6 +2715,46 @@
     "bytes": 114154,
     "filename": "Wikipe-tan_full_length.png"
    }
+  ],
+  "mc-kagzi": [
+   {
+    "format": "PNG",
+    "url": "https://personifold.com/free-mascot/hello.png",
+    "bytes": 167324,
+    "filename": "hello.png"
+   }
+  ],
+  "mc-wikimania-2026-luce": [
+   {
+    "format": "PNG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Wikimania_2026_go_left_retake_w_colo.png",
+    "bytes": 524052,
+    "filename": "Wikimania_2026_go_left_retake_w_colo.png"
+   }
+  ],
+  "mc-peach-rinky": [
+   {
+    "format": "JPG",
+    "url": "https://peach.blender.org/wp-content/uploads/rinkysplash.jpg",
+    "bytes": 115922,
+    "filename": "rinkysplash.jpg"
+   }
+  ],
+  "mc-peach-frankie": [
+   {
+    "format": "PNG",
+    "url": "https://peach.blender.org/wp-content/uploads/evil-frank.png",
+    "bytes": 1868273,
+    "filename": "evil-frank.png"
+   }
+  ],
+  "mc-peach-jc": [
+   {
+    "format": "PNG",
+    "url": "https://peach.blender.org/wp-content/uploads/bunny-bow.png",
+    "bytes": 1770991,
+    "filename": "bunny-bow.png"
+   }
   ]
  }
 }

@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-14T23:22:07.548Z",
+  "built_at": "2026-12-15T23:27:28.139Z",
   "catalog_version": "0.1.0",
-  "catalog_sha256": "435f2696630a69fbf2f54078721930bbdda6b0d57e57ae89567331438c2127cb",
+  "catalog_sha256": "b2392f78b0141e0d98ad514b4e8a9f69a5db0f28da0a73aab73c6290b92dbc97",
   "canonical_base_url": "https://letsum.app/mascots/",
   "html_pages": [
     {
@@ -377,6 +377,10 @@
       "route": "/brand/mw-6bbdcb6673"
     },
     {
+      "file": "brands/mc-nlcy-dadogi/index.html",
+      "route": "/brand/mc-nlcy-dadogi"
+    },
+    {
       "file": "brands/mc-q491127/index.html",
       "route": "/brand/mc-q491127"
     },
@@ -573,12 +577,20 @@
       "route": "/brand/mw-8a6b29523f"
     },
     {
+      "file": "brands/mc-wikimania-2026-luce/index.html",
+      "route": "/brand/mc-wikimania-2026-luce"
+    },
+    {
       "file": "brands/mw-fbd0ba117e/index.html",
       "route": "/brand/mw-fbd0ba117e"
     },
     {
       "file": "brands/mc-lisp-alien/index.html",
       "route": "/brand/mc-lisp-alien"
+    },
+    {
+      "file": "brands/mc-peach-rinky/index.html",
+      "route": "/brand/mc-peach-rinky"
     },
     {
       "file": "brands/mc-cncf-linky/index.html",
@@ -791,6 +803,10 @@
     {
       "file": "brands/mw-b65bd7fe75/index.html",
       "route": "/brand/mw-b65bd7fe75"
+    },
+    {
+      "file": "brands/mc-peach-jc/index.html",
+      "route": "/brand/mc-peach-jc"
     },
     {
       "file": "brands/mw-7e878d8f93/index.html",
@@ -1497,6 +1513,10 @@
       "route": "/brand/mc-q50334"
     },
     {
+      "file": "brands/mc-kagzi/index.html",
+      "route": "/brand/mc-kagzi"
+    },
+    {
       "file": "brands/mc-zig-carmen/index.html",
       "route": "/brand/mc-zig-carmen"
     },
@@ -1699,6 +1719,10 @@
     {
       "file": "brands/mw-b72c6c0e85/index.html",
       "route": "/brand/mw-b72c6c0e85"
+    },
+    {
+      "file": "brands/mc-peach-frankie/index.html",
+      "route": "/brand/mc-peach-frankie"
     },
     {
       "file": "brands/mw-40d09b410a/index.html",
@@ -2121,7 +2145,7 @@
       "route": "/brand/mw-689b1c2153"
     }
   ],
-  "public_records": 527,
+  "public_records": 533,
   "warnings": [
     "record mc-q104099625: needs review; research metadata does not authorize publication",
     "record mc-q11232850: needs review; research metadata does not authorize publication",

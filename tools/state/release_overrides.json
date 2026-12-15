@@ -438,5 +438,20 @@
   "date": "2026-12-15",
   "src": "제작자 0.105 시험판 배포일(한국 시간)",
   "url": "https://github.com/sinsickworks/sinsick-font/releases/tag/v1.1.2"
+ },
+ "k-tagoon-gothic": {
+  "date": "2026-12-02",
+  "src": "제작자 gothic-v1.000 공개 배포일(한국 시간)",
+  "url": "https://github.com/tagoon243/tagoon-fonts/releases/tag/gothic-v1.000"
+ },
+ "k-tagoon-pen-balance": {
+  "date": "2026-12-02",
+  "src": "제작자 pen-balance-v1.101 공개 배포일(한국 시간)",
+  "url": "https://github.com/tagoon243/tagoon-fonts/releases/tag/pen-balance-v1.101"
+ },
+ "k-sunshine-mono": {
+  "date": "2026-11-12",
+  "src": "제작자 v0.3.0 공개 배포일(한국 시간)",
+  "url": "https://github.com/bryannamd/sunshine-mono/releases/tag/v0.3.0"
  }
 }

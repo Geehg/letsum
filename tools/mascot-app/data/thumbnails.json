@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15",
+ "updated_at": "2026-12-16",
  "thumbnails": {
   "mc-q20714": {
    "mode": "image",
@@ -5670,6 +5670,81 @@
    "file": "/mascots/thumbs/mc-wikipe-tan.png",
    "sha256": "5dbe4625375f49fb40a90c71834608c87d6eb75047be4a3a29d55ea29c9ff522",
    "bytes": 114154
+  },
+  "mc-kagzi": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://personifold.com/free-mascot/hello.png",
+   "page_url": "https://personifold.com/free-mascot",
+   "license": "CC BY 4.0",
+   "author": "Personifold",
+   "fetched_at": "2026-12-16",
+   "tone": "normal",
+   "file": "/mascots/thumbs/mc-kagzi.png",
+   "sha256": "db907bc0cac96ade438b5be1bf7afa98d0ab5331a31fd86a99b808a3e504dcdf",
+   "bytes": 167324
+  },
+  "mc-wikimania-2026-luce": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Wikimania_2026_go_left_retake_w_colo.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Wikimania_2026_go_left_retake_w_colo.png",
+   "license": "CC BY-SA 4.0",
+   "author": "Eclos Production · Wikimédia France",
+   "fetched_at": "2026-12-16",
+   "tone": "normal",
+   "file": "/mascots/thumbs/mc-wikimania-2026-luce.png",
+   "sha256": "553781142c50dfd379ce03b2f69e19b24241f34d891d96e678f0450ad9194ca0",
+   "bytes": 524052
+  },
+  "mc-peach-rinky": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://peach.blender.org/wp-content/uploads/rinkysplash.jpg",
+   "page_url": "https://peach.blender.org/media-gallery/",
+   "license": "CC BY 3.0",
+   "author": "Blender Foundation | www.blender.org",
+   "fetched_at": "2026-12-16",
+   "tone": "normal",
+   "file": "/mascots/thumbs/mc-peach-rinky.jpg",
+   "sha256": "4dc7e6303826d52256327d688e2ae95312196b79c122d9d590f07c7bcc1d6cdc",
+   "bytes": 115922
+  },
+  "mc-peach-frankie": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://peach.blender.org/wp-content/uploads/evil-frank.png",
+   "page_url": "https://peach.blender.org/media-gallery/",
+   "license": "CC BY 3.0",
+   "author": "Blender Foundation | www.blender.org",
+   "fetched_at": "2026-12-16",
+   "tone": "normal",
+   "file": "/mascots/thumbs/mc-peach-frankie.png",
+   "sha256": "b78c88a657d453ecc91b8ba48db0336c0fa643e8422c5197d5ea5aba8901c5d1",
+   "bytes": 1868273
+  },
+  "mc-peach-jc": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://peach.blender.org/wp-content/uploads/bunny-bow.png",
+   "page_url": "https://peach.blender.org/media-gallery/",
+   "license": "CC BY 3.0",
+   "author": "Blender Foundation | www.blender.org",
+   "fetched_at": "2026-12-16",
+   "tone": "normal",
+   "file": "/mascots/thumbs/mc-peach-jc.png",
+   "sha256": "b4bfbbc7993413e7e9d7e8156b694e13831d361d14fb0f78bfe9fe9e96f55b26",
+   "bytes": 1770991
   }
  }
 }

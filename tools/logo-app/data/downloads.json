@@ -15052,6 +15052,146 @@
     "bytes": 1444,
     "filename": "curl-logo.svg"
    }
+  ],
+  "oss-r-connectapi": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/PNG/connectapi.png",
+    "bytes": 93337,
+    "filename": "connectapi.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/SVG/connectapi.svg",
+    "bytes": 5971,
+    "filename": "connectapi.svg"
+   }
+  ],
+  "oss-r-ggplot2": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/PNG/ggplot2.png",
+    "bytes": 162114,
+    "filename": "ggplot2.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/SVG/ggplot2.svg",
+    "bytes": 11409,
+    "filename": "ggplot2.svg"
+   }
+  ],
+  "oss-r-dplyr": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/PNG/dplyr.png",
+    "bytes": 378492,
+    "filename": "dplyr.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/SVG/dplyr.svg",
+    "bytes": 51552,
+    "filename": "dplyr.svg"
+   }
+  ],
+  "oss-r-tidyr": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/PNG/tidyr.png",
+    "bytes": 445618,
+    "filename": "tidyr.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/SVG/tidyr.svg",
+    "bytes": 16500,
+    "filename": "tidyr.svg"
+   }
+  ],
+  "oss-r-readr": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/PNG/readr.png",
+    "bytes": 138386,
+    "filename": "readr.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/SVG/readr.svg",
+    "bytes": 10096,
+    "filename": "readr.svg"
+   }
+  ],
+  "oss-r-purrr": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/PNG/purrr.png",
+    "bytes": 1407499,
+    "filename": "purrr.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/SVG/purrr.svg",
+    "bytes": 2985533,
+    "filename": "purrr.svg"
+   }
+  ],
+  "oss-r-tibble": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/PNG/tibble.png",
+    "bytes": 636457,
+    "filename": "tibble.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/SVG/tibble.svg",
+    "bytes": 1432110,
+    "filename": "tibble.svg"
+   }
+  ],
+  "oss-r-stringr": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/PNG/stringr.png",
+    "bytes": 262464,
+    "filename": "stringr.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/SVG/stringr.svg",
+    "bytes": 283249,
+    "filename": "stringr.svg"
+   }
+  ],
+  "oss-r-forcats": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/PNG/forcats.png",
+    "bytes": 458208,
+    "filename": "forcats.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/SVG/forcats.svg",
+    "bytes": 64003,
+    "filename": "forcats.svg"
+   }
+  ],
+  "oss-r-lubridate": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/PNG/lubridate.png",
+    "bytes": 149890,
+    "filename": "lubridate.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/rstudio/hex-stickers/fff08d93276463b938e4fb15da408d9185dbe005/SVG/lubridate.svg",
+    "bytes": 25224,
+    "filename": "lubridate.svg"
+   }
   ]
  }
 }

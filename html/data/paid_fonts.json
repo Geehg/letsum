@@ -2,6 +2,26 @@
  "_설명": "검색어가 유료(또는 프로그램 번들) 폰트 이름으로 보일 때 홈 검색 결과 위에 띄우는 안내. 손으로 관리. re = 정규화한 검색어(소문자, 공백·하이픈·점 제거)에 거는 정규식. url은 판매처 공식 첫 화면만(개별 상품 페이지·제휴 링크 금지). LETSUM에 등록된 무료 폰트 이름과 겹치지 않게 패턴을 좁힐 것(예: '휴먼'은 나눔휴먼·온글잎 휴먼유진이 있어 쓰지 않는다). 판매처 주소는 2026-11-11 접속 확인. label_en·note_en = 영문 페이지(/en/)용 문구.",
  "rules": [
   {
+   "id": "design210-omnigothic",
+   "label": "디자인210 옴니고딕",
+   "re": "^(?:디자인|design)?210옴니고딕(?:체)?(?:thin|extralight|light|regular|medium|semibold|bold|extrabold|heavy|black|[lmb])?(?:폰트|ttf|otf)?$",
+   "vendor": "디자인210",
+   "url": "https://www.design210.com/",
+   "note": "210 옴니고딕은 디자인210 구독 상품에 포함된 10종 서체입니다. 상업용 디자인 라이선스에는 인쇄물·웹 이미지·영상·로고·상품 제작이 포함됩니다. 글꼴 파일을 탑재하거나 웹폰트로 제공하려면 별도 문의하세요.",
+   "label_en": "Design210 Omni Gothic typeface",
+   "note_en": "Design210 lists ten styles in its subscription plans. The commercial design license covers print, web images, video, logos and merchandise. Contact Design210 separately for font embedding or webfont use."
+  },
+  {
+   "id": "asiafont-newgulim",
+   "label": "아시아폰트 뉴굴림",
+   "re": "^(?:a|아시아폰트)뉴굴림(?:체)?(?:light|medium|bold|extra(?:bold)?|[lmbe])?(?:폰트|ttf|otf)?$",
+   "vendor": "아시아폰트",
+   "url": "https://www.asiafont.com/",
+   "note": "뉴굴림 4종의 상업적 이용에는 아시아폰트의 유료 이용권이 필요합니다. 폰트통의 비상업용 무료 범위는 대상과 용도가 제한됩니다. 학생·교육기관의 교육용 무료 사용은 2026년부터 신청과 승인이 필요합니다. 웹폰트나 앱에 파일을 포함할 때는 계약 범위를 확인하세요.",
+   "label_en": "AsiaFont New Gulim typeface",
+   "note_en": "Commercial use requires a paid AsiaFont license. Free non-commercial use through FontTong is limited. Students and schools must apply for educational use and obtain approval as of 2026. Check your agreement for webfonts and embedding."
+  },
+  {
    "id": "the-pudding",
    "label": "THE푸딩",
    "re": "^(?:the|더)푸딩(?:체)?$",

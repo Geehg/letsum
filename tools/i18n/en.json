@@ -1448,5 +1448,9 @@
   "편집용 포함 확인": "Check editable embedding",
   "원본의 임베딩 설정은 미리보기·인쇄용입니다. 편집 가능한 문서나 앱에 파일을 내장할 때는 경주시에 확인하세요.": "The original files specify preview and print embedding. Ask Gyeongju City before embedding fonts in editable documents or apps.",
   "출처와 변경 표시": "Credit and note changes",
-  "경주시청과 서체명, 원본 주소와 공공누리 제1유형을 밝히고 변경한 경우 변경 사실도 표시하세요.": "Credit Gyeongju City and the typeface, link the original source, state KOGL Type 1 and identify any changes."
+  "경주시청과 서체명, 원본 주소와 공공누리 제1유형을 밝히고 변경한 경우 변경 사실도 표시하세요.": "Credit Gyeongju City and the typeface, link the original source, state KOGL Type 1 and identify any changes.",
+  "저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포하세요. 글꼴 단독 판매는 금지됩니다. 수정본에 예약 이름 Pretendard를 쓰려면 권리자의 서면 허락이 필요합니다.": "Keep the copyright notices and full OFL with redistributed files. Distribute modified versions under the OFL. Do not sell the font on its own. Written permission from the copyright holder is required to use the reserved name Pretendard for modified versions.",
+  "저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포하세요. 글꼴 단독 판매는 금지됩니다. 수정본 이름에 Nanum·NanumBarunPen 등 원문의 예약 이름을 쓰려면 권리자의 서면 허락이 필요합니다.": "Keep the copyright notices and full OFL with redistributed files. Distribute modified versions under the OFL. Do not sell the font on its own. Written permission from the copyright holder is required to use reserved names such as Nanum and NanumBarunPen for modified versions.",
+  "저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포하세요. 글꼴 단독 판매는 금지됩니다. 수정본에 예약 이름 Source를 쓰려면 권리자의 서면 허락이 필요합니다.": "Keep the copyright notices and full OFL with redistributed files. Distribute modified versions under the OFL. Do not sell the font on its own. Written permission from the copyright holder is required to use the reserved name Source for modified versions.",
+  "저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포하세요. 글꼴 단독 판매는 금지됩니다.": "Keep the copyright notices and full OFL with redistributed files. Distribute modified versions under the OFL. Do not sell the font on its own."
 }

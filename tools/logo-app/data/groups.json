@@ -1145,6 +1145,17 @@
   "gov-digital-service-opening": "government/ministry",
   "oss-svg": "business/it",
   "oss-curl": "business/it",
-  "oss-seoul-facilities": "public/infra"
+  "oss-seoul-facilities": "public/infra",
+  "oss-r-connectapi": "business/it",
+  "oss-r-ggplot2": "business/it",
+  "oss-r-dplyr": "business/it",
+  "oss-r-tidyr": "business/it",
+  "oss-r-readr": "business/it",
+  "oss-r-purrr": "business/it",
+  "oss-r-tibble": "business/it",
+  "oss-r-stringr": "business/it",
+  "oss-r-forcats": "business/it",
+  "oss-r-lubridate": "business/it",
+  "oss-nlcy-dadogi-logo": "public/culture"
  }
 }

@@ -150,6 +150,11 @@ function neighbors(records) {
       }
     }
   }
+  // A lone public entry in a category still needs a reciprocal link within its directory.
+  const ordered = [...records].sort(byName);
+  ordered.forEach((record,i)=>{
+    if(!record.peers.size) connect(record,ordered[(i+1)%ordered.length]);
+  });
 }
 function directory(kind,tools,publicURLs) {
   const data = name => JSON.parse(read(path.join(tools,kind+'-app/data',name+'.json')));
@@ -282,7 +287,7 @@ exports.build = function build({root,site,fonts,tools=__dirname}) {
       const related = links('관련 폰트',[
         ...fonts.slice(0,6), ...docs.filter(d=>d.org && d.org===r.org && fonts.length>6)
       ]) + links('관련 '+(isLogo?'캐릭터':'로고'),others) +
-        links(r.label+' '+kind+' 더 보기',[...r.peers].sort(byName));
+        links(([...r.peers].some(p=>p.group!==r.group)?'다른':r.label)+' '+kind+' 더 보기',[...r.peers].sort(byName));
       const nav = related ? `<nav class="font-discovery" style="margin:28px 0;font-size:13px" aria-label="함께 볼 자료">${related}</nav>` : '';
       // Render outside #app so hydration keeps the same links for everyone.
       insert(path.join(root,r.url,'index.html'),/<div id="app">[\s\S]*?<\/article>\s*<\/div>/,nav);

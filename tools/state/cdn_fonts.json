@@ -4507,5 +4507,114 @@
   },
   "source": "신식수공업 공식 WOFF2 원본",
   "license": "https://github.com/sinsickworks/sinsick-font/blob/main/bonpan/LICENSE.txt"
+ },
+ "e-collab-sans": {
+  "page": "https://github.com/yugalone/collab-sans",
+  "files": {
+   "100": "https://raw.githubusercontent.com/yugalone/collab-sans/467a47b9495b5d2804ec6fb3925e091546db54d4/fonts/woff2/CollabSans-Thin.woff2",
+   "200": "https://raw.githubusercontent.com/yugalone/collab-sans/467a47b9495b5d2804ec6fb3925e091546db54d4/fonts/woff2/CollabSans-ExtraLight.woff2",
+   "300": "https://raw.githubusercontent.com/yugalone/collab-sans/467a47b9495b5d2804ec6fb3925e091546db54d4/fonts/woff2/CollabSans-Light.woff2",
+   "400": "https://raw.githubusercontent.com/yugalone/collab-sans/467a47b9495b5d2804ec6fb3925e091546db54d4/fonts/woff2/CollabSans-Regular.woff2",
+   "500": "https://raw.githubusercontent.com/yugalone/collab-sans/467a47b9495b5d2804ec6fb3925e091546db54d4/fonts/woff2/CollabSans-Medium.woff2",
+   "600": "https://raw.githubusercontent.com/yugalone/collab-sans/467a47b9495b5d2804ec6fb3925e091546db54d4/fonts/woff2/CollabSans-SemiBold.woff2",
+   "700": "https://raw.githubusercontent.com/yugalone/collab-sans/467a47b9495b5d2804ec6fb3925e091546db54d4/fonts/woff2/CollabSans-Bold.woff2",
+   "800": "https://raw.githubusercontent.com/yugalone/collab-sans/467a47b9495b5d2804ec6fb3925e091546db54d4/fonts/woff2/CollabSans-ExtraBold.woff2",
+   "900": "https://raw.githubusercontent.com/yugalone/collab-sans/467a47b9495b5d2804ec6fb3925e091546db54d4/fonts/woff2/CollabSans-Black.woff2"
+  },
+  "source": "제작자 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/yugalone/collab-sans/467a47b9495b5d2804ec6fb3925e091546db54d4/OFL.txt"
+ },
+ "e-corte": {
+  "page": "https://github.com/iamovi/corte",
+  "files": {
+   "300": "https://raw.githubusercontent.com/iamovi/corte/711ec81c0998b257e57c9e429a4e3c5e426fcade/fonts/Corte-Thin.woff2",
+   "400": "https://raw.githubusercontent.com/iamovi/corte/711ec81c0998b257e57c9e429a4e3c5e426fcade/fonts/Corte-Regular.woff2",
+   "700": "https://raw.githubusercontent.com/iamovi/corte/711ec81c0998b257e57c9e429a4e3c5e426fcade/fonts/Corte-Bold.woff2"
+  },
+  "source": "제작자 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/iamovi/corte/711ec81c0998b257e57c9e429a4e3c5e426fcade/LICENSE"
+ },
+ "e-inrond-round": {
+  "page": "https://github.com/Hairline-UI/inrond",
+  "files": {
+   "100": "https://raw.githubusercontent.com/Hairline-UI/inrond/5f1481707c65f63691b0f951e493b298cac60410/fonts/webfonts/InrondRound%5Bopsz%2Cwght%5D.woff2",
+   "200": "https://raw.githubusercontent.com/Hairline-UI/inrond/5f1481707c65f63691b0f951e493b298cac60410/fonts/webfonts/InrondRound%5Bopsz%2Cwght%5D.woff2",
+   "300": "https://raw.githubusercontent.com/Hairline-UI/inrond/5f1481707c65f63691b0f951e493b298cac60410/fonts/webfonts/InrondRound%5Bopsz%2Cwght%5D.woff2",
+   "400": "https://raw.githubusercontent.com/Hairline-UI/inrond/5f1481707c65f63691b0f951e493b298cac60410/fonts/webfonts/InrondRound%5Bopsz%2Cwght%5D.woff2",
+   "500": "https://raw.githubusercontent.com/Hairline-UI/inrond/5f1481707c65f63691b0f951e493b298cac60410/fonts/webfonts/InrondRound%5Bopsz%2Cwght%5D.woff2",
+   "600": "https://raw.githubusercontent.com/Hairline-UI/inrond/5f1481707c65f63691b0f951e493b298cac60410/fonts/webfonts/InrondRound%5Bopsz%2Cwght%5D.woff2",
+   "700": "https://raw.githubusercontent.com/Hairline-UI/inrond/5f1481707c65f63691b0f951e493b298cac60410/fonts/webfonts/InrondRound%5Bopsz%2Cwght%5D.woff2",
+   "800": "https://raw.githubusercontent.com/Hairline-UI/inrond/5f1481707c65f63691b0f951e493b298cac60410/fonts/webfonts/InrondRound%5Bopsz%2Cwght%5D.woff2",
+   "900": "https://raw.githubusercontent.com/Hairline-UI/inrond/5f1481707c65f63691b0f951e493b298cac60410/fonts/webfonts/InrondRound%5Bopsz%2Cwght%5D.woff2"
+  },
+  "source": "제작자 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/Hairline-UI/inrond/5f1481707c65f63691b0f951e493b298cac60410/OFL.txt"
+ },
+ "e-metropolitan-line": {
+  "page": "https://github.com/google/fonts/tree/main/ofl/metropolitanline",
+  "files": {
+   "400": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/metropolitanline/MetropolitanLine-Regular.ttf"
+  },
+  "source": "Google Fonts 공식 TTF 원본",
+  "license": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/metropolitanline/OFL.txt"
+ },
+ "e-sistype": {
+  "page": "https://github.com/google/fonts/tree/main/ofl/sistype",
+  "files": {
+   "400": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/sistype/Sistype-Regular.ttf",
+   "700": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/sistype/Sistype-Bold.ttf"
+  },
+  "source": "Google Fonts 공식 TTF 원본",
+  "license": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/sistype/OFL.txt"
+ },
+ "e-cal-sans-text-ui": {
+  "page": "https://github.com/google/fonts/tree/main/ofl/calsanstextui",
+  "files": {
+   "400": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/calsanstextui/CalSansTextUI%5Bwght%5D.ttf",
+   "500": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/calsanstextui/CalSansTextUI%5Bwght%5D.ttf",
+   "600": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/calsanstextui/CalSansTextUI%5Bwght%5D.ttf",
+   "700": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/calsanstextui/CalSansTextUI%5Bwght%5D.ttf"
+  },
+  "source": "Google Fonts 공식 TTF 원본",
+  "license": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/calsanstextui/OFL.txt"
+ },
+ "e-fragment-mono-sc": {
+  "page": "https://github.com/google/fonts/tree/main/ofl/fragmentmonosc",
+  "files": {
+   "400": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/fragmentmonosc/FragmentMonoSC-Regular.ttf"
+  },
+  "source": "Google Fonts 공식 TTF 원본",
+  "license": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/fragmentmonosc/OFL.txt"
+ },
+ "k-tagoon-gothic": {
+  "page": "https://github.com/tagoon243/tagoon-fonts/releases/tag/gothic-v1.001",
+  "files": {
+   "400": "https://raw.githubusercontent.com/tagoon243/tagoon-fonts/d0aedd212e830ed84cbcde289e60fcd8829e6d5c/gothic/web/TagoonGothic-Regular.woff2",
+   "500": "https://raw.githubusercontent.com/tagoon243/tagoon-fonts/d0aedd212e830ed84cbcde289e60fcd8829e6d5c/gothic/web/TagoonGothic-Medium.woff2",
+   "600": "https://raw.githubusercontent.com/tagoon243/tagoon-fonts/d0aedd212e830ed84cbcde289e60fcd8829e6d5c/gothic/web/TagoonGothic-SemiBold.woff2",
+   "700": "https://raw.githubusercontent.com/tagoon243/tagoon-fonts/d0aedd212e830ed84cbcde289e60fcd8829e6d5c/gothic/web/TagoonGothic-Bold.woff2",
+   "800": "https://raw.githubusercontent.com/tagoon243/tagoon-fonts/d0aedd212e830ed84cbcde289e60fcd8829e6d5c/gothic/web/TagoonGothic-ExtraBold.woff2"
+  },
+  "source": "tagoon lab 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/tagoon243/tagoon-fonts/d0aedd212e830ed84cbcde289e60fcd8829e6d5c/gothic/OFL.txt"
+ },
+ "k-tagoon-pen-balance": {
+  "page": "https://github.com/tagoon243/tagoon-fonts/releases/tag/pen-balance-v1.101",
+  "files": {
+   "100": "https://raw.githubusercontent.com/tagoon243/tagoon-fonts/d0aedd212e830ed84cbcde289e60fcd8829e6d5c/pen-balance/web/TagoonPenBalance-Thin.woff2",
+   "400": "https://raw.githubusercontent.com/tagoon243/tagoon-fonts/d0aedd212e830ed84cbcde289e60fcd8829e6d5c/pen-balance/web/TagoonPenBalance-Regular.woff2",
+   "600": "https://raw.githubusercontent.com/tagoon243/tagoon-fonts/d0aedd212e830ed84cbcde289e60fcd8829e6d5c/pen-balance/web/TagoonPenBalance-SemiBold.woff2",
+   "700": "https://raw.githubusercontent.com/tagoon243/tagoon-fonts/d0aedd212e830ed84cbcde289e60fcd8829e6d5c/pen-balance/web/TagoonPenBalance-Bold.woff2"
+  },
+  "source": "tagoon lab 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/tagoon243/tagoon-fonts/d0aedd212e830ed84cbcde289e60fcd8829e6d5c/pen-balance/OFL.txt"
+ },
+ "k-ayashii-hanguru": {
+  "page": "https://github.com/yukanosimi-tech/ayashii-hanguru-fonts",
+  "files": {
+   "400": "https://raw.githubusercontent.com/yukanosimi-tech/ayashii-hanguru-fonts/41eb5942e21d04f2a855dc0113d43260751a04a5/fonts/NihonNoAyashiiKankokugoFont.ttf"
+  },
+  "source": "yukanosimi-tech 공식 TTF 원본",
+  "license": "https://raw.githubusercontent.com/yukanosimi-tech/ayashii-hanguru-fonts/41eb5942e21d04f2a855dc0113d43260751a04a5/OFL.txt"
  }
 }

@@ -87,6 +87,7 @@ const searchPicks = TOPIC_LISTS.filter(([t]) => t.picks).map(([t, l]) => ({
 const jsonData = (id, data) => '<script type="application/json" id="' + id + '">' + JSON.stringify(data).replace(/</g, "\\u003c") + '</script>';
 const searchData = kind => kind === "ko" ? jsonData("searchPicks", searchPicks) : kind === "en" ? jsonData("fontRedirects", redirects) : "";
 const searchTitles = {
+  "k-ayashii-hanguru": "일본의 수상한 한국어 폰트 — 미리보기·라이선스·다운로드",
   "noto-sans-kr": "본고딕 (Noto Sans KR) 다운로드·웹폰트",
   "noto-serif-kr": "본명조 (Noto Serif KR) 다운로드·미리보기",
   "k-suit": "SUIT 수트 폰트 다운로드·굵기별 미리보기",

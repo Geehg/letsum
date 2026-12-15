@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "sources": [
     {
       "id": "mc-q20714-src",
@@ -5983,6 +5983,215 @@
       "checked_at": "2026-12-15",
       "scope": "page",
       "observation": "출처를 표시하고 비상업적 목적으로 원본 그대로 이용하세요. 광고·상품 등 상업적 사용과 변경은 별도 허락이 필요합니다. 이곳에는 소개만 제공합니다. 공공데이터포털에서 3D 자료와 캐릭터 매뉴얼을 확인하세요.",
+      "note": "공공누리 제4유형"
+    },
+    {
+      "id": "mc-kagzi-src",
+      "title": "카그지 공식 자료",
+      "url": "https://personifold.com/free-mascot",
+      "publisher": "Personifold",
+      "language": "en",
+      "checked_at": "2026-12-16",
+      "scope": "page",
+      "observation": "보라색 종이를 접어 만든 여우를 모티브로 한 앱 마스코트입니다. 공식 배포 묶음에서 인사하거나 생각에 잠긴 자세를 볼 수 있습니다.",
+      "note": "Personifold · CC BY 4.0 · Mascot: Kagzi by Personifold (https://personifold.com/free-mascot) · 인사하는 모습의 PNG 원본입니다. 이 출처 문구와 라이선스 링크를 제공하고 변경 사항을 표시하면 상업적 이용·수정·재배포가 가능합니다. 독점 소유나 제작사 후원을 주장하지 마세요."
+    },
+    {
+      "id": "mc-kagzi-license",
+      "title": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-16",
+      "scope": "page",
+      "observation": "Mascot: Kagzi by Personifold (https://personifold.com/free-mascot) · 인사하는 모습의 PNG 원본입니다. 이 출처 문구와 라이선스 링크를 제공하고 변경 사항을 표시하면 상업적 이용·수정·재배포가 가능합니다. 독점 소유나 제작사 후원을 주장하지 마세요.",
+      "note": "CC BY 4.0"
+    },
+    {
+      "id": "mc-wikimania-2026-luce-src",
+      "title": "뤼세 (위키마니아 2026) 공식 자료",
+      "url": "https://commons.wikimedia.org/wiki/File:Wikimania_2026_go_left_retake_w_colo.png",
+      "publisher": "Wikimédia France",
+      "language": "en",
+      "checked_at": "2026-12-16",
+      "scope": "page",
+      "observation": "위키마니아 2026의 공식 마스코트입니다. 새로 배우거나 질문할 때마다 머리의 전구가 조금 더 밝아집니다.",
+      "note": "Eclos Production · Wikimédia France · CC BY-SA 4.0 · Wikimania 2026 go left retake w colo · Eclos Production · Wikimédia France · 원본 그대로입니다. 작가와 출처, 라이선스 링크, 변경 여부를 밝히고 변형물을 같은 조건으로 공유하세요. 상업적 이용과 재배포가 가능하며 행사명과 상표 권리는 별도입니다."
+    },
+    {
+      "id": "mc-wikimania-2026-luce-license",
+      "title": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-16",
+      "scope": "page",
+      "observation": "Wikimania 2026 go left retake w colo · Eclos Production · Wikimédia France · 원본 그대로입니다. 작가와 출처, 라이선스 링크, 변경 여부를 밝히고 변형물을 같은 조건으로 공유하세요. 상업적 이용과 재배포가 가능하며 행사명과 상표 권리는 별도입니다.",
+      "note": "CC BY-SA 4.0"
+    },
+    {
+      "id": "mc-wikimania-2026-luce-ref1",
+      "title": "Wikimania 2026 Mascot",
+      "url": "https://wikimania.wikimedia.org/wiki/2026:Mascot",
+      "publisher": "Wikimania",
+      "language": "en",
+      "checked_at": "2026-12-16",
+      "scope": "page",
+      "observation": "공식 행사에서 Lucé를 마스코트로 소개합니다.",
+      "note": "Eclos Production · Wikimédia France"
+    },
+    {
+      "id": "mc-peach-rinky-src",
+      "title": "린키 공식 자료",
+      "url": "https://peach.blender.org/media-gallery/",
+      "publisher": "Blender Foundation",
+      "language": "en",
+      "checked_at": "2026-12-16",
+      "scope": "page",
+      "observation": "블렌더 재단의 단편 애니메이션 《빅 벅 버니》에 등장합니다. 붉은 털과 커다란 앞니가 돋보이는 다람쥐입니다.",
+      "note": "Blender Foundation | www.blender.org · CC BY 3.0 · Big Buck Bunny · rinkysplash.jpg · Blender Foundation | www.blender.org · © 2008, Blender Foundation / www.bigbuckbunny.org · 원본 그대로입니다. 저작자·작품명·출처와 라이선스 링크, 변경 사항을 표시하면 상업적 사용·수정·재배포가 가능합니다. 로고·상표·DVD 표지는 제외됩니다."
+    },
+    {
+      "id": "mc-peach-rinky-license",
+      "title": "CC BY 3.0",
+      "url": "https://creativecommons.org/licenses/by/3.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-16",
+      "scope": "page",
+      "observation": "Big Buck Bunny · rinkysplash.jpg · Blender Foundation | www.blender.org · © 2008, Blender Foundation / www.bigbuckbunny.org · 원본 그대로입니다. 저작자·작품명·출처와 라이선스 링크, 변경 사항을 표시하면 상업적 사용·수정·재배포가 가능합니다. 로고·상표·DVD 표지는 제외됩니다.",
+      "note": "CC BY 3.0"
+    },
+    {
+      "id": "mc-peach-rinky-ref1",
+      "title": "Peach Project 이용 조건",
+      "url": "https://peach.blender.org/about/",
+      "publisher": "Blender Foundation",
+      "language": "en",
+      "checked_at": "2026-12-16",
+      "scope": "page",
+      "observation": "공식 갤러리의 저작자 표시 방식, 영화 일부 재사용 조건, 로고 및 상표 제외를 확인했습니다.",
+      "note": "Blender Foundation | www.blender.org"
+    },
+    {
+      "id": "mc-peach-rinky-ref2",
+      "title": "Rinky 캐릭터 소개",
+      "url": "https://studio.blender.org/characters/5d40627f3af7a2c809f7aab3/v2/",
+      "publisher": "Blender Studio",
+      "language": "en",
+      "checked_at": "2026-12-16",
+      "scope": "page",
+      "observation": "붉은 털과 커다란 앞니가 돋보이는 다람쥐입니다.",
+      "note": "Blender Foundation | www.blender.org"
+    },
+    {
+      "id": "mc-peach-frankie-src",
+      "title": "프랭키 (빅 벅 버니) 공식 자료",
+      "url": "https://peach.blender.org/media-gallery/",
+      "publisher": "Blender Foundation",
+      "language": "en",
+      "checked_at": "2026-12-16",
+      "scope": "page",
+      "observation": "블렌더 재단의 단편 애니메이션 《빅 벅 버니》에 등장합니다. 숲속에서 무리를 이끌며 토끼를 괴롭히는 다람쥐입니다.",
+      "note": "Blender Foundation | www.blender.org · CC BY 3.0 · Big Buck Bunny · evil-frank.png · Blender Foundation | www.blender.org · © 2008, Blender Foundation / www.bigbuckbunny.org · 원본 그대로입니다. 저작자·작품명·출처와 라이선스 링크, 변경 사항을 표시하면 상업적 사용·수정·재배포가 가능합니다. 로고·상표·DVD 표지는 제외됩니다."
+    },
+    {
+      "id": "mc-peach-frankie-license",
+      "title": "CC BY 3.0",
+      "url": "https://creativecommons.org/licenses/by/3.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-16",
+      "scope": "page",
+      "observation": "Big Buck Bunny · evil-frank.png · Blender Foundation | www.blender.org · © 2008, Blender Foundation / www.bigbuckbunny.org · 원본 그대로입니다. 저작자·작품명·출처와 라이선스 링크, 변경 사항을 표시하면 상업적 사용·수정·재배포가 가능합니다. 로고·상표·DVD 표지는 제외됩니다.",
+      "note": "CC BY 3.0"
+    },
+    {
+      "id": "mc-peach-frankie-ref1",
+      "title": "Peach Project 이용 조건",
+      "url": "https://peach.blender.org/about/",
+      "publisher": "Blender Foundation",
+      "language": "en",
+      "checked_at": "2026-12-16",
+      "scope": "page",
+      "observation": "공식 갤러리의 저작자 표시 방식, 영화 일부 재사용 조건, 로고 및 상표 제외를 확인했습니다.",
+      "note": "Blender Foundation | www.blender.org"
+    },
+    {
+      "id": "mc-peach-frankie-ref2",
+      "title": "Frankie 캐릭터 소개",
+      "url": "https://studio.blender.org/projects/big-buck-bunny/",
+      "publisher": "Blender Studio",
+      "language": "en",
+      "checked_at": "2026-12-16",
+      "scope": "page",
+      "observation": "숲속에서 무리를 이끌며 토끼를 괴롭히는 다람쥐입니다.",
+      "note": "Blender Foundation | www.blender.org"
+    },
+    {
+      "id": "mc-peach-jc-src",
+      "title": "빅 벅 버니 (JC) 공식 자료",
+      "url": "https://peach.blender.org/media-gallery/",
+      "publisher": "Blender Foundation",
+      "language": "en",
+      "checked_at": "2026-12-16",
+      "scope": "page",
+      "observation": "블렌더 재단의 단편 애니메이션 《빅 벅 버니》에 등장합니다. 숲속의 장난꾸러기들에게 맞서는 커다란 토끼이자 작품의 주인공입니다.",
+      "note": "Blender Foundation | www.blender.org · CC BY 3.0 · Big Buck Bunny · bunny-bow.png · Blender Foundation | www.blender.org · © 2008, Blender Foundation / www.bigbuckbunny.org · 원본 그대로입니다. 저작자·작품명·출처와 라이선스 링크, 변경 사항을 표시하면 상업적 사용·수정·재배포가 가능합니다. 로고·상표·DVD 표지는 제외됩니다."
+    },
+    {
+      "id": "mc-peach-jc-license",
+      "title": "CC BY 3.0",
+      "url": "https://creativecommons.org/licenses/by/3.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-16",
+      "scope": "page",
+      "observation": "Big Buck Bunny · bunny-bow.png · Blender Foundation | www.blender.org · © 2008, Blender Foundation / www.bigbuckbunny.org · 원본 그대로입니다. 저작자·작품명·출처와 라이선스 링크, 변경 사항을 표시하면 상업적 사용·수정·재배포가 가능합니다. 로고·상표·DVD 표지는 제외됩니다.",
+      "note": "CC BY 3.0"
+    },
+    {
+      "id": "mc-peach-jc-ref1",
+      "title": "Peach Project 이용 조건",
+      "url": "https://peach.blender.org/about/",
+      "publisher": "Blender Foundation",
+      "language": "en",
+      "checked_at": "2026-12-16",
+      "scope": "page",
+      "observation": "공식 갤러리의 저작자 표시 방식, 영화 일부 재사용 조건, 로고 및 상표 제외를 확인했습니다.",
+      "note": "Blender Foundation | www.blender.org"
+    },
+    {
+      "id": "mc-peach-jc-ref2",
+      "title": "JC the bunny 캐릭터 소개",
+      "url": "https://studio.blender.org/projects/big-buck-bunny/",
+      "publisher": "Blender Studio",
+      "language": "en",
+      "checked_at": "2026-12-16",
+      "scope": "page",
+      "observation": "숲속의 장난꾸러기들에게 맞서는 커다란 토끼이자 작품의 주인공입니다.",
+      "note": "Blender Foundation | www.blender.org"
+    },
+    {
+      "id": "mc-nlcy-dadogi-src",
+      "title": "다독이 공식 자료",
+      "url": "https://www.nlcy.go.kr/NLCY/contents/C50106000000.do",
+      "publisher": "국립어린이청소년도서관",
+      "language": "ko",
+      "checked_at": "2026-12-16",
+      "scope": "page",
+      "observation": "국립어린이청소년도서관의 책 요정입니다. 두 더듬이로 주위를 밝히고 아이들의 꿈을 모아 이야기책을 만듭니다.",
+      "note": "국립어린이청소년도서관 · 공공누리 제4유형 · 출처를 밝히고 비영리 목적으로 원본 그대로 사용하세요. 상업적 이용·변형은 별도 허락이 필요합니다. 렛섬은 소개만 제공합니다. 도서관의 ‘캐릭터’ 다운로드에서 AI와 JPG 원본을 확인하세요."
+    },
+    {
+      "id": "mc-nlcy-dadogi-license",
+      "title": "공공누리 제4유형",
+      "url": "https://www.kogl.or.kr/info/licenseType4.do",
+      "publisher": "한국문화정보원",
+      "language": "ko",
+      "checked_at": "2026-12-16",
+      "scope": "page",
+      "observation": "출처를 밝히고 비영리 목적으로 원본 그대로 사용하세요. 상업적 이용·변형은 별도 허락이 필요합니다. 렛섬은 소개만 제공합니다. 도서관의 ‘캐릭터’ 다운로드에서 AI와 JPG 원본을 확인하세요.",
       "note": "공공누리 제4유형"
     }
   ]
