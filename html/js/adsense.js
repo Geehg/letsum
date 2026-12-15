@@ -1,4 +1,6 @@
-import {normalize, eligible, layoutCSS, PAGE_GROUPS, LISTING_GROUPS, LISTING_ANCHORS, sideSettings, readAdPreference, adPrivacy} from './ad-settings.js?v=7';
+import {publicQuery,watchUnit} from './ad-delivery.js?v=1';
+import {record} from './ad-diagnostics.js?v=1';
+import {normalize, eligible, layoutCSS, PAGE_GROUPS, LISTING_GROUPS, LISTING_ANCHORS, sideSettings, readAdPreference, adPrivacy} from './ad-settings.js?v=8';
 
 const SLOP=1; // CSS px tolerance for subpixel layout
 
@@ -8,23 +10,38 @@ export async function initAds({document=globalThis.document, window=globalThis.w
   const key=document.querySelector('script[data-ls-feed]')?.dataset?.lsFeed;
   function mountLayout(options){
     if(!key||!window.IntersectionObserver||!window.ResizeObserver)return;
-    import('./feed-ads.js?v=2').then(({mountFeed})=>mountFeed({key,...options}))
+    import('./feed-ads.js?v=3').then(({mountFeed})=>mountFeed({key,...options}))
       .catch(()=>{/* Feed failures must not disable the existing banners. */});
   }
-  const plainURL=!location.search&&!location.hash;
-  if(!plainURL&&!key)return;
+  const bannerURL=()=>!location.hash&&publicQuery(location.search);
+  if(!bannerURL()&&!key)return;
   const privacy=adPrivacy(navigator,readAdPreference(window));
   if(privacy.blocked) return mountLayout();
   const placements=Array.from(document.querySelectorAll('.ls-ad[data-page-group]'));
   if (!placements.length&&!key) return;
   let config,feed;
-  const controller=new AbortController(), timeout=setTimeout(()=>controller.abort(),8000);
-  try {
-    const response=await fetch('/api/ad-settings',{cache:'no-store',credentials:'same-origin',signal:controller.signal});
-    if(!response.ok) return mountLayout();
-    const data=await response.json();config=normalize(data.config);feed=data.feed;
-  } catch (_) { return mountLayout(); } // Fail closed: an unavailable/invalid setting never enables an ad.
-  finally { clearTimeout(timeout); }
+  // Retry only the read-only settings endpoint. Never retry an ad request.
+  for(let attempt=0;attempt<2;attempt++){
+    const controller=new AbortController(), timeout=setTimeout(()=>controller.abort(),5500);
+    let retry=false;
+    try {
+      const response=await fetch('/api/ad-settings',{cache:'no-store',credentials:'same-origin',signal:controller.signal});
+      if(response.ok){
+        const data=await response.json();
+        config=normalize(data.config);
+        feed=data.feed;
+        break;
+      }
+      retry=[502,503,504].includes(response.status);
+    } catch(error) {
+      retry=controller.signal.aborted||error instanceof TypeError;
+    } finally { clearTimeout(timeout); }
+    if(attempt||!retry||navigator.onLine===false){
+      record('settings',controller.signal.aborted?'config-timeout':'config-error');
+      return mountLayout();
+    }
+    await new Promise(resolve=>setTimeout(resolve,400));
+  }
   let scriptStarted=false,failed=false,loaded=false;
   const onFailure=new Set();
   function request(collapse){
@@ -44,10 +61,11 @@ export async function initAds({document=globalThis.document, window=globalThis.w
       script.addEventListener?.('load',()=>{loaded=true;onFailure.clear();});
       document.head.appendChild(script);
     }
-    (window.adsbygoogle=window.adsbygoogle||[]).push({});
+    try { (window.adsbygoogle=window.adsbygoogle||[]).push({}); }
+    catch { onFailure.delete(collapse);collapse?.('push-error'); }
   }
   mountLayout({config,feed,request});
-  if(!placements.length||!plainURL)return;
+  if(!placements.length)return;
   const group=placements[0].dataset.pageGroup;
   if(!PAGE_GROUPS.includes(group)) return;
   const style=document.createElement('style');
@@ -65,9 +83,9 @@ export async function initAds({document=globalThis.document, window=globalThis.w
     // Reserve the fixed book widget's horizontal corridor for the whole scroll.
     return left<book.right+24&&left+w>book.left-24;
   }
-  const listingBusy=()=>document.documentElement.classList.contains('modal-open')||!!document.querySelector('dialog[open]')||listing&&(listingRailOccupied()||document.documentElement.classList.contains('modal-open')||document.querySelector('#overlay.open')||document.querySelector('#qTop')?.value.trim()||document.querySelector('#ml-search')?.value.trim()||document.querySelector('dialog[open]')||location.search||location.hash);
+  const listingBusy=()=>document.documentElement.classList.contains('modal-open')||!!document.querySelector('dialog[open]')||listing&&(listingRailOccupied()||document.querySelector('#overlay.open')||document.querySelector('#qTop')?.value.trim()||document.querySelector('#ml-search')?.value.trim());
   function visible(p) {
-    return !listingBusy() && p.dataset.pageGroup===group && eligible(config,group,isSide(p)?'side':'bottom',location.pathname,document.documentElement.clientWidth);
+    return bannerURL() && !listingBusy() && p.dataset.pageGroup===group && eligible(config,group,isSide(p)?'side':'bottom',location.pathname,document.documentElement.clientWidth);
   }
   function visibility() {
     for(const p of placements) {
@@ -76,7 +94,7 @@ export async function initAds({document=globalThis.document, window=globalThis.w
     }
   }
   function fits(p) {
-    if(p.hidden || !visible(p)) return false;
+    if(document.hidden || p.hidden || !visible(p)) return false;
     const space=p.querySelector('.ls-ad-space');if(!space)return false;
     const r=space.getBoundingClientRect(), width=document.documentElement.clientWidth;
     // Layout is computed so a rail ends exactly at the 24px edge clearance; fractional CSS pixels
@@ -99,7 +117,9 @@ export async function initAds({document=globalThis.document, window=globalThis.w
     unit.dataset.adClient=config.publisher;
     unit.dataset.adSlot=config.placements[listing?group:isSide(p)?'side':group].slot;
     template.replaceWith(unit);started.add(p);
-    request();
+    const diagnosticGroup=isSide(p)&&!listing?group+'-side':group;
+    if(isSide(p)&&sideSettings(config,group).size.endsWith('x250'))p.dataset.short='true';
+    request(watchUnit(unit,p,diagnosticGroup));
   }
   visibility();
   if('IntersectionObserver' in window) {
@@ -124,6 +144,19 @@ export async function initAds({document=globalThis.document, window=globalThis.w
   // Each unit is requested once; resizing never refreshes a previously requested ad.
   const refresh=()=>{visibility();placements.forEach(start);};
   window.addEventListener('resize',refresh,{passive:true});
+  window.addEventListener('pageshow',refresh);
+  document.addEventListener?.('visibilitychange',refresh);
+  document.fonts?.ready?.then(refresh);
+  // An element can gain its usable width without a window resize or a new intersection.
+  if(window.ResizeObserver){
+    const sizes=new window.ResizeObserver(retry);
+    for(const p of placements){
+      const parent=p.closest(LISTING_ANCHORS[group]||'main');
+      if(parent)sizes.observe(parent);
+      const space=p.querySelector('.ls-ad-space');
+      if(space)sizes.observe(space);
+    }
+  }
   if(listing || ['fonts','logos','mascots'].includes(group)) {
     for(const selector of ['#qTop','#ml-search']) document.querySelector(selector)?.addEventListener('input',refresh);
     window.addEventListener('hashchange',refresh);window.addEventListener('popstate',refresh);

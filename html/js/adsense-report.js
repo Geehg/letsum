@@ -1,5 +1,5 @@
 // Read-only AdSense reporting. No access tokens or financial reports are persisted.
-import {PUBLISHER, copyDefaults} from './ad-settings.js?v=7';
+import {PUBLISHER, copyDefaults} from './ad-settings.js?v=14d38f112c';
 export const SCOPE='https://www.googleapis.com/auth/adsense.readonly';
 export const ACCOUNT='accounts/'+PUBLISHER.replace(/^ca-/,'');
 export const CLIENT=PUBLISHER;
@@ -7,6 +7,7 @@ const API='https://adsense.googleapis.com/v2/';
 import {FEED_KEYS,FEED_UNITS,feedDefaults} from './feed-settings.js?v=1';
 export const POSITIONS={...Object.fromEntries(FEED_KEYS.map(k=>[k,FEED_UNITS[k].label+' 인피드'])),guide:'가이드 하단',topics:'주제별 모음 하단',fonts:'폰트 상세 하단',logos:'로고 상세 하단',mascots:'캐릭터 상세 하단',side:'본문 PC 옆 여백',home:'메인 홈 PC 옆 여백',english:'영문 폰트 PC 옆 여백',multilingual:'다국어 폰트 PC 옆 여백'};
 const KEYS=['IMPRESSIONS','CLICKS','ESTIMATED_EARNINGS'];
+const DELIVERY=['AD_REQUESTS','MATCHED_AD_REQUESTS'];
 const DAY=86400000;
 export function isoDay(value) {
   if(!/^\d{4}-\d{2}-\d{2}$/.test(value)||!Number.isFinite(Date.parse(value+'T00:00:00Z'))||new Date(value+'T00:00:00Z').toISOString().slice(0,10)!==value) throw new Error('날짜를 확인해 주세요.');
@@ -37,11 +38,12 @@ export function previousRange(start,end) {
   const n=(Date.parse(end)-Date.parse(start))/DAY+1;
   return {start:shiftDay(start,-n),end:shiftDay(start,-1)};
 }
-export function reportURL(start,end) {
+export function reportURL(start,end,delivery=true) {
   isoDay(start);isoDay(end);
   const q=new URLSearchParams({dateRange:'CUSTOM',reportingTimeZone:'ACCOUNT_TIME_ZONE',languageCode:'en',limit:'100000'});
   for(const d of ['DATE','AD_UNIT_ID','AD_UNIT_NAME'])q.append('dimensions',d);
   for(const m of KEYS)q.append('metrics',m);
+  if(delivery)for(const m of DELIVERY)q.append('metrics',m);
   q.append('filters','DOMAIN_CODE==letsum.app');q.append('filters','AD_CLIENT_ID=='+CLIENT);
   q.append('orderBy','DATE');
   for(const [name,value] of [['startDate',start],['endDate',end]])value.split('-').forEach((v,i)=>q.set(name+'.'+['year','month','day'][i],String(Number(v))));
@@ -53,7 +55,7 @@ export function apiError(status,data) {
   if(status===403&&/SERVICE_DISABLED|accessNotConfigured/.test(reason+JSON.stringify(data?.error?.errors||[])))return new Error('Google Cloud의 letsum 프로젝트에서 AdSense Management API 사용 설정이 필요합니다.');
   if(status===403)return new Error('이 Google 계정에 렛섬 AdSense 조회 권한이 없거나 읽기 권한이 승인되지 않았습니다. AdSense 운영 계정으로 다시 연결해 주세요.');
   if(status===429)return new Error('Google 조회 한도에 도달했습니다. 잠시 후 다시 조회해 주세요.');
-  if(status===400)return new Error('Google에서 조회 조건을 처리하지 못했습니다. 기간을 줄여 다시 시도해 주세요.');
+  if(status===400)return Object.assign(new Error('Google에서 조회 조건을 처리하지 못했습니다. 기간을 줄여 다시 시도해 주세요.'),{invalidQuery:true});
   return new Error('Google AdSense 보고서 연결 오류 ('+status+'). 잠시 후 다시 시도해 주세요.');
 }
 export async function googleJSON(url,token,{fetchImpl=fetch,signal}={}) {
@@ -68,6 +70,46 @@ export async function googleJSON(url,token,{fetchImpl=fetch,signal}={}) {
     return data;
   } catch(e) {if(e.name==='AbortError')throw new Error('보고서 조회가 취소되었거나 응답 시간이 초과되었습니다.');throw e;}
   finally{clearTimeout(timer);signal?.removeEventListener('abort',stop);}
+}
+// Preserve the original revenue report if a metric combination is unavailable.
+// Never drop either account or domain filters on fallback.
+export async function fetchReport(start,end,token,options={}) {
+  let report;
+  try{report=await googleJSON(reportURL(start,end),token,options);}
+  catch(e){
+    if(!e.invalidQuery||options.signal?.aborted)throw e;
+    report=await googleJSON(reportURL(start,end,false),token,options);
+  }
+  return parseReport(report);
+}
+const ACTIONS=new Map([
+  ['AD_SERVING_DISABLED','게재 중지'],['AD_SERVING_RESTRICTED','게재 제한'],
+  ['AD_PERSONALIZATION_RESTRICTED','개인 맞춤 제한'],['AD_SERVED_WITH_CLICK_CONFIRMATION','클릭 확인 적용'],
+  ['WARNED','경고']
+]);
+// Policy Center issues are different from publisher-managed blocking controls.
+// Request no URLs, topic details or page identifiers. Only return LETSUM counts.
+export async function loadPolicySummary(token,options={}) {
+  const counts=new Map(),seen=new Set();
+  let page='',total=0;
+  do {
+    const q=new URLSearchParams({pageSize:'1000',fields:'nextPageToken,policyIssues(site,action)'});
+    if(page)q.set('pageToken',page);
+    const data=await googleJSON(API+ACCOUNT+'/policyIssues?'+q,token,options);
+    if(!data||typeof data!=='object'||Array.isArray(data)||
+      (data.policyIssues!==undefined&&!Array.isArray(data.policyIssues))||
+      (data.nextPageToken!==undefined&&typeof data.nextPageToken!=='string'))throw new Error('Google 정책 응답 형식을 확인해 주세요.');
+    for(const issue of data.policyIssues||[]){
+      if(!issue?.site||typeof issue.site!=='string')throw new Error('정책 대상 사이트를 확인할 수 없습니다.');
+      if(issue.site.toLowerCase()!=='letsum.app')continue;
+      const label=ACTIONS.get(issue.action)||'기타·미분류';
+      counts.set(label,(counts.get(label)||0)+1);total++;
+    }
+    page=data.nextPageToken||'';
+    if(page&&(seen.has(page)||seen.size>=19))throw new Error('정책 목록이 길거나 중복돼 집계를 중단했습니다. AdSense 정책 센터에서 확인해 주세요.');
+    seen.add(page);
+  }while(page);
+  return {total,actions:[...counts]};
 }
 export async function loadMetadata(token,options={}) {
   const account=await googleJSON(API+ACCOUNT,token,options);
@@ -97,12 +139,20 @@ export function parseReport(report) {
   if(!Array.isArray(rows)||Number(report.totalMatchedRows||0)>rows.length)throw new Error('Google 보고서가 일부만 반환되었습니다. 조회 기간을 줄여 주세요.');
   const currency=report.headers[index.ESTIMATED_EARNINGS].currencyCode;
   if(!/^[A-Z]{3}$/.test(currency||''))throw new Error('수익 통화를 확인할 수 없습니다.');
+  const warnings=Array.isArray(report.warnings)?report.warnings.map(String):[];
+  let incomplete=!DELIVERY.every(k=>index[k]!==undefined);
   const parsed=rows.map(row=>{
     const value=k=>row.cells?.[index[k]]?.value;
     if(!value('AD_UNIT_ID'))throw new Error('Google 광고 단위 ID를 확인할 수 없습니다.');
-    return {date:isoDay(value('DATE')),unitId:value('AD_UNIT_ID'),name:String(value('AD_UNIT_NAME')||''),impressions:numeric(value('IMPRESSIONS'),'IMPRESSIONS'),clicks:numeric(value('CLICKS'),'CLICKS'),earnings:numeric(value('ESTIMATED_EARNINGS'),'ESTIMATED_EARNINGS')};
+    let requests=null,matched=null;
+    const pair=DELIVERY.map(value);
+    if(pair.every(v=>typeof v==='string'&&/^\d+$/.test(v)&&Number.isSafeInteger(Number(v)))&&Number(pair[0])>=Number(pair[1])){
+      [requests,matched]=pair.map(Number);
+    }else incomplete=true;
+    return {date:isoDay(value('DATE')),unitId:value('AD_UNIT_ID'),name:String(value('AD_UNIT_NAME')||''),impressions:numeric(value('IMPRESSIONS'),'IMPRESSIONS'),clicks:numeric(value('CLICKS'),'CLICKS'),earnings:numeric(value('ESTIMATED_EARNINGS'),'ESTIMATED_EARNINGS'),requests,matched};
   });
-  return {rows:parsed,currency,warnings:Array.isArray(report.warnings)?report.warnings.map(String):[],start:dateObject(report.startDate),end:dateObject(report.endDate)};
+  if(incomplete)warnings.push('Google의 요청·일치 수치가 누락되거나 맞지 않아 해당 위치와 날짜, 전체 게재율을 표시하지 않았습니다.');
+  return {rows:parsed,currency,warnings,start:dateObject(report.startDate),end:dateObject(report.endDate)};
 }
 // Exact API reportingDimensionId -> saved slot, never a name/fuzzy match.
 export function positionMap(settings,units) {
@@ -123,9 +173,24 @@ export function positionMap(settings,units) {
   }
   return map;
 }
-const empty=()=>({impressions:0,clicks:0,earnings:0,records:0});
-const add=(to,row)=>{for(const k of ['impressions','clicks','earnings'])to[k]+=row[k];to.records++;};
-export function rates(total) {return {...total,ctr:total.impressions?total.clicks/total.impressions:null,rpm:total.impressions?total.earnings/total.impressions*1000:null};}
+const empty=()=>({impressions:0,clicks:0,earnings:0,requests:0,matched:0,records:0});
+function add(to,row){
+  for(const k of ['impressions','clicks','earnings'])to[k]+=row[k];
+  to.records++;
+  if(to.requests===null||row.requests==null||row.matched==null){
+    to.requests=to.matched=null;
+  }else{
+    to.requests+=row.requests;to.matched+=row.matched;
+  }
+}
+export function rates(total) {
+  // Sum before dividing. Neither impressions nor an average of daily percentages
+  // measures how often an ad request returned at least one ad.
+  const requests=total.records?total.requests:null,matched=total.records?total.matched:null;
+  const unfilled=requests==null?null:requests-matched;
+  return {...total,requests,matched,unfilled,coverage:requests?matched/requests:null,unfilledRate:requests?unfilled/requests:null,
+    ctr:total.impressions?total.clicks/total.impressions:null,rpm:total.impressions?total.earnings/total.impressions*1000:null};
+}
 export function aggregate(report,mapping) {
   const total=empty(),groups=new Map(Object.entries(POSITIONS).map(([key,label])=>[key,{key,label,...empty(),units:new Map()}])),days=new Map();
   for(const row of report.rows) {

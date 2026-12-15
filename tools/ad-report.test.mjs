@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {ACCOUNT,CLIENT,reportURL,dateRange,validateRange,previousRange,parseReport,positionMap,aggregate,googleJSON,loadMetadata,toCSV} from '../html/js/adsense-report.js';
+import {ACCOUNT,CLIENT,reportURL,dateRange,validateRange,previousRange,parseReport,positionMap,aggregate,googleJSON,loadMetadata,fetchReport,loadPolicySummary,toCSV} from '../html/js/adsense-report.js';
 import {copyDefaults} from '../html/js/ad-settings.js';
 import worker from '../worker/src/index.js';
 const settings={config:copyDefaults(),history:[]};
@@ -23,8 +23,66 @@ test('report URL strictly selects LETSUM host, publisher, read-only metrics and 
   const url=new URL(reportURL('2026-12-01','2026-12-02'));
   assert.equal(url.origin,'https://adsense.googleapis.com');assert.equal(url.pathname,'/v2/'+ACCOUNT+'/reports:generate');
   assert.deepEqual(url.searchParams.getAll('filters'),['DOMAIN_CODE==letsum.app','AD_CLIENT_ID=='+CLIENT]);
-  assert.deepEqual(url.searchParams.getAll('metrics'),['IMPRESSIONS','CLICKS','ESTIMATED_EARNINGS']);
+  assert.deepEqual(url.searchParams.getAll('metrics'),['IMPRESSIONS','CLICKS','ESTIMATED_EARNINGS','AD_REQUESTS','MATCHED_AD_REQUESTS']);
   assert.equal(url.searchParams.get('reportingTimeZone'),'ACCOUNT_TIME_ZONE');assert.equal(url.searchParams.get('startDate.day'),'1');
+});
+function deliveryFixture(rows) {
+  const response=fixture(rows);
+  response.headers.push({name:'AD_REQUESTS'},{name:'MATCHED_AD_REQUESTS'});
+  return response;
+}
+test('coverage is weighted by requests for units, days and totals even if impressions differ',()=>{
+  const unit=makeUnit(settings.config.placements.guide.slot,'u');
+  const r=deliveryFixture([['2026-12-01','u','a',12,2,0.13,100,89],['2026-12-02','u','a',0,0,0,1,0],['2026-12-02','v','b',0,0,0,9,1]]);
+  r.headers.reverse();for(const row of r.rows)row.cells.reverse();
+  const a=aggregate(parseReport(r),positionMap(settings,[unit]));
+  const g=a.groups.find(g=>g.key==='guide');
+  assert.equal(g.requests,101);assert.equal(g.matched,89);assert.equal(g.coverage,89/101);
+  assert.equal(g.unfilled,12);assert.equal(g.unfilledRate,12/101);
+  assert.equal(a.days[1].coverage,1/10);assert.equal(a.days[1].unfilled,9);
+  assert.equal(a.total.coverage,90/110);assert.equal(a.total.unfilledRate,20/110);
+  assert.equal(a.total.impressions,12);assert.equal(a.total.clicks,2);
+  assert.equal(a.groups.find(g=>!g.records).requests,null);
+});
+test('zero requests are distinct from no data, partial data and invalid counts',()=>{
+  const zero=aggregate(parseReport(deliveryFixture([['2026-12-01','u','a',0,0,0,0,0]])),new Map());
+  assert.equal(zero.total.requests,0);assert.equal(zero.total.unfilled,0);
+  assert.equal(zero.total.coverage,null);assert.equal(zero.total.unfilledRate,null);
+  for(const invalid of [['',0],['N/A',0],[2,3],[2.5,1],[1,-1],[2]]) {
+    const report=parseReport(deliveryFixture([['2026-12-01','u','a',2,1,0,3,2],['2026-12-02','v','b',3,1,0,...invalid]]));
+    const a=aggregate(report,new Map());
+    assert.equal(a.total.impressions,5);assert.equal(a.total.requests,null);assert.equal(a.total.coverage,null);
+    assert.equal(a.days[0].coverage,2/3);assert.equal(a.days[1].matched,null);assert(report.warnings.length);
+  }
+});
+test('metric rejection preserves the scoped legacy report, authorization errors do not trigger a retry',async()=>{
+  const q=[],fetchImpl=async url=>{
+    q.push(new URL(url).searchParams);
+    return q.length===1?Response.json({error:{}},{status:400}):Response.json(fixture([['2026-12-01','u','a',5,1,0.34]]));
+  };
+  const r=await fetchReport('2026-12-01','2026-12-01','mock',{fetchImpl});
+  assert.equal(q.length,2);assert.equal(q[0].getAll('metrics').length,5);assert.equal(q[1].getAll('metrics').length,3);
+  assert.deepEqual(q[1].getAll('filters'),q[0].getAll('filters'));
+  assert.equal(r.rows[0].requests,null);assert.equal(r.rows[0].earnings,0.34);assert(r.warnings.length);
+  let attempts=0;
+  await assert.rejects(fetchReport('2026-12-01','2026-12-01','mock',{fetchImpl:async()=>{attempts++;return Response.json({error:{}},{status:403});}}));
+  assert.equal(attempts,1);
+});
+test('policy lookup is read-only, excludes other domains and aggregates only action counts across pages',async()=>{
+  const calls=[];
+  const summary=await loadPolicySummary('demo-token',{fetchImpl:async(url,options)=>{
+    const u=new URL(url);calls.push(u);
+    assert.equal(u.origin,'https://adsense.googleapis.com');assert.equal(u.pathname,'/v2/'+ACCOUNT+'/policyIssues');
+    assert.equal(u.searchParams.get('fields'),'nextPageToken,policyIssues(site,action)');
+    assert(!url.includes('demo-token'));assert.equal(options.method,'GET');assert.equal(options.cache,'no-store');
+    return Response.json(calls.length===1?{policyIssues:[{site:'letsum.app',action:'WARNED'},{site:'xletsum.app',action:'AD_SERVING_DISABLED'}],nextPageToken:'cursor'}:
+      {policyIssues:[{site:'letsum.app',action:'WARNED'},{site:'letsum.app',action:'AD_SERVING_RESTRICTED'}]});
+  }});
+  assert.equal(calls.length,2);assert.equal(calls[1].searchParams.get('pageToken'),'cursor');
+  assert.deepEqual(summary,{total:3,actions:[['경고',2],['게재 제한',1]]});
+  await assert.rejects(loadPolicySummary('demo',{fetchImpl:async()=>Response.json({nextPageToken:'repeated'})}),/중복/);
+  await assert.rejects(loadPolicySummary('demo',{fetchImpl:async()=>Response.json({policyIssues:[{}]})}),/사이트/);
+  assert.deepEqual(await loadPolicySummary('demo',{fetchImpl:async()=>Response.json({})}),{total:0,actions:[]});
 });
 test('report parsing handles column order, decimal earnings and rejects partial or invalid results',()=>{
   const r=fixture([['2026-12-01','a','unit',100,2,'0.1234']]);

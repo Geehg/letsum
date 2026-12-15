@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {initAds} from '../html/js/adsense.js';
-import {copyDefaults, AD_PREFERENCE_KEY} from '../html/js/ad-settings.js';
+import {copyDefaults, AD_PREFERENCE_KEY, pagePath, eligible} from '../html/js/ad-settings.js';
 
 function rightSideConfig(){const c=copyDefaults();c.placements.side.fontsPosition='right';return c;}
 async function harness(options={}) {
@@ -32,7 +32,7 @@ async function harness(options={}) {
     createElement:tag=>({tag}),head:{appendChild:item=>(item.tag==='script'?scripts:styles).push(item)}};
   const window={localStorage:{getItem:key=>{assert.equal(key,AD_PREFERENCE_KEY);if(options.storageBlocked)throw new Error('blocked');return options.allowNonPersonalized?'allowed':null;}},innerHeight:900,IntersectionObserver,MutationObserver,addEventListener:(event,fn)=>callbacks[event]=fn};
   const config=options.config||rightSideConfig();
-  await initAds({document,window,location,navigator:options.navigator||{},fetch:async()=>{requests++;if(options.offline)throw new Error('offline');return{ok:!options.httpError,json:async()=>({config})};}});
+  await initAds({document,window,location,navigator:options.navigator||{},fetch:async()=>{requests++;if(options.httpStatuses?.[requests-1])return {ok:false,status:options.httpStatuses[requests-1]};if(options.offline)throw new Error('offline');return{ok:!options.httpError,json:async()=>({config})};}});
   return {rail,bottom,scripts,styles,callbacks,window,viewport,observed,requests,search,overlay,dialog,location,mutate:()=>mutation?.(),notify:p=>notify?.([{target:p,isIntersecting:true}])};
 }
 test('privacy and unsupported URLs do not fetch settings or request ads',async()=>{
@@ -159,4 +159,34 @@ test('a unit missed when it first intersected is requested on a later scroll',as
   h.callbacks.scroll();await new Promise(r=>setTimeout(r,40));
   assert.equal(h.bottom.inserted,1);assert.equal(h.window.adsbygoogle.length,2);
   h.callbacks.scroll();await new Promise(r=>setTimeout(r,40));assert.equal(h.window.adsbygoogle.length,2);
+});
+
+test('standard referrals remain eligible without allowing private state, fragments or unknown parameters',async()=>{
+  for(const search of ['?srsltid=x&utm_source=google','?gclid=x&gad_source=1','?NaPm=ctx']){
+    const h=await harness({location:{search}});
+    h.notify(h.rail);h.callbacks.pageshow();h.callbacks.resize();
+    assert.equal(h.requests,1);assert.equal(h.window.adsbygoogle.length,1);
+  }
+  for(const location of [{search:'?srsltid=x&q=test'},{search:'?utm_source=google&project=test'},{search:'?gclid=test',hash:'#vault'}]){
+    const h=await harness({location});assert.equal(h.requests,0);assert.equal(h.scripts.length,0);
+  }
+});
+test('retry only transient settings failures once and never duplicate the ad request',async()=>{
+  const h=await harness({httpStatuses:[503]});
+  h.notify(h.rail);h.callbacks.pageshow();assert.equal(h.requests,2);assert.equal(h.window.adsbygoogle.length,1);
+  for(const httpStatuses of [[502,504],[403],[404]]){
+    const bad=await harness({httpStatuses});
+    bad.notify(bad.rail);assert.equal(bad.requests,httpStatuses.length);assert.equal(bad.scripts.length,0);
+  }
+});
+test('collection paths use topic controls and support exact per-page exclusions',()=>{
+  const c=rightSideConfig();
+  c.placements.topics.enabled=true;c.placements.topics.desktop=true;
+  c.excludedPaths=['/collections/','/collections/books.html'].map(pagePath);
+  assert.equal(pagePath('https://letsum.app/collections/index.html'),'/collections/');
+  for(const p of ['/collections/','/collections/index.html','/collections/books.html']){
+    assert(!eligible(c,'topics','bottom',p,1920));assert(!eligible(c,'topics','side',p,1920));
+  }
+  assert(eligible(c,'topics','bottom','/collections/menus.html',1920));
+  assert.throws(()=>pagePath('/collections/../../admin.html'));
 });

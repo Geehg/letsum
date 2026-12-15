@@ -1,5 +1,6 @@
+import {publicQuery,watchUnit} from './ad-delivery.js?v=1';
 import {FEED_UNITS,FEED_LAYOUT,normalizeFeed} from './feed-settings.js?v=1';
-import {servingReason,adPrivacy,readAdPreference} from './ad-settings.js?v=7';
+import {servingReason,adPrivacy,readAdPreference} from './ad-settings.js?v=8';
 export function feedRoute(key,location){
   const path=FEED_UNITS[key]?.path;
   if(!path||![path,path+'index.html'].includes(location.pathname))return false;
@@ -7,7 +8,7 @@ export function feedRoute(key,location){
   // Only the catalog route, never shared projects, dialogs, guides or detail pages.
   if(location.hash&&!(directory&&/^#\/(?:\?.*)?$/.test(location.hash)))return false;
   const keys=key==='feedMultilingual'?['lang','q']:directory?[]:['view','q','topic'];
-  return [...new URLSearchParams(location.search).keys()].every(k=>keys.includes(k));
+  return publicQuery(location.search,keys);
 }
 // widths: 0 = editorial, 1 = regular unit, 2 = a narrow grid's double-width unit.
 // Only editorial cards stretch. The requested Google rectangle is never cropped.
@@ -40,7 +41,7 @@ export function planRows(widths, columns, available) {
   }
   return {spans, append};
 }
-const MARGIN=800, RESPONSE_MS=10000;
+const MARGIN=800;
 export function mountFeed({key,config,feed,request}){
   // Layout also runs in the absence of permission or settings, without
   // creating a single ad element in that case.
@@ -76,39 +77,20 @@ export function mountFeed({key,config,feed,request}){
     unit.className='adsbygoogle';
     unit.style.display='block';
     Object.assign(unit.dataset,{adFormat:'fluid',adLayoutKey:FEED_LAYOUT,adClient:config.publisher,adSlot:placement.slot});
-    function collapse(reason){
-      if(card.dataset.filled||card.dataset.optimized)return;
-      card.dataset.empty=reason;
-      card.hidden=true;
-      schedule();
-    }
-    // No refresh or second push. Keep observing a timed-out request so a
-    // genuine late fill can be restored at its original editorial boundary.
-    function inspect(){
-      const state=unit.dataset.adStatus;
-      if(state==='unfilled'){
-        clearTimeout(timer);
-        delete card.dataset.filled;
-        delete card.dataset.optimized;
-        collapse(state);
-      }else if(state==='filled'||state==='unfill-optimized'){
-        clearTimeout(timer);
-        delete card.dataset.empty;
-        // An AdSense-optimized replacement is not an ad impression.
-        if(state==='filled')card.dataset.filled='true';
-        else card.dataset.optimized='true';
-        schedule();
-      }
-    }
-    const status=new MutationObserver(inspect);
-    status.observe(unit,{attributes:true,attributeFilter:['data-ad-status']});
     space.append(unit);
-    const timer=setTimeout(()=>{
-      if(['filled','unfill-optimized','unfilled'].includes(unit.dataset.adStatus))inspect();
-      else collapse('timeout');
-    },RESPONSE_MS);
-    const failure=()=>{clearTimeout(timer);collapse('error');};
-    try{request(failure);}catch{failure();}
+    const failure=watchUnit(unit,card,key,state=>{
+      delete card.dataset.filled;
+      delete card.dataset.optimized;
+      delete card.dataset.empty;
+      if(state==='filled')card.dataset.filled='true';
+      else if(state==='unfill-optimized')card.dataset.optimized='true';
+      else if(state!=='unfilled'){
+        card.dataset.empty=state;
+        card.hidden=true;
+      }
+      schedule();
+    });
+    try{request(failure);}catch{failure('push-error');}
   }
   function check(){
     if(!pending.size||busy()||!allowed())return;
@@ -142,7 +124,7 @@ export function mountFeed({key,config,feed,request}){
   },{passive:true});
   function block(index){
     const el=document.createElement('aside');
-    el.className='ls-feed-card';el.dataset.after=String(index);el.setAttribute('aria-label','광고');
+    el.className='ls-feed-card';el.dataset.after=String(index);el.dataset.pickIndex=String(index/settings.interval);el.setAttribute('aria-label','광고');
     el.innerHTML='<small>광고</small><div class="ls-feed-space"></div>';
     return el;
   }
@@ -251,8 +233,14 @@ export function mountFeed({key,config,feed,request}){
   resume.observe(document.documentElement,{attributes:true,attributeFilter:['class','data-cols']});
   const overlay=document.querySelector('#overlay');
   if(overlay)resume.observe(overlay,{attributes:true,attributeFilter:['class']});
-  for(const event of ['resize','popstate','hashchange','pageshow'])window.addEventListener(event,schedule);
-  document.addEventListener('visibilitychange',schedule);
+  for(const event of ['resize','popstate','hashchange'])window.addEventListener(event,schedule);
+  const resumeLayout=()=>{
+    for(const slot of grid?.querySelectorAll(':scope > [data-empty="layout"]')||[])delete slot.dataset.empty;
+    schedule();
+  };
+  document.fonts?.ready?.then(resumeLayout);
+  window.addEventListener('pageshow',resumeLayout);
+  document.addEventListener('visibilitychange',resumeLayout);
   document.addEventListener('close',schedule,true);
   sync();
 }

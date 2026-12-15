@@ -1,5 +1,5 @@
-import {mountReports} from './admin-ad-reports.js?v=e2535ed7cf';
-import {PUBLISHER, GROUPS, LISTING_GROUPS, LABELS, SIZES, copyDefaults, normalize, servingReason, eligible, sideMinWidth, dimensions, CONTENT_WIDTH, sideSettings, sideContentWidth, sideContentLeft, readAdPreference, adPrivacy, AD_PREFERENCE_KEY} from './ad-settings.js?v=7';
+import {mountReports} from './admin-ad-reports.js?v=dd2ad8dd1d';
+import {PUBLISHER, GROUPS, LISTING_GROUPS, LABELS, SIZES, copyDefaults, normalize, servingReason, eligible, sideMinWidth, dimensions, CONTENT_WIDTH, sideSettings, sideContentWidth, sideContentLeft, readAdPreference, adPrivacy, AD_PREFERENCE_KEY} from './ad-settings.js?v=14d38f112c';
 
 import {FEED_KEYS,FEED_UNITS,feedDefaults,normalizeFeed} from './feed-settings.js?v=20d58d1bf3';
 function withFeed({feed,...config},fallback=feedDefaults()){
@@ -24,6 +24,7 @@ export async function mount(root, call) {
     <p class="aa-intro">저장한 설정은 방문자가 페이지를 새로 열거나 새로고침할 때 적용됩니다. 이미 열린 페이지의 광고는 자동으로 새로고침하지 않습니다.</p>
     <div class="aa-toolbar"><button type="button" class="btn sm" id="aaReload">저장 설정 불러오기</button><button type="button" class="btn sm aa-danger" id="aaStop" disabled>광고 전체 즉시 중지</button><span id="aaUpdated" class="note"></span></div>
     <p id="aaMessage" class="aa-message" role="status" aria-live="polite"></p>
+    <section id="adDiagnosticPanel" class="aa-card"></section>
     <section id="adReportsPanel" class="aa-card"></section>
     <details class="aa-card"><summary>광고가 보이지 않을 때</summary>
       <p class="note">배치 미리보기의 ‘요청 가능’은 공간과 설정 조건을 뜻하며 실제 광고 노출을 보장하지 않습니다. 아래에서 이 브라우저의 표시 폭과 개인정보 신호를 먼저 확인하세요.</p>
@@ -33,7 +34,7 @@ export async function mount(root, call) {
     <details class="aa-card"><summary>이 브라우저의 광고 표시 조건</summary>
       <p id="aaBrowserStatus" class="aa-hint" role="status"></p>
       <label class="aa-check"><input id="aaLocalAdConsent" type="checkbox"><span>이 브라우저에서 렛섬 비개인화 광고 허용</span></label>
-      <p class="note">브라우저 전체의 추적 방지 설정은 바꾸지 않습니다. 켜면 이 기기의 렛섬에서만 DNT 신호에 따른 광고 중지를 해제하고 Google에 비개인화 광고를 요청합니다. 비개인화 광고도 광고 제공·횟수 제한·측정·부정 사용 방지를 위해 쿠키와 기기 정보를 사용할 수 있습니다. GPC 신호와 Google 동의 메시지는 그대로 적용됩니다.</p>
+      <p class="note">브라우저 전체의 추적 방지 설정은 바꾸지 않습니다. 켜면 이 기기의 렛섬에서만 DNT 신호에 따른 광고 중지를 해제하고 Google에 비개인화 광고를 요청합니다. 비개인화 광고도 광고 제공·횟수 제한·측정·부정 사용 방지를 위해 쿠키와 기기 정보를 사용할 수 있습니다. GPC 신호와 Google 동의 메시지는 그대로 적용됩니다. DNT가 켜져 있으면 비개인화 광고를 허용해도 렛섬 진단 기록은 보내지 않습니다.</p>
       <p class="note">선택은 이 브라우저에만 저장되며 다른 방문자에게 적용되지 않습니다. 해제하거나 렛섬 사이트 데이터를 지우면 기본 상태로 돌아갑니다. 선택 변경 후 공개 페이지를 새로고침하세요.</p>
     </details>
     <form id="aaForm"><fieldset id="aaFields" disabled>
@@ -65,7 +66,7 @@ export async function mount(root, call) {
       ${LISTING_GROUPS.map(k=>`<section class="aa-card"><h3>${LABELS[k]}</h3><div class="aa-checks">${check('placements.'+k+'.enabled',LABELS[k]+' 사용')}</div>
         <div class="aa-grid aa-three">${field('placements.'+k+'.slot','광고 단위 ID','text','inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required')}<label class="aa-field"><span>위치</span><select name="placements.${k}.position"><option value="right">본문 오른쪽</option><option value="left">본문 왼쪽</option></select></label>${select('placements.'+k+'.size','배너 크기',SIZES.side)}
         ${field('placements.'+k+'.gap','본문과 간격 (px)','number','min="24" max="120" step="1" required')}${field('placements.'+k+'.top','목록 시작부터 위 여백 (px)','number','min="24" max="240" step="1" required')}${field('placements.'+k+'.minWidth','최소 화면 폭 (px)','number','min="1280" max="3000" step="1" required')}</div>
-        <p class="note">이 페이지의 폰트 목록 바깥 여백에만 표시합니다. 좌·우 위치는 여기서 선택하며 다른 배너와 겹치면 자동으로 숨깁니다. 고요서가 책 소개 배너는 현재 비활성 상태입니다. 글자 크기는 유지하며 광고 공간이 필요할 때 목록 폭을 조정합니다(최소 960px). 모바일·좁은 화면에서는 요청하지 않습니다. 검색·URL 필터·상세·비교·보관함 팝업 사용 중에는 숨기며, 본문과 함께 스크롤됩니다.</p>
+        <p class="note">이 페이지의 폰트 목록 바깥 여백에만 표시합니다. 좌·우 위치는 여기서 선택하며 다른 배너와 겹치면 자동으로 숨깁니다. 고요서가 책 소개 배너는 현재 비활성 상태입니다. 글자 크기는 유지하며 광고 공간이 필요할 때 목록 폭을 조정합니다(최소 960px). 모바일·좁은 화면에서는 요청하지 않습니다. 검색이나 상세·비교·보관함 팝업 사용 중에는 숨기며, 본문과 함께 스크롤됩니다.</p>
       </section>`).join('')}
       <section class="aa-card"><h3>하단 배너 크기와 간격</h3><div class="aa-grid aa-three">${select('bottom.mobile','모바일 (500px 미만)',SIZES.mobile)}${select('bottom.tablet','태블릿 (500~799px)',SIZES.tablet)}${select('bottom.desktop','PC (800px 이상)',SIZES.desktop)}${field('bottom.marginDesktop','PC 본문과 간격 (px)','number','min="32" max="160" step="1" required')}${field('bottom.marginMobile','모바일 본문과 간격 (px)','number','min="32" max="160" step="1" required')}</div></section>
       <details class="aa-card"><summary>광고 제외 페이지</summary><p class="note">한 줄에 주소 하나씩, 최대 200개. 입력한 페이지는 하단·측면 광고를 모두 중지합니다. 한글 홈은 /, 영문은 /en/, 다국어는 /multilingual/을 입력하세요. 각 경로의 index.html도 같은 페이지로 처리합니다.</p><label class="aa-field"><span>제외할 페이지 주소</span><textarea name="excludedPaths" rows="5" placeholder="/font/noto-serif-kr.html&#10;/topics/commercial-free-korean-fonts.html"></textarea></label></details>
@@ -182,5 +183,7 @@ export async function mount(root, call) {
   });
   window.addEventListener('beforeunload',e=>{if(saved&&differs()){e.preventDefault();e.returnValue='';}});
   await reload();
+  import('./admin-ad-diagnostics.js?v=bef549654d').then(({mountAdDiagnostics})=>mountAdDiagnostics($('#adDiagnosticPanel'),call))
+    .catch(()=>{$('#adDiagnosticPanel').textContent='진단 영역을 불러오지 못했습니다. 광고 설정은 계속 사용할 수 있습니다.';});
   mountReports($('#adReportsPanel'),call).catch(e=>{$('#adReportsPanel').textContent='성과 조회 화면을 준비하지 못했습니다. '+e.message;});
 }

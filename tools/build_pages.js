@@ -476,6 +476,9 @@ require("node:child_process").execFileSync(process.execPath, [path.join(__dirnam
 const recent = require("./build_recent.cjs");
 const recentURLs = recent.build({root:ROOT, site:SITE, fonts:[...FONTS,...FONTS_EN,...FONTS_DB]});
 require('./build_discovery.cjs').build({root:ROOT,site:SITE,fonts:[...FONTS,...FONTS_EN,...FONTS_DB]});
+// Collections are emitted after the normal UI/ads pass. Include old files to strip stale placements.
+require('./build_adsense.js').build(ROOT,fs.readdirSync(path.join(ROOT,'collections'))
+  .filter(file=>/^[a-z0-9-]+\.html$/.test(file)).map(file=>'collections/'+file));
 
 // 사이트맵 lastmod = 그 페이지 내용이 실제로 바뀐 날. 빌드할 때마다 전부 '오늘'로 찍으면 검색엔진이 날짜를 믿지 않는다.
 // 모든 빌드(로고·내비게이션·언어)가 끝난 최종 파일의 해시를 tools/state/sitemap_lastmod.json에 두고, 해시가 바뀐 페이지만 오늘 날짜로 바꾼다.

@@ -1,4 +1,5 @@
 import { adSettingsGet, adSettingsSave } from './ad-settings.js';
+import { adEvent, adDiagnostics, pruneAdDiagnostics } from './ad-diagnostics.js';
 import { scanBoard } from './scan-board.js';
 import { contact } from './contact.js';
 import { failureStatement, failureReport, previewEvent } from './preview-diagnostics.js';
@@ -21,6 +22,7 @@ import { failureStatement, failureReport, previewEvent } from './preview-diagnos
 //       POST /api/admin/login { id, pw }   → { token, exp }  (관리자 로그인 → 12시간 통행증. 이후 Authorization: Bearer <token>)
 //       관리자(Authorization: Bearer ADMIN_KEY 또는 로그인 통행증):
 //       POST /api/admin/brand { id, theme | null } → 저장(검증) / null이면 삭제
+//       GET  /api/admin/ad-diagnostics?days=7 → { from, to, rows: [{ day, group, event, n }] }
 //       GET  /api/admin/metrics?days=28    → { days: [...], rows: [{ day, name, font, n }] }
 //       GET  /api/admin/traffic?days=28    → 방문 통계(유입 채널·사이트·검색어·페이지·시간대·기기·국가)
 //       GET  /api/admin/gsc?days=28        → 구글 Search Console 검색어(비밀값 GSC_SA가 있을 때)
@@ -204,16 +206,16 @@ async function shotImage(n, env, any) {
 const kstDay = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
 async function track(req, env) {
   let b = await body(req); if (!Array.isArray(b)) b = [b];
-  const day = kstDay(); const st = [], preview = new Map();
+  const day = kstDay(); const st = [], counters = new Map();
   for (const x of b.slice(0, 20)) {
-    const counter = previewEvent(x);
-    if (counter) preview.set(counter.name,(preview.get(counter.name) || 0)+counter.n);
+    const counter = previewEvent(x) || adEvent(req,x);
+    if (counter) counters.set(counter.name,(counters.get(counter.name) || 0)+counter.n);
     if (!x || !EVENTS.has(x.e)) continue;
     const v = typeof x.v === "string" && /^[a-z0-9][a-z0-9-]{0,63}$/.test(x.v) ? x.v : "";
     st.push(env.DB.prepare("INSERT INTO events (day, name, font, n) VALUES (?, ?, ?, 1) ON CONFLICT(day, name, font) DO UPDATE SET n = n + 1").bind(day, x.e, v));
     if (x.e === "ffail" && v) { const detail = failureStatement(req, env.DB, v, x.diagnostic); if (detail) st.push(detail); }
   }
-  for (const [name,n] of preview)
+  for (const [name,n] of counters)
     st.push(env.DB.prepare("INSERT INTO events (day,name,font,n) VALUES (?,?,'',?) ON CONFLICT(day,name,font) DO UPDATE SET n=n+excluded.n").bind(day,name,n));
   if (st.length) await env.DB.batch(st);
   return new Response(null, { status: 204 });
@@ -428,7 +430,7 @@ async function admin(url, req, env) {
   if (req.method === "GET" && url.pathname === "/api/admin/export") {
     const [c, l, r, sh, e, bt, cl, tf] = await env.DB.batch([
       env.DB.prepare("SELECT * FROM comments ORDER BY id"), env.DB.prepare("SELECT * FROM likes"), env.DB.prepare("SELECT * FROM reports"),
-      env.DB.prepare("SELECT id, font_id, name, caption, mime, bytes, data, voter, created, status, approved FROM shots ORDER BY id"), env.DB.prepare("SELECT * FROM events ORDER BY day"),
+      env.DB.prepare("SELECT id, font_id, name, caption, mime, bytes, data, voter, created, status, approved FROM shots ORDER BY id"), env.DB.prepare("SELECT * FROM events WHERE name NOT GLOB 'ad1:*' ORDER BY day"),
       env.DB.prepare("SELECT * FROM brand_themes"),
       env.DB.prepare("SELECT * FROM comment_likes"),
       env.DB.prepare("SELECT * FROM traffic ORDER BY day"),
@@ -438,10 +440,15 @@ async function admin(url, req, env) {
     return json({ exported: new Date().toISOString(), schema: 6, comments: c.results, likes: l.results, reports: r.results, shots, events: e.results, brand: bt.results, comment_likes: cl.results, traffic: tf.results },
       200, { "content-disposition": `attachment; filename="letsum-d1-${new Date().toISOString().slice(0, 10)}.json"` });
   }
+  if (req.method === "GET" && url.pathname === "/api/admin/ad-diagnostics") {
+    const days = url.searchParams.get("days") ?? "7";
+    if (!["1","7","28"].includes(days)) return bad("진단 기간을 다시 선택해 주세요.");
+    return json(await adDiagnostics(env.DB,Number(days)));
+  }
   if (req.method === "GET" && url.pathname === "/api/admin/metrics") {
     const days = Math.min(90, Math.max(1, parseInt(url.searchParams.get("days") || "28", 10)));
     const from = new Date(Date.now() + 9 * 3600e3 - (days - 1) * 86400e3).toISOString().slice(0, 10);
-    const r = await env.DB.prepare("SELECT day, name, font, n FROM events WHERE day >= ? ORDER BY day").bind(from).all();
+    const r = await env.DB.prepare("SELECT day, name, font, n FROM events WHERE day >= ? AND name NOT GLOB 'ad1:*' ORDER BY day").bind(from).all();
     const preview = r.results.filter(r=>r.name.startsWith('pf_'));
     return json({ from, rows:r.results.filter(r=>!r.name.startsWith('pf_')), preview, diagnostics:await failureReport(env.DB,from) });
   }
@@ -546,5 +553,5 @@ export default {
     }
   },
   // 매일 한 번: 필사독서 만료 세션·장기 미접속(2년) 회원 정리
-  async scheduled(event, env, ctx) { ctx.waitUntil(Promise.all([accountCleanup(env), env.DB.prepare("DELETE FROM contact_deliveries WHERE created < ?").bind(Math.floor(Date.now()/1000)-7*86400).run(), env.DB.prepare("DELETE FROM preview_failures WHERE hour < ?").bind(new Date(Date.now()+9*3600e3-30*86400e3).toISOString().slice(0,13)).run()])); },
+  async scheduled(event, env, ctx) { ctx.waitUntil(Promise.all([accountCleanup(env), pruneAdDiagnostics(env.DB), env.DB.prepare("DELETE FROM contact_deliveries WHERE created < ?").bind(Math.floor(Date.now()/1000)-7*86400).run(), env.DB.prepare("DELETE FROM preview_failures WHERE hour < ?").bind(new Date(Date.now()+9*3600e3-30*86400e3).toISOString().slice(0,13)).run()])); },
 };

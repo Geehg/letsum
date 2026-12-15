@@ -7,8 +7,8 @@ import {copyDefaults} from '../html/js/ad-settings.js';
 test('restrict every slot to its catalog and keep searches out of unrelated views',()=>{
   const url=path=>new URL(path,'https://letsum.app');
   for(const [k,{path}] of Object.entries(FEED_UNITS)){
-    for(const suffix of ['', 'index.html'])assert(feedRoute(k,url(path+suffix)));
-    for(const suffix of ['?project=private','#vault','#/guide','brands/test/','?other=1'])
+    for(const suffix of ['', 'index.html', '?utm_source=google&srsltid=example', 'index.html?gclid=x'])assert(feedRoute(k,url(path+suffix)));
+    for(const suffix of ['?gclid=x&project=private','?project=private','#vault','#/guide','brands/test/','?other=1'])
       assert(!feedRoute(k,url(path+suffix)));
     assert(!feedRoute(k,url('/admin.html')));
   }

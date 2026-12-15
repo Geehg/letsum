@@ -1,0 +1,60 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {DatabaseSync} from 'node:sqlite';
+import {readFileSync} from 'node:fs';
+import worker from '../src/index.js';
+import {pruneAdDiagnostics} from '../src/ad-diagnostics.js';
+const origin='https://letsum.app',key='test-only-admin-credential';
+const path='/api/admin/ad-diagnostics';
+function setup(t) {
+  const db=new DatabaseSync(':memory:');
+  t.after(()=>db.close());
+  for(const file of ['0003_events.sql','0009_preview_failures.sql'])
+    db.exec(readFileSync(new URL('../migrations/'+file,import.meta.url),'utf8'));
+  const DB={prepare(sql){return {bind(...args){return {
+      all:async()=>({results:db.prepare(sql).all(...args)}),run:async()=>db.prepare(sql).run(...args)
+    };}};},async batch(statements){return Promise.all(statements.map(s=>s.run()));}};
+  const request=(url,options={})=>worker.fetch(new Request(origin+url,options),{DB,ADMIN_KEY:key});
+  const read=(url=path)=>request(url,{headers:{authorization:'Bearer '+key}});
+  const post=(items,headers={})=>request('/api/e',{method:'POST',headers:{origin,'content-type':'application/json',...headers},body:JSON.stringify(items)});
+  return {DB,db,request,read,post};
+}
+const row={e:'ad1',g:'feedHome',s:'request',n:1};
+test('KST aggregate counters are private and isolated from activity and preview metrics',async t=>{
+  const {db,read,post,request}=setup(t);
+  assert.equal((await request(path)).status,401);
+  assert.equal((await read(path+'?days=30')).status,400);
+  const response=await post([row,row,{...row,s:'unfilled'},{...row,s:'script-error'},
+    {...row,g:'settings',s:'config-timeout'},{...row,g:'fonts-side',s:'timeout'},
+    {e:'visit'},{e:'pf_ok',n:2}]);
+  assert.equal(response.status,204);
+  await post({...row,n:20});
+  const r=await read(path+'?days=1');
+  assert.equal(r.status,200);assert.equal(r.headers.get('cache-control'),'no-store');
+  const {from,to,rows}=await r.json();
+  assert.equal(from,to);
+  assert.equal(rows.length,5);
+  assert.deepEqual(rows.find(r=>r.event==='request'),{day:to,group:'feedHome',event:'request',n:22});
+  assert.equal(db.prepare("SELECT count(*) AS n FROM events WHERE name GLOB 'ad1:*' AND font!=''").get().n,0);
+  const metrics=await (await read('/api/admin/metrics')).json();
+  assert.deepEqual(metrics.rows.map(r=>r.name),['visit']);
+  assert.deepEqual(metrics.preview.map(r=>r.name),['pf_ok']);
+});
+test('ignore privacy signals, invalid hosts, free text, clicks, unexpected positions or excessive counts',async t=>{
+  const {db,post}=setup(t);
+  for(const headers of [{dnt:'1'},{'sec-gpc':'1'},{origin:''},{origin:'https://example.com'}])await post(row,headers);
+  const invalid=[{s:'click'},{s:'config-error'},{g:'settings'},{g:'sensitive-name'},{n:'2'},{n:0},{n:21},{n:1.2},{v:'never-store'},{url:'https://example.com/?q=test'}];
+  await post(invalid.map(x=>({...row,...x})));
+  assert.equal(db.prepare('SELECT count(*) AS n FROM events').get().n,0);
+});
+test('report and retention windows leave other daily counters alone',async t=>{
+  const {DB,db,read}=setup(t);
+  const daysAgo=days=>new Date(Date.now()+9*3600e3-86400e3*days).toISOString().slice(0,10);
+  for(const days of [2,10,29,80])for(const name of ['visit','ad1:home:filled'])
+    db.prepare('INSERT INTO events(day,name,n) VALUES(?,?,1)').run(daysAgo(days),name);
+  assert.equal((await (await read()).json()).rows.length,1);
+  assert.equal((await (await read(path+'?days=28')).json()).rows.length,2);
+  await pruneAdDiagnostics(DB);
+  assert.equal(db.prepare("SELECT count(*) AS n FROM events WHERE name GLOB 'ad1:*'").get().n,2);
+  assert.equal(db.prepare("SELECT count(*) AS n FROM events WHERE name='visit'").get().n,4);
+});
