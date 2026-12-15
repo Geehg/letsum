@@ -1017,7 +1017,7 @@
   const acts = (f) => `<div class="r-acts">
       <button class="abtn fav${favs.has(f.id) ? " on" : ""}" data-fav="${f.id}" aria-label="즐겨찾기">${favs.has(f.id) ? "♥" : "♡"}</button>
       ${f.intro ? "" : `<button class="abtn${cmp.has(f.id) ? " on" : ""}" data-cmp="${f.id}">${cmp.has(f.id) ? "비교 중" : "+ 비교"}</button>`}
-      <button class="abtn" data-open="${f.id}">상세</button></div>`;
+      <a class="abtn" data-open="${f.id}" href="/font/${f.id}.html">상세</a></div>`;
   const pvStyle = (f) => `font-family:${famOf(f)};font-size:${state.size}px;font-weight:${wOf(f)}`;
 
   function rowHTML(f) {
@@ -1283,7 +1283,7 @@
     return `<article class="ig" data-id="${f.id}" tabindex="0">
       <header class="ig-h">${avHTML(f)}
         <div class="ig-who"><b>${esc(f.name)}</b><small>${esc(av ? av.label : f.designer)}</small></div>
-        <button class="ig-follow" data-open="${f.id}">상세</button></header>
+        <a class="ig-follow" data-open="${f.id}" href="/font/${f.id}.html">상세</a></header>
       <div class="ig-media">
         <div class="ig-track">${sl.join("")}</div>
         ${sl.length > 1 ? `<button class="ig-nav prev" aria-label="이전 이미지">‹</button><button class="ig-nav next" aria-label="다음 이미지">›</button>
@@ -1576,7 +1576,7 @@
     });
     host.querySelectorAll("[data-fav]").forEach((b) => b.addEventListener("click", () => { toggleLike(b.dataset.fav); render(); })); // 즐겨찾기 = 좋아요
     host.querySelectorAll("[data-cmp]").forEach((b) => b.addEventListener("click", () => toggleCmp(b.dataset.cmp)));
-    host.querySelectorAll("[data-open]").forEach((b) => b.addEventListener("click", () => openDetail(b.dataset.open)));
+    host.querySelectorAll("[data-open]").forEach((b) => b.addEventListener("click", followDetail));
   }
 
   // ---------- 비교 트레이 ----------
@@ -1624,7 +1624,7 @@
           <div class="r-weights" style="font-family:${f.family};opacity:1">${f.weights.map((w) => `<i style="font-weight:${w}">${G1}<small>${w}</small></i>`).join("")}</div>
           ${covTags(f)}
           <div class="pills">${pills(f)}${missPill(f)}</div>
-          <button class="abtn" data-open="${f.id}">상세 보기</button>
+          <a class="abtn" data-open="${f.id}" href="/font/${f.id}.html">상세 보기</a>
         </div>`).join("")}</div>`;
     overlay.classList.add("open");
     $("#mx").addEventListener("click", closeModal);
@@ -1673,7 +1673,7 @@
     $("#cLs").addEventListener("input", (e) => { pvs.forEach((p) => (p.style.letterSpacing = e.target.value + "px")); $("#cLsV").textContent = e.target.value + "px"; });
     $("#cLh").addEventListener("input", (e) => { pvs.forEach((p) => (p.style.lineHeight = e.target.value + "%")); $("#cLhV").textContent = e.target.value + "%"; });
     $("#cInv").addEventListener("click", (e) => { e.currentTarget.classList.toggle("on"); $$(".cmp .col").forEach((c) => c.classList.toggle("inv")); });
-    modal.querySelectorAll("[data-open]").forEach((b) => b.addEventListener("click", () => openDetail(b.dataset.open)));
+    modal.querySelectorAll("[data-open]").forEach((b) => b.addEventListener("click", followDetail));
   }
 
   // ---------- 다운로드 경로 (3단계: 자체 미러 → 원 배포처 직링크 → 배포처 페이지) ----------
@@ -1836,6 +1836,14 @@
   }
   document.addEventListener("click", async (e) => { const b = e.target.closest("[data-copy]"); if (!b) return; try { await navigator.clipboard.writeText(b.dataset.copy); b.classList.add("done"); setTimeout(() => b.classList.remove("done"), 1200); } catch (x) {} });
   // The same renderer now lives in document flow; dialogs remain only for tools.
+  function followDetail(e) {
+    const b = e.currentTarget;
+    if (b.tagName === "A") {
+      if (e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+    }
+    openDetail(b.dataset.open);
+  }
   function openDetail(id, focus) {
     if (!DETAIL_ID || id !== DETAIL_ID) {
       if (!FONTS.some(f => f.id === id)) return;
@@ -1906,7 +1914,7 @@
         <p class="note" style="margin-top:8px">${esc(f.category)}·분위기에 어울리는 효과를 골라 이 글꼴로 바로 그렸습니다. 포토샵·피그마·캔바의 외곽선·그림자·그라데이션 설정으로 비슷하게 만들 수 있습니다.</p></div>
 
       <div class="m-sec"><h3>비슷한 분위기</h3>
-        <div class="simrow">${similar(f, 3).map(({ x: s, why }) => `<button class="simcard" data-open="${s.id}"><span class="r-pv" style="font-family:${s.family};font-weight:${wOf(s)};font-size:26px">${DB ? esc((s.icons || []).slice(0, 4).map((x) => x[0]).join(s.liga ? " " : "") || s.sample) : esc(state.text || s.name)}</span><span class="r-name">${esc(s.name)}<span class="en">${s.category}</span></span><span class="sim-why">${why.slice(0, 4).map((w) => `<i>${esc(w)}</i>`).join("")}</span></button>`).join("") || '<span class="note">겹치는 태그가 충분한 폰트가 없습니다.</span>'}</div>
+        <div class="simrow">${similar(f, 3).map(({ x: s, why }) => `<a class="simcard" data-open="${s.id}" href="/font/${s.id}.html"><span class="r-pv" style="font-family:${s.family};font-weight:${wOf(s)};font-size:26px">${DB ? esc((s.icons || []).slice(0, 4).map((x) => x[0]).join(s.liga ? " " : "") || s.sample) : esc(state.text || s.name)}</span><span class="r-name">${esc(s.name)}<span class="en">${s.category}</span></span><span class="sim-why">${why.slice(0, 4).map((w) => `<i>${esc(w)}</i>`).join("")}</span></a>`).join("") || '<span class="note">겹치는 태그가 충분한 폰트가 없습니다.</span>'}</div>
         <p class="note" style="margin-top:8px">LETSUM이 정리한 분류·모양·분위기·용도 태그가 많이 겹치는 순입니다(같은 제작사는 1종만). 글자 모양이 똑같다는 뜻은 아닙니다.</p></div>`}
 
       ${f.intro || DB ? "" : namesSec(f)}
@@ -2032,7 +2040,7 @@ import "@fontsource/${f.id}/400.css";</pre>
     tgl("#tLong", (on) => { pv.textContent = on ? LONG : base(); });
     detailHost.querySelectorAll("[data-tp]").forEach((b) => b.addEventListener("click", () => { pv.textContent = TEXT_PRESETS.find((p) => p.id === b.dataset.tp).t; }));
     detailHost.querySelectorAll("[data-copy]").forEach((b) => b.addEventListener("click", async () => { try { await navigator.clipboard.writeText($("#" + b.dataset.copy).textContent); } catch (e) {} b.textContent = "복사됨 ✓"; setTimeout(() => (b.textContent = "복사"), 1500); }));
-    detailHost.querySelectorAll(".simcard[data-open]").forEach((b) => b.addEventListener("click", () => openDetail(b.dataset.open)));
+    detailHost.querySelectorAll(".simcard[data-open]").forEach((b) => b.addEventListener("click", followDetail));
     detailHost.querySelectorAll("[data-cp]").forEach((b) => b.addEventListener("click", async () => { try { await navigator.clipboard.writeText(b.dataset.cp); b.classList.add("done"); setTimeout(() => b.classList.remove("done"), 1200); } catch (e) {} }));
     commonBind();
     $("#cmpBtn").addEventListener("click", () => { toggleCmp(f.id); openDetail(f.id); });
@@ -2192,7 +2200,7 @@ import "@fontsource/${f.id}/400.css";</pre>
       modal.querySelectorAll("[data-wm]").forEach((b) => b.addEventListener("click", () => {
         const m = b.dataset.wm; if (wiz.mood.has(m)) wiz.mood.delete(m); else { if (wiz.mood.size >= 2) wiz.mood.delete([...wiz.mood][0]); wiz.mood.add(m); } draw(); }));
       modal.querySelectorAll("[data-wn]").forEach((b) => b.addEventListener("click", () => { toggleSet(wiz.need, b.dataset.wn); draw(); }));
-      modal.querySelectorAll(".wiz-card[data-open]").forEach((b) => b.addEventListener("click", () => openDetail(b.dataset.open)));
+      modal.querySelectorAll(".wiz-card[data-open]").forEach((b) => b.addEventListener("click", followDetail));
       const ap = $("#wizApply");
       if (ap) ap.addEventListener("click", () => {
         state.only = new Set(res.map((r) => r.f.id)); state.onlyLabel = `용도: ${u.label}`; state.rank = new Map(res.map((r, i) => [r.f.id, i]));
@@ -2299,7 +2307,7 @@ import "@fontsource/${f.id}/400.css";</pre>
           <div><div class="sp-kick">부산의 바다 곁, 잠시 머무는 글자</div>
             <h2 class="sp-station-title" style="font-family:${f.family};font-weight:700">부산단디고딕</h2>
             <p class="sp-type" data-line="바다를 지나, 당신의 문장에 도착합니다."></p></div>
-          <div class="sp-cta"><button class="sp-btn" data-open="${f.id}">자세히 보기</button><a class="sp-btn ac" data-dl="page" data-fid="${f.id}" href="${esc(dl.page)}" target="_blank" rel="noopener">공식 배포처 ↗</a><span class="sp-station-credit">서체를 위한 창작 이미지</span></div>
+          <div class="sp-cta"><a class="sp-btn" data-open="${f.id}" href="/font/${f.id}.html">자세히 보기</a><a class="sp-btn ac" data-dl="page" data-fid="${f.id}" href="${esc(dl.page)}" target="_blank" rel="noopener">공식 배포처 ↗</a><span class="sp-station-credit">서체를 위한 창작 이미지</span></div>
         </div>
       </article>`;
     }
@@ -2310,7 +2318,7 @@ import "@fontsource/${f.id}/400.css";</pre>
           <div class="sp-kick">스쳐 가는 일상에, 부산 한 줄</div>
           <h2 class="sp-station-title" style="font-family:${f.family};font-weight:${heavy}">부산단디손글씨</h2>
           <p class="sp-type" data-line="부산 가서 뭐 하지?"></p>
-          <div class="sp-cta"><button class="sp-btn" data-open="${f.id}">자세히 보기</button><a class="sp-btn ac" data-dl="page" data-fid="${f.id}" href="${esc(dl.page)}" target="_blank" rel="noopener">공식 배포처 ↗</a></div>
+          <div class="sp-cta"><a class="sp-btn" data-open="${f.id}" href="/font/${f.id}.html">자세히 보기</a><a class="sp-btn ac" data-dl="page" data-fid="${f.id}" href="${esc(dl.page)}" target="_blank" rel="noopener">공식 배포처 ↗</a></div>
           <span class="sp-station-credit">첨부 간판을 활용한 창작 이미지</span>
         </div></div>
       </article>`;
@@ -2328,7 +2336,7 @@ import "@fontsource/${f.id}/400.css";</pre>
           <h2 class="sp-title" style="${f.intro || DB ? "" : `font-family:${f.family};font-weight:${heavy}`}" >${title}</h2>
           <p class="sp-type" style="${f.intro ? "" : `font-family:${f.family}`}" data-line="${esc(f.intro ? f.desc : line)}"></p>
           <div class="sp-cta">
-            <button class="sp-btn" data-open="${f.id}">자세히 보기</button>
+            <a class="sp-btn" data-open="${f.id}" href="/font/${f.id}.html">자세히 보기</a>
             ${dl.ok ? dlBtn(f, dl, "sp-btn ac", "⬇ 퀵다운") : `<a class="sp-btn ac" data-dl="page" data-fid="${f.id}" href="${esc(dl.page)}" target="_blank" rel="noopener">${f.sourceOnly ? "빌드 안내 ↗" : "받기 ↗"}</a>`}
             ${f.intro ? '<span class="sp-chip">소개 전용 · 미리보기 미제공</span>' : ""}
           </div>
@@ -2418,7 +2426,7 @@ import "@fontsource/${f.id}/400.css";</pre>
     $("#nbMeta").textContent = (week ? `${dot(iso(mon))} 주간` : `이번 주 출시 없음 · 최신 출시 ${dot(dated[0].released)}`) + " · 원 제작사 출시·배포일 기준";
     track.innerHTML = spotList.map((f, k) => spotHTML(f, k, week)).join("");
     $("#spotBars").innerHTML = spotList.map(() => "<i></i>").join("");
-    track.querySelectorAll("[data-open]").forEach((b) => b.addEventListener("click", () => openDetail(b.dataset.open)));
+    track.querySelectorAll("[data-open]").forEach((b) => b.addEventListener("click", followDetail));
     const weights = track.querySelector(".hw-weights");
     if (weights) {
       const card = weights.closest(".sp"), font = idOf(card), error = card.querySelector(".hw-load-error");
@@ -2587,7 +2595,7 @@ import "@fontsource/${f.id}/400.css";</pre>
     modal.querySelectorAll("[data-note]").forEach((t) => t.addEventListener("input", () => { p.items[+t.dataset.note].note = t.value; touch(); }));
     modal.querySelectorAll("[data-rmv]").forEach((b) => b.addEventListener("click", () => { p.items.splice(+b.dataset.rmv, 1); touch(); updateProjBtn(); openProject(pid); }));
     modal.querySelectorAll("[data-ack]").forEach((b) => b.addEventListener("click", () => { const it = p.items[+b.dataset.ack]; it.snap = snap(FONTS.find((x) => x.id === it.id)); touch(); updateProjBtn(); openProject(pid); }));
-    modal.querySelectorAll("[data-open]").forEach((b) => b.addEventListener("click", () => openDetail(b.dataset.open)));
+    modal.querySelectorAll("[data-open]").forEach((b) => b.addEventListener("click", followDetail));
     $("#pjUseText")?.addEventListener("click", () => { useSavedText(p.text); closeModal(); });
     $("#pjBrowse")?.addEventListener("click", closeModal);
     $("#pjCmp").addEventListener("click", () => { cmp.clear(); p.items.slice(0, 4).forEach((x) => cmp.add(x.id)); if (p.text) useSavedText(p.text); renderTray(); render(); openCompare(); });
@@ -2619,7 +2627,7 @@ import "@fontsource/${f.id}/400.css";</pre>
     if (!ch.length) { bar.hidden = true; return; }
     bar.hidden = false;
     bar.innerHTML = `<div class="wrap"><b>즐겨찾기한 폰트 중 ${ch.length}종의 사용 조건이 바뀌었어요.</b> ${ch.map((f) => `<button class="linklike" data-open="${f.id}">${esc(f.name)}</button> <span class="note">(${esc(diffSnap(f, favSnap[f.id]).join(" · "))})</span>`).join(" · ")} <button class="btn sm ghost" id="chgAck">모두 확인함</button></div>`;
-    bar.querySelectorAll("[data-open]").forEach((b) => b.addEventListener("click", () => openDetail(b.dataset.open)));
+    bar.querySelectorAll("[data-open]").forEach((b) => b.addEventListener("click", followDetail));
     $("#chgAck").addEventListener("click", () => { ch.forEach((f) => (favSnap[f.id] = snap(f))); save(FK, favSnap); checkFavChanges(); });
   }
   $("#projBtn")?.addEventListener("click", () => openProjects());

@@ -118,7 +118,7 @@ const missingNote = (f) => { const c = coverageData[f.id]; if (!c || f.intro || 
 
 function page(f, en, db) {
   const gfam = f.en.replace(/ /g, "+");
-  const home = db ? "/dingbat/" : en ? "/en/" : "/index.html", kind = db ? "딩벳" : en ? "영문" : "한글";
+  const home = db ? "/dingbat/" : en ? "/en/" : "/", kind = db ? "딩벳" : en ? "영문" : "한글";
   const gf = !f.webfont && !f.intro; // Google Fonts 폰트인지, LETSUM 미리보기 웹폰트(공공 안심글꼴)인지
   const dl = Object.assign(gf ? { zip: `https://fonts.google.com/download?family=${gfam}`, page: `https://fonts.google.com/specimen/${gfam}`, srcName: "Google Fonts" } : { zip: null, srcName: "공유마당" }, f.dl || {}); // 원 배포처 링크 우선
   const famName = f.family.split(",")[0].replace(/['"]/g, "").trim();
@@ -153,10 +153,10 @@ function page(f, en, db) {
 <body class="font-detail-page" data-font-detail="${esc(f.id)}">
 <header>
   <div class="wrap hd">
-    <a class="logo" href="/index.html"><img src="/img/logo-retro-v1.svg" alt="렛섬 LETSUM" width="652" height="252" style="height:44px;width:auto"></a>
-    <nav class="main"><a href="/index.html">한글 폰트</a><a href="/en/">영문 폰트</a><a href="/dingbat/">딩벳 폰트</a><a href="/symbols.html">특수기호</a><a href="/typing.html">필사독서</a><a href="/subset.html">웹폰트 코드</a><button class="nav-proj" id="projBtn" type="button" title="작업별 폴더로 폰트를 모아 두고, 라이선스가 바뀌면 알려 드려요">폰트 보관함</button></nav>
+    <a class="logo" href="/"><img src="/img/logo-retro-v1.svg" alt="렛섬 LETSUM" width="652" height="252" style="height:44px;width:auto"></a>
+    <nav class="main"><a href="/">한글 폰트</a><a href="/en/">영문 폰트</a><a href="/dingbat/">딩벳 폰트</a><a href="/symbols.html">특수기호</a><a href="/typing.html">필사독서</a><a href="/subset.html">웹폰트 코드</a><button class="nav-proj" id="projBtn" type="button" title="작업별 폴더로 폰트를 모아 두고, 라이선스가 바뀌면 알려 드려요">폰트 보관함</button></nav>
     <div class="sp"></div>
-    <form class="hd-search" role="search" action="/index.html"><span aria-hidden="true">⌕</span><input id="qTop" name="q" type="search" placeholder="폰트명 · 포토샵·윈도우에 보이는 이름도 OK" aria-label="폰트 검색 — LETSUM 이름, 설치 후 이름, 포토샵 글꼴 누락 이름, 초성으로 찾기" aria-describedby="qHint" autocomplete="off">
+    <form class="hd-search" role="search" action="/"><span aria-hidden="true">⌕</span><input id="qTop" name="q" type="search" placeholder="폰트명 · 포토샵·윈도우에 보이는 이름도 OK" aria-label="폰트 검색 — LETSUM 이름, 설치 후 이름, 포토샵 글꼴 누락 이름, 초성으로 찾기" aria-describedby="qHint" autocomplete="off">
       <span class="q-hint" id="qHint" role="note"><b>프로그램에 보이는 이름으로도 찾아요</b>포토샵 '글꼴 누락' 창 이름 <code>GSHYEJAROUNTTF-Bold</code> · 윈도우 목록 이름 <code>나눔스퀘어 Light</code> · 영문 <code>NanumSquare</code> · 초성 <code>ㄴㄴㅅ</code></span></form>
     <button class="icon-btn" id="themeBtn" type="button" aria-label="밝기 전환" title="밝기 전환">◐</button>
   </div>
@@ -251,7 +251,14 @@ function seoIntro(kind) {
 }
 function seoDir(kind) {
   const L = (kind === "db" ? FONTS_DB : kind === "en" ? FONTS_EN : FONTS).slice().sort((a, b) => String(a.name).localeCompare(String(b.name), "ko"));
-  return `<section class="seo-dir"${kind === "ko" ? ' data-korean-font-directory hidden' : ""}><div class="wrap"><details><summary>전체 ${kind === "db" ? "딩벳" : kind === "en" ? "영문" : "한글"} 폰트 이름으로 찾기 (${L.length}종)</summary><ul>${L.map((f) => `<li><a href="font/${f.id}.html">${esc(f.name)}</a></li>`).join("")}</ul></details></div></section>`;
+  const label = kind === "db" ? "딩벳" : kind === "en" ? "영문" : "한글";
+  const key = kind === "db" ? "dingbat" : kind;
+  const {pages} = require("./build_font_directory.cjs").paginate(key, label, L);
+  const recent = L.filter(f => f.released).sort((a,b) => String(b.released).localeCompare(String(a.released))).slice(0,8);
+  const links = recent.map(f => `<a href="/font/${f.id}.html">${esc(f.name)}</a>`).join("");
+  const ranges = pages.map((p,i) => `<a href="/fonts/${key}-${i+1}.html">${esc(p[0].name)} – ${esc(p.at(-1).name)}</a>`).join("");
+  return `<nav class="wrap browse-index" aria-label="${label} 폰트 바로가기"><strong>최근 출시·배포된 ${label} 폰트</strong><div>${links}</div><details><summary>${label} 폰트 이름순으로 찾아보기</summary><div>${ranges}</div></details></nav>`
+    + `<section class="seo-dir"${kind === "ko" ? ' data-korean-font-directory hidden' : ""}><div class="wrap"><details><summary>전체 ${kind === "db" ? "딩벳" : kind === "en" ? "영문" : "한글"} 폰트 이름으로 찾기 (${L.length}종)</summary><ul>${L.map((f) => `<li><a href="font/${f.id}.html">${esc(f.name)}</a></li>`).join("")}</ul></details></div></section>`;
 }
 const fillSeo = (h, kind) => h.replace(/<!--SEO:INTRO-->[\s\S]*?<!--\/SEO:INTRO-->/, `<!--SEO:INTRO-->${seoIntro(kind)}<!--/SEO:INTRO-->`).replace(/<!--SEO:DIR-->[\s\S]*?<!--\/SEO:DIR-->/, `<!--SEO:DIR-->${seoDir(kind)}<!--/SEO:DIR-->`);
 {
@@ -272,8 +279,8 @@ const fillSeo = (h, kind) => h.replace(/<!--SEO:INTRO-->[\s\S]*?<!--\/SEO:INTRO-
   h = h.replace(/<meta property="og:description" content="[^"]*">/, '<meta property="og:description" content="상업용 무료 영문 폰트를 내 문장으로 바로 비교하고 라이선스 사용 범위까지 확인합니다.">');
   R('<link rel="canonical" href="https://letsum.app/">', '<link rel="canonical" href="https://letsum.app/en/">');
   R('<meta property="og:url" content="https://letsum.app/">', '<meta property="og:url" content="https://letsum.app/en/">');
-  h = h.replace('<a href="index.html" class="on">한글 폰트</a><a href="en/">영문 폰트</a>', '<a href="index.html">한글 폰트</a><a href="en/" class="on">영문 폰트</a>');
-  R('<a class="logo" href="index.html">', '<a class="logo" href="en/">');
+  h = h.replace('<a href="/" class="on">한글 폰트</a><a href="en/">영문 폰트</a>', '<a href="/">한글 폰트</a><a href="en/" class="on">영문 폰트</a>');
+  R('<a class="logo" href="/">', '<a class="logo" href="en/">');
   h = h.replace(/<script src="js\/data\.js\?v=([\w.-]+)"><\/script>/, (m) => '<script>window.LS_LANG="en"</script>\n' + m + '\n<script src="js/data_en.js?v=' + require("crypto").createHash("md5").update(fs.readFileSync(path.join(ROOT, "js", "data_en.js"))).digest("hex").slice(0, 8) + '"></script>');
   if (!h.includes('window.LS_LANG="en"') || !h.includes('src="js/data_en.js?')) throw new Error("en 목록 데이터 연결 누락");
   // 한글 전용 필터(완성형·옛한글·한자, 입력 문장 글자 지원)는 뺀다
@@ -294,8 +301,8 @@ const fillSeo = (h, kind) => h.replace(/<!--SEO:INTRO-->[\s\S]*?<!--\/SEO:INTRO-
   h = h.replace(/<meta property="og:description" content="[^"]*">/, '<meta property="og:description" content="상업용 무료 딩벳·아이콘·기호 폰트를 견본 기호로 비교하고 라이선스 사용 범위까지 확인합니다.">');
   R('<link rel="canonical" href="https://letsum.app/">', '<link rel="canonical" href="https://letsum.app/dingbat/">');
   R('<meta property="og:url" content="https://letsum.app/">', '<meta property="og:url" content="https://letsum.app/dingbat/">');
-  h = h.replace('<a href="index.html" class="on">한글 폰트</a><a href="en/">영문 폰트</a><a href="dingbat/">딩벳 폰트</a>', '<a href="index.html">한글 폰트</a><a href="en/">영문 폰트</a><a href="dingbat/" class="on">딩벳 폰트</a>');
-  R('<a class="logo" href="index.html">', '<a class="logo" href="dingbat/">');
+  h = h.replace('<a href="/" class="on">한글 폰트</a><a href="en/">영문 폰트</a><a href="dingbat/">딩벳 폰트</a>', '<a href="/">한글 폰트</a><a href="en/">영문 폰트</a><a href="dingbat/" class="on">딩벳 폰트</a>');
+  R('<a class="logo" href="/">', '<a class="logo" href="dingbat/">');
   h = h.replace(/<script src="js\/data\.js\?v=([\w.-]+)"><\/script>/, (m) => '<script>window.LS_LANG="db"</script>\n' + m + '\n<script src="js/data_db.js?v=' + require("crypto").createHash("md5").update(fs.readFileSync(path.join(ROOT, "js", "data_db.js"))).digest("hex").slice(0, 8) + '"></script>');
   if (!h.includes('window.LS_LANG="db"') || !h.includes('src="js/data_db.js?')) throw new Error("db 목록 데이터 연결 누락");
   h = h.replace(/\s*<button class="fbtn" data-cov="(11172|old|hanja)">[^<]*<\/button>/g, "");
@@ -336,15 +343,15 @@ ${ld.map((x) => `<script type="application/ld+json">${JSON.stringify(x)}</script
 <body>
 <header>
   <div class="wrap hd">
-    <a class="logo" href="../index.html"><img src="../img/logo-retro-v1.svg" alt="렛섬 LETSUM" width="652" height="252" style="height:44px;width:auto"></a>
-    <nav class="main"><a href="../index.html">한글 폰트</a><a href="../en/">영문 폰트</a><a href="../dingbat/">딩벳 폰트</a><a href="../symbols.html">특수기호</a><a href="../typing.html">필사독서</a><a href="../subset.html">웹폰트 코드</a><button class="nav-proj" id="projBtn" type="button" title="작업별 폴더로 폰트를 모아 두고, 라이선스가 바뀌면 알려 드려요">폰트 보관함</button></nav>
+    <a class="logo" href="/"><img src="../img/logo-retro-v1.svg" alt="렛섬 LETSUM" width="652" height="252" style="height:44px;width:auto"></a>
+    <nav class="main"><a href="/">한글 폰트</a><a href="../en/">영문 폰트</a><a href="../dingbat/">딩벳 폰트</a><a href="../symbols.html">특수기호</a><a href="../typing.html">필사독서</a><a href="../subset.html">웹폰트 코드</a><button class="nav-proj" id="projBtn" type="button" title="작업별 폴더로 폰트를 모아 두고, 라이선스가 바뀌면 알려 드려요">폰트 보관함</button></nav>
     <div class="sp"></div>
-    <form class="hd-search" role="search" action="../index.html"><span aria-hidden="true">⌕</span><input id="qTop" name="q" type="search" placeholder="폰트명 · 포토샵·윈도우에 보이는 이름도 OK" aria-label="폰트 검색" autocomplete="off"></form>
+    <form class="hd-search" role="search" action="/"><span aria-hidden="true">⌕</span><input id="qTop" name="q" type="search" placeholder="폰트명 · 포토샵·윈도우에 보이는 이름도 OK" aria-label="폰트 검색" autocomplete="off"></form>
     <button class="icon-btn" id="themeBtn" type="button" aria-label="밝기 전환" title="밝기 전환">◐</button>
   </div>
 </header>
 <main class="wrap tp">
-  <nav class="crumb" aria-label="현재 위치"><a href="../${t.db ? "dingbat/" : TOPICS_EN.includes(t) ? "en/" : "index.html"}">홈</a> › <span>${esc(t.short)}</span></nav>
+  <nav class="crumb" aria-label="현재 위치"><a href="../${t.db ? "dingbat/" : TOPICS_EN.includes(t) ? "en/" : ""}">홈</a> › <span>${esc(t.short)}</span></nav>
   <h1>${esc(t.h1)} <span class="tp-n">${n}종</span></h1>
   <p class="tp-go"><a class="btn" href="../${t.db ? "dingbat/" : TOPICS_EN.includes(t) ? "en/" : ""}?topic=${t.slug}">메인 화면에서 이 목록 보기 →</a><span class="note">내 문장으로 미리보기·비교·필터를 함께 쓸 수 있습니다</span></p>
 ${t.slug === 'calligraphy-brush-fonts' || taxonomy.groups.some(g => g.slug === t.slug) ? `<nav class="tp-links" aria-label="캘리그라피 세부 분류"><a href="calligraphy-brush-fonts.html">전체 붓글씨</a>${taxonomy.groups.map(g => `<a href="${g.slug}.html">${g.name}</a>`).join('')}</nav><p class="note">${taxonomy.note}</p>` : ''}
@@ -357,7 +364,7 @@ ${t.source ? `  <p class="tp-links"><a href="${esc(t.source[0])}">${esc(t.source
   <p class="tp-links">${others.map(([o, l]) => `<a href="${o.slug}.html">${esc(o.short)} <span>${l.length}</span></a>`).join("")}</p>
   <p class="disclaimer">※ 사용 범위는 참고용이며, 정확한 범위는 이용 전 저작권자의 원문 라이선스로 확인하세요. 모든 폰트의 저작권은 각 저작권자에게 있습니다.</p>
 </main>
-<footer><div class="wrap"><p class="fine">LETSUM(렛섬) — 상업용 무료 폰트 · <a href="../index.html">전체 한글 폰트</a> · <a href="../en/">영문 폰트</a> · <a href="../dingbat/">딩벳 폰트</a> · <a href="../guide.html">라이선스 가이드</a> · <a href="../notice.html">저작권·라이선스 고지</a></p></div></footer>
+<footer><div class="wrap"><p class="fine">LETSUM(렛섬) — 상업용 무료 폰트 · <a href="/">전체 한글 폰트</a> · <a href="../en/">영문 폰트</a> · <a href="../dingbat/">딩벳 폰트</a> · <a href="../guide.html">라이선스 가이드</a> · <a href="../notice.html">저작권·라이선스 고지</a></p></div></footer>
 <script src="../js/common.js?v=2" data-base="../"></script>
 <script src="../js/pv.js?v=2" defer></script>
 </body>
@@ -469,7 +476,9 @@ require("node:child_process").execFileSync(process.execPath, [path.join(__dirnam
   const repo = path.join(__dirname, "..");
   const git = (args) => { try { return cp.execFileSync("git", args, { cwd: repo, encoding: "utf8", maxBuffer: 1 << 28 }); } catch (e) { return null; } };
   // 캐시 무효화 꼬리표(?v=…)와 주제 페이지의 '목록 갱신 날짜'는 내용 변경으로 보지 않는다
-  const norm = (s) => s.replace(/\?v=[\w.-]+/g, "").replace(/목록 갱신 \d{4}-\d{2}-\d{2}/g, "");
+  const norm = (s) => s.replace(/\?v=[\w.-]+/g, "").replace(/목록 갱신 \d{4}-\d{2}-\d{2}/g, "")
+    // 저장한 폰트의 이전 ID를 변환하는 설정은 상세 본문과 무관하다.
+    .replace(/<script type="application\/json" id="fontRedirects">[^<]*<\/script>/g, "");
   const fileOf = (u) => { const p = u.replace(SITE + "/", ""); return "html/" + (p === "" || p.endsWith("/") ? p + "index.html" : p); };
   const mp = path.join(ROOT, "sitemap.xml"); let xml = fs.readFileSync(mp, "utf8");
   const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);

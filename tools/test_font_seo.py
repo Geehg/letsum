@@ -68,6 +68,21 @@ for slug in ['human-myeongjo-alternatives','baemin-fonts','small-korean-ui-fonts
   target=detail(fid)
   if target not in docs or target not in [urljoin(url,v) for v in p.links] or url not in [urljoin(target,v) for v in docs[target].links]:errors.append([slug,fid,'missing reciprocal link'])
 if '/fonts/' not in home.links:errors.append(['home missing directory link'])
+# Visible directory navigation must work even without the client application.
+for path in ['','en/','dingbat/','logos/','mascots/']:
+ html=(r/path/'index.html').read_text()
+ marker='<nav class="wrap browse-index"'
+ if marker not in html or '{search_term_string}' in html:
+  errors.append([path,'missing browse links or stale search template']);continue
+ links=set(Page(html.split(marker,1)[1].split('</nav>',1)[0]).links)
+ if path in ('logos/','mascots/'):
+  expected={urlparse(u).path for u in urls if urlparse(u).path.startswith('/'+path+'brands/')}
+  if not expected or links!=expected:errors.append([path,'directory sitemap mismatch',len(links ^ expected)])
+ else:
+  prefix='/fonts/'+(path.strip('/') or 'ko')+'-'
+  pages={urlparse(u).path for u in urls if urlparse(u).path.startswith(prefix)}
+  recent=links-pages
+  if not pages or not pages<=links or not recent or not recent<={urlparse(u).path for u in fonturls}:errors.append([path,'broken font browse links'])
 # User-requested hidden Korean footer toggle remains hidden.
 if 'data-korean-font-directory hidden' not in (r/'index.html').read_text():errors.append(['Korean footer toggle visibility regressed'])
 ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}

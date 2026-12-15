@@ -2566,3 +2566,12 @@ html:lang(en) .hw-en { display: inline; }
   .font-modal-actions .btn{font-size:13px;padding:10px 12px}
   .font-modal-body{padding:20px 16px 24px}
 }
+
+a.abtn,a.simcard,a.sp-btn{text-decoration:none}
+a.simcard{color:inherit}
+.browse-index{padding-block:22px;border-top:1px solid var(--rule2);font-size:14px;line-height:1.6;overflow-wrap:anywhere}
+.browse-index strong{display:block;margin-bottom:8px;font-size:16px}
+.browse-index summary{cursor:pointer;padding:8px 0;font-weight:600}
+.browse-index div{display:flex;flex-wrap:wrap;gap:4px 20px;padding-bottom:10px}
+.browse-index a{padding:5px 0;color:var(--ink2);text-underline-offset:4px}
+.browse-index a:hover{color:var(--ink)}

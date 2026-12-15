@@ -81,7 +81,8 @@ const noindexIds=new Set();
 // A description counts only when it is long enough to stand as the page's own text (150 characters); directories without a
 // descriptions file (mascots) keep every auto-surveyed record out of search results.
 const described=d=>Boolean(d)&&d.lead.length+d.body.join('').length>=150;
-for(const r of JSON.parse(await fs.readFile(path.join(project,'data/catalog.json'),'utf8')).records)if(r.review.status==='needs-review'&&!described(descriptions?.[r.id]))noindexIds.add(r.id);
+const directoryRecords=JSON.parse(await fs.readFile(path.join(project,'data/catalog.json'),'utf8')).records;
+for(const r of directoryRecords)if(r.review.status==='needs-review'&&!described(descriptions?.[r.id]))noindexIds.add(r.id);
 // Listing changes can ship without rewriting every static detail URL.
 for(const page of result.html_pages){
  if(listingOnly&&page.file!=='index.html')continue;
@@ -117,6 +118,22 @@ for(const page of result.html_pages){
  // Swaps apply to the directory's own text only, never to the shared site header and footer.
  html=html.replace(siteHeader,'\u0000HEADER\u0000').replace(siteFooter,'\u0000FOOTER\u0000');
  html=applySwaps(html,'page',true);
+ if(page.file==='index.html'){
+  // Keep links outside the hydrated app. Only list records in the public search sitemap.
+  const mascot=base==='/mascots/', title=mascot?'캐릭터':'로고';
+  const records=directoryRecords.filter(r=>mascot
+    ?r.review.status==='source-reviewed'&&r.review.source_scope==='page'
+    :!['draft','archived'].includes(r.review.status)&&!noindexIds.has(r.id));
+  records.sort((a,b)=>a.name.localeCompare(b.name,'ko')||a.id.localeCompare(b.id));
+  const groups=[];
+  for(let i=0;i<records.length;i+=40){
+   const part=records.slice(i,i+40);
+   const name=r=>r.name.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+   const links=part.map(r=>`<a href="${base}brands/${encodeURIComponent(r.id)}/">${name(r)}</a>`).join('');
+   groups.push(`<details><summary>${name(part[0])} – ${name(part.at(-1))}</summary><div>${links}</div></details>`);
+  }
+  html=swap(html,'<p class="logo-rights">',()=>`<nav class="wrap browse-index" aria-label="${title} 바로가기"><strong>이름순으로 찾는 ${title} 상세 가이드</strong>${groups.join('')}</nav><p class="logo-rights">`,'directory links');
+ }
  html=html.replace('\u0000HEADER\u0000',siteHeader).replace('\u0000FOOTER\u0000',siteFooter);
  html=html.replace('</body>','<script src="/js/common.js" data-base="/"></script><script src="/js/pv.js?v=2" defer></script></body>');
  if(page.route.startsWith('/brand/')) html=html.replace('<main id="app">','<main class="wrap directory-detail-shell"><div id="app">').replace('</main>','</div></main>');

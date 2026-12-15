@@ -1,16 +1,17 @@
 // Readable, paginated font directory. Every detail page has a normal HTML link.
 const fs = require('node:fs'), path = require('node:path');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+exports.paginate = (key, label, fonts) => {
+  const sorted = [...fonts].sort((a,b) => a.name.localeCompare(b.name, key === 'en' ? 'en' : 'ko') || a.id.localeCompare(b.id));
+  return {key,label,total:sorted.length,pages:Array.from({length:Math.ceil(sorted.length/100)}, (_,i)=>sorted.slice(i*100,(i+1)*100))};
+};
 exports.build = ({root, site, groups, picks=[]}) => {
   const dir = path.join(root, 'fonts'); fs.mkdirSync(dir, {recursive:true});
   const home = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   const rooted = html => html.replace(/\b(href|src|action)="(?![a-z]+:|\/|#)([^"]+)"/gi, (_,attr,url) => `${attr}="/${url}"`);
   const header = rooted(home.match(/<header[\s\S]*?<\/header>/)[0]);
   const footer = rooted(home.match(/<footer[\s\S]*?<\/footer>/)[0]);
-  const urls = [], chunks = groups.map(([key, label, fonts]) => {
-    const sorted = [...fonts].sort((a,b) => a.name.localeCompare(b.name, key === 'en' ? 'en' : 'ko') || a.id.localeCompare(b.id));
-    return {key,label,total:sorted.length,pages:Array.from({length:Math.ceil(sorted.length/100)}, (_,i)=>sorted.slice(i*100,(i+1)*100))};
-  });
+  const urls = [], chunks = groups.map(([key, label, fonts]) => exports.paginate(key, label, fonts));
   const href = (g,i) => `/fonts/${g.key}-${i+1}.html`;
   const pageLinks = (g, current) => `<nav class="fd-pages" aria-label="${g.label} 목록 페이지">${g.pages.map((p,i)=>`<a href="${href(g,i)}"${i===current?' aria-current="page"':''} title="${esc(p[0].name)}부터 ${esc(p.at(-1).name)}까지">${i+1}</a>`).join('')}</nav>`;
   const style = `.font-directory{padding-top:36px;padding-bottom:64px}.font-directory h1{font-size:clamp(26px,4vw,42px);margin:20px 0 12px}.fd-lead{color:var(--ink2);max-width:760px;line-height:1.7}.fd-groups{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0}.fd-groups a,.fd-pages a{border:1px solid var(--line,#ccc);padding:10px 14px;border-radius:6px;text-decoration:none}.fd-pages{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0}.fd-pages a[aria-current]{background:var(--ink);color:var(--bg,#fff)}.fd-section{margin:30px 0;border-top:1px solid var(--line,#ccc);padding-top:20px}.fd-list{list-style:none;margin:24px 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}.fd-list li{border-bottom:1px solid var(--line,#ccc);padding:16px 0;min-width:0}.fd-list a{display:block;font-size:18px;font-weight:700;overflow-wrap:anywhere}.fd-list small{display:block;color:var(--ink2);margin-top:6px;overflow-wrap:anywhere}.fd-list span{display:block;font-size:13px;margin-top:6px}.fd-range{font-weight:600;overflow-wrap:anywhere}@media(max-width:640px){.fd-list{grid-template-columns:1fr}.font-directory{padding-top:20px}.fd-pages a{min-width:38px;text-align:center}}`;
