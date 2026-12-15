@@ -1,32 +1,87 @@
-# 10분마다 letsum.app 가동 확인 — 실패하면 이슈(라벨 outage)를 열어 메일로 알리고, 복구되면 자동으로 닫는다. 무료.
+# GitHub 외부 점검. 서버 교정은 NAS의 원본 응답을 확인한 전용 감시기에서만 한다.
 name: uptime
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "7,17,27,37,47,57 * * * *"
   workflow_dispatch:
 permissions:
   issues: write
+concurrency:
+  group: letsum-public-health
+  cancel-in-progress: false
 jobs:
   check:
     runs-on: ubuntu-latest
-    env:
-      GH_TOKEN: ${{ github.token }}
+    timeout-minutes: 6
     steps:
-      - name: Check site and API
-        id: c
+      - name: Check public content and routing
+        id: probe
+        shell: bash
         run: |
-          fail=""
-          for u in https://letsum.app/index.html https://letsum.app/api/health https://geehg.github.io/letsum-mirror/webfonts/k-wonju/400.woff2; do
-            ok=0
-            for i in 1 2 3; do code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 "$u" || echo 000); [ "$code" = "200" ] && { ok=1; break; }; sleep 20; done
-            [ $ok = 1 ] || fail="$fail\n- $u (마지막 응답 $code)"
-          done
-          printf 'fail<<EOF\n%b\nEOF\n' "$fail" >> "$GITHUB_OUTPUT"
-      - name: Open or close outage issue
+          set -eu
+          tmp=$(mktemp -d)
+          probe() {
+            local url=$1 kind=$2 status reason=network
+            for i in 1 2 3; do
+              if status=$(curl -sS --connect-timeout 5 --max-time 15 -D "$tmp/$kind.headers" -o "$tmp/$kind.body" -w '%{http_code}' "$url"); then
+                reason="HTTP $status"
+                if grep -qi '^x-letsum-fallback:' "$tmp/$kind.headers"; then
+                  reason="임시 사본 응답"
+                elif [[ "$kind" == canonical ]]; then
+                  if [[ "$status" == 301 ]] && tr -d '\r' < "$tmp/$kind.headers" | grep -Eiq '^location: *(https://letsum\.app)?/$'; then return 0; fi
+                  reason="대표 주소 이동 오류 ($status)"
+                elif [[ "$status" == 200 ]]; then
+                  reason="응답 내용 오류"
+                  case "$kind" in
+                    home) grep -Eiq '<title>[^<]*LETSUM' "$tmp/$kind.body" && return 0 ;;
+                    api) jq -e '.ok == true' "$tmp/$kind.body" >/dev/null && return 0 ;;
+                    recent) grep -q '<loc>https://letsum.app/new.html</loc>' "$tmp/$kind.body" && return 0 ;;
+                    robots) grep -q '^Sitemap: https://letsum.app/sitemap-recent.xml' "$tmp/$kind.body" && return 0 ;;
+                    mirror) [[ "$(head -c 4 "$tmp/$kind.body")" == wOF2 ]] && return 0 ;;
+                  esac
+                fi
+              else
+                reason="연결 실패"
+              fi
+              if [[ "$i" -lt 3 ]]; then sleep 20; fi
+            done
+            printf -- '- %s (%s)\n' "$url" "$reason" > "$tmp/$kind.failed"
+          }
+          pids=()
+          probe https://letsum.app/ home &
+          pids+=("$!")
+          probe https://letsum.app/index.html canonical &
+          pids+=("$!")
+          probe https://letsum.app/api/health api &
+          pids+=("$!")
+          probe https://letsum.app/robots.txt robots &
+          pids+=("$!")
+          probe https://letsum.app/sitemap-recent.xml recent &
+          pids+=("$!")
+          probe https://geehg.github.io/letsum-mirror/webfonts/k-wonju/400.woff2 mirror &
+          pids+=("$!")
+          for pid in "${pids[@]}"; do wait "$pid"; done
+          {
+            echo 'fail<<EOF'
+            for result in "$tmp"/*.failed; do
+              if [[ -f "$result" ]]; then cat "$result"; fi
+            done
+            echo EOF
+          } >> "$GITHUB_OUTPUT"
+      - name: Track one outage until recovered
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FAIL: ${{ steps.probe.outputs.fail }}
         run: |
-          gh label create outage --color d73a4a -R "$GITHUB_REPOSITORY" 2>/dev/null || true
-          n=$(gh issue list -R "$GITHUB_REPOSITORY" --label outage --state open --json number -q '.[0].number')
-          if [ -n "${{ steps.c.outputs.fail }}" ]; then
-            body=$(printf '응답하지 않는 주소(3회 재시도):\n%s\n\nNAS 컨테이너(letsum-web)·Cloudflare 터널·Worker 상태를 확인하세요.' "${{ steps.c.outputs.fail }}")
-            if [ -z "$n" ]; then gh issue create -R "$GITHUB_REPOSITORY" --label outage --title "letsum.app 장애 감지 $(date -u +'%F %H:%M') UTC" --body "$body"; else gh issue comment "$n" -R "$GITHUB_REPOSITORY" --body "$(date -u +'%F %H:%M') UTC 여전히 실패"; fi
-          elif [ -n "$n" ]; then gh issue close "$n" -R "$GITHUB_REPOSITORY" --comment "$(date -u +'%F %H:%M') UTC 복구 확인"; fi
+          set -eu
+          n=$(gh issue list -R "$GITHUB_REPOSITORY" --label outage --state open --json number,author,title -q '[.[] | select(.author.login == "app/github-actions" or .author.login == "github-actions[bot]") | select(.title | startswith("letsum.app 장애 감지"))][0].number // empty')
+          if [[ -n "$FAIL" ]]; then
+            printf '%s\n' "$FAIL" >> "$GITHUB_STEP_SUMMARY"
+            if [[ -z "$n" ]]; then
+              gh label create outage --color d73a4a -R "$GITHUB_REPOSITORY" 2>/dev/null || true
+              gh issue create -R "$GITHUB_REPOSITORY" --label outage --title "letsum.app 장애 감지 $(date -u +'%F %H:%M') UTC" --body "$(printf '3회 연속 실패한 외부 점검 항목\n%s' "$FAIL")"
+            fi
+            exit 1
+          elif [[ -n "$n" ]]; then
+            gh issue close "$n" -R "$GITHUB_REPOSITORY" --comment "$(date -u +'%F %H:%M') UTC 외부 점검 정상"
+          fi
