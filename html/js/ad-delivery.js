@@ -1,9 +1,14 @@
 import {record} from './ad-diagnostics.js?v=1';
 
-// Only known attribution parameters are ignored. Private/shared UI parameters still disallow banners.
+// Only known attribution parameters and the two public UI languages are ignored. Private/shared UI parameters still disallow banners.
 const attribution=/^(?:utm_(?:source|medium|campaign|content|term|id|source_platform|creative_format|marketing_tactic)|srsltid|gclid|dclid|gbraid|wbraid|gad_source|gad_campaignid|fbclid|msclkid|n_media|n_query|n_rank|n_ad_group|n_ad|n_keyword_id|n_keyword|n_campaign_type|n_ad_group_type|n_match|n_mall_id|n_mall_pid|n_ad_extension|NaPm)$/i;
 export function publicQuery(search, keys=[]) {
-  return [...new URLSearchParams(search).keys()].every(k=>attribution.test(k)||keys.includes(k));
+  // ui-language.js adds this preference to public URLs on every return visit.
+  for(const [key,value] of new URLSearchParams(search)){
+    if(key==='ui'&&(value==='en'||value==='ko'))continue;
+    if(!attribution.test(key)&&!keys.includes(key))return false;
+  }
+  return true;
 }
 
 const picks=[

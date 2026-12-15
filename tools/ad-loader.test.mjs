@@ -162,12 +162,12 @@ test('a unit missed when it first intersected is requested on a later scroll',as
 });
 
 test('standard referrals remain eligible without allowing private state, fragments or unknown parameters',async()=>{
-  for(const search of ['?srsltid=x&utm_source=google','?gclid=x&gad_source=1','?NaPm=ctx']){
+  for(const search of ['?srsltid=x&utm_source=google','?gclid=x&gad_source=1','?NaPm=ctx','?ui=en','?ui=ko&utm_source=google']){
     const h=await harness({location:{search}});
     h.notify(h.rail);h.callbacks.pageshow();h.callbacks.resize();
     assert.equal(h.requests,1);assert.equal(h.window.adsbygoogle.length,1);
   }
-  for(const location of [{search:'?srsltid=x&q=test'},{search:'?utm_source=google&project=test'},{search:'?gclid=test',hash:'#vault'}]){
+  for(const location of [{search:'?ui=en&ui=private'},{search:'?ui=en&q=test'},{search:'?srsltid=x&q=test'},{search:'?utm_source=google&project=test'},{search:'?gclid=test',hash:'#vault'}]){
     const h=await harness({location});assert.equal(h.requests,0);assert.equal(h.scripts.length,0);
   }
 });

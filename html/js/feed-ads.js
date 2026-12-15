@@ -1,4 +1,4 @@
-import {publicQuery,watchUnit} from './ad-delivery.js?v=1';
+import {publicQuery,watchUnit} from './ad-delivery.js?v=2';
 import {FEED_UNITS,FEED_LAYOUT,normalizeFeed} from './feed-settings.js?v=1';
 import {servingReason,adPrivacy,readAdPreference} from './ad-settings.js?v=8';
 export function feedRoute(key,location){

@@ -1,4 +1,4 @@
-import {publicQuery,watchUnit} from './ad-delivery.js?v=1';
+import {publicQuery,watchUnit} from './ad-delivery.js?v=2';
 import {record} from './ad-diagnostics.js?v=1';
 import {normalize, eligible, layoutCSS, PAGE_GROUPS, LISTING_GROUPS, LISTING_ANCHORS, sideSettings, readAdPreference, adPrivacy} from './ad-settings.js?v=8';
 
@@ -10,7 +10,7 @@ export async function initAds({document=globalThis.document, window=globalThis.w
   const key=document.querySelector('script[data-ls-feed]')?.dataset?.lsFeed;
   function mountLayout(options){
     if(!key||!window.IntersectionObserver||!window.ResizeObserver)return;
-    import('./feed-ads.js?v=3').then(({mountFeed})=>mountFeed({key,...options}))
+    import('./feed-ads.js?v=4').then(({mountFeed})=>mountFeed({key,...options}))
       .catch(()=>{/* Feed failures must not disable the existing banners. */});
   }
   const bannerURL=()=>!location.hash&&publicQuery(location.search);
