@@ -3,7 +3,8 @@
 // html/js/data.js를 읽어 html/font/<id>.html, html/sitemap.xml, html/robots.txt를 만든다. 빌드 시 1회, 서버·AI 없음.
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const ROOT = path.join(__dirname, "..", "html");
-const DETAIL_ASSETS = ['js/main.js','js/report.js','js/pv.js','css/style.css','js/data.js','js/data_en.js','js/data_db.js','js/reviews.js','js/shot.js','css/font-detail-page.css'];
+const DETAIL_ASSETS = ['js/main.js','js/font-taxonomy.js','js/report.js','js/pv.js','css/style.css','js/data.js','js/data_en.js','js/data_db.js','js/reviews.js','js/shot.js','css/font-detail-page.css'];
+if (fs.existsSync(path.join(ROOT, "js/detail-data.js"))) DETAIL_ASSETS.push("js/detail-data.js");
 const assetHashes = Object.fromEntries(DETAIL_ASSETS.map(f => [f,require('crypto').createHash('sha256').update(fs.readFileSync(path.join(ROOT,f))).digest('hex').slice(0,10)]));
 const assetURLs = h => h.replace(/((?:src|href)="(?:\.\.\/|\/)?)([^"?]+)\?v=[^" ]+/g,(all,prefix,file) => assetHashes[file] ? prefix+file+'?v='+assetHashes[file] : all);
 
@@ -69,7 +70,9 @@ const DL_FILES = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT
 const REASONS = (() => { try { const j = JSON.parse(fs.readFileSync(path.join(__dirname, "state", "reasons.json"), "utf8")); delete j._; return j; } catch (e) { return {}; } })();
 fs.writeFileSync(path.join(ROOT, "data", "reasons.json"), JSON.stringify(REASONS));
 const taxonomy = require("../html/js/font-taxonomy.js");
+assetHashes['js/detail-data.js'] = require('./build_detail_data.cjs')(ROOT,{ko:FONTS,en:FONTS_EN,db:FONTS_DB});
 const coverageData = JSON.parse(fs.readFileSync(path.join(ROOT,"data/coverage.json"),"utf8"));
+const editorial = require('./font_editorial.cjs')([...FONTS,...FONTS_EN,...FONTS_DB], {root: ROOT, coverage: coverageData});
 const SITE = "https://letsum.app";
 // 주제별 소개 페이지(검색어 맞춤 목록) — tools/seo_topics.js. 3종 미만인 주제는 만들지 않는다.
 const { TOPICS, TOPICS_EN, Q } = require("./seo_topics");
@@ -167,12 +170,13 @@ function page(f, en, db) {
   <nav class="crumb" aria-label="현재 위치"><a href="${home}">홈</a>${topicsOf(f)[0] ? ` › <a href="/topics/${topicsOf(f)[0].slug}.html">${esc(topicsOf(f)[0].short)}</a>` : ""} › <span>${esc(f.name)}</span></nav>
   <div class="detail-preview-editor" hidden><label for="previewText">내 문장으로 미리보기</label><input id="previewText" type="text" maxlength="200" placeholder="문장을 입력해 보세요" autocomplete="off"></div>
   ${jsonData("detailPreviewData", {id:f.id, names:NAMES[f.id], coverage:coverageData[f.id],
+    fonts:[{...f,desc:editorial[f.id]}, ...taxonomy.similar(f,3,db?FONTS_DB:en?FONTS_EN:FONTS).map(r=>r.x)],
     extra:{link:LINK_STATUS[f.id], files:DL_FILES[f.id], reason:REASONS[f.id], evidence:EVIDENCE[f.id]}})}
   ${en ? searchData("en") : ""}<article id="fontDetail" class="font-detail" hidden aria-label="${esc(f.name)} 상세"></article>
   <section id="fontFallback">
   <p class="k">${esc(f.category)} · ${esc(f.designer)} · ${f.weightsUnknown ? "굵기 배포처 확인" : `굵기 ${f.weights.length}종`} · ${esc(f.glyphs)}</p>
   <h1>${esc(f.name)} <span style="font-family:var(--mono);font-size:16px;font-weight:500;color:var(--ink3)">${esc(f.en)}</span></h1>
-  <p class="sub" data-ui-editorial>${esc(f.desc)}</p>
+  <p class="sub" data-ui-editorial>${esc(editorial[f.id])}</p>
   ${REASONS[f.id] ? `<div class="why-box"><b>추천 이유</b><p>${esc(REASONS[f.id].why)}</p><p class="note">잘 맞는 곳: ${REASONS[f.id].good.map(esc).join(" · ")}${REASONS[f.id].caution ? `<br>주의: ${esc(REASONS[f.id].caution)}` : ""}</p></div>` : ""}
   ${f.intro ? `${f.outline ? `<div class="intro-pv big ol" data-ol-url="${esc(f.outline[Object.keys(f.outline).map(Number).includes(400) ? 400 : Object.keys(f.outline)[0]])}" data-ol-text="책을 읽는 시간은 언제나 옳다\n다람쥐 헌 쳇바퀴에 타고파\n한글 Hangul 2026" data-ol-size="44" data-ol-lines="4">${f.specimen ? `<img src="/${esc(f.specimen)}" alt="${esc(f.name)} 견본">` : ""}<span class="i-cap">원본 폰트 파일로 그린 미리보기(파일 수정 없음)</span></div>` : f.specimen ? `<div class="intro-pv big"><img src="/${esc(f.specimen)}" alt="${esc(f.name)} 견본"><span class="i-cap">${f.sourceOnly ? "소스 빌드 견본" : "원본 폰트 견본 이미지"}</span></div>` : ""}<div class="intro-why"><b>소개 전용 폰트</b> — ${esc(f.introReason || "")}${f.sourceOnly ? "" : " 아래 원 배포처에서 받을 수 있습니다."}</div>` : db ? (f.typeable ? `<div class="sample" style="font-family:${esc(f.family)}"><span class="l">미리보기</span>${esc(f.sample)}</div>` : `<div class="sample db-sample" style="font-family:${esc(f.family)}"><span class="l">견본 기호 · ${esc(f.glyphs)}</span>${(f.icons || []).map((x) => `<i title="${esc(x[1])}">${esc(x[0])}</i>`).join("")}</div>`)
     : en ? `<div class="sample" style="font-family:${esc(f.family)}${Number.isFinite(f.previewLineHeight) ? `;line-height:${Math.max(1.1, Math.min(2.4, f.previewLineHeight))}` : ""}"><span class="l">미리보기</span>The quick brown fox jumps over the lazy dog<br>Reading is always time well spent<br><span style="font-size:28px">ABC abc 0123456789 · $4.50</span></div>`
@@ -213,8 +217,7 @@ font-family: ${esc(f.family)};</pre>` : `<h2>웹사이트·앱에 쓸 때</h2><p
 <div class="tray" id="tray"><div class="wrap"><b>비교할 폰트</b><div id="trayNames"></div><button class="btn sm" id="cmpOpen" type="button">비교 보기</button><button class="tbtn" id="trayProj" type="button">보관함에 추가</button><button class="tbtn" id="trayClear" type="button">비우기</button></div></div>
 <div class="overlay" id="overlay"><div class="modal" id="modalBox" role="dialog" aria-label="폰트 도구" aria-modal="true"></div></div>
 <script>window.LS_LANG=${JSON.stringify(db ? "db" : en ? "en" : "ko")};</script>
-<script src="/js/data.js?v=1"></script>
-${en || db ? `<script src="/js/data_${db ? "db" : "en"}.js?v=1"></script>` : ""}
+<script src="/js/detail-data.js?v=1" defer></script>
 <script src="/js/report.js?v=6" defer></script>
 <script src="/js/reviews.js?v=1"></script><script src="/js/shot.js?v=1"></script><script src="/js/font-taxonomy.js?v=3"></script>
 <script src="/js/main.js?v=1" defer></script>${f.outline ? `\n<script src="/js/outline-preview.js?v=42ed738f7f" data-lib="/js/vendor/opentype-1.3.4.min.js" defer></script>` : ""}
@@ -472,6 +475,7 @@ require("node:child_process").execFileSync(process.execPath, [path.join(__dirnam
 
 const recent = require("./build_recent.cjs");
 const recentURLs = recent.build({root:ROOT, site:SITE, fonts:[...FONTS,...FONTS_EN,...FONTS_DB]});
+require('./build_discovery.cjs').build({root:ROOT,site:SITE,fonts:[...FONTS,...FONTS_EN,...FONTS_DB]});
 
 // 사이트맵 lastmod = 그 페이지 내용이 실제로 바뀐 날. 빌드할 때마다 전부 '오늘'로 찍으면 검색엔진이 날짜를 믿지 않는다.
 // 모든 빌드(로고·내비게이션·언어)가 끝난 최종 파일의 해시를 tools/state/sitemap_lastmod.json에 두고, 해시가 바뀐 페이지만 오늘 날짜로 바꾼다.

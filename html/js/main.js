@@ -12,7 +12,7 @@
   // keep using the catalogue endpoints until they have the new markup.
   const detailData = (() => {
     if (!DETAIL_ID) return null;
-    try { const row=JSON.parse($('#detailPreviewData')?.textContent || 'null'); return row?.id === DETAIL_ID ? row : null; }
+    try { const row=typeof LS_DETAIL !== 'undefined' ? LS_DETAIL : JSON.parse($('#detailPreviewData')?.textContent || 'null'); return row?.id === DETAIL_ID ? row : null; }
     catch (_) { return null; }
   })();
   const LS = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } };
@@ -390,7 +390,23 @@
   const currentId = id => Object.prototype.hasOwnProperty.call(redirects, id) ? redirects[id] : id;
   const favs = new Set(LS("fm_favs", []).map(currentId));
   const CMP_KEY = 'ls_compare_' + (DB ? 'db' : EN ? 'en' : 'ko');
-  const cmp = new Set((() => { try { return JSON.parse(sessionStorage.getItem(CMP_KEY) || '[]').map(currentId).filter(id => FONTS.some(f => f.id === id)).slice(0,4); } catch (_) { return []; } })());
+  const needsCatalog = () => DETAIL_ID && typeof DETAIL_CATALOG !== 'undefined' && !catalogReady;
+  let catalogReady = false, catalogLoad;
+  function loadDetailCatalog() {
+    if (!needsCatalog()) return Promise.resolve();
+    if (!catalogLoad) catalogLoad = fetch(DETAIL_CATALOG).then(r => {
+      if (!r.ok) throw Error('Font catalog ' + r.status);
+      return r.json();
+    }).then(rows => {
+      if (!Array.isArray(rows) || !rows.some(f => f.id === DETAIL_ID)) throw Error('Invalid font catalog');
+      const current = FONTS.find(f => f.id === DETAIL_ID);
+      FONTS.splice(0,FONTS.length,...rows.map(f => f.id === DETAIL_ID ? current : f));
+      catalogReady = true;
+      updateProjBtn();
+    }).catch(err => { catalogLoad = null; throw err; });
+    return catalogLoad;
+  }
+  const cmp = new Set((() => { try { return JSON.parse(sessionStorage.getItem(CMP_KEY) || '[]').map(currentId).filter(id => typeof id === 'string' && (needsCatalog() || FONTS.some(f => f.id === id))).slice(0,4); } catch (_) { return []; } })());
   const detect = {}; // id → { old: bool, hanja: bool } 자동 검출 결과
   const coverage = {}; // id → 누락 글자 배열 (현재 문장 기준)
 
@@ -455,24 +471,7 @@
       } catch (e) { return null; }
     };
   })();
-  // 비슷한 분위기: 사람이 정리한 분류·모양 태그·분위기·용도 태그가 겹치는 정도로 고름(모양 측정값은 동점일 때만 참고)
-  const LOOK_TAGS = new Set(["레트로", "붓", "붓펜", "붓글씨", "캘리", "둥근", "가는", "굵은", "초강조", "좁은", "장식", "기하학", "손글씨", "펜글씨", "분필", "육필", "귀여운", "전통", "부드러운", "개성", "간판"]);
-  function similar(f, k) {
-    const tg = new Set(f.tags || []), md = new Set(f.mood || []), byHolder = {};
-    const m = metrics[f.id];
-    return FONTS.filter((x) => x.id !== f.id && !x.intro).map((x) => {
-      const why = [];
-      let sc = x.category === f.category ? 3 : 0;
-      (x.tags || []).forEach((t) => { if (tg.has(t)) { sc += LOOK_TAGS.has(t) ? 2 : 1; why.push((LOOK_TAGS.has(t) ? 0 : 1) + "#" + t); } });
-      (x.mood || []).forEach((t) => { if (md.has(t)) { sc += 1.5; why.push("2" + t); } });
-      const n = metrics[x.id];
-      const tie = m && n ? Math.hypot(n.density - m.density, (n.width - m.width) / 2) : 1;
-      return { x, sc, tie, why: why.sort().map((w) => w.slice(1)) };
-    }).filter((r) => r.why.length >= 2)
-      .sort((p, q) => q.sc - p.sc || p.tie - q.tie || (q.x.pop || 0) - (p.x.pop || 0))
-      .filter((r) => { const h = r.x.holder || r.x.designer; byHolder[h] = (byHolder[h] || 0) + 1; return byHolder[h] <= 1; })
-      .slice(0, k);
-  }
+  const similar = (f,k) => FontTaxonomy.similar(f,k,FONTS,metrics);
   let covTimer = null;
   function scheduleCoverage() { clearTimeout(covTimer); covTimer = setTimeout(runCoverage, 350); }
   // 글자 지원 판정 — 상태 4가지: ok(검사한 글자 모두 지원) · miss(누락 있음) · pending(확인 중) · na(확인 불가: 소개 전용)
@@ -1586,6 +1585,13 @@
     renderTray(); render();
   }
   function renderTray() {
+    // Keep previously selected fonts in session storage even if the network is offline.
+    const missing = [...cmp].filter(id => !FONTS.some(f => f.id === id));
+    if (missing.length && needsCatalog()) {
+      loadDetailCatalog().then(renderTray).catch(() => {});
+      return;
+    }
+    missing.forEach(id => cmp.delete(id));
     try { sessionStorage.setItem(CMP_KEY, JSON.stringify([...cmp])); } catch (_) {}
     $("#tray").classList.toggle("open", cmp.size > 0);
     $("#trayNames").innerHTML = [...cmp].map((id) => { const f = FONTS.find((x) => x.id === id); return `<button data-untray="${id}" title="빼기">${esc(f.name)} ×</button>`; }).join("");
@@ -2138,6 +2144,10 @@ import "@fontsource/${f.id}/400.css";</pre>
     if (focus === "comments") setTimeout(() => { if (rvMode === "side") rvSide.querySelector("textarea")?.focus(); else $("#cmtSec")?.scrollIntoView({ behavior: "smooth", block: "start" }); }, 80);
   }
   function openDesigner(name) {
+    if (needsCatalog()) {
+      loadDetailCatalog().then(() => openDesigner(name), () => alert('폰트 목록을 읽지 못했습니다. 연결을 확인한 뒤 다시 시도해 주세요.'));
+      return;
+    }
     const list = FONTS.filter((f) => f.designer === name);
     list.forEach(f => ensureFace(f, true));
     modal.className = "modal";
@@ -2526,6 +2536,10 @@ import "@fontsource/${f.id}/400.css";</pre>
       </div>
     </div>`;
   function openProjects(opt) {
+    if (needsCatalog()) {
+      loadDetailCatalog().then(() => openProjects(opt), () => alert('폰트 목록을 읽지 못했습니다. 연결을 확인한 뒤 다시 시도해 주세요.'));
+      return;
+    }
     opt = opt || {};
     modal.className = "modal proj";
     const addIds = opt.addIds || null;

@@ -18,7 +18,25 @@
   function matches(f,q) { const g=group(f), key=normalize(q); return !!g && (allTerms.includes(key) || g.terms.includes(key)); }
   function hanja(f,coverage) { const c=coverage && coverage[f.id]; const v=c && typeof c.hanja==='boolean' ? c.hanja : f.hanja; return v===true ? '한자 지원' : v===false ? '한자 지원 제한' : '한자 미확인'; }
   const note='한자 지원은 확인한 폰트 파일의 실제 한자 50자 이상 기준입니다. 지원 제한은 미수록 또는 50자 미만이며, 지원 표시도 모든 한자를 보장하지 않습니다. 사용할 문장을 미리보기로 확인하세요.';
-  const api={groups,group,matches,hanja,note};
+  // 비슷한 분위기: 사람이 정리한 분류·모양 태그·분위기·용도 태그가 겹치는 정도로 고름(모양 측정값은 동점일 때만 참고)
+  const LOOK_TAGS = new Set(["레트로", "붓", "붓펜", "붓글씨", "캘리", "둥근", "가는", "굵은", "초강조", "좁은", "장식", "기하학", "손글씨", "펜글씨", "분필", "육필", "귀여운", "전통", "부드러운", "개성", "간판"]);
+  function similar(f, k, FONTS, metrics = {}) {
+    const tg = new Set(f.tags || []), md = new Set(f.mood || []), byHolder = {};
+    const m = metrics[f.id];
+    return FONTS.filter((x) => x.id !== f.id && !x.intro).map((x) => {
+      const why = [];
+      let sc = x.category === f.category ? 3 : 0;
+      (x.tags || []).forEach((t) => { if (tg.has(t)) { sc += LOOK_TAGS.has(t) ? 2 : 1; why.push((LOOK_TAGS.has(t) ? 0 : 1) + "#" + t); } });
+      (x.mood || []).forEach((t) => { if (md.has(t)) { sc += 1.5; why.push("2" + t); } });
+      const n = metrics[x.id];
+      const tie = m && n ? Math.hypot(n.density - m.density, (n.width - m.width) / 2) : 1;
+      return { x, sc, tie, why: why.sort().map((w) => w.slice(1)) };
+    }).filter((r) => r.why.length >= 2)
+      .sort((p, q) => q.sc - p.sc || p.tie - q.tie || (q.x.pop || 0) - (p.x.pop || 0))
+      .filter((r) => { const h = r.x.holder || r.x.designer; byHolder[h] = (byHolder[h] || 0) + 1; return byHolder[h] <= 1; })
+      .slice(0, k);
+  }
+  const api={groups,group,matches,hanja,note,similar};
   if(typeof module==='object' && module.exports) module.exports=api;
   else root.FontTaxonomy=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

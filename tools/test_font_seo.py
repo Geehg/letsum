@@ -84,6 +84,8 @@ for path in ['','en/','dingbat/','logos/','mascots/']:
  links=set(Page(html.split(marker,1)[1].split('</nav>',1)[0]).links)
  if '/new.html' not in links:errors.append([path,'missing recent catalog'])
  links.discard('/new.html')
+ if '/collections/' not in links or 'https://letsum.app/collections/' not in urls:errors.append([path,'missing collections'])
+ links.discard('/collections/')
  if path in ('logos/','mascots/'):
   expected={urlparse(u).path for u in urls if urlparse(u).path.startswith('/'+path+'brands/')}
   if not expected or links!=expected:errors.append([path,'directory sitemap mismatch',len(links ^ expected)])
