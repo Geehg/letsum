@@ -132,7 +132,7 @@ for(const page of result.html_pages){
    const links=part.map(r=>`<a href="${base}brands/${encodeURIComponent(r.id)}/">${name(r)}</a>`).join('');
    groups.push(`<details><summary>${name(part[0])} – ${name(part.at(-1))}</summary><div>${links}</div></details>`);
   }
-  html=swap(html,'<p class="logo-rights">',()=>`<nav class="wrap browse-index" aria-label="${title} 바로가기"><strong>이름순으로 찾는 ${title} 상세 가이드</strong>${groups.join('')}</nav><p class="logo-rights">`,'directory links');
+  html=swap(html,'<p class="logo-rights">',()=>`<nav class="wrap browse-index" aria-label="${title} 바로가기"><a class="new-catalog-link" href="/new.html">렛섬 신규 등록 보기 →</a><strong>이름순으로 찾는 ${title} 상세 가이드</strong>${groups.join('')}</nav><p class="logo-rights">`,'directory links');
  }
  html=html.replace('\u0000HEADER\u0000',siteHeader).replace('\u0000FOOTER\u0000',siteFooter);
  html=html.replace('</body>','<script src="/js/common.js" data-base="/"></script><script src="/js/pv.js?v=2" defer></script></body>');

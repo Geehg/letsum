@@ -2575,3 +2575,5 @@ a.simcard{color:inherit}
 .browse-index div{display:flex;flex-wrap:wrap;gap:4px 20px;padding-bottom:10px}
 .browse-index a{padding:5px 0;color:var(--ink2);text-underline-offset:4px}
 .browse-index a:hover{color:var(--ink)}
+.browse-index .new-catalog-link{display:inline-block;font-weight:600;margin-bottom:8px}
+@media(min-width:680px){.browse-index .new-catalog-link{float:right;padding:0}}

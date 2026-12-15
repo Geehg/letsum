@@ -24,6 +24,8 @@ xml=ET.parse(r/'sitemap.xml');urls=[n.text for n in xml.iter('{http://www.sitema
 aliases=json.loads((r.parent/'tools/state/font_redirects.json').read_text())
 def detail(fid):return 'https://letsum.app/font/'+fid+'.html'
 redirects={detail(alias):detail(fid) for alias,fid in aliases.items()}
+metadata={k:json.loads((r/'data'/(name+'.json')).read_text()) for k,name in
+          [('link','links'),('files','dl_files'),('reason','reasons'),('evidence','evidence')]}
 for d in ['font','fonts']:
  for f in (r/d).glob('*.html'):
   rel=str(f.relative_to(r));url='https://letsum.app/'+(rel[:-10] if rel.endswith('index.html') else rel);p=Page(f.read_text())
@@ -32,6 +34,11 @@ for d in ['font','fonts']:
    if p.canonical!=[target] or p.refresh!=['0;url='+target] or p.links!=[target] or url in urls:errors.append([rel,'invalid redirect'])
    continue
   if p.refresh:errors.append([rel,'unexpected redirect'])
+  if d=='font':
+   raw=f.read_text().partition('id="detailPreviewData">')[2].partition('</script>')[0]
+   data=json.loads(raw or '{}')
+   if data.get('id')!=f.stem or data.get('extra')!={k:v[f.stem] for k,v in metadata.items() if f.stem in v}:
+    errors.append([rel,'stale inline font metadata'])
   docs[url]=p
   if p.canonical!=[url]:errors.append([rel,'canonical',p.canonical])
   if any('noindex' in n for n in p.robots):errors.append([rel,'noindex'])
@@ -75,6 +82,8 @@ for path in ['','en/','dingbat/','logos/','mascots/']:
  if marker not in html or '{search_term_string}' in html:
   errors.append([path,'missing browse links or stale search template']);continue
  links=set(Page(html.split(marker,1)[1].split('</nav>',1)[0]).links)
+ if '/new.html' not in links:errors.append([path,'missing recent catalog'])
+ links.discard('/new.html')
  if path in ('logos/','mascots/'):
   expected={urlparse(u).path for u in urls if urlparse(u).path.startswith('/'+path+'brands/')}
   if not expected or links!=expected:errors.append([path,'directory sitemap mismatch',len(links ^ expected)])
@@ -89,6 +98,12 @@ ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
 def sitemap_entries(name):
  return {u.find('s:loc',ns).text:u.find('s:lastmod',ns).text for u in ET.parse(r/name).findall('s:url',ns)}
 main=sitemap_entries('sitemap.xml'); focused=sitemap_entries('sitemap-fonts.xml')
+recent=sitemap_entries('sitemap-recent.xml')
+new='https://letsum.app/new.html'
+listing=Page((r/'new.html').read_text())
+recent_links={urljoin(new,x) for x in listing.links if x.startswith(('/font/','/logos/brands/','/mascots/brands/'))}
+if not recent_links or recent_links|{new}!=set(recent) or any(main.get(k)!=v for k,v in recent.items()):errors.append(['recent sitemap mismatch'])
+if listing.canonical!=[new] or listing.h1!=1 or listing.robots:errors.append(['recent page metadata'])
 if set(focused)!=set(docs):errors.append(['font sitemap coverage mismatch'])
 if any(main.get(u)!=date for u,date in focused.items()):errors.append(['sitemap lastmod mismatch'])
 from urllib.robotparser import RobotFileParser
@@ -96,6 +111,7 @@ robots=RobotFileParser();robots.parse((r/'robots.txt').read_text().splitlines())
 for bot in ['Googlebot','Google-InspectionTool','bingbot','Yeti']:
  for url in [hub,*fonturls]:
   if not robots.can_fetch(bot,url):errors.append([bot,url,'robots denied'])
+if 'https://letsum.app/sitemap-recent.xml' not in (robots.site_maps() or []):errors.append(['missing recent sitemap in robots'])
 if 'https://letsum.app/sitemap-fonts.xml' not in (robots.site_maps() or []):errors.append(['missing font sitemap in robots'])
 d={'fontPages' :len(fonturls),'directoryPages':len(docs)-len(fonturls),'sitemapUrls':len(urls),'maxDirectoryLinkDepth':max(seen.get(u,999) for u in fonturls),'errors':errors}
 print(json.dumps(d,ensure_ascii=False));assert not errors

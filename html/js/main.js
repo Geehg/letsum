@@ -1678,11 +1678,12 @@
 
   // ---------- 다운로드 경로 (3단계: 자체 미러 → 원 배포처 직링크 → 배포처 페이지) ----------
   // links.json은 tools/watch_sources.py가 매주 직링크 응답을 점검해 쓴다. 없으면 링크가 살아 있다고 본다.
-  let links = {};
-  fetch("data/links.json").then((r) => (r.ok ? r.json() : {})).then((j) => { links = j || {}; refreshDetailDownload(); }).catch(() => {});
+  const extra = detailData?.extra;
+  let links = extra ? {[DETAIL_ID]:extra.link} : {};
+  if (!extra) fetch("data/links.json").then((r) => (r.ok ? r.json() : {})).then((j) => { links = j || {}; refreshDetailDownload(); }).catch(() => {});
   // 배포처가 형식별(TTF·OTF·WOFF2·ZIP)로 따로 주는 직링크 — tools/collect_dl_files.py가 만든다. 2개 이상이면 다운로드 버튼이 '골라 받기' 메뉴가 된다.
-  let dlFiles = {};
-  fetch("data/dl_files.json").then((r) => (r.ok ? r.json() : {})).then((j) => { dlFiles = j || {}; if (Object.keys(dlFiles).length) render(); refreshDetailDownload(); }).catch(() => {});
+  let dlFiles = extra ? {[DETAIL_ID]:extra.files} : {};
+  if (!extra) fetch("data/dl_files.json").then((r) => (r.ok ? r.json() : {})).then((j) => { dlFiles = j || {}; if (Object.keys(dlFiles).length) render(); refreshDetailDownload(); }).catch(() => {});
   // 형식 골라 받기 메뉴(.dlm): 누르면 열고 닫기, 밖을 누르거나 Esc면 닫기. 마우스를 올리면 CSS가 연다.
   document.addEventListener("click", (e) => {
     const b = e.target.closest(".dlm-btn");
@@ -1723,8 +1724,8 @@
   // 사용 조건 확인 기록: 이 폰트를 고를 때 LETSUM에서 확인한 조건·출처·확인일을 텍스트로 남긴다.
   // 사용 권리를 보증하는 문서가 아니라 '언제 무엇을 확인했는지'의 메모다.
   // 확인 근거(원문 대조 요약·근거 페이지·원본 출처·폰트 버전) — 필요할 때 한 번만 받는다
-  const reasonsLoad = fetch("data/reasons.json?v=1").then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
-  let evidence = null;
+  const reasonsLoad = extra ? Promise.resolve({[DETAIL_ID]:extra.reason}) : !DETAIL_ID ? Promise.resolve({}) : fetch("data/reasons.json?v=1").then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+  let evidence = extra ? {[DETAIL_ID]:extra.evidence} : null;
   const evidenceLoad = () => evidence ? Promise.resolve(evidence) : fetch("data/evidence.json?v=1").then((r) => (r.ok ? r.json() : {})).catch(() => ({})).then((j) => (evidence = j));
   const stText = (f) => f.status === "verified" ? "원문 대조 완료" : "확인 중(원문 대조 전)";
   function namesSec(f) {
@@ -1793,6 +1794,16 @@
     };
   }
   async function saveReport(items, zipName, btn) {
+    // A saved collection may include fonts outside the current detail page.
+    if (extra && items.some(([f])=>f.id!==DETAIL_ID)) {
+      const read = url => fetch(url).then(r=>r.ok?r.json():{}).catch(()=>({}));
+      const [allEvidence,allFiles,allLinks,allNames] = await Promise.all(
+        ["data/evidence.json?v=1","data/dl_files.json","data/links.json","data/names.json"].map(read));
+      Object.assign(evidence, allEvidence);
+      Object.assign(dlFiles, allFiles);
+      Object.assign(links, allLinks);
+      Object.assign(NAMES, allNames);
+    }
     const E = await evidenceLoad();
     const list = items.map(([f, note]) => reportData(f, E[f.id] || {}, note));
     const label = btn && btn.querySelector("b") ? btn.querySelector("b") : btn; const old = label ? label.textContent : "";

@@ -55,6 +55,8 @@ if (process.argv.includes("--detail-usage-only")) {
 
 // 추천 이유(사람이 견본을 보고 쓴 문장) — tools/state/reasons.json → html/data/reasons.json
 // 설치 후 보이는 이름(폰트 파일 이름표) — tools/build_names.py → html/data/names.json
+const LINK_STATUS = JSON.parse(fs.readFileSync(path.join(ROOT,"data","links.json"),"utf8"));
+const EVIDENCE = JSON.parse(fs.readFileSync(path.join(ROOT,"data","evidence.json"),"utf8"));
 const NAMES = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, "data", "names.json"), "utf8")); } catch (e) { return {}; } })();
 const WN = { 100: "Thin", 200: "ExtraLight", 300: "Light", 350: "SemiLight", 400: "Regular", 500: "Medium", 600: "SemiBold", 700: "Bold", 800: "ExtraBold", 900: "Black" };
 const namesHTML = (f) => { const n = NAMES[f.id]; if (!n) return ""; return `<h2>설치 후 보이는 이름</h2>
@@ -164,7 +166,8 @@ function page(f, en, db) {
 <main class="wrap fp font-detail-layout">
   <nav class="crumb" aria-label="현재 위치"><a href="${home}">홈</a>${topicsOf(f)[0] ? ` › <a href="/topics/${topicsOf(f)[0].slug}.html">${esc(topicsOf(f)[0].short)}</a>` : ""} › <span>${esc(f.name)}</span></nav>
   <div class="detail-preview-editor" hidden><label for="previewText">내 문장으로 미리보기</label><input id="previewText" type="text" maxlength="200" placeholder="문장을 입력해 보세요" autocomplete="off"></div>
-  ${jsonData("detailPreviewData", {id:f.id, names:NAMES[f.id], coverage:coverageData[f.id]})}
+  ${jsonData("detailPreviewData", {id:f.id, names:NAMES[f.id], coverage:coverageData[f.id],
+    extra:{link:LINK_STATUS[f.id], files:DL_FILES[f.id], reason:REASONS[f.id], evidence:EVIDENCE[f.id]}})}
   ${en ? searchData("en") : ""}<article id="fontDetail" class="font-detail" hidden aria-label="${esc(f.name)} 상세"></article>
   <section id="fontFallback">
   <p class="k">${esc(f.category)} · ${esc(f.designer)} · ${f.weightsUnknown ? "굵기 배포처 확인" : `굵기 ${f.weights.length}종`} · ${esc(f.glyphs)}</p>
@@ -257,7 +260,7 @@ function seoDir(kind) {
   const recent = L.filter(f => f.released).sort((a,b) => String(b.released).localeCompare(String(a.released))).slice(0,8);
   const links = recent.map(f => `<a href="/font/${f.id}.html">${esc(f.name)}</a>`).join("");
   const ranges = pages.map((p,i) => `<a href="/fonts/${key}-${i+1}.html">${esc(p[0].name)} – ${esc(p.at(-1).name)}</a>`).join("");
-  return `<nav class="wrap browse-index" aria-label="${label} 폰트 바로가기"><strong>최근 출시·배포된 ${label} 폰트</strong><div>${links}</div><details><summary>${label} 폰트 이름순으로 찾아보기</summary><div>${ranges}</div></details></nav>`
+  return `<nav class="wrap browse-index" aria-label="${label} 폰트 바로가기"><a class="new-catalog-link" href="/new.html">렛섬 신규 등록 보기 →</a><strong>최근 출시·배포된 ${label} 폰트</strong><div>${links}</div><details><summary>${label} 폰트 이름순으로 찾아보기</summary><div>${ranges}</div></details></nav>`
     + `<section class="seo-dir"${kind === "ko" ? ' data-korean-font-directory hidden' : ""}><div class="wrap"><details><summary>전체 ${kind === "db" ? "딩벳" : kind === "en" ? "영문" : "한글"} 폰트 이름으로 찾기 (${L.length}종)</summary><ul>${L.map((f) => `<li><a href="font/${f.id}.html">${esc(f.name)}</a></li>`).join("")}</ul></details></div></section>`;
 }
 const fillSeo = (h, kind) => h.replace(/<!--SEO:INTRO-->[\s\S]*?<!--\/SEO:INTRO-->/, `<!--SEO:INTRO-->${seoIntro(kind)}<!--/SEO:INTRO-->`).replace(/<!--SEO:DIR-->[\s\S]*?<!--\/SEO:DIR-->/, `<!--SEO:DIR-->${seoDir(kind)}<!--/SEO:DIR-->`);
@@ -451,9 +454,10 @@ Disallow: /api/
 
 Sitemap: ${SITE}/sitemap.xml
 Sitemap: ${SITE}/sitemap-fonts.xml
+Sitemap: ${SITE}/sitemap-recent.xml
 `);
 // type.letsum.app 도 같은 규칙, 사이트맵만 자기 것
-fs.writeFileSync(path.join(ROOT, "type", "robots.txt"), fs.readFileSync(path.join(ROOT, "robots.txt"), "utf8").replace(`Sitemap: ${SITE}/sitemap-fonts.xml\n`, "").replace("# LETSUM(렛섬)", "# LETSUM 필사독서(type.letsum.app)").replace(`Sitemap: ${SITE}/sitemap.xml`, "Sitemap: https://type.letsum.app/sitemap.xml"));
+fs.writeFileSync(path.join(ROOT, "type", "robots.txt"), fs.readFileSync(path.join(ROOT, "robots.txt"), "utf8").replace(`Sitemap: ${SITE}/sitemap-fonts.xml\nSitemap: ${SITE}/sitemap-recent.xml\n`, "").replace("# LETSUM(렛섬)", "# LETSUM 필사독서(type.letsum.app)").replace(`Sitemap: ${SITE}/sitemap.xml`, "Sitemap: https://type.letsum.app/sitemap.xml"));
 console.log(`font pages ${FONTS.length} + 영문 ${FONTS_EN.length} + 딩벳 ${FONTS_DB.length} + 주제 ${TOPIC_LISTS.length}(${TOPIC_LISTS.map(([t, l]) => t.short + " " + l.length).join(", ")}), sitemap ${urls.length} urls`);
 
 require("./build_typing_site.js").build();
@@ -466,6 +470,9 @@ require("./build_ui_language.js");
 require("node:child_process").execFileSync(process.execPath, [path.join(__dirname,"build_logos.mjs")], {stdio:"inherit"});
 require("node:child_process").execFileSync(process.execPath, [path.join(__dirname,"build_mascots.mjs")], {stdio:"inherit"});
 
+const recent = require("./build_recent.cjs");
+const recentURLs = recent.build({root:ROOT, site:SITE, fonts:[...FONTS,...FONTS_EN,...FONTS_DB]});
+
 // 사이트맵 lastmod = 그 페이지 내용이 실제로 바뀐 날. 빌드할 때마다 전부 '오늘'로 찍으면 검색엔진이 날짜를 믿지 않는다.
 // 모든 빌드(로고·내비게이션·언어)가 끝난 최종 파일의 해시를 tools/state/sitemap_lastmod.json에 두고, 해시가 바뀐 페이지만 오늘 날짜로 바꾼다.
 // 처음 보는 페이지: 작업 트리에서 바뀌지 않았으면 그 파일의 마지막 커밋 날짜, 바뀌었거나 새 파일이면 오늘.
@@ -476,7 +483,14 @@ require("node:child_process").execFileSync(process.execPath, [path.join(__dirnam
   const repo = path.join(__dirname, "..");
   const git = (args) => { try { return cp.execFileSync("git", args, { cwd: repo, encoding: "utf8", maxBuffer: 1 << 28 }); } catch (e) { return null; } };
   // 캐시 무효화 꼬리표(?v=…)와 주제 페이지의 '목록 갱신 날짜'는 내용 변경으로 보지 않는다
-  const norm = (s) => s.replace(/\?v=[\w.-]+/g, "").replace(/목록 갱신 \d{4}-\d{2}-\d{2}/g, "")
+  const norm = (s) => s
+    // A routine successful download recheck alone does not change the article.
+    .replace(/(<script type="application\/json" id="detailPreviewData">)([^<]+)(<\/script>)/g,(_,a,raw,b)=>{
+      const row=JSON.parse(raw);
+      if(row.extra?.link)delete row.extra.link.checked;
+      return a+JSON.stringify(row)+b;
+    })
+    .replace(/\?v=[\w.-]+/g, "").replace(/목록 갱신 \d{4}-\d{2}-\d{2}/g, "")
     // 저장한 폰트의 이전 ID를 변환하는 설정은 상세 본문과 무관하다.
     .replace(/<script type="application\/json" id="fontRedirects">[^<]*<\/script>/g, "");
   const fileOf = (u) => { const p = u.replace(SITE + "/", ""); return "html/" + (p === "" || p.endsWith("/") ? p + "index.html" : p); };
@@ -506,6 +520,7 @@ require("node:child_process").execFileSync(process.execPath, [path.join(__dirnam
   console.log(`sitemap lastmod: 그대로 ${kept} · 내용 바뀜 ${changed} · 처음 기록 ${fresh}`);
 }
 
+recent.writeMap(ROOT,recentURLs);
 // Font-only sitemap reuses the exact content-based lastmod from the main sitemap.
 {
   const xml = fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8");
