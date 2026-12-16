@@ -2755,6 +2755,38 @@
     "bytes": 1770991,
     "filename": "bunny-bow.png"
    }
+  ],
+  "mc-fedora-panda": [
+   {
+    "format": "PNG",
+    "url": "https://fedoracom.wpenginepowered.com/wp-content/uploads/2021/05/panda-ref1-1024x724.png",
+    "bytes": 182408,
+    "filename": "panda-ref1-1024x724.png"
+   }
+  ],
+  "mc-fedora-badger": [
+   {
+    "format": "PNG",
+    "url": "https://fedoracom.wpenginepowered.com/wp-content/uploads/2021/05/badger-ref1-1024x724.png",
+    "bytes": 97025,
+    "filename": "badger-ref1-1024x724.png"
+   }
+  ],
+  "mc-fedora-beefy-miracle": [
+   {
+    "format": "PNG",
+    "url": "https://fedoracom.wpenginepowered.com/wp-content/uploads/2021/05/beefy-ref1-1024x724.png",
+    "bytes": 119261,
+    "filename": "beefy-ref1-1024x724.png"
+   }
+  ],
+  "mc-gimpo-mom": [
+   {
+    "format": "ZIP",
+    "url": "https://www.gimpo.go.kr/site/portal/download/cts1236_file.zip",
+    "bytes": 2065688,
+    "filename": "cts1236_file.zip"
+   }
   ]
  }
 }

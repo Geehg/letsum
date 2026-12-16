@@ -11859,5 +11859,551 @@
   "page": "https://raw.githubusercontent.com/yukanosimi-tech/ayashii-hanguru-fonts/41eb5942e21d04f2a855dc0113d43260751a04a5/OFL.txt",
   "checked": "2026-12-16",
   "evidence": "제작자 README는 fonts 폴더에 OFL 1.1을 적용합니다. 고정 커밋의 기본형 TTF와 OFL.txt 대조. 인쇄·웹·영상·로고·포장 등 상업적 이용과 임베딩이 가능합니다. 글꼴 자체의 단독 판매는 금지됩니다. 재배포 시 저작권 고지와 OFL 전문을 포함하고 수정본에도 OFL을 적용하세요."
+ },
+ "e-nin": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/b4rb13/nin/f7946941c1518b88f72af946858607ad13db189a/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "The Nin Project Authors · The Instrument Serif Project Authors · 제작자 공식 GitHub 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다."
+ },
+ "e-varcoda-mono": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/solomonabraham/Varcoda-Mono/b5007969eab4b1dfcb9b1582025302c9c95ecd2a/LICENSE",
+  "checked": "2026-12-17",
+  "evidence": "The Varcoda Mono Project Authors · 제작자 공식 GitHub 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다."
+ },
+ "e-helix-mono": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/HelixDB/helix-mono/3b8e6d6292ded6948700b1d6169b0a3e128a1529/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "The JetBrains Mono Project Authors · HelixDB · 제작자 공식 GitHub 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다."
+ },
+ "e-juliamono": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/cormullion/juliamono/v0.63.2/LICENSE",
+  "checked": "2026-12-17",
+  "evidence": "cormullion · The JuliaMono Project Authors · 제작자 공식 GitHub 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(JuliaMono)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-mathematical-sans": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/Taper-Design/Mathematical-Sans/51f3b751964c4edd31380ba06fb3d814c7ecdd45/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "The Mathematical Sans Project Authors · 제작자 공식 GitHub 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다."
+ },
+ "e-molander": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/Jab-Bonstein/Molander/25c34dc9c75249c2a672be9862df243ad16594cb/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "The Molander Project Authors · 제작자 공식 GitHub 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다."
+ },
+ "e-morata": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/Arkadia95/morata/ea5f89cc56ee6ffd798926ebc3b105fbd3261d90/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "The Morata Project Authors · 제작자 공식 GitHub 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다."
+ },
+ "e-nabla": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/nabla/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "The Nabla Project Authors · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다."
+ },
+ "e-englebert": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/englebert/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "The Englebert Project Authors · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다."
+ },
+ "e-rum-raisin": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/rumraisin/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Brian J. Bonislawsky · Astigmatic · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Rum Raisin)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-gafata": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/gafata/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Lautaro Hourcade · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Gafata)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-joti-one": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/jotione/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "The Joti One Project Authors · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Joti)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-keania-one": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/keaniaone/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Julia Petretta · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Keania)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-kite-one": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/kiteone/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "The Kite One Project Authors · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Kite)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-strait": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/strait/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "The Strait Project Authors · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Strait)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-chela-one": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/chelaone/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "LatinoType · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Chela)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-carrois-gothic-sc": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/carroisgothicsc/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Ralph du Carrois · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Carrois)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-akronim": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/akronim/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Grzegorz Klimczewski · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Akronim)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-underdog": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/underdog/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Sergey Steblina · Jovanny Lemonad · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Underdog)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-jacques-francois": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/jacquesfrancois/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Cyreal · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Jacques Francois)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-jacques-francois-shadow": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/jacquesfrancoisshadow/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Cyreal · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Jacques Francois)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-orienta": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/orienta/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "The Orienta Project Authors · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Orienta)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-griffy": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/griffy/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Font Diner · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Griffy)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-stalinist-one": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/stalinistone/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Alexey Maslov · Jovanny Lemonad · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Stalinist)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-galindo": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/galindo/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Brian J. Bonislawsky · Astigmatic · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Galindo)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-life-savers": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/lifesavers/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "The Life Savers Project Authors · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다."
+ },
+ "e-cantora-one": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/cantoraone/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Pablo Impallari · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Cantora)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-chau-philomene-one": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/chauphilomeneone/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "TipoType · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Chau Philomene)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-lovers-quarrel": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/loversquarrel/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "The Lovers Quarrel Project Authors · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다."
+ },
+ "e-averia-gruesa-libre": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/averiagruesalibre/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Dan Sayers · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Averia · Averia Libre)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-gorditas": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/gorditas/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Gustavo Dipre · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Gorditas)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-jolly-lodger": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/jollylodger/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Font Diner · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Jolly Lodger)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-londrina-sketch": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/londrinasketch/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "The Londrina Sketch Authors · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Londrina Sketch)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-revalia": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/revalia/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Johan Kallas · Mihkel Virkus · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Revalia)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-mystery-quest": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/mysteryquest/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Font Diner · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Mystery Quest)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-glass-antiqua": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/glassantiqua/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Denis Masharov · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Glass Antiqua)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-voces": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/voces/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Ana Paula Megda · Pablo Ugerman · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Voces · Voces UGR · Voceso Pro)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-butterfly-kids": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/butterflykids/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Font Diner · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Butterfly Kids)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-stint-ultra-expanded": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/stintultraexpanded/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Brian J. Bonislawsky · Astigmatic · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Stint Ultra Expanded)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-felipa": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/felipa/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Fontstage · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Felipa)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-diplomata": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/diplomata/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "The Diplomata Project Authors · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Diplomata)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-kotta-one": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/kottaone/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Ania Kruk · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Kotta · Kotta One)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-erica-one": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/ericaone/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "LatinoType Limitada · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Erica · Erica One)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-homenaje": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/homenaje/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "The Homenaje Project Authors · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Homenaje)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-junge": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/junge/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Cyreal · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Junge)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-montaga": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/montaga/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Alejandra Rodriguez · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Montaga)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-port-lligat-sans": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/portlligatsans/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Tipo · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Port Lligat Sans)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-port-lligat-slab": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/portlligatslab/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Tipo · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Port Lligat Slab)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-sirin-stencil": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/sirinstencil/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Cyreal · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Sirin · Sirin Stencil)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-sonsie-one": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/sonsieone/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Sorkin Type Co · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Sonsie · Sonsie One)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-trochut": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/trochut/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Andreu Balius · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Trochut)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-esteban": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/esteban/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Angelica Diaz Rivera · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Esteban)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-inika": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/inika/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Constanza Artigas Preller · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Inika)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-ruluko": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/ruluko/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Ana Sanfelippo · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Ruluko)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-wellfleet": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/wellfleet/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Sorkin Type Co · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Wellfleet)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-almendra-sc": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/almendrasc/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Ana Sanfelippo · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Almendra · Almendra SC)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-belgrano": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/belgrano/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "LatinoType Limitada · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Belgrano)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-butcherman": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/butcherman/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Typomondo · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Butcherman)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-flamenco": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/flamenco/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "LatinoType Limitada · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Flamenco)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-flavors": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/flavors/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Sideshow · Font Diner · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Flavors)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-habibi": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/habibi/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Sorkin Type Co · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Habibi)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-miniver": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/miniver/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Open Window · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Miniver)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-nosifer": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/nosifer/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Typomondo · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Nosifer)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-overlock-sc": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/overlocksc/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Dario Manuel Muhafara · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Overlock · Overlock SC)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-trykker": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/trykker/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Sorkin Type Co · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Trykker)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-marko-one": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/markoone/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Cyreal · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Marko · Marko One)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-arbutus": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/arbutus/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Sorkin Type Co · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Arbutus)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-stint-ultra-condensed": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/stintultracondensed/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Brian J. Bonislawsky · Astigmatic · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Stint Ultra Condensed)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-ribeye": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/ribeye/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Brian J. Bonislawsky · Astigmatic · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Ribeye · Ribeye Marrow)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-ribeye-marrow": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/ribeyemarrow/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Brian J. Bonislawsky · Astigmatic · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Ribeye · Ribeye Marrow)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-geostar": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/geostar/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Joe Prince · Admix Designs · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Geostar · Geostar Fill)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-geostar-fill": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/geostarfill/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Joe Prince · Admix Designs · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Geostar · Geostar Fill)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-miltonian": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/miltonian/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Pablo Impallari · Igino Marini · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다."
+ },
+ "e-miltonian-tattoo": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/miltoniantattoo/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Pablo Impallari · Igino Marini · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다."
+ },
+ "e-nova-cut": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/novacut/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "wmk69 · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Nova Cut · NovaCut)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-nova-flat": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/novaflat/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "wmk69 · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Nova Flat · NovaFlat)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-nova-oval": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/novaoval/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "wmk69 · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Nova Oval · NovaOval)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-nova-script": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/novascript/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "wmk69 · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Nova Script · NovaScript)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-nova-slim": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/novaslim/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "wmk69 · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Nova Slim · NovaSlim)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-astloch": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/astloch/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Daniel Rhatigan · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(Astloch)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-im-fell-double-pica": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/imfelldoublepica/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Igino Marini · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(IM FELL Double Pica Italic · IM FELL Double Pica Roman)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-im-fell-double-pica-sc": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/imfelldoublepicasc/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Igino Marini · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(IM FELL Double Pica SC)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-im-fell-french-canon": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/imfellfrenchcanon/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Igino Marini · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(IM FELL French Canon Italic · IM FELL French Canon Roman)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-im-fell-great-primer": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/imfellgreatprimer/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Igino Marini · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(IM FELL Great Primer Italic · IM FELL Great Primer Roman)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "e-im-fell-great-primer-sc": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/google/fonts/main/ofl/imfellgreatprimersc/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "Igino Marini · Google Fonts 배포 파일 및 OFL 1.1 대조. 인쇄·웹·영상·로고·포장 등 상업용 제작물과 웹·앱 임베딩에 사용할 수 있습니다. 제작물에는 출처 표시 의무가 없습니다. 글꼴 파일만 따로 판매할 수 없습니다. 글꼴 파일을 재배포할 때는 저작권 고지와 OFL 전문을 포함하세요. 수정본도 OFL로 배포해야 하며, 저작권자나 제작자의 이름을 허가 없이 수정본 홍보에 쓸 수 없습니다. 수정본의 주 글꼴명에 예약 이름(IM FELL Great Primer SC)을 쓰려면 저작권자의 서면 허락이 필요합니다."
+ },
+ "k-folded-letterpress": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/foldedpress/folded-letterpress/8ee50a530e85a14ee36f1c4c21ed29bc3ac3fc65/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "접힌명조 1.300 및 본명조 기반. 접힌프레스의 첫 배포 ZIP과 저장소의 OTF·WOFF2 및 OFL 원문 일치. Adobe의 Source 예약명 고지를 확인했습니다. 인쇄물·웹·영상·로고·포장 등 상업적 이용과 임베딩이 가능합니다. 저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포하세요. 글꼴 단독 판매는 금지됩니다. 수정본에 예약 이름 Source를 쓰려면 권리자의 서면 허락이 필요합니다."
+ },
+ "k-smpl-kr": {
+  "license": "OFL",
+  "page": "https://github.com/geckour/smpl/blob/v1.200/README.md#license",
+  "checked": "2026-12-17",
+  "evidence": "smpl KR 1.200 배포 ZIP의 OFL.txt에 geckour·Noto·Adobe 저작권 및 Source 예약명 명시. 제작 도구의 AGPL과 구별되며, 네 가지 정적 WOFF2와 글꼴 고지를 원본 그대로 보존했습니다. 인쇄물·웹·영상·로고·포장 등 상업적 이용과 임베딩이 가능합니다. 저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포하세요. 글꼴 단독 판매는 금지됩니다. 수정본에 예약 이름 Source를 쓰려면 권리자의 서면 허락이 필요합니다."
+ },
+ "k-mongdol": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/eiaserinnys/mongdol/510a337d112ca6c2f098e05ee6154c6976564418/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "길형진의 Pretendard 기반으로 OFL 및 예약명 고지를 확인했습니다. 릴리스 ZIP의 OFL은 제작자 원문과 일치하며, 공식 웹사이트의 WOFF2 아홉 파일은 v1.001 배포 파일과 같습니다. 인쇄물·웹·영상·로고·포장 등 상업적 이용과 임베딩이 가능합니다. 저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포하세요. 글꼴 단독 판매는 금지됩니다. 수정본에 예약 이름 Pretendard를 쓰려면 권리자의 서면 허락이 필요합니다."
+ },
+ "k-donguri16": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/plastic041/donguri/b02e4e5a8d8ae22007b3ccdfdbde1d4ff06c2a37/LICENSE.txt",
+  "checked": "2026-12-17",
+  "evidence": "제작자 LICENSE.txt에서 OFL 1.1을 확인했습니다. 가나·한자가 없는 한글 기본 배포판의 TTF와 WOFF2를 대조하고 일본어판·Nerd Fonts 변형은 제외했습니다. 제작자 표기 Regular이며 파일의 굵기 값은 500입니다. 인쇄물·웹·영상·로고·포장 등 상업적 이용과 임베딩이 가능합니다. 저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포하세요. 글꼴 단독 판매는 금지됩니다."
+ },
+ "k-donguri16-slim": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/plastic041/donguri/b02e4e5a8d8ae22007b3ccdfdbde1d4ff06c2a37/LICENSE.txt",
+  "checked": "2026-12-17",
+  "evidence": "제작자 LICENSE.txt에서 OFL 1.1을 확인했습니다. 가나·한자가 없는 한글 기본 배포판의 TTF와 WOFF2를 대조하고 일본어판·Nerd Fonts 변형은 제외했습니다. 제작자 표기 Regular이며 파일의 굵기 값은 500입니다. 인쇄물·웹·영상·로고·포장 등 상업적 이용과 임베딩이 가능합니다. 저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포하세요. 글꼴 단독 판매는 금지됩니다."
+ },
+ "k-geist-serif-kr": {
+  "license": "OFL",
+  "page": "https://raw.githubusercontent.com/cmg8431/geist-serif-kr/3daade387699fc8cf9015f4e0d37242849598aa4/OFL.txt",
+  "checked": "2026-12-17",
+  "evidence": "제작자 OFL에 Geist Serif·Hahmlet·Noto Serif KR 원작 고지를 포함합니다. 원문 세 건과 대조했고 한글을 분할하지 않은 전체 WOFF2 및 TTF를 확인했습니다. 인쇄물·웹·영상·로고·포장 등 상업적 이용과 임베딩이 가능합니다. 저작권 고지와 OFL 전문을 유지하고 수정본도 OFL로 배포하세요. 글꼴 단독 판매는 금지됩니다."
  }
 }

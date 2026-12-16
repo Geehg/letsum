@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16",
+ "updated_at": "2026-12-17",
  "thumbnails": {
   "mc-q20714": {
    "mode": "image",
@@ -5745,6 +5745,66 @@
    "file": "/mascots/thumbs/mc-peach-jc.png",
    "sha256": "b4bfbbc7993413e7e9d7e8156b694e13831d361d14fb0f78bfe9fe9e96f55b26",
    "bytes": 1770991
+  },
+  "mc-fedora-panda": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://fedoracom.wpenginepowered.com/wp-content/uploads/2021/05/panda-ref1-1024x724.png",
+   "page_url": "https://communityblog.fedoraproject.org/fedora-character-artwork-revamp/",
+   "license": "CC BY 4.0",
+   "author": "Lauryn Dake · Fedora Design",
+   "fetched_at": "2026-12-17",
+   "tone": "normal",
+   "file": "/mascots/thumbs/mc-fedora-panda.png",
+   "sha256": "181110e2914c570c9d975585e5992d345cac6a13edd3b3f92f69b00f85a971f1",
+   "bytes": 182408
+  },
+  "mc-fedora-badger": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://fedoracom.wpenginepowered.com/wp-content/uploads/2021/05/badger-ref1-1024x724.png",
+   "page_url": "https://communityblog.fedoraproject.org/fedora-character-artwork-revamp/",
+   "license": "CC BY 4.0",
+   "author": "Lauryn Dake · Fedora Design",
+   "fetched_at": "2026-12-17",
+   "tone": "normal",
+   "file": "/mascots/thumbs/mc-fedora-badger.png",
+   "sha256": "c2ea81c48597bdc58e4a89dbe6d3b133950c447ebb05bb8924fbd06143384272",
+   "bytes": 97025
+  },
+  "mc-fedora-beefy-miracle": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://fedoracom.wpenginepowered.com/wp-content/uploads/2021/05/beefy-ref1-1024x724.png",
+   "page_url": "https://communityblog.fedoraproject.org/fedora-character-artwork-revamp/",
+   "license": "CC BY 4.0",
+   "author": "Lauryn Dake · Fedora Design",
+   "fetched_at": "2026-12-17",
+   "tone": "normal",
+   "file": "/mascots/thumbs/mc-fedora-beefy-miracle.png",
+   "sha256": "dd01c1a5e8448ccbbeb50aca20edf4223340b7c7d892e50a80ac180414978e8e",
+   "bytes": 119261
+  },
+  "mc-gimpo-mom": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://www.gimpo.go.kr/site/portal/images/contents/cts1236_img1.jpg",
+   "page_url": "https://www.gimpo.go.kr/portal/contents.do?key=1236",
+   "license": "공공누리 제3유형 및 김포시 이용 조건",
+   "author": "김포시청 · 김포시 인구정책 캐릭터 김포 맘(mom)에 쏙!",
+   "fetched_at": "2026-12-17",
+   "tone": "normal",
+   "file": "/mascots/thumbs/mc-gimpo-mom.jpg",
+   "sha256": "365588fd8887d64c0bd05615d4cf584fc40fc7ceb3bedfc812a52a11ddea9980",
+   "bytes": 54619
   }
  }
 }

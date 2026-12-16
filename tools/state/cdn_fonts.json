@@ -4616,5 +4616,136 @@
   },
   "source": "yukanosimi-tech 공식 TTF 원본",
   "license": "https://raw.githubusercontent.com/yukanosimi-tech/ayashii-hanguru-fonts/41eb5942e21d04f2a855dc0113d43260751a04a5/OFL.txt"
+ },
+ "e-nin": {
+  "page": "https://github.com/b4rb13/nin",
+  "files": {
+   "100": "https://raw.githubusercontent.com/b4rb13/nin/f7946941c1518b88f72af946858607ad13db189a/fonts/Nin-Variable.woff2",
+   "200": "https://raw.githubusercontent.com/b4rb13/nin/f7946941c1518b88f72af946858607ad13db189a/fonts/Nin-Variable.woff2",
+   "300": "https://raw.githubusercontent.com/b4rb13/nin/f7946941c1518b88f72af946858607ad13db189a/fonts/Nin-Variable.woff2",
+   "400": "https://raw.githubusercontent.com/b4rb13/nin/f7946941c1518b88f72af946858607ad13db189a/fonts/Nin-Variable.woff2",
+   "500": "https://raw.githubusercontent.com/b4rb13/nin/f7946941c1518b88f72af946858607ad13db189a/fonts/Nin-Variable.woff2",
+   "600": "https://raw.githubusercontent.com/b4rb13/nin/f7946941c1518b88f72af946858607ad13db189a/fonts/Nin-Variable.woff2",
+   "700": "https://raw.githubusercontent.com/b4rb13/nin/f7946941c1518b88f72af946858607ad13db189a/fonts/Nin-Variable.woff2",
+   "800": "https://raw.githubusercontent.com/b4rb13/nin/f7946941c1518b88f72af946858607ad13db189a/fonts/Nin-Variable.woff2",
+   "900": "https://raw.githubusercontent.com/b4rb13/nin/f7946941c1518b88f72af946858607ad13db189a/fonts/Nin-Variable.woff2"
+  },
+  "source": "제작자 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/b4rb13/nin/f7946941c1518b88f72af946858607ad13db189a/OFL.txt"
+ },
+ "e-varcoda-mono": {
+  "page": "https://github.com/solomonabraham/Varcoda-Mono",
+  "files": {
+   "300": "https://raw.githubusercontent.com/solomonabraham/Varcoda-Mono/b5007969eab4b1dfcb9b1582025302c9c95ecd2a/fonts/webfonts/VarcodaMono%5Bwght%5D.woff2",
+   "400": "https://raw.githubusercontent.com/solomonabraham/Varcoda-Mono/b5007969eab4b1dfcb9b1582025302c9c95ecd2a/fonts/webfonts/VarcodaMono%5Bwght%5D.woff2",
+   "500": "https://raw.githubusercontent.com/solomonabraham/Varcoda-Mono/b5007969eab4b1dfcb9b1582025302c9c95ecd2a/fonts/webfonts/VarcodaMono%5Bwght%5D.woff2",
+   "600": "https://raw.githubusercontent.com/solomonabraham/Varcoda-Mono/b5007969eab4b1dfcb9b1582025302c9c95ecd2a/fonts/webfonts/VarcodaMono%5Bwght%5D.woff2",
+   "700": "https://raw.githubusercontent.com/solomonabraham/Varcoda-Mono/b5007969eab4b1dfcb9b1582025302c9c95ecd2a/fonts/webfonts/VarcodaMono%5Bwght%5D.woff2"
+  },
+  "source": "제작자 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/solomonabraham/Varcoda-Mono/b5007969eab4b1dfcb9b1582025302c9c95ecd2a/LICENSE"
+ },
+ "e-helix-mono": {
+  "page": "https://github.com/HelixDB/helix-mono",
+  "files": {
+   "200": "https://raw.githubusercontent.com/HelixDB/helix-mono/3b8e6d6292ded6948700b1d6169b0a3e128a1529/fonts/woff2/HelixMono-ExtraLight.woff2",
+   "300": "https://raw.githubusercontent.com/HelixDB/helix-mono/3b8e6d6292ded6948700b1d6169b0a3e128a1529/fonts/woff2/HelixMono-Light.woff2",
+   "400": "https://raw.githubusercontent.com/HelixDB/helix-mono/3b8e6d6292ded6948700b1d6169b0a3e128a1529/fonts/woff2/HelixMono-Regular.woff2",
+   "500": "https://raw.githubusercontent.com/HelixDB/helix-mono/3b8e6d6292ded6948700b1d6169b0a3e128a1529/fonts/woff2/HelixMono-Medium.woff2",
+   "600": "https://raw.githubusercontent.com/HelixDB/helix-mono/3b8e6d6292ded6948700b1d6169b0a3e128a1529/fonts/woff2/HelixMono-SemiBold.woff2",
+   "700": "https://raw.githubusercontent.com/HelixDB/helix-mono/3b8e6d6292ded6948700b1d6169b0a3e128a1529/fonts/woff2/HelixMono-Bold.woff2"
+  },
+  "source": "제작자 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/HelixDB/helix-mono/3b8e6d6292ded6948700b1d6169b0a3e128a1529/OFL.txt"
+ },
+ "e-juliamono": {
+  "page": "https://github.com/cormullion/juliamono/releases/tag/v0.63.2",
+  "files": {
+   "300": "https://raw.githubusercontent.com/cormullion/juliamono/v0.63.2/webfonts/JuliaMono-Light.woff2",
+   "400": "https://raw.githubusercontent.com/cormullion/juliamono/v0.63.2/webfonts/JuliaMono-Regular.woff2",
+   "500": "https://raw.githubusercontent.com/cormullion/juliamono/v0.63.2/webfonts/JuliaMono-Medium.woff2",
+   "600": "https://raw.githubusercontent.com/cormullion/juliamono/v0.63.2/webfonts/JuliaMono-SemiBold.woff2",
+   "700": "https://raw.githubusercontent.com/cormullion/juliamono/v0.63.2/webfonts/JuliaMono-Bold.woff2",
+   "800": "https://raw.githubusercontent.com/cormullion/juliamono/v0.63.2/webfonts/JuliaMono-ExtraBold.woff2",
+   "900": "https://raw.githubusercontent.com/cormullion/juliamono/v0.63.2/webfonts/JuliaMono-Black.woff2"
+  },
+  "source": "제작자 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/cormullion/juliamono/v0.63.2/LICENSE"
+ },
+ "e-mathematical-sans": {
+  "page": "https://github.com/Taper-Design/Mathematical-Sans",
+  "files": {
+   "200": "https://raw.githubusercontent.com/Taper-Design/Mathematical-Sans/51f3b751964c4edd31380ba06fb3d814c7ecdd45/fonts/MathematicalSans-ExtraLight.ttf",
+   "300": "https://raw.githubusercontent.com/Taper-Design/Mathematical-Sans/51f3b751964c4edd31380ba06fb3d814c7ecdd45/fonts/MathematicalSans-Light.ttf",
+   "400": "https://raw.githubusercontent.com/Taper-Design/Mathematical-Sans/51f3b751964c4edd31380ba06fb3d814c7ecdd45/fonts/MathematicalSans-Regular.ttf",
+   "500": "https://raw.githubusercontent.com/Taper-Design/Mathematical-Sans/51f3b751964c4edd31380ba06fb3d814c7ecdd45/fonts/MathematicalSans-Medium.ttf",
+   "700": "https://raw.githubusercontent.com/Taper-Design/Mathematical-Sans/51f3b751964c4edd31380ba06fb3d814c7ecdd45/fonts/MathematicalSans-Bold.ttf"
+  },
+  "source": "제작자 공식 TTF 원본",
+  "license": "https://raw.githubusercontent.com/Taper-Design/Mathematical-Sans/51f3b751964c4edd31380ba06fb3d814c7ecdd45/OFL.txt"
+ },
+ "e-molander": {
+  "page": "https://github.com/Jab-Bonstein/Molander",
+  "files": {
+   "400": "https://raw.githubusercontent.com/Jab-Bonstein/Molander/25c34dc9c75249c2a672be9862df243ad16594cb/fonts/webfonts/Molander-Regular.woff2"
+  },
+  "source": "제작자 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/Jab-Bonstein/Molander/25c34dc9c75249c2a672be9862df243ad16594cb/OFL.txt"
+ },
+ "e-morata": {
+  "page": "https://github.com/Arkadia95/morata",
+  "files": {
+   "400": "https://raw.githubusercontent.com/Arkadia95/morata/ea5f89cc56ee6ffd798926ebc3b105fbd3261d90/fonts/ttf/Morata-Regular.ttf"
+  },
+  "source": "제작자 공식 TTF 원본",
+  "license": "https://raw.githubusercontent.com/Arkadia95/morata/ea5f89cc56ee6ffd798926ebc3b105fbd3261d90/OFL.txt"
+ },
+ "k-folded-letterpress": {
+  "page": "https://github.com/foldedpress/folded-letterpress/releases/tag/v0.400",
+  "files": {
+   "900": "https://raw.githubusercontent.com/foldedpress/folded-letterpress/8ee50a530e85a14ee36f1c4c21ed29bc3ac3fc65/web/FoldedLetterpress-Heavy.woff2"
+  },
+  "source": "접힌프레스 · 한하람 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/foldedpress/folded-letterpress/8ee50a530e85a14ee36f1c4c21ed29bc3ac3fc65/OFL.txt"
+ },
+ "k-mongdol": {
+  "page": "https://github.com/eiaserinnys/mongdol/releases/tag/v1.001",
+  "files": {
+   "100": "https://mongdol.eiaserinnys.me/fonts/Mongdol-Thin.woff2",
+   "200": "https://mongdol.eiaserinnys.me/fonts/Mongdol-ExtraLight.woff2",
+   "300": "https://mongdol.eiaserinnys.me/fonts/Mongdol-Light.woff2",
+   "400": "https://mongdol.eiaserinnys.me/fonts/Mongdol-Regular.woff2",
+   "500": "https://mongdol.eiaserinnys.me/fonts/Mongdol-Medium.woff2",
+   "600": "https://mongdol.eiaserinnys.me/fonts/Mongdol-SemiBold.woff2",
+   "700": "https://mongdol.eiaserinnys.me/fonts/Mongdol-Bold.woff2",
+   "800": "https://mongdol.eiaserinnys.me/fonts/Mongdol-ExtraBold.woff2",
+   "900": "https://mongdol.eiaserinnys.me/fonts/Mongdol-Black.woff2"
+  },
+  "source": "Mongdol contributors 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/eiaserinnys/mongdol/510a337d112ca6c2f098e05ee6154c6976564418/OFL.txt"
+ },
+ "k-donguri16": {
+  "page": "https://github.com/plastic041/donguri",
+  "files": {
+   "500": "https://raw.githubusercontent.com/plastic041/donguri/b02e4e5a8d8ae22007b3ccdfdbde1d4ff06c2a37/dist/donguri16.woff2"
+  },
+  "source": "plastic041 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/plastic041/donguri/b02e4e5a8d8ae22007b3ccdfdbde1d4ff06c2a37/LICENSE.txt"
+ },
+ "k-donguri16-slim": {
+  "page": "https://github.com/plastic041/donguri",
+  "files": {
+   "500": "https://raw.githubusercontent.com/plastic041/donguri/b02e4e5a8d8ae22007b3ccdfdbde1d4ff06c2a37/dist/donguri16-slim.woff2"
+  },
+  "source": "plastic041 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/plastic041/donguri/b02e4e5a8d8ae22007b3ccdfdbde1d4ff06c2a37/LICENSE.txt"
+ },
+ "k-geist-serif-kr": {
+  "page": "https://github.com/cmg8431/geist-serif-kr",
+  "files": {
+   "400": "https://raw.githubusercontent.com/cmg8431/geist-serif-kr/3daade387699fc8cf9015f4e0d37242849598aa4/fonts/webfonts/GeistSerifKRVF.woff2"
+  },
+  "source": "Geist Serif KR Project Authors 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/cmg8431/geist-serif-kr/3daade387699fc8cf9015f4e0d37242849598aa4/OFL.txt"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "updated_at": "2026-12-16",
+ "updated_at": "2026-12-17",
  "thumbnails": {
   "adobe-brand": {
    "mode": "image",
@@ -12300,6 +12300,66 @@
    "file": "/logos/thumbs/oss-r-lubridate.png",
    "sha256": "38c43cba8519f730efb1b53fd1a0bc028120210f1db422d86437e51668c6e9a7",
    "bytes": 26888
+  },
+  "oss-redux": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://raw.githubusercontent.com/reduxjs/redux/master/logo/logo.png",
+   "page_url": "https://github.com/reduxjs/redux/blob/master/logo/README.md",
+   "license": "CC0 1.0",
+   "author": "Matthew Johnston",
+   "fetched_at": "2026-12-17",
+   "tone": "normal",
+   "file": "/logos/thumbs/oss-redux.png",
+   "sha256": "f1510b06f957ac0838532b8a48db8175cdc639cbdb4cc26729a5be1645c8fc7c",
+   "bytes": 196921
+  },
+  "oss-redux-saga": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://raw.githubusercontent.com/redux-saga/redux-saga/main/logo/0800/Redux-Saga-Logo.png",
+   "page_url": "https://github.com/redux-saga/redux-saga/tree/main/logo",
+   "license": "CC0 1.0",
+   "author": "Karl Anders · Matthew Johnston",
+   "fetched_at": "2026-12-17",
+   "tone": "normal",
+   "file": "/logos/thumbs/oss-redux-saga.png",
+   "sha256": "d6a2c1e012a3973b857965655d42a00a945f46c648a867c6669c446c431787de",
+   "bytes": 25739
+  },
+  "oss-webassembly": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://raw.githubusercontent.com/carlosbaraza/web-assembly-logo/master/dist/logo/web-assembly-logo.png",
+   "page_url": "https://github.com/carlosbaraza/web-assembly-logo",
+   "license": "CC0 1.0",
+   "author": "Carlos Baraza",
+   "fetched_at": "2026-12-17",
+   "tone": "normal",
+   "file": "/logos/thumbs/oss-webassembly.png",
+   "sha256": "919b25312c40de8435a30c78495aae67458d79fa9033fcc96f26143753207eeb",
+   "bytes": 20276
+  },
+  "oss-creative-commons": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://mirrors.creativecommons.org/presskit/logos/cc.logo.large.png",
+   "page_url": "https://creativecommons.org/mission/downloads/",
+   "license": "Creative Commons 상표 정책",
+   "author": "Creative Commons",
+   "fetched_at": "2026-12-17",
+   "tone": "normal",
+   "file": "/logos/thumbs/oss-creative-commons.png",
+   "sha256": "67c8d421565852c21c1ad29db660f1400c874c895ef2b17915ca6e6241350349",
+   "bytes": 32095
   }
  }
 }

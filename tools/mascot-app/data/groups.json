@@ -657,6 +657,19 @@
   "mc-peach-rinky": "world/other",
   "mc-peach-frankie": "world/other",
   "mc-peach-jc": "world/other",
-  "mc-nlcy-dadogi": "public/institution"
+  "mc-nlcy-dadogi": "public/institution",
+  "mc-fedora-panda": "business/tech",
+  "mc-fedora-badger": "business/tech",
+  "mc-fedora-beefy-miracle": "business/tech",
+  "mc-major-blowhorn": "business/tech",
+  "mc-github-mona-ducky": "business/tech",
+  "mc-pknu-baekyongee-ppugongee": "education/university",
+  "mc-hallym-haram-hari": "education/university",
+  "mc-snyouth-monya-mori": "public/institution",
+  "mc-kaif-wonsan-jiwon": "public/institution",
+  "mc-kogl-gongmaru": "public/institution",
+  "mc-saemaul-maru-saeromi": "public/institution",
+  "mc-kada-tonton": "public/institution",
+  "mc-gimpo-mom": "local/city"
  }
 }

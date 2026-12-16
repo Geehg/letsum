@@ -1156,6 +1156,22 @@
   "oss-r-stringr": "business/it",
   "oss-r-forcats": "business/it",
   "oss-r-lubridate": "business/it",
-  "oss-nlcy-dadogi-logo": "public/culture"
+  "oss-nlcy-dadogi-logo": "public/culture",
+  "oss-redux": "business/it",
+  "oss-redux-saga": "business/it",
+  "oss-webassembly": "business/it",
+  "standard-cpp-logo": "global/nonprofit",
+  "blowhorn-crowhorn": "business/it",
+  "kr-kogl-bi": "public/culture",
+  "kr-snyouth-symbol": "public/welfare",
+  "wm-wikipedia-logo": "global/nonprofit",
+  "wm-commons-logo": "global/nonprofit",
+  "wm-wikisource-logo": "global/nonprofit",
+  "wm-wikiversity-logo": "global/nonprofit",
+  "wm-wikifunctions-logo": "global/nonprofit",
+  "wm-mediawiki-logo": "global/nonprofit",
+  "oss-creative-commons": "global/nonprofit",
+  "oss-semantic-web-cube": "business/it",
+  "oss-kde-community": "global/nonprofit"
  }
 }

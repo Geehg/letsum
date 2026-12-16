@@ -15192,6 +15192,66 @@
     "bytes": 25224,
     "filename": "lubridate.svg"
    }
+  ],
+  "oss-redux": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/reduxjs/redux/master/logo/logo.png",
+    "bytes": 196921,
+    "filename": "logo.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/reduxjs/redux/master/logo/logo.svg",
+    "bytes": 1121,
+    "filename": "logo.svg"
+   }
+  ],
+  "oss-redux-saga": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/redux-saga/redux-saga/main/logo/3840/Redux-Saga-Logo.png",
+    "bytes": 49748,
+    "filename": "Redux-Saga-Logo.png"
+   }
+  ],
+  "oss-webassembly": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/carlosbaraza/web-assembly-logo/master/dist/logo/web-assembly-logo.png",
+    "bytes": 20276,
+    "filename": "web-assembly-logo.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/carlosbaraza/web-assembly-logo/master/dist/logo/web-assembly-logo.svg",
+    "bytes": 4281,
+    "filename": "web-assembly-logo.svg"
+   }
+  ],
+  "oss-creative-commons": [
+   {
+    "format": "PNG",
+    "url": "https://mirrors.creativecommons.org/presskit/logos/cc.logo.large.png",
+    "bytes": 32095,
+    "filename": "cc.logo.large.png"
+   }
+  ],
+  "oss-semantic-web-cube": [
+   {
+    "format": "SVG",
+    "url": "https://www.w3.org/Icons/SW/sw-cube-v.svg",
+    "bytes": 1838,
+    "filename": "sw-cube-v.svg"
+   }
+  ],
+  "oss-kde-community": [
+   {
+    "format": "PNG",
+    "url": "https://kde.org/stuff/clipart/logo/kde-logo-white-blue-rounded-3000x3000.png",
+    "bytes": 127374,
+    "filename": "kde-logo-white-blue-rounded-3000x3000.png"
+   }
   ]
  }
 }

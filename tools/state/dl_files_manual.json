@@ -425,5 +425,62 @@
     "w": "700"
    }
   ]
+ },
+ "k-folded-letterpress": {
+  "keep_re": [
+   "/FoldedLetterpress\\.zip$"
+  ]
+ },
+ "k-smpl-kr": {
+  "keep_re": [
+   "/smplKR\\-1\\.200\\.zip$"
+  ]
+ },
+ "k-mongdol": {
+  "keep_re": [
+   "/Mongdol\\.zip$"
+  ]
+ },
+ "k-donguri16": {
+  "add": [
+   {
+    "url": "https://raw.githubusercontent.com/plastic041/donguri/b02e4e5a8d8ae22007b3ccdfdbde1d4ff06c2a37/dist/donguri16.ttf",
+    "fmt": "TTF",
+    "file": "donguri16.ttf"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/plastic041/donguri/b02e4e5a8d8ae22007b3ccdfdbde1d4ff06c2a37/dist/donguri16.woff2",
+    "fmt": "WOFF2",
+    "file": "donguri16.woff2"
+   }
+  ]
+ },
+ "k-donguri16-slim": {
+  "add": [
+   {
+    "url": "https://raw.githubusercontent.com/plastic041/donguri/b02e4e5a8d8ae22007b3ccdfdbde1d4ff06c2a37/dist/donguri16-slim.ttf",
+    "fmt": "TTF",
+    "file": "donguri16-slim.ttf"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/plastic041/donguri/b02e4e5a8d8ae22007b3ccdfdbde1d4ff06c2a37/dist/donguri16-slim.woff2",
+    "fmt": "WOFF2",
+    "file": "donguri16-slim.woff2"
+   }
+  ]
+ },
+ "k-geist-serif-kr": {
+  "add": [
+   {
+    "url": "https://raw.githubusercontent.com/cmg8431/geist-serif-kr/3daade387699fc8cf9015f4e0d37242849598aa4/fonts/variable/GeistSerifKR%5BELSH%5D.ttf",
+    "fmt": "TTF",
+    "file": "GeistSerifKR[ELSH].ttf"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/cmg8431/geist-serif-kr/3daade387699fc8cf9015f4e0d37242849598aa4/fonts/webfonts/GeistSerifKRVF.woff2",
+    "fmt": "WOFF2",
+    "file": "GeistSerifKRVF.woff2"
+   }
+  ]
  }
 }

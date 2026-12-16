@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-15T23:27:28.139Z",
+  "built_at": "2026-12-16T23:17:51.062Z",
   "catalog_version": "0.1.0",
-  "catalog_sha256": "b2392f78b0141e0d98ad514b4e8a9f69a5db0f28da0a73aab73c6290b92dbc97",
+  "catalog_sha256": "e089a8a5c324f70880183efc0f624ccc12dc1cceb744666c139b4cae338f35dd",
   "canonical_base_url": "https://letsum.app/mascots/",
   "html_pages": [
     {
@@ -157,6 +157,10 @@
       "route": "/brand/mc-q497259"
     },
     {
+      "file": "brands/mc-kogl-gongmaru/index.html",
+      "route": "/brand/mc-kogl-gongmaru"
+    },
+    {
       "file": "brands/mc-q42064/index.html",
       "route": "/brand/mc-q42064"
     },
@@ -291,6 +295,10 @@
     {
       "file": "brands/mc-q42078/index.html",
       "route": "/brand/mc-q42078"
+    },
+    {
+      "file": "brands/mc-gimpo-mom/index.html",
+      "route": "/brand/mc-gimpo-mom"
     },
     {
       "file": "brands/mc-q42129/index.html",
@@ -597,6 +605,10 @@
       "route": "/brand/mc-cncf-linky"
     },
     {
+      "file": "brands/mc-saemaul-maru-saeromi/index.html",
+      "route": "/brand/mc-saemaul-maru-saeromi"
+    },
+    {
       "file": "brands/mw-ff6df24b2e/index.html",
       "route": "/brand/mw-ff6df24b2e"
     },
@@ -631,6 +643,14 @@
     {
       "file": "brands/mw-9ca4ade017/index.html",
       "route": "/brand/mw-9ca4ade017"
+    },
+    {
+      "file": "brands/mc-github-mona-ducky/index.html",
+      "route": "/brand/mc-github-mona-ducky"
+    },
+    {
+      "file": "brands/mc-snyouth-monya-mori/index.html",
+      "route": "/brand/mc-snyouth-monya-mori"
     },
     {
       "file": "brands/mw-c7c2056c05/index.html",
@@ -707,6 +727,10 @@
     {
       "file": "brands/mc-q6973584/index.html",
       "route": "/brand/mc-q6973584"
+    },
+    {
+      "file": "brands/mc-pknu-baekyongee-ppugongee/index.html",
+      "route": "/brand/mc-pknu-baekyongee-ppugongee"
     },
     {
       "file": "brands/mc-q625952/index.html",
@@ -801,8 +825,16 @@
       "route": "/brand/mw-9d5c98d159"
     },
     {
+      "file": "brands/mc-major-blowhorn/index.html",
+      "route": "/brand/mc-major-blowhorn"
+    },
+    {
       "file": "brands/mw-b65bd7fe75/index.html",
       "route": "/brand/mw-b65bd7fe75"
+    },
+    {
+      "file": "brands/mc-fedora-beefy-miracle/index.html",
+      "route": "/brand/mc-fedora-beefy-miracle"
     },
     {
       "file": "brands/mc-peach-jc/index.html",
@@ -1245,6 +1277,10 @@
       "route": "/brand/mc-q483656"
     },
     {
+      "file": "brands/mc-kaif-wonsan-jiwon/index.html",
+      "route": "/brand/mc-kaif-wonsan-jiwon"
+    },
+    {
       "file": "brands/mw-c4ba5f0b27/index.html",
       "route": "/brand/mw-c4ba5f0b27"
     },
@@ -1625,6 +1661,10 @@
       "route": "/brand/mc-q42082"
     },
     {
+      "file": "brands/mc-kada-tonton/index.html",
+      "route": "/brand/mc-kada-tonton"
+    },
+    {
       "file": "brands/mc-q42152/index.html",
       "route": "/brand/mc-q42152"
     },
@@ -1651,6 +1691,14 @@
     {
       "file": "brands/mw-2717c70cca/index.html",
       "route": "/brand/mw-2717c70cca"
+    },
+    {
+      "file": "brands/mc-fedora-badger/index.html",
+      "route": "/brand/mc-fedora-badger"
+    },
+    {
+      "file": "brands/mc-fedora-panda/index.html",
+      "route": "/brand/mc-fedora-panda"
     },
     {
       "file": "brands/mc-rust-ferris/index.html",
@@ -1751,6 +1799,10 @@
     {
       "file": "brands/mc-q42159/index.html",
       "route": "/brand/mc-q42159"
+    },
+    {
+      "file": "brands/mc-hallym-haram-hari/index.html",
+      "route": "/brand/mc-hallym-haram-hari"
     },
     {
       "file": "brands/mc-q12598719/index.html",
@@ -2145,7 +2197,7 @@
       "route": "/brand/mw-689b1c2153"
     }
   ],
-  "public_records": 533,
+  "public_records": 546,
   "warnings": [
     "record mc-q104099625: needs review; research metadata does not authorize publication",
     "record mc-q11232850: needs review; research metadata does not authorize publication",

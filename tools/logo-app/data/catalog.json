@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "version": "0.1.0",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "scope_note": "공식 페이지 본문을 확인한 초기 안내 데이터입니다. source-reviewed는 출처 검토 상태이며 최신 로고·이용허락·실제 파일 다운로드 검증을 뜻하지 않습니다. 제3자 로고 이미지는 포함하지 않았고 모든 파일 메타데이터 및 직접 다운로드 URL은 미검증으로 null입니다.",
   "records": [
     {
@@ -44716,6 +44716,877 @@
       "review": {
         "status": "source-reviewed",
         "checked_at": "2026-12-16",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-redux",
+      "organization_id": "oss-redux",
+      "organization_name": "Redux",
+      "name": "리덕스 로고",
+      "name_en": "Redux",
+      "aliases": [
+        "리덕스",
+        "Redux Logo",
+        "리덕스 심벌"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "세 개의 보라색 곡선이 서로를 감싸고 있습니다. 글자 없는 기본형과 밝은 글자 또는 어두운 글자를 붙인 조합형이 있습니다.",
+      "source_ids": [
+        "oss-redux-src",
+        "oss-redux-license",
+        "oss-redux-ref1"
+      ],
+      "source_url": "https://github.com/reduxjs/redux/blob/master/logo/README.md",
+      "guideline_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "assets": [
+        {
+          "id": "oss-redux-png",
+          "label": "리덕스 로고 PNG",
+          "form": "symbol",
+          "listed_formats": [
+            "PNG"
+          ],
+          "verified_format": "PNG",
+          "size_bytes": 196921,
+          "sha256": "f1510b06f957ac0838532b8a48db8175cdc639cbdb4cc26729a5be1645c8fc7c",
+          "download_url": "https://raw.githubusercontent.com/reduxjs/redux/master/logo/logo.png",
+          "access": "public",
+          "source_id": "oss-redux-src",
+          "file_verification": "file-verified"
+        },
+        {
+          "id": "oss-redux-svg",
+          "label": "리덕스 로고 SVG",
+          "form": "symbol",
+          "listed_formats": [
+            "SVG"
+          ],
+          "verified_format": "SVG",
+          "size_bytes": 1121,
+          "sha256": "c8a53d63fea3dfeefb292713725a0a6fa57fcc61a6ec2b4bf555866440948c7e",
+          "download_url": "https://raw.githubusercontent.com/reduxjs/redux/master/logo/logo.svg",
+          "access": "public",
+          "source_id": "oss-redux-src",
+          "file_verification": "file-verified"
+        }
+      ],
+      "usage": {
+        "summary": "CC0 1.0 · 출처 표시 의무 없이 상업적 이용·수정·재배포가 가능합니다. 상표권은 별도이며 공식 후원이나 인증으로 오인되게 사용하지 마세요.",
+        "approval": "not-stated",
+        "redistribution": "permitted",
+        "preview": "permitted",
+        "policy_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-17",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-redux-saga",
+      "organization_id": "oss-redux-saga",
+      "organization_name": "Redux-Saga",
+      "name": "리덕스 사가 로고",
+      "name_en": "Redux-Saga",
+      "aliases": [
+        "리덕스사가",
+        "Redux Saga Logo",
+        "리덕스 사가"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "매슈 존스턴이 만든 Redux 로고를 바탕으로 칼 안데르스가 작업했습니다. 회색 곡선 양쪽으로 연두색 띠가 뻗어 있습니다.",
+      "source_ids": [
+        "oss-redux-saga-src",
+        "oss-redux-saga-license",
+        "oss-redux-saga-ref1"
+      ],
+      "source_url": "https://github.com/redux-saga/redux-saga/tree/main/logo",
+      "guideline_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "assets": [
+        {
+          "id": "oss-redux-saga-png",
+          "label": "리덕스 사가 로고 PNG",
+          "form": "symbol",
+          "listed_formats": [
+            "PNG"
+          ],
+          "verified_format": "PNG",
+          "size_bytes": 49748,
+          "sha256": "5546e473fc3ed962987467a280dfdd8b6d32fd76d4ecea51f26b1070efbd684e",
+          "download_url": "https://raw.githubusercontent.com/redux-saga/redux-saga/main/logo/3840/Redux-Saga-Logo.png",
+          "access": "public",
+          "source_id": "oss-redux-saga-src",
+          "file_verification": "file-verified"
+        }
+      ],
+      "usage": {
+        "summary": "CC0 1.0 · 출처 표시 의무 없이 상업적 이용·수정·재배포가 가능합니다. 상표권은 별도이며 공식 후원이나 인증으로 오인되게 사용하지 마세요.",
+        "approval": "not-stated",
+        "redistribution": "permitted",
+        "preview": "permitted",
+        "policy_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-17",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-webassembly",
+      "organization_id": "oss-webassembly",
+      "organization_name": "WebAssembly",
+      "name": "웹어셈블리 로고",
+      "name_en": "WebAssembly",
+      "aliases": [
+        "웹어셈블리",
+        "WASM",
+        "Web Assembly Logo",
+        "웹 어셈블리"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "위쪽을 반원 모양으로 파낸 보라색 정사각형 안에 흰색 WA를 넣었습니다. 공식 디자인 투표에서 선정된 카를로스 바라사의 원본입니다.",
+      "source_ids": [
+        "oss-webassembly-src",
+        "oss-webassembly-license",
+        "oss-webassembly-ref1",
+        "oss-webassembly-ref2"
+      ],
+      "source_url": "https://github.com/carlosbaraza/web-assembly-logo",
+      "guideline_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "assets": [
+        {
+          "id": "oss-webassembly-png",
+          "label": "웹어셈블리 로고 PNG",
+          "form": "signature",
+          "listed_formats": [
+            "PNG"
+          ],
+          "verified_format": "PNG",
+          "size_bytes": 20276,
+          "sha256": "919b25312c40de8435a30c78495aae67458d79fa9033fcc96f26143753207eeb",
+          "download_url": "https://raw.githubusercontent.com/carlosbaraza/web-assembly-logo/master/dist/logo/web-assembly-logo.png",
+          "access": "public",
+          "source_id": "oss-webassembly-src",
+          "file_verification": "file-verified"
+        },
+        {
+          "id": "oss-webassembly-svg",
+          "label": "웹어셈블리 로고 SVG",
+          "form": "signature",
+          "listed_formats": [
+            "SVG"
+          ],
+          "verified_format": "SVG",
+          "size_bytes": 4281,
+          "sha256": "4897d7600e48245b56497b79b1a06497534a22a164caebe367b19323e53bd8e0",
+          "download_url": "https://raw.githubusercontent.com/carlosbaraza/web-assembly-logo/master/dist/logo/web-assembly-logo.svg",
+          "access": "public",
+          "source_id": "oss-webassembly-src",
+          "file_verification": "file-verified"
+        }
+      ],
+      "usage": {
+        "summary": "CC0 1.0 · 출처 표시 의무 없이 상업적 이용·수정·재배포가 가능합니다. 상표권은 별도이며 공식 후원이나 인증으로 오인되게 사용하지 마세요.",
+        "approval": "not-stated",
+        "redistribution": "permitted",
+        "preview": "permitted",
+        "policy_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-17",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "standard-cpp-logo",
+      "organization_id": "standard-cpp-logo",
+      "organization_name": "Standard C++ Foundation",
+      "name": "C++ 로고",
+      "name_en": "C++ Logo",
+      "aliases": [
+        "씨플러스플러스",
+        "시플러스플러스",
+        "CPP Logo",
+        "C++ 언어"
+      ],
+      "category": "nonprofit",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "파란 육각형 안에 흰색 C와 더하기 기호 두 개를 배치한 제러미 크래츠의 디자인입니다.",
+      "source_ids": [
+        "standard-cpp-logo-src",
+        "standard-cpp-logo-license"
+      ],
+      "source_url": "https://github.com/isocpp/logos",
+      "guideline_url": "https://isocpp.org/home/terms-of-use",
+      "assets": [],
+      "usage": {
+        "summary": "Standard C++ Foundation 상표 정책 · 표준 C++ 또는 그 초안과 관련된 제품·자료에 로고를 수정 없이 사용할 수 있습니다. 재단의 보증을 암시하거나 다른 조직의 로고에 넣지 마세요. 다른 용도와 파일 재배포는 재단에 먼저 문의하세요.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://isocpp.org/home/terms-of-use"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-17",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "blowhorn-crowhorn",
+      "organization_id": "layer5",
+      "organization_name": "Layer5, Inc.",
+      "name": "블로혼 로고",
+      "name_en": "Crowhorn",
+      "aliases": [
+        "Blowhorn",
+        "블로혼",
+        "크로혼",
+        "Blowhorn Logo"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "수탉의 머리와 확성기를 한 도형에 담았습니다. 기본형은 오른쪽에 제품명을 붙이고, 정사각형 공간에는 이름을 아래쪽으로 옮깁니다.",
+      "source_ids": [
+        "blowhorn-crowhorn-src",
+        "blowhorn-crowhorn-license"
+      ],
+      "source_url": "https://blowhorn.ai/brand/",
+      "guideline_url": "https://blowhorn.ai/legal/terms/",
+      "assets": [],
+      "usage": {
+        "summary": "Blowhorn 브랜드 약관 · 로고와 캐릭터는 Layer5의 상표입니다. 회사가 제공하는 자료는 브랜드 확인용이며 타사 제품명·로고에 넣거나 임의로 복제·재배포할 권한은 부여하지 않습니다.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://blowhorn.ai/legal/terms/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-17",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "kr-kogl-bi",
+      "organization_id": "kr-q18734051",
+      "organization_name": "한국문화정보원",
+      "name": "공공누리 BI",
+      "name_en": "Korea Open Government License",
+      "aliases": [
+        "공공누리",
+        "KOGL",
+        "공공누리 마크",
+        "공공누리 로고"
+      ],
+      "category": "public-organization",
+      "kind": "service",
+      "sectors": [
+        "culture-arts"
+      ],
+      "country": "KR",
+      "region": null,
+      "summary": "OPEN의 첫 글자 O 안에 태극을 넣었습니다. 청록색은 저작권의 가치와 공공정보의 올바른 활용을 뜻합니다.",
+      "source_ids": [
+        "kr-kogl-bi-src",
+        "kr-kogl-bi-license"
+      ],
+      "source_url": "https://www.kogl.or.kr/info/bi.do",
+      "guideline_url": "https://www.kogl.or.kr/etc/copyright.do",
+      "assets": [],
+      "usage": {
+        "summary": "공공누리 표시 방법 및 저작권정책 · 공공저작물 제공기관은 해당 저작물의 자유이용 조건과 함께 알맞은 유형의 마크를 표시합니다. 마크 자체의 일반적 재배포 허락은 확인되지 않았습니다. 다른 용도는 한국문화정보원에 먼저 문의하세요.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.kogl.or.kr/etc/copyright.do"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-17",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "kr-snyouth-symbol",
+      "organization_id": "kr-snyouth",
+      "organization_name": "성남시청소년청년재단",
+      "name": "성남시청소년청년재단 심벌마크",
+      "name_en": null,
+      "aliases": [
+        "성남시청소년청년재단 CI",
+        "성남시청소년청년재단 로고",
+        "성남청소년청년재단"
+      ],
+      "category": "public-organization",
+      "kind": "organization",
+      "sectors": [
+        "welfare"
+      ],
+      "country": "KR",
+      "region": null,
+      "summary": "청소년과 청년이 함께 자라는 모습을 행복·나눔·희망의 다리로 나타냈습니다. 주황색은 열정, 녹색은 성장, 청색은 꿈과 희망을 뜻합니다.",
+      "source_ids": [
+        "kr-snyouth-symbol-src",
+        "kr-snyouth-symbol-license"
+      ],
+      "source_url": "https://www.snyouth.or.kr/fmcs/268",
+      "guideline_url": "https://www.kogl.or.kr/info/licenseType4.do",
+      "assets": [],
+      "usage": {
+        "summary": "공공누리 제4유형 · 출처를 표시하고 비상업적 목적으로 원본 그대로만 사용하세요. 상업적 이용이나 변경은 별도로 허락받아야 합니다. 단색과 음화로 표시할 때는 재단의 색상 규정도 확인하세요.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.kogl.or.kr/info/licenseType4.do"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-17",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "wm-wikipedia-logo",
+      "organization_id": "wikimedia-foundation",
+      "organization_name": "Wikimedia Foundation",
+      "name": "위키백과 로고",
+      "name_en": "Wikipedia",
+      "aliases": [
+        "위키백과",
+        "위키피디아",
+        "Wikipedia Puzzle Globe"
+      ],
+      "category": "nonprofit",
+      "kind": "service",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "여러 언어의 글자가 적힌 퍼즐 조각이 구를 이루고 있습니다. 꼭대기에는 아직 채워지지 않은 자리가 남아 있습니다.",
+      "source_ids": [
+        "wm-wikipedia-logo-src",
+        "wm-wikipedia-logo-license",
+        "wm-wikipedia-logo-ref1",
+        "wm-wikipedia-logo-ref2"
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wikipedia-logo-v2.svg",
+      "guideline_url": "https://foundation.wikimedia.org/wiki/Trademark_policy",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY-SA 3.0 및 위키미디어 상표 정책 · 저작자·출처·라이선스와 변경 여부를 밝히고 변형물은 같은 조건으로 공유하세요. 상표 규정은 별도입니다. 해당 사이트로 연결할 때는 크기만 조절하고 재단의 후원이나 제휴를 암시하지 마세요. 다른 용도는 정책의 허가 범위를 확인하세요.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://foundation.wikimedia.org/wiki/Trademark_policy"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-17",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "wm-commons-logo",
+      "organization_id": "wikimedia-foundation",
+      "organization_name": "Wikimedia Foundation",
+      "name": "위키미디어 공용 로고",
+      "name_en": "Wikimedia Commons",
+      "aliases": [
+        "위키미디어 공용",
+        "위키공용",
+        "커먼즈",
+        "Commons Logo"
+      ],
+      "category": "nonprofit",
+      "kind": "service",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "여러 개의 파란 화살표가 가운데의 붉은 원을 향합니다. 이를 감싸는 굵은 화살표 하나는 위쪽을 가리킵니다.",
+      "source_ids": [
+        "wm-commons-logo-src",
+        "wm-commons-logo-license",
+        "wm-commons-logo-ref1",
+        "wm-commons-logo-ref2"
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File:Commons-logo.svg",
+      "guideline_url": "https://foundation.wikimedia.org/wiki/Trademark_policy",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY-SA 3.0 및 위키미디어 상표 정책 · 저작자·출처·라이선스와 변경 여부를 밝히고 변형물은 같은 조건으로 공유하세요. 상표 규정은 별도입니다. 해당 사이트로 연결할 때는 크기만 조절하고 재단의 후원이나 제휴를 암시하지 마세요. 다른 용도는 정책의 허가 범위를 확인하세요.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://foundation.wikimedia.org/wiki/Trademark_policy"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-17",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "wm-wikisource-logo",
+      "organization_id": "wikimedia-foundation",
+      "organization_name": "Wikimedia Foundation",
+      "name": "위키문헌 로고",
+      "name_en": "Wikisource",
+      "aliases": [
+        "위키문헌",
+        "위키소스",
+        "위키 문헌"
+      ],
+      "category": "nonprofit",
+      "kind": "service",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "둥근 테두리 안에 빙산을 그렸습니다. 수면 아래로 이어지는 얼음과 바다를 여러 단계의 파란색으로 구분했습니다.",
+      "source_ids": [
+        "wm-wikisource-logo-src",
+        "wm-wikisource-logo-license",
+        "wm-wikisource-logo-ref1",
+        "wm-wikisource-logo-ref2"
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wikisource-logo.svg",
+      "guideline_url": "https://foundation.wikimedia.org/wiki/Trademark_policy",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY-SA 3.0 및 위키미디어 상표 정책 · 저작자·출처·라이선스와 변경 여부를 밝히고 변형물은 같은 조건으로 공유하세요. 상표 규정은 별도입니다. 해당 사이트로 연결할 때는 크기만 조절하고 재단의 후원이나 제휴를 암시하지 마세요. 다른 용도는 정책의 허가 범위를 확인하세요.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://foundation.wikimedia.org/wiki/Trademark_policy"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-17",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "wm-wikiversity-logo",
+      "organization_id": "wikimedia-foundation",
+      "organization_name": "Wikimedia Foundation",
+      "name": "위키배움터 로고",
+      "name_en": "Wikiversity",
+      "aliases": [
+        "위키배움터",
+        "위키버시티",
+        "위키 배움터"
+      ],
+      "category": "nonprofit",
+      "kind": "service",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "기둥 네 개 위로 반구형 지붕을 올렸습니다. 지붕에는 지구본처럼 가로선과 세로선이 교차합니다.",
+      "source_ids": [
+        "wm-wikiversity-logo-src",
+        "wm-wikiversity-logo-license",
+        "wm-wikiversity-logo-ref1",
+        "wm-wikiversity-logo-ref2"
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wikiversity_logo_2017.svg",
+      "guideline_url": "https://foundation.wikimedia.org/wiki/Trademark_policy",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY-SA 3.0 및 위키미디어 상표 정책 · 저작자·출처·라이선스와 변경 여부를 밝히고 변형물은 같은 조건으로 공유하세요. 상표 규정은 별도입니다. 해당 사이트로 연결할 때는 크기만 조절하고 재단의 후원이나 제휴를 암시하지 마세요. 다른 용도는 정책의 허가 범위를 확인하세요.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://foundation.wikimedia.org/wiki/Trademark_policy"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-17",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "wm-wikifunctions-logo",
+      "organization_id": "wikimedia-foundation",
+      "organization_name": "Wikimedia Foundation",
+      "name": "위키함수 로고",
+      "name_en": "Wikifunctions",
+      "aliases": [
+        "위키함수",
+        "위키펑션즈",
+        "위키 함수"
+      ],
+      "category": "nonprofit",
+      "kind": "service",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "파란 W 위에 초록색 람다를 포갰습니다. 두 글자를 감싼 원은 위쪽의 붉은 호와 아래쪽의 파란 호로 이루어집니다.",
+      "source_ids": [
+        "wm-wikifunctions-logo-src",
+        "wm-wikifunctions-logo-license",
+        "wm-wikifunctions-logo-ref1",
+        "wm-wikifunctions-logo-ref2"
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wikifunctions-logo.svg",
+      "guideline_url": "https://foundation.wikimedia.org/wiki/Trademark_policy",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY-SA 4.0 및 위키미디어 상표 정책 · 저작자·출처·라이선스와 변경 여부를 밝히고 변형물은 같은 조건으로 공유하세요. 상표 규정은 별도입니다. 해당 사이트로 연결할 때는 크기만 조절하고 재단의 후원이나 제휴를 암시하지 마세요. 다른 용도는 정책의 허가 범위를 확인하세요.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://foundation.wikimedia.org/wiki/Trademark_policy"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-17",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "wm-mediawiki-logo",
+      "organization_id": "wikimedia-foundation",
+      "organization_name": "Wikimedia Foundation",
+      "name": "미디어위키 로고",
+      "name_en": "MediaWiki",
+      "aliases": [
+        "미디어위키",
+        "미디어 위키",
+        "MediaWiki Icon"
+      ],
+      "category": "nonprofit",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "노란색에서 빨강과 보라색으로 이어지는 꽃잎이 둥글게 겹칩니다. 이 아이콘은 공식 가이드에서 25~100픽셀에 권장하는 꽃잎 24장 버전입니다.",
+      "source_ids": [
+        "wm-mediawiki-logo-src",
+        "wm-mediawiki-logo-license",
+        "wm-mediawiki-logo-ref1",
+        "wm-mediawiki-logo-ref2",
+        "wm-mediawiki-logo-ref3"
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File:MediaWiki-2020-icon.svg",
+      "guideline_url": "https://foundation.wikimedia.org/wiki/Trademark_policy",
+      "assets": [],
+      "usage": {
+        "summary": "CC BY-SA 4.0 및 위키미디어 상표 정책 · 저작자·출처·라이선스와 변경 여부를 밝히고 변형물은 같은 조건으로 공유하세요. 상표 규정은 별도입니다. 해당 사이트로 연결할 때는 크기만 조절하고 재단의 후원이나 제휴를 암시하지 마세요. 다른 용도는 정책의 허가 범위를 확인하세요.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://foundation.wikimedia.org/wiki/Trademark_policy"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-17",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-creative-commons",
+      "organization_id": "oss-creative-commons",
+      "organization_name": "Creative Commons",
+      "name": "크리에이티브 커먼즈",
+      "name_en": "Creative Commons",
+      "aliases": [
+        "크리에이티브커먼즈",
+        "Creative Commons Logo",
+        "CC 단체 로고"
+      ],
+      "category": "nonprofit",
+      "kind": "organization",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "둥근 테두리 안에 두 개의 C를 넣고 오른쪽에 단체 이름을 두 줄로 쓴 로고입니다. 저작물의 이용 조건을 나타내는 CC 라이선스 버튼과 쓰임이 다릅니다.",
+      "source_ids": [
+        "oss-creative-commons-src",
+        "oss-creative-commons-license"
+      ],
+      "source_url": "https://creativecommons.org/mission/downloads/",
+      "guideline_url": "https://creativecommons.org/policies/",
+      "assets": [
+        {
+          "id": "oss-creative-commons-png",
+          "label": "크리에이티브 커먼즈 PNG",
+          "form": "emblem",
+          "listed_formats": [
+            "PNG"
+          ],
+          "verified_format": "PNG",
+          "size_bytes": 32095,
+          "sha256": "67c8d421565852c21c1ad29db660f1400c874c895ef2b17915ca6e6241350349",
+          "download_url": "https://mirrors.creativecommons.org/presskit/logos/cc.logo.large.png",
+          "access": "public",
+          "source_id": "oss-creative-commons-src",
+          "file_verification": "file-verified"
+        }
+      ],
+      "usage": {
+        "summary": "Creative Commons 상표 정책 · 단체 자체를 소개할 때 원형으로 사용할 수 있습니다. 후원이나 제휴를 암시해서는 안 됩니다. 로고와 배경의 명암비가 3 대 1 이상인 색상 조정 외에는 변형할 수 없습니다. 상품화나 별도 브랜드 사용은 사전 허락을 받으세요. 이 로고에는 CC 콘텐츠 라이선스가 적용되지 않습니다.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "conditional",
+        "policy_url": "https://creativecommons.org/policies/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-17",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-semantic-web-cube",
+      "organization_id": "oss-semantic-web-cube",
+      "organization_name": "W3C",
+      "name": "시맨틱 웹 큐브",
+      "name_en": "Semantic Web Cube",
+      "aliases": [
+        "W3C 시맨틱 웹",
+        "Semantic Web Logo",
+        "시맨틱웹 큐브",
+        "SW Cube"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "윗면이 살짝 들린 초록색 큐브 아래로 주황색과 자홍색 면이 맞닿아 있습니다. W3C 글자 없이 큐브만 있는 버전의 원본 SVG를 연결합니다.",
+      "source_ids": [
+        "oss-semantic-web-cube-src",
+        "oss-semantic-web-cube-license",
+        "oss-semantic-web-cube-ref1"
+      ],
+      "source_url": "https://www.w3.org/2007/10/sw-logos.html",
+      "guideline_url": "https://www.w3.org/2007/10/sw-logos.html#LogoWithoutW3C",
+      "assets": [
+        {
+          "id": "oss-semantic-web-cube-svg",
+          "label": "시맨틱 웹 큐브 SVG",
+          "form": "emblem",
+          "listed_formats": [
+            "SVG"
+          ],
+          "verified_format": "SVG",
+          "size_bytes": 1838,
+          "sha256": "9ef83ab53d5579a0c1a4540bcd6093e19e389bf9d6781241092522fa23962d5b",
+          "download_url": "https://www.w3.org/Icons/SW/sw-cube-v.svg",
+          "access": "public",
+          "source_id": "oss-semantic-web-cube-src",
+          "file_verification": "file-verified"
+        }
+      ],
+      "usage": {
+        "summary": "W3C 문서 라이선스 및 로고 사용 조건 · 큐브 단독형은 상업적 이용과 복사가 가능합니다. 원문 주소와 저작권 고지, 해당하는 상태 표시를 보존하세요. 웹에서는 원본 SVG 메타데이터 유지, 대체 텍스트 “W3C Semantic Web Logo” 표기, http://www.w3.org/2001/sw/ 링크 중 하나가 필요합니다. 크기 변경 외에 큐브 모양을 바꾸지 마세요. W3C 글자가 붙은 버전은 영리 이용 시 별도 허가가 필요합니다.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://www.w3.org/2007/10/sw-logos.html#LogoWithoutW3C"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-17",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-kde-community",
+      "organization_id": "oss-kde-community",
+      "organization_name": "KDE e.V.",
+      "name": "KDE 커뮤니티",
+      "name_en": "KDE",
+      "aliases": [
+        "KDE Logo",
+        "케이디이",
+        "K Desktop Environment"
+      ],
+      "category": "nonprofit",
+      "kind": "organization",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "푸른색 모서리가 둥근 정사각형에 흰색 K와 톱니바퀴를 겹친 공식 로고입니다. KDE가 만든 개별 프로그램에는 각 프로젝트의 로고가 따로 있습니다.",
+      "source_ids": [
+        "oss-kde-community-src",
+        "oss-kde-community-license",
+        "oss-kde-community-ref1"
+      ],
+      "source_url": "https://kde.org/stuff/clipart/",
+      "guideline_url": "https://kde.org/stuff/clipart/",
+      "assets": [
+        {
+          "id": "oss-kde-community-png",
+          "label": "KDE 커뮤니티 PNG",
+          "form": "emblem",
+          "listed_formats": [
+            "PNG"
+          ],
+          "verified_format": "PNG",
+          "size_bytes": 127374,
+          "sha256": "a50cfc567c661ede35196ebfbe24db92dfe1d132defe39e9e61366662cd414d5",
+          "download_url": "https://kde.org/stuff/clipart/logo/kde-logo-white-blue-rounded-3000x3000.png",
+          "access": "public",
+          "source_id": "oss-kde-community-src",
+          "file_verification": "file-verified"
+        }
+      ],
+      "usage": {
+        "summary": "KDE 로고 이용 지침 · KDE 자체를 가리킬 때 사용할 수 있습니다. 다른 프로젝트의 표지로 쓰지 마세요. 파일을 복제할 때는 LGPL을 따라야 하며 판매나 브랜드 사용에는 별도 상표 조건이 적용됩니다. 공식 배포처 원본으로 연결합니다.",
+        "approval": "conditional",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://kde.org/stuff/clipart/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-17",
         "source_scope": "page"
       },
       "related_fonts": []

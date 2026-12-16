@@ -1466,6 +1466,343 @@
    "image": null,
    "files": [],
    "kind": "mascot"
+  },
+  {
+   "id": "mc-fedora-panda",
+   "organization": "Fedora Project",
+   "name": "페도라 판다",
+   "name_en": "Fedora Panda",
+   "aliases": [
+    "Fedora Panda Mascot",
+    "페도라 팬더"
+   ],
+   "group": "business/tech",
+   "country": null,
+   "region": null,
+   "summary": "페도라 디자인 팀이 소개한 커뮤니티 캐릭터입니다. 배에 그린 표식이 눈과 귀의 색에 맞춰 초록색, 노란색, 빨간색으로 바뀝니다.",
+   "page": "https://communityblog.fedoraproject.org/fedora-character-artwork-revamp/",
+   "image": {
+    "mode": "image",
+    "bg": null,
+    "ink": null,
+    "source": "official-page-image",
+    "source_url": "https://fedoracom.wpenginepowered.com/wp-content/uploads/2021/05/panda-ref1-1024x724.png",
+    "page_url": "https://communityblog.fedoraproject.org/fedora-character-artwork-revamp/",
+    "license": "CC BY 4.0",
+    "author": "Lauryn Dake · Fedora Design",
+    "fetched_at": "2026-12-17",
+    "tone": "normal",
+    "file": "/mascots/thumbs/mc-fedora-panda.png",
+    "sha256": "181110e2914c570c9d975585e5992d345cac6a13edd3b3f92f69b00f85a971f1",
+    "bytes": 182408
+   },
+   "files": [
+    [
+     "https://fedoracom.wpenginepowered.com/wp-content/uploads/2021/05/panda-ref1-1024x724.png",
+     "PNG"
+    ]
+   ],
+   "kind": "mascot"
+  },
+  {
+   "id": "mc-fedora-badger",
+   "organization": "Fedora Project",
+   "name": "페도라 배저",
+   "name_en": "Badger",
+   "aliases": [
+    "Fedora Badger",
+    "페도라 오소리"
+   ],
+   "group": "business/tech",
+   "country": null,
+   "region": null,
+   "summary": "페도라 디자인 팀이 소개한 커뮤니티 캐릭터입니다. 커다란 꼬리가 등 뒤로 부풀어 오른 오소리입니다. 날카로운 모양의 선글라스와 빨간 어깨띠가 특징입니다.",
+   "page": "https://communityblog.fedoraproject.org/fedora-character-artwork-revamp/",
+   "image": {
+    "mode": "image",
+    "bg": null,
+    "ink": null,
+    "source": "official-page-image",
+    "source_url": "https://fedoracom.wpenginepowered.com/wp-content/uploads/2021/05/badger-ref1-1024x724.png",
+    "page_url": "https://communityblog.fedoraproject.org/fedora-character-artwork-revamp/",
+    "license": "CC BY 4.0",
+    "author": "Lauryn Dake · Fedora Design",
+    "fetched_at": "2026-12-17",
+    "tone": "normal",
+    "file": "/mascots/thumbs/mc-fedora-badger.png",
+    "sha256": "c2ea81c48597bdc58e4a89dbe6d3b133950c447ebb05bb8924fbd06143384272",
+    "bytes": 97025
+   },
+   "files": [
+    [
+     "https://fedoracom.wpenginepowered.com/wp-content/uploads/2021/05/badger-ref1-1024x724.png",
+     "PNG"
+    ]
+   ],
+   "kind": "mascot"
+  },
+  {
+   "id": "mc-fedora-beefy-miracle",
+   "organization": "Fedora Project",
+   "name": "비피 미라클",
+   "name_en": "Beefy Miracle",
+   "aliases": [
+    "Fedora Beefy Miracle",
+    "페도라 핫도그",
+    "비피미라클"
+   ],
+   "group": "business/tech",
+   "country": null,
+   "region": null,
+   "summary": "페도라 디자인 팀이 소개한 커뮤니티 캐릭터입니다. 겨자를 지그재그로 두른 핫도그가 흰 장갑을 끼고 손을 흔듭니다. 디자인 자료에서 앞모습과 뒷모습을 함께 볼 수 있습니다.",
+   "page": "https://communityblog.fedoraproject.org/fedora-character-artwork-revamp/",
+   "image": {
+    "mode": "image",
+    "bg": null,
+    "ink": null,
+    "source": "official-page-image",
+    "source_url": "https://fedoracom.wpenginepowered.com/wp-content/uploads/2021/05/beefy-ref1-1024x724.png",
+    "page_url": "https://communityblog.fedoraproject.org/fedora-character-artwork-revamp/",
+    "license": "CC BY 4.0",
+    "author": "Lauryn Dake · Fedora Design",
+    "fetched_at": "2026-12-17",
+    "tone": "normal",
+    "file": "/mascots/thumbs/mc-fedora-beefy-miracle.png",
+    "sha256": "dd01c1a5e8448ccbbeb50aca20edf4223340b7c7d892e50a80ac180414978e8e",
+    "bytes": 119261
+   },
+   "files": [
+    [
+     "https://fedoracom.wpenginepowered.com/wp-content/uploads/2021/05/beefy-ref1-1024x724.png",
+     "PNG"
+    ]
+   ],
+   "kind": "mascot"
+  },
+  {
+   "id": "mc-major-blowhorn",
+   "organization": "Layer5, Inc.",
+   "name": "블로혼 소령",
+   "name_en": "Major Blowhorn",
+   "aliases": [
+    "메이저 블로혼",
+    "블로혼 마스코트",
+    "Blowhorn Mascot"
+   ],
+   "group": "business/tech",
+   "country": null,
+   "region": null,
+   "summary": "블로혼의 마스코트로 챙이 넓은 모자를 쓰고 금색 확성기를 든 청록색 수탉입니다.",
+   "page": "https://blowhorn.ai/major/",
+   "image": null,
+   "files": [],
+   "kind": "mascot"
+  },
+  {
+   "id": "mc-github-mona-ducky",
+   "organization": "GitHub",
+   "name": "모나와 더키",
+   "name_en": "Mona and Ducky",
+   "aliases": [
+    "모나",
+    "더키",
+    "Mona",
+    "Ducky",
+    "Octocat",
+    "옥토캣",
+    "깃허브 캐릭터"
+   ],
+   "group": "business/tech",
+   "country": null,
+   "region": null,
+   "summary": "모나는 고양이와 문어를 닮은 옥토캣입니다. 고무 오리 더키는 개발자가 코드를 말로 설명하며 오류를 찾는 디버깅 방법에서 왔습니다.",
+   "page": "https://brand.github.com/graphic-elements/mascots",
+   "image": null,
+   "files": [],
+   "kind": "mascot"
+  },
+  {
+   "id": "mc-pknu-baekyongee-ppugongee",
+   "organization": "국립부경대학교",
+   "name": "백경이와 뿌공이",
+   "name_en": "Baekyongee and Ppugongee",
+   "aliases": [
+    "백경이",
+    "뿌공이",
+    "부경대 마스코트",
+    "부경대 캐릭터",
+    "Baekyongee",
+    "Ppugongee"
+   ],
+   "group": "education/university",
+   "country": "KR",
+   "region": null,
+   "summary": "백경이는 국립부경대학교의 상징 동물인 향유고래를, 뿌공이는 부산의 갈매기를 본뜬 캐릭터입니다. 둘은 대학이 연 2021년 전국 캐릭터 공모전에서 대상을 받았습니다.",
+   "page": "https://www.pknu.ac.kr/main/124",
+   "image": null,
+   "files": [],
+   "kind": "mascot"
+  },
+  {
+   "id": "mc-hallym-haram-hari",
+   "organization": "한림대학교",
+   "name": "하람과 하리",
+   "name_en": null,
+   "aliases": [
+    "하람",
+    "하리",
+    "한림대 캐릭터",
+    "한림대 마스코트"
+   ],
+   "group": "education/university",
+   "country": "KR",
+   "region": null,
+   "summary": "봉의산의 장난꾸러기 봉황 하람과 단짝 하리입니다. 넓은 세상을 여행한 두 친구가 강의실을 들여다본 뒤 한림대에서 배움을 시작합니다.",
+   "page": "https://www.hallym.ac.kr/hallym/8820/subview.do",
+   "image": null,
+   "files": [],
+   "kind": "mascot"
+  },
+  {
+   "id": "mc-snyouth-monya-mori",
+   "organization": "성남시청소년청년재단",
+   "name": "모냐와 모리",
+   "name_en": "MONYA and MORI",
+   "aliases": [
+    "모냐",
+    "모리",
+    "MONYA",
+    "MORI",
+    "성남시청소년청년재단 캐릭터"
+   ],
+   "group": "public/institution",
+   "country": "KR",
+   "region": null,
+   "summary": "청소년들의 이야기에서 태어난 모냐는 친구의 고민을 들어 주고 모냐동산에 심습니다. 작은 친구 모리는 그 고민을 삼켜 향기로운 꽃을 피웁니다.",
+   "page": "https://www.snyouth.or.kr/fmcs/857",
+   "image": null,
+   "files": [],
+   "kind": "mascot"
+  },
+  {
+   "id": "mc-kaif-wonsan-jiwon",
+   "organization": "한국원자력산업협회",
+   "name": "원산이와 지원이",
+   "name_en": null,
+   "aliases": [
+    "원산이",
+    "지원이",
+    "한국원자력산업협회 캐릭터",
+    "KAIF 마스코트"
+   ],
+   "group": "public/institution",
+   "country": "KR",
+   "region": null,
+   "summary": "원산이는 원자력산업 소식을 챙기며 사람들의 고민을 듣습니다. 머리 위에 새싹이 돋은 지원이는 호기심이 많아 이곳저곳 돌아다닙니다.",
+   "page": "https://www.kaif.or.kr/ko/?c=239",
+   "image": null,
+   "files": [],
+   "kind": "mascot"
+  },
+  {
+   "id": "mc-kogl-gongmaru",
+   "organization": "한국문화정보원",
+   "name": "공마루·공누리·공나래",
+   "name_en": null,
+   "aliases": [
+    "공마루",
+    "공누리",
+    "공나래",
+    "공공누리 캐릭터",
+    "KOGL 마스코트"
+   ],
+   "group": "public/institution",
+   "country": "KR",
+   "region": null,
+   "summary": "공공누리 알리미 공마루는 머리 위에 태극을, 가슴에는 OPEN 마크를 달고 있습니다. 공누리와 공나래는 각각 함께 누리는 세상과 활짝 편 날개를 뜻합니다.",
+   "page": "https://www.kogl.or.kr/info/character.do",
+   "image": null,
+   "files": [],
+   "kind": "mascot"
+  },
+  {
+   "id": "mc-saemaul-maru-saeromi",
+   "organization": "새마을운동중앙회",
+   "name": "마루와 새롬이",
+   "name_en": null,
+   "aliases": [
+    "마루",
+    "새롬이",
+    "새마을운동 마루",
+    "새마을운동 새롬이",
+    "새마을운동중앙회 캐릭터"
+   ],
+   "group": "public/institution",
+   "country": "KR",
+   "region": null,
+   "summary": "새마을운동중앙회의 소셜미디어 캐릭터입니다. 말에서 따온 마루는 앞장서서 친구들을 이끌고, 새를 닮은 새롬이는 재치가 넘치지만 걱정도 많습니다.",
+   "page": "https://www.kogl.or.kr/recommend/recommendDivView.do?division=img&recommendIdx=142544",
+   "image": null,
+   "files": [],
+   "kind": "mascot"
+  },
+  {
+   "id": "mc-kada-tonton",
+   "organization": "한국도핑방지위원회",
+   "name": "톤톤",
+   "name_en": "TonTon",
+   "aliases": [
+    "한국도핑방지위원회 마스코트",
+    "KADA 톤톤",
+    "KADA TonTon"
+   ],
+   "group": "public/institution",
+   "country": "KR",
+   "region": null,
+   "summary": "한국도핑방지위원회가 선수들에게 도핑 예방을 알릴 때 함께하는 마스코트입니다. 동계체전에서는 퀴즈를 푼 선수들이 톤톤 인형 뽑기에 참여했습니다.",
+   "page": "https://www.kada-ad.or.kr/boardView?board_kind=notice&board_seq=2828&where=alm%2Falm_kada_notice_view",
+   "image": null,
+   "files": [],
+   "kind": "mascot"
+  },
+  {
+   "id": "mc-gimpo-mom",
+   "organization": "김포시",
+   "name": "김포 맘(mom)에 쏙!",
+   "name_en": "Gimpo Mom",
+   "aliases": [
+    "김포맘에쏙",
+    "김포 맘에 쏙",
+    "김포시 인구정책 캐릭터",
+    "김포 재두루미"
+   ],
+   "group": "local/city",
+   "country": "KR",
+   "region": "경기도",
+   "summary": "김포의 철새인 재두루미가 날개로 아이들을 감싸 안고 있습니다. 아기를 안겨 주는 황새 이야기에 김포시의 인구정책이 시민들의 마음에 들기를 바라는 뜻을 담았습니다.",
+   "page": "https://www.gimpo.go.kr/portal/contents.do?key=1236",
+   "image": {
+    "mode": "image",
+    "bg": null,
+    "ink": null,
+    "source": "official-page-image",
+    "source_url": "https://www.gimpo.go.kr/site/portal/images/contents/cts1236_img1.jpg",
+    "page_url": "https://www.gimpo.go.kr/portal/contents.do?key=1236",
+    "license": "공공누리 제3유형 및 김포시 이용 조건",
+    "author": "김포시청 · 김포시 인구정책 캐릭터 김포 맘(mom)에 쏙!",
+    "fetched_at": "2026-12-17",
+    "tone": "normal",
+    "file": "/mascots/thumbs/mc-gimpo-mom.jpg",
+    "sha256": "365588fd8887d64c0bd05615d4cf584fc40fc7ceb3bedfc812a52a11ddea9980",
+    "bytes": 54619
+   },
+   "files": [
+    [
+     "https://www.gimpo.go.kr/site/portal/download/cts1236_file.zip",
+     "ZIP"
+    ]
+   ],
+   "kind": "mascot"
   }
  ]
 }
