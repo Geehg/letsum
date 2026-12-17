@@ -125,19 +125,7 @@ test('English and multilingual rails remain independent and suppress searches an
   }
 });
 
-const rollout=Date.parse('2026-12-25T00:00:00+09:00');
-test('until the announced date DNT still requires a previous local selection',async t=>{
-  t.mock.method(Date,'now',()=>rollout-1);
-  for(const options of [{},{storageBlocked:true,allowNonPersonalized:true}]) {
-    const h=await harness({navigator:{doNotTrack:'1'},...options});
-    assert.equal(h.requests,0);assert.equal(h.scripts.length,0);
-  }
-  const h=await harness({navigator:{doNotTrack:'1'},allowNonPersonalized:true});
-  h.notify(h.rail);assert.equal(h.scripts[0].npaAtLoad,1);
-});
-
-test('from midnight KST DNT requests NPA automatically, even with no local storage',async t=>{
-  t.mock.method(Date,'now',()=>rollout);
+test('DNT requests NPA immediately without a local preference or storage access',async()=>{
   for(const options of [{navigator:{doNotTrack:'1'}},{windowDNT:'1'},
       {navigator:{doNotTrack:'1'},storageBlocked:true},{navigator:{doNotTrack:'1'},allowNonPersonalized:true}]) {
     const h=await harness(options);
@@ -147,14 +135,16 @@ test('from midnight KST DNT requests NPA automatically, even with no local stora
     assert.equal(h.window.adsbygoogle.length,2);assert.equal(h.window.adsbygoogle.requestNonPersonalizedAds,1);
     assert.equal(h.scripts.length,1);
   }
+});
+
+test('DNT off keeps the existing default and optional local NPA preference',async()=>{
   const plain=await harness({navigator:{doNotTrack:'0'}});
   plain.notify(plain.rail);assert.equal(plain.window.adsbygoogle.requestNonPersonalizedAds,undefined);
   const manual=await harness({allowNonPersonalized:true});
   manual.notify(manual.rail);assert.equal(manual.scripts[0].npaAtLoad,1);
 });
 
-test('DNT does not override GPC, CMP or site gates, including delayed ad requests',async t=>{
-  t.mock.method(Date,'now',()=>rollout+1);
+test('DNT does not override GPC, CMP or site gates, including delayed ad requests',async()=>{
   for(const allowNonPersonalized of [false,true]){
     const h=await harness({navigator:{doNotTrack:'1',globalPrivacyControl:true},allowNonPersonalized});
     assert.equal(h.requests,0);assert.equal(h.scripts.length,0);

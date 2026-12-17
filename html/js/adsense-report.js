@@ -1,5 +1,5 @@
 // Read-only AdSense reporting. No access tokens or financial reports are persisted.
-import {PUBLISHER, copyDefaults} from './ad-settings.js?v=23f218f02a';
+import {PUBLISHER, copyDefaults} from './ad-settings.js?v=cd15372dea';
 export const SCOPE='https://www.googleapis.com/auth/adsense.readonly';
 export const ACCOUNT='accounts/'+PUBLISHER.replace(/^ca-/,'');
 export const CLIENT=PUBLISHER;

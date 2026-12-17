@@ -1,5 +1,5 @@
 // Operational review rules, not a statistical significance test or an ad experiment.
-import {aggregate, positionMap, todayIn, shiftDay} from './adsense-report.js?v=a2eb1d008c';
+import {aggregate, positionMap, todayIn, shiftDay} from './adsense-report.js?v=3508465b31';
 
 export const OBSERVATION = Object.freeze({
   start:'2026-12-06', end:'2026-12-19', timeZone:'Asia/Seoul',

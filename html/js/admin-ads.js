@@ -1,5 +1,5 @@
-import {mountReports} from './admin-ad-reports.js?v=0cb425cd85';
-import {PUBLISHER, GROUPS, LISTING_GROUPS, LABELS, SIZES, copyDefaults, normalize, servingReason, eligible, sideMinWidth, dimensions, CONTENT_WIDTH, sideSettings, sideContentWidth, sideContentLeft, readAdPreference, adPrivacy, sendsDNT, DNT_NPA_FROM, AD_PREFERENCE_KEY} from './ad-settings.js?v=23f218f02a';
+import {mountReports} from './admin-ad-reports.js?v=f0ed1768e9';
+import {PUBLISHER, GROUPS, LISTING_GROUPS, LABELS, SIZES, copyDefaults, normalize, servingReason, eligible, sideMinWidth, dimensions, CONTENT_WIDTH, sideSettings, sideContentWidth, sideContentLeft, readAdPreference, adPrivacy, sendsDNT, AD_PREFERENCE_KEY} from './ad-settings.js?v=cd15372dea';
 
 import {FEED_KEYS,FEED_UNITS,feedDefaults,normalizeFeed} from './feed-settings.js?v=20d58d1bf3';
 function withFeed({feed,...config},fallback=feedDefaults()){
@@ -33,8 +33,8 @@ export async function mount(root, call) {
     </details>
     <details class="aa-card"><summary>이 브라우저의 광고 표시 조건</summary>
       <p id="aaBrowserStatus" class="aa-hint" role="status"></p>
-      <p class="note" id="aaDntPolicy"></p>
-      <label class="aa-check"><input id="aaLocalAdConsent" type="checkbox"><span id="aaLocalAdLabel"></span></label>
+      <p class="note">DNT가 켜진 브라우저에서는 별도 선택 없이 비개인화 광고만 요청합니다.</p>
+      <label class="aa-check"><input id="aaLocalAdConsent" type="checkbox"><span>DNT가 꺼져 있어도 이 브라우저에서 비개인화 광고만 요청</span></label>
       <p class="note">이 선택은 이 브라우저의 렛섬에만 저장됩니다. 해제하거나 사이트 데이터를 지우면 기본 설정으로 돌아갑니다. 변경 후 공개 페이지를 새로고침하세요.</p>
       <p class="note">GPC가 켜지면 광고를 요청하지 않습니다. Google 동의 절차는 유지되며, 비개인화 광고도 횟수 제한과 집계에 쿠키를 사용할 수 있습니다. DNT 또는 GPC가 켜지면 렛섬 광고 진단 기록을 보내지 않습니다.</p>
     </details>
@@ -81,11 +81,6 @@ export async function mount(root, call) {
   function browserStatus() {
     consent.checked=readAdPreference(window);
     const p=adPrivacy(navigator,consent.checked,window);
-    const active=Date.now()>=DNT_NPA_FROM;
-    $('#aaDntPolicy').textContent=active
-      ?'DNT가 켜진 브라우저에서는 별도 선택 없이 비개인화 광고만 요청합니다.'
-      :'2026년 12월 25일 0시(한국 시간)부터 DNT가 켜진 모든 브라우저에서 비개인화 광고를 자동 요청합니다. 그전에는 아래에서 선택한 브라우저에서만 DNT 중지를 해제합니다.';
-    $('#aaLocalAdLabel').textContent=active?'DNT가 꺼져 있어도 이 브라우저에서 비개인화 광고만 요청':'이 브라우저에서 비개인화 광고만 요청';
     $('#aaBrowserStatus').textContent=`페이지 표시 폭 ${document.documentElement.clientWidth}px · DNT ${sendsDNT(navigator,window)?'켜짐':'없음'} · GPC ${navigator.globalPrivacyControl?'켜짐':'없음'} · ${p.reason}`;
   }
   consent.addEventListener('change',()=>{

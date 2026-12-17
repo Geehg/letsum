@@ -1,6 +1,6 @@
 import {publicQuery,watchUnit} from './ad-delivery.js?v=2';
 import {FEED_UNITS,FEED_LAYOUT,normalizeFeed} from './feed-settings.js?v=1';
-import {servingReason,adPrivacy,readAdPreference} from './ad-settings.js?v=23f218f02a';
+import {servingReason,adPrivacy,readAdPreference} from './ad-settings.js?v=cd15372dea';
 export function feedRoute(key,location){
   const path=FEED_UNITS[key]?.path;
   if(!path||![path,path+'index.html'].includes(location.pathname))return false;

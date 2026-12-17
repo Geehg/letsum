@@ -108,15 +108,12 @@ export function readAdPreference(browser) {
   try { return browser?.localStorage?.getItem(AD_PREFERENCE_KEY)==='allowed'; }
   catch (_) { return false; }
 }
-// Seven-day notice on /privacy.html. Independent of the site-wide consent and serving gates.
-export const DNT_NPA_FROM = Date.parse('2026-12-25T00:00:00+09:00');
+// Compatibility for cached admin modules which compare this named import with Date.now().
+export const DNT_NPA_FROM = 0;
 export const sendsDNT = (navigator,browser) => navigator.doNotTrack==='1'||browser?.doNotTrack==='1';
 export function adPrivacy(navigator={},allowNonPersonalized=false,browser=globalThis.window) {
   if(navigator.globalPrivacyControl) return {blocked:true,reason:'GPC 신호로 광고 중지',nonPersonalized:false};
-  if(sendsDNT(navigator,browser)) {
-    if(Date.now()>=DNT_NPA_FROM) return {blocked:false,reason:'DNT에 따라 비개인화 광고 자동 요청',nonPersonalized:true};
-    if(!allowNonPersonalized) return {blocked:true,reason:'사전 공지 기간 중 DNT 신호로 광고 중지',nonPersonalized:false};
-  }
+  if(sendsDNT(navigator,browser)) return {blocked:false,reason:'DNT에 따라 비개인화 광고 자동 요청',nonPersonalized:true};
   return {blocked:false,reason:allowNonPersonalized?'이 브라우저에서 비개인화 광고만 요청':'브라우저 신호에 의한 광고 중지 없음',nonPersonalized:allowNonPersonalized};
 }
 export function sideContentWidth(c,group,width) {
