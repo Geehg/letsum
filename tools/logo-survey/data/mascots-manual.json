@@ -1803,6 +1803,83 @@
     ]
    ],
    "kind": "mascot"
+  },
+  {
+   "id": "mc-kde-katie",
+   "organization": "KDE Community",
+   "name": "KDE 케이티",
+   "name_en": "Katie",
+   "aliases": [
+    "케이티",
+    "KDE Katie",
+    "케이디이 케이티",
+    "Katie the KDE Dragon"
+   ],
+   "group": "business/tech",
+   "country": null,
+   "region": null,
+   "summary": "주황빛 후드티를 입은 연두색 용 케이티는 콘키의 이웃입니다. 머리 위로 솟은 두 뿔은 K자를 닮았고 가지가 안쪽을 향합니다. 콘키가 앞뒤를 가리지 않고 벌인 일을 수습하곤 합니다.",
+   "page": "https://community.kde.org/File:Mascot-katie-2026-noshadow.png",
+   "image": {
+    "mode": "image",
+    "bg": null,
+    "ink": null,
+    "source": "official-page-image",
+    "source_url": "https://community.kde.org/images.community/thumb/2/2e/Mascot-katie-2026-noshadow.png/434px-Mascot-katie-2026-noshadow.png?20261030021312",
+    "page_url": "https://community.kde.org/File:Mascot-katie-2026-noshadow.png",
+    "license": "CC BY-SA 4.0",
+    "author": "Tyson Tan",
+    "fetched_at": "2026-12-18",
+    "tone": "normal",
+    "file": "/mascots/thumbs/mc-kde-katie.png",
+    "sha256": "be10b4a642f9bb748074df6a31b9407c02e6070d08b883ee4feeab25de1edbc8",
+    "bytes": 102526
+   },
+   "files": [
+    [
+     "https://community.kde.org/images.community/2/2e/Mascot-katie-2026-noshadow.png",
+     "PNG"
+    ]
+   ],
+   "kind": "mascot"
+  },
+  {
+   "id": "mc-kde-kori",
+   "organization": "KDE Community",
+   "name": "KDE 코리",
+   "name_en": "Kori",
+   "aliases": [
+    "KDE Kori",
+    "케이디이 코리",
+    "Kori the KDE Dragon"
+   ],
+   "group": "business/tech",
+   "country": null,
+   "region": null,
+   "summary": "코리는 파란 목도리를 두른 민트색 용입니다. 콘키의 옆집에 살며 다른 용들을 돕느라 자기 일이 밀릴 때도 있습니다. 앞쪽으로 뻗은 연노란색 뿔과 꼬리의 짧은 가시가 특징입니다.",
+   "page": "https://community.kde.org/File:Mascot-kori-2026-noshadow.png",
+   "image": {
+    "mode": "image",
+    "bg": null,
+    "ink": null,
+    "source": "official-page-image",
+    "source_url": "https://community.kde.org/images.community/thumb/6/6b/Mascot-kori-2026-noshadow.png/394px-Mascot-kori-2026-noshadow.png?20261030021438",
+    "page_url": "https://community.kde.org/File:Mascot-kori-2026-noshadow.png",
+    "license": "CC BY-SA 4.0",
+    "author": "Tyson Tan",
+    "fetched_at": "2026-12-18",
+    "tone": "normal",
+    "file": "/mascots/thumbs/mc-kde-kori.png",
+    "sha256": "4af984adcabc98afa402ef86af68a699f7f0dbebab715606a3be7e9b7f196472",
+    "bytes": 83221
+   },
+   "files": [
+    [
+     "https://community.kde.org/images.community/6/6b/Mascot-kori-2026-noshadow.png",
+     "PNG"
+    ]
+   ],
+   "kind": "character"
   }
  ]
 }

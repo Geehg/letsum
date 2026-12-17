@@ -482,5 +482,45 @@
     "file": "GeistSerifKRVF.woff2"
    }
   ]
+ },
+ "k-oraksil": {
+  "keep_re": [
+   "/Oraksil\\.zip$"
+  ]
+ },
+ "k-jusaseon": {
+  "keep_re": [
+   "/Jusaseon\\.zip$"
+  ]
+ },
+ "k-bangulmo": {
+  "keep_re": [
+   "/Bangulmo\\.zip$"
+  ]
+ },
+ "k-kiunmo": {
+  "keep_re": [
+   "/Kiunmo\\.zip$"
+  ]
+ },
+ "k-gubeungwan": {
+  "keep_re": [
+   "/Gubeungwan\\.zip$"
+  ]
+ },
+ "k-jilju": {
+  "keep_re": [
+   "/Jilju\\.zip$"
+  ]
+ },
+ "k-mokkakgi": {
+  "keep_re": [
+   "/Mokkakgi\\.zip$"
+  ]
+ },
+ "k-semokkol": {
+  "keep_re": [
+   "/Semokkol\\.zip$"
+  ]
  }
 }

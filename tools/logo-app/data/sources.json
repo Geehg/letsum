@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "sources": [
     {
       "id": "gok-symbol",
@@ -11352,6 +11352,94 @@
       "scope": "page",
       "observation": "KDE와 K Desktop Environment 상표는 KDE e.V.가 관리합니다.",
       "note": "KDE e.V."
+    },
+    {
+      "id": "kr-saenggeo-jincheon-src",
+      "title": "진천군 상징물 · 대표브랜드",
+      "url": "https://www.jincheon.go.kr/home/sub.do?menukey=265",
+      "publisher": "진천군",
+      "language": "ko",
+      "checked_at": "2026-12-18",
+      "scope": "page",
+      "observation": "생거진천의 개발 연도와 장미 모티프, 색의 의미를 안내합니다.",
+      "note": "대표브랜드 ZIP에 진천군 BI.ai 한 파일이 있습니다."
+    },
+    {
+      "id": "kr-saenggeo-jincheon-license",
+      "title": "공공누리 · 진천군 대표브랜드 로고",
+      "url": "https://www.kogl.or.kr/recommend/recommendDivView.do?division=img&recommendIdx=139271",
+      "publisher": "한국문화정보원",
+      "language": "ko",
+      "checked_at": "2026-12-18",
+      "scope": "page",
+      "observation": "보유 기관은 충청북도 진천군이며 이 작품에 공공누리 제1유형을 명시했습니다.",
+      "note": "군청 배포 도안과 공공누리 등록 이미지를 대조했습니다."
+    },
+    {
+      "id": "kr-saenggeo-jincheon-guide",
+      "title": "공공누리 제1유형 이용 조건",
+      "url": "https://www.kogl.or.kr/info/license.do",
+      "publisher": "한국문화정보원",
+      "language": "ko",
+      "checked_at": "2026-12-18",
+      "scope": "page",
+      "observation": "출처를 밝히고 가능하면 원문에 연결해야 합니다.",
+      "note": "후원이나 특수관계로 오인할 수 있는 표시는 피하세요."
+    },
+    {
+      "id": "kr-saenggeo-jincheon-product",
+      "title": "2026년 우수농특산물 공동브랜드 사용승인 안내",
+      "url": "https://www.jincheon.go.kr/jcact/sub.do?menukey=657&mode=view&no=928782616",
+      "publisher": "진천군 농업기술센터",
+      "language": "ko",
+      "checked_at": "2026-12-18",
+      "scope": "page",
+      "observation": "군수가 품질을 인증한 농특산물에 부여하는 사용권을 안내합니다.",
+      "note": "지역 대표브랜드의 저작권 조건과 구분하세요."
+    },
+    {
+      "id": "kr-saenggeo-jincheon-rule",
+      "title": "진천군 우수농특산물 공동브랜드 사용 관리 조례 시행규칙",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=1606707",
+      "publisher": "국가법령정보센터",
+      "language": "ko",
+      "checked_at": "2026-12-18",
+      "scope": "page",
+      "observation": "제2조에서 공동브랜드 사용허가 신청 절차를 안내합니다.",
+      "note": "상품에 쓸 때는 진천군에 최신 절차를 확인하세요."
+    },
+    {
+      "id": "oss-rust-src",
+      "title": "Rust Logo · 공식 로고 파일",
+      "url": "https://github.com/rust-lang/rust-artwork/tree/main/logo",
+      "publisher": "Rust Project",
+      "language": "en",
+      "checked_at": "2026-12-18",
+      "scope": "page",
+      "observation": "기본형의 PNG와 SVG 파일, 색상별 도안을 제공합니다.",
+      "note": "기본형을 변경 없이 실었습니다."
+    },
+    {
+      "id": "oss-rust-license",
+      "title": "Rust 상표 정책과 도안 사용 조건",
+      "url": "https://rustfoundation.org/policy/rust-trademark-policy/",
+      "publisher": "Rust Foundation",
+      "language": "en",
+      "checked_at": "2026-12-18",
+      "scope": "page",
+      "observation": "재단은 로고의 저작권과 상표권을 보유하며 출판물에 무변형 로고를 쓸 수 있다고 밝힙니다.",
+      "note": "상표 사용은 도안의 저작권과 별도로 규정합니다."
+    },
+    {
+      "id": "oss-rust-ccby",
+      "title": "CC BY 4.0 이용 조건",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-18",
+      "scope": "page",
+      "observation": "저작자와 출처를 밝히고 라이선스 링크와 변경 여부를 표시하세요.",
+      "note": "상업적 공유와 변경을 허용하는 저작권 조건입니다."
     }
   ]
 }

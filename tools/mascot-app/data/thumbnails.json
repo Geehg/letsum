@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17",
+ "updated_at": "2026-12-18",
  "thumbnails": {
   "mc-q20714": {
    "mode": "image",
@@ -5805,6 +5805,36 @@
    "file": "/mascots/thumbs/mc-gimpo-mom.jpg",
    "sha256": "365588fd8887d64c0bd05615d4cf584fc40fc7ceb3bedfc812a52a11ddea9980",
    "bytes": 54619
+  },
+  "mc-kde-katie": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://community.kde.org/images.community/thumb/2/2e/Mascot-katie-2026-noshadow.png/434px-Mascot-katie-2026-noshadow.png?20261030021312",
+   "page_url": "https://community.kde.org/File:Mascot-katie-2026-noshadow.png",
+   "license": "CC BY-SA 4.0",
+   "author": "Tyson Tan",
+   "fetched_at": "2026-12-18",
+   "tone": "normal",
+   "file": "/mascots/thumbs/mc-kde-katie.png",
+   "sha256": "be10b4a642f9bb748074df6a31b9407c02e6070d08b883ee4feeab25de1edbc8",
+   "bytes": 102526
+  },
+  "mc-kde-kori": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://community.kde.org/images.community/thumb/6/6b/Mascot-kori-2026-noshadow.png/394px-Mascot-kori-2026-noshadow.png?20261030021438",
+   "page_url": "https://community.kde.org/File:Mascot-kori-2026-noshadow.png",
+   "license": "CC BY-SA 4.0",
+   "author": "Tyson Tan",
+   "fetched_at": "2026-12-18",
+   "tone": "normal",
+   "file": "/mascots/thumbs/mc-kde-kori.png",
+   "sha256": "4af984adcabc98afa402ef86af68a699f7f0dbebab715606a3be7e9b7f196472",
+   "bytes": 83221
   }
  }
 }

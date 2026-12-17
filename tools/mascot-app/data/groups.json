@@ -670,6 +670,8 @@
   "mc-kogl-gongmaru": "public/institution",
   "mc-saemaul-maru-saeromi": "public/institution",
   "mc-kada-tonton": "public/institution",
-  "mc-gimpo-mom": "local/city"
+  "mc-gimpo-mom": "local/city",
+  "mc-kde-katie": "business/tech",
+  "mc-kde-kori": "business/tech"
  }
 }

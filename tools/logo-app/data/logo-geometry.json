@@ -4018,5 +4018,15 @@
   "ratio": 1.0,
   "tone": "normal",
   "sha": "23d96e704a52c401"
+ },
+ "kr-saenggeo-jincheon.png": {
+  "ratio": 1.0748,
+  "tone": "normal",
+  "sha": "151a46056460b700"
+ },
+ "oss-rust.png": {
+  "ratio": 1.0,
+  "tone": "normal",
+  "sha": "8cdc4b755c58d905"
  }
 }

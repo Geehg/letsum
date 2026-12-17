@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "version": "0.1.0",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "scope_note": "공식 페이지 본문을 확인한 초기 안내 데이터입니다. source-reviewed는 출처 검토 상태이며 최신 로고·이용허락·실제 파일 다운로드 검증을 뜻하지 않습니다. 제3자 로고 이미지는 포함하지 않았고 모든 파일 메타데이터 및 직접 다운로드 URL은 미검증으로 null입니다.",
   "records": [
     {
@@ -45587,6 +45587,150 @@
       "review": {
         "status": "source-reviewed",
         "checked_at": "2026-12-17",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "kr-saenggeo-jincheon",
+      "organization_id": "kr-q50327",
+      "organization_name": "진천군",
+      "name": "생거진천 대표브랜드",
+      "name_en": "Live in Jincheon",
+      "aliases": [
+        "생거진천",
+        "진천군 대표브랜드 로고",
+        "진천군 BI",
+        "생거진천 로고"
+      ],
+      "category": "local-government",
+      "kind": "city-brand",
+      "sectors": [
+        "administration",
+        "tourism"
+      ],
+      "country": "KR",
+      "region": "충청북도",
+      "summary": "진천군의 군화인 장미를 세 갈래 곡선으로 그렸습니다. 파란색은 맑은 물, 녹색은 풍성한 산물, 붉은색은 군민의 열정을 뜻합니다. 군청 상징물 페이지에서 장미가 들어간 도안은 ‘대표브랜드’ 탭에 있습니다. 2008년에 개발한 농산물브랜드와 구분해 보세요.",
+      "source_ids": [
+        "kr-saenggeo-jincheon-src",
+        "kr-saenggeo-jincheon-license",
+        "kr-saenggeo-jincheon-guide",
+        "kr-saenggeo-jincheon-product",
+        "kr-saenggeo-jincheon-rule"
+      ],
+      "source_url": "https://www.jincheon.go.kr/home/sub.do?menukey=265",
+      "guideline_url": "https://www.kogl.or.kr/recommend/recommendDivView.do?division=img&recommendIdx=139271",
+      "assets": [
+        {
+          "id": "kr-saenggeo-jincheon-zip",
+          "label": "생거진천 대표브랜드 AI 원본 묶음",
+          "form": "signature",
+          "listed_formats": [
+            "AI"
+          ],
+          "verified_format": "ZIP",
+          "size_bytes": 1071732,
+          "sha256": "4e2d65e370e523f5698f1041c32653c3dd33a64a797e107d2733115838cbe5e6",
+          "download_url": "https://www.jincheon.go.kr/oldData/editor/content/main/info/brand.zip",
+          "access": "public",
+          "source_id": "kr-saenggeo-jincheon-src",
+          "file_verification": "file-verified"
+        }
+      ],
+      "usage": {
+        "summary": "공공누리 제1유형 · 충청북도 진천군의 2010년 작품 「진천군 대표브랜드 로고」입니다. 출처와 원문 링크를 밝히면 상업적 이용·변경·재배포가 가능합니다. 군의 후원이나 인증을 암시하지 마세요. 별도 도안인 우수농특산물 공동브랜드를 상품에 표시하려면 진천군의 사용승인이 필요합니다.",
+        "approval": "conditional",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://www.kogl.or.kr/recommend/recommendDivView.do?division=img&recommendIdx=139271"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-18",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-rust",
+      "organization_id": "rust-foundation",
+      "organization_name": "Rust Foundation",
+      "name": "러스트 로고",
+      "name_en": "Rust Logo",
+      "aliases": [
+        "러스트 프로그래밍 언어",
+        "Rust Programming Language",
+        "러스트 심벌",
+        "Rust Lang"
+      ],
+      "category": "nonprofit",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "검은 톱니바퀴 한가운데에 굵은 대문자 R을 놓았습니다. 테두리 안쪽 다섯 군데에는 작은 원형 구멍이 있습니다. 배포처에는 흰색 외곽선을 두른 어두운 배경용 도안과 글자를 뺀 톱니바퀴도 있습니다.",
+      "source_ids": [
+        "oss-rust-src",
+        "oss-rust-license",
+        "oss-rust-ccby"
+      ],
+      "source_url": "https://github.com/rust-lang/rust-artwork/tree/main/logo",
+      "guideline_url": "https://rustfoundation.org/policy/rust-trademark-policy/",
+      "assets": [
+        {
+          "id": "oss-rust-png",
+          "label": "러스트 로고 PNG",
+          "form": "symbol",
+          "listed_formats": [
+            "PNG"
+          ],
+          "verified_format": "PNG",
+          "size_bytes": 24025,
+          "sha256": "8cdc4b755c58d9055e772411ad6fb1159a4adab1a51c9c35801fe1ca9c94132f",
+          "download_url": "https://raw.githubusercontent.com/rust-lang/rust-artwork/main/logo/rust-logo.png",
+          "access": "public",
+          "source_id": "oss-rust-src",
+          "file_verification": "file-verified"
+        },
+        {
+          "id": "oss-rust-svg",
+          "label": "러스트 로고 SVG",
+          "form": "symbol",
+          "listed_formats": [
+            "SVG"
+          ],
+          "verified_format": "SVG",
+          "size_bytes": 3297,
+          "sha256": "9a9549ea02d34dec3a610b8299f1b8121c7b10b14a44d3baec46ba15e9a06ca2",
+          "download_url": "https://raw.githubusercontent.com/rust-lang/rust-artwork/main/logo/rust-logo.svg",
+          "access": "public",
+          "source_id": "oss-rust-src",
+          "file_verification": "file-verified"
+        }
+      ],
+      "usage": {
+        "summary": "CC BY 4.0 및 Rust Foundation 상표 정책 · 재단과 출처, 라이선스 링크, 변경 여부를 밝히면 도안을 수정·재배포할 수 있습니다. 출판물에는 원형 그대로 표시할 수 있으며 재단의 공식 후원이나 제휴를 암시하면 안 됩니다. 로고를 붙인 상품 판매나 다른 상표에 결합하는 용도에는 재단의 서면 허가가 필요합니다.",
+        "approval": "conditional",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://rustfoundation.org/policy/rust-trademark-policy/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-18",
         "source_scope": "page"
       },
       "related_fonts": []

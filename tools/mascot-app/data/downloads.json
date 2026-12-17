@@ -2787,6 +2787,22 @@
     "bytes": 2065688,
     "filename": "cts1236_file.zip"
    }
+  ],
+  "mc-kde-katie": [
+   {
+    "format": "PNG",
+    "url": "https://community.kde.org/images.community/2/2e/Mascot-katie-2026-noshadow.png",
+    "bytes": 2018329,
+    "filename": "Mascot-katie-2026-noshadow.png"
+   }
+  ],
+  "mc-kde-kori": [
+   {
+    "format": "PNG",
+    "url": "https://community.kde.org/images.community/6/6b/Mascot-kori-2026-noshadow.png",
+    "bytes": 1820169,
+    "filename": "Mascot-kori-2026-noshadow.png"
+   }
   ]
  }
 }

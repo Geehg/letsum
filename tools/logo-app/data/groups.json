@@ -1172,6 +1172,8 @@
   "wm-mediawiki-logo": "global/nonprofit",
   "oss-creative-commons": "global/nonprofit",
   "oss-semantic-web-cube": "business/it",
-  "oss-kde-community": "global/nonprofit"
+  "oss-kde-community": "global/nonprofit",
+  "kr-saenggeo-jincheon": "local/county",
+  "oss-rust": "global/nonprofit"
  }
 }

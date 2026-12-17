@@ -468,5 +468,45 @@
   "date": "2026-11-30",
   "src": "제작자 v1.000 공개 배포일(한국 시간)",
   "url": "https://github.com/eiaserinnys/mongdol/releases/tag/v1.000"
+ },
+ "k-oraksil": {
+  "date": "2026-12-17",
+  "src": "제작자 v0.600 공개 배포일(한국 시간)",
+  "url": "https://github.com/foldedpress/oraksil/releases/tag/v0.600"
+ },
+ "k-jusaseon": {
+  "date": "2026-12-17",
+  "src": "제작자 v0.600 공개 배포일(한국 시간)",
+  "url": "https://github.com/foldedpress/jusaseon/releases/tag/v0.600"
+ },
+ "k-bangulmo": {
+  "date": "2026-12-17",
+  "src": "제작자 v0.600 공개 배포일(한국 시간)",
+  "url": "https://github.com/foldedpress/bangulmo/releases/tag/v0.600"
+ },
+ "k-kiunmo": {
+  "date": "2026-12-17",
+  "src": "제작자 v0.600 공개 배포일(한국 시간)",
+  "url": "https://github.com/foldedpress/kiunmo/releases/tag/v0.600"
+ },
+ "k-gubeungwan": {
+  "date": "2026-12-17",
+  "src": "제작자 v0.600 공개 배포일(한국 시간)",
+  "url": "https://github.com/foldedpress/gubeungwan/releases/tag/v0.600"
+ },
+ "k-jilju": {
+  "date": "2026-12-17",
+  "src": "제작자 v0.600 공개 배포일(한국 시간)",
+  "url": "https://github.com/foldedpress/jilju/releases/tag/v0.600"
+ },
+ "k-mokkakgi": {
+  "date": "2026-12-17",
+  "src": "제작자 v0.600 공개 배포일(한국 시간)",
+  "url": "https://github.com/foldedpress/mokkakgi/releases/tag/v0.600"
+ },
+ "k-semokkol": {
+  "date": "2026-12-17",
+  "src": "제작자 v0.600 공개 배포일(한국 시간)",
+  "url": "https://github.com/foldedpress/semokkol/releases/tag/v0.600"
  }
 }

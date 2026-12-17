@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-16T23:17:51.062Z",
+  "built_at": "2026-12-17T23:13:38.029Z",
   "catalog_version": "0.1.0",
-  "catalog_sha256": "e089a8a5c324f70880183efc0f624ccc12dc1cceb744666c139b4cae338f35dd",
+  "catalog_sha256": "53502d2bb01430d5b38c81c2ecc407a3500b606c33f8e73ecfc8f06d2ea3637a",
   "canonical_base_url": "https://letsum.app/mascots/",
   "html_pages": [
     {
@@ -2189,6 +2189,14 @@
       "route": "/brand/mw-f9b8ab93a2"
     },
     {
+      "file": "brands/mc-kde-katie/index.html",
+      "route": "/brand/mc-kde-katie"
+    },
+    {
+      "file": "brands/mc-kde-kori/index.html",
+      "route": "/brand/mc-kde-kori"
+    },
+    {
       "file": "brands/mc-q39997/index.html",
       "route": "/brand/mc-q39997"
     },
@@ -2197,7 +2205,7 @@
       "route": "/brand/mw-689b1c2153"
     }
   ],
-  "public_records": 546,
+  "public_records": 548,
   "warnings": [
     "record mc-q104099625: needs review; research metadata does not authorize publication",
     "record mc-q11232850: needs review; research metadata does not authorize publication",

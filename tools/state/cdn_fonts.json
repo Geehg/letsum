@@ -4747,5 +4747,71 @@
   },
   "source": "Geist Serif KR Project Authors 공식 WOFF2 원본",
   "license": "https://raw.githubusercontent.com/cmg8431/geist-serif-kr/3daade387699fc8cf9015f4e0d37242849598aa4/OFL.txt"
+ },
+ "k-oraksil": {
+  "page": "https://github.com/foldedpress/oraksil/releases/tag/v0.600",
+  "files": {
+   "800": "https://raw.githubusercontent.com/foldedpress/oraksil/3527ccc3980e4d12e2abaf86ef314d51006655af/web/Oraksil-Regular.woff2"
+  },
+  "source": "접힌프레스 · 한하람 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/foldedpress/oraksil/3527ccc3980e4d12e2abaf86ef314d51006655af/OFL.txt"
+ },
+ "k-jusaseon": {
+  "page": "https://github.com/foldedpress/jusaseon/releases/tag/v0.600",
+  "files": {
+   "400": "https://raw.githubusercontent.com/foldedpress/jusaseon/e6d2208a503fbcf88ebb058b2b5addeec74da3d0/web/Jusaseon-Regular.woff2"
+  },
+  "source": "접힌프레스 · 한하람 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/foldedpress/jusaseon/e6d2208a503fbcf88ebb058b2b5addeec74da3d0/OFL.txt"
+ },
+ "k-bangulmo": {
+  "page": "https://github.com/foldedpress/bangulmo/releases/tag/v0.600",
+  "files": {
+   "700": "https://raw.githubusercontent.com/foldedpress/bangulmo/c1eb12b499219324d756aa5a29d275ddcc1891b9/web/Bangulmo-Regular.woff2"
+  },
+  "source": "접힌프레스 · 한하람 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/foldedpress/bangulmo/c1eb12b499219324d756aa5a29d275ddcc1891b9/OFL.txt"
+ },
+ "k-kiunmo": {
+  "page": "https://github.com/foldedpress/kiunmo/releases/tag/v0.600",
+  "files": {
+   "400": "https://raw.githubusercontent.com/foldedpress/kiunmo/03460b101d46950ecb8673c379f86a0a1d05feaa/web/Kiunmo-Italic.woff2"
+  },
+  "source": "접힌프레스 · 한하람 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/foldedpress/kiunmo/03460b101d46950ecb8673c379f86a0a1d05feaa/OFL.txt"
+ },
+ "k-gubeungwan": {
+  "page": "https://github.com/foldedpress/gubeungwan/releases/tag/v0.600",
+  "files": {
+   "400": "https://raw.githubusercontent.com/foldedpress/gubeungwan/920b68fa47c61e40d04e0a9f7debd2d4886ce0e1/web/Gubeungwan-Regular.woff2"
+  },
+  "source": "접힌프레스 · 한하람 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/foldedpress/gubeungwan/920b68fa47c61e40d04e0a9f7debd2d4886ce0e1/OFL.txt"
+ },
+ "k-jilju": {
+  "page": "https://github.com/foldedpress/jilju/releases/tag/v0.600",
+  "files": {
+   "800": "https://raw.githubusercontent.com/foldedpress/jilju/f6f8edf34bc646f16ec4f6fb08d3a134a25c3530/web/Jilju-Regular.woff2"
+  },
+  "source": "접힌프레스 · 한하람 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/foldedpress/jilju/f6f8edf34bc646f16ec4f6fb08d3a134a25c3530/OFL.txt"
+ },
+ "k-mokkakgi": {
+  "page": "https://github.com/foldedpress/mokkakgi/releases/tag/v0.600",
+  "files": {
+   "300": "https://raw.githubusercontent.com/foldedpress/mokkakgi/a0a9133b027b4e12816e46e92795089e1c864f93/web/Mokkakgi-Light.woff2",
+   "700": "https://raw.githubusercontent.com/foldedpress/mokkakgi/a0a9133b027b4e12816e46e92795089e1c864f93/web/Mokkakgi-Bold.woff2"
+  },
+  "source": "접힌프레스 · 한하람 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/foldedpress/mokkakgi/a0a9133b027b4e12816e46e92795089e1c864f93/OFL.txt"
+ },
+ "k-semokkol": {
+  "page": "https://github.com/foldedpress/semokkol/releases/tag/v0.600",
+  "files": {
+   "300": "https://raw.githubusercontent.com/foldedpress/semokkol/3ce9fec38843b0de937cfc412269aa3a93d3971b/web/Semokkol-Light.woff2",
+   "700": "https://raw.githubusercontent.com/foldedpress/semokkol/3ce9fec38843b0de937cfc412269aa3a93d3971b/web/Semokkol-Bold.woff2"
+  },
+  "source": "접힌프레스 · 한하람 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/foldedpress/semokkol/3ce9fec38843b0de937cfc412269aa3a93d3971b/OFL.txt"
  }
 }

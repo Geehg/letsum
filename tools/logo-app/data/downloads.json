@@ -15252,6 +15252,31 @@
     "bytes": 127374,
     "filename": "kde-logo-white-blue-rounded-3000x3000.png"
    }
+  ],
+  "kr-saenggeo-jincheon": [
+   {
+    "format": "ZIP",
+    "url": "https://www.jincheon.go.kr/oldData/editor/content/main/info/brand.zip",
+    "bytes": 1071732,
+    "filename": "brand.zip",
+    "inner": [
+     "AI"
+    ]
+   }
+  ],
+  "oss-rust": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/rust-lang/rust-artwork/main/logo/rust-logo.png",
+    "bytes": 24025,
+    "filename": "rust-logo.png"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/rust-lang/rust-artwork/main/logo/rust-logo.svg",
+    "bytes": 3297,
+    "filename": "rust-logo.svg"
+   }
   ]
  }
 }

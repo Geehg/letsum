@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "sources": [
     {
       "id": "mc-q20714-src",
@@ -6589,6 +6589,171 @@
       "scope": "page",
       "observation": "김포시청과 작품명, 원문 주소 및 공공누리 제3유형을 표시하고 원본을 변경하지 마세요. 조건을 지키면 상업적 이용이 가능하지만 김포시는 이 캐릭터를 활용한 제품 생산과 판매를 금지합니다.",
       "note": "공공누리 제3유형 및 김포시 이용 조건"
+    },
+    {
+      "id": "mc-kde-katie-src",
+      "title": "KDE 케이티 공식 PNG",
+      "url": "https://community.kde.org/File:Mascot-katie-2026-noshadow.png",
+      "publisher": "KDE Community",
+      "language": "en",
+      "checked_at": "2026-12-18",
+      "scope": "page",
+      "observation": "Tyson Tan이 2026년 10월 30일 공개한 그림자 없는 도안입니다. 공식 축소본과 원본 PNG를 확인했습니다.",
+      "note": "Tyson Tan · Katie (2026) · CC BY-SA 4.0"
+    },
+    {
+      "id": "mc-kde-katie-license",
+      "title": "저작자표시-동일조건변경허락 4.0 국제",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ko",
+      "publisher": "Creative Commons",
+      "language": "ko",
+      "checked_at": "2026-12-18",
+      "scope": "page",
+      "observation": "CC BY-SA 4.0 · Katie(2026) 그림은 Tyson Tan이 그렸습니다. KDE Women이 Stefan Spatz의 콘키에서 발전시킨 캐릭터입니다. KDE Community Wiki의 공식 축소본을 그대로 표시합니다. 저작자와 출처, 라이선스 링크 및 변경 사항을 밝히면 상업적 이용과 재배포가 가능합니다. 수정한 그림을 공유할 때는 같은 라이선스를 적용하세요. KDE 이름과 로고의 상표권은 KDE e.V.에 있습니다.",
+      "note": "Tyson Tan · Katie (2026) · CC BY-SA 4.0"
+    },
+    {
+      "id": "mc-kde-katie-art",
+      "title": "KDE 캐릭터 자료실",
+      "url": "https://community.kde.org/Promo/Material/Mascots",
+      "publisher": "KDE Community",
+      "language": "en",
+      "checked_at": "2026-12-18",
+      "scope": "page",
+      "observation": "Tyson Tan이 그린 2026년형 도안입니다. 자료실의 이용 조건 중 CC BY-SA를 따릅니다.",
+      "note": "Tyson Tan · Katie (2026) · CC BY-SA 4.0"
+    },
+    {
+      "id": "mc-kde-katie-profile",
+      "title": "KDE 용 캐릭터 소개",
+      "url": "https://community.kde.org/Konqi",
+      "publisher": "KDE Community",
+      "language": "en",
+      "checked_at": "2026-12-18",
+      "scope": "page",
+      "observation": "주황빛 후드티를 입은 연두색 용 케이티는 콘키의 이웃입니다. 머리 위로 솟은 두 뿔은 K자를 닮았고 가지가 안쪽을 향합니다. 콘키가 앞뒤를 가리지 않고 벌인 일을 수습하곤 합니다.",
+      "note": "Tyson Tan · Katie (2026) · CC BY-SA 4.0"
+    },
+    {
+      "id": "mc-kde-katie-rights",
+      "title": "KDE 위키 저작권 고지",
+      "url": "https://community.kde.org/KDE_Community_Wiki:Copyrights",
+      "publisher": "KDE Community",
+      "language": "en",
+      "checked_at": "2026-12-18",
+      "scope": "page",
+      "observation": "기여물에 적용하는 CC BY-SA 4.0을 확인했습니다.",
+      "note": "Tyson Tan · Katie (2026) · CC BY-SA 4.0"
+    },
+    {
+      "id": "mc-kde-katie-brand",
+      "title": "KDE 상표",
+      "url": "https://ev.kde.org/activities/",
+      "publisher": "KDE e.V.",
+      "language": "en",
+      "checked_at": "2026-12-18",
+      "scope": "page",
+      "observation": "KDE와 K Desktop Environment 로고의 등록상표는 KDE e.V.가 보유합니다.",
+      "note": "Tyson Tan · Katie (2026) · CC BY-SA 4.0"
+    },
+    {
+      "id": "mc-kde-katie-press",
+      "title": "KDE 마스코트와 로고 사용 지침",
+      "url": "https://kde.org/stuff/clipart/",
+      "publisher": "KDE Community",
+      "language": "en",
+      "checked_at": "2026-12-18",
+      "scope": "page",
+      "observation": "KDE는 마스코트 이용 안내와 도안을 커뮤니티 위키에서 제공합니다. 로고 자체의 사용에는 별도 규정이 적용됩니다.",
+      "note": "Tyson Tan · Katie (2026) · CC BY-SA 4.0"
+    },
+    {
+      "id": "mc-kde-katie-artist",
+      "title": "콘키와 케이티의 초기 디자인",
+      "url": "https://tysontan.com/gallery/gallery-mascots/konqi-2018/",
+      "publisher": "Tyson Tan",
+      "language": "en",
+      "checked_at": "2026-12-18",
+      "scope": "page",
+      "observation": "KDE Women이 Stefan Spatz의 콘키를 바탕으로 케이티를 만들었고 Tyson Tan이 다시 그렸습니다.",
+      "note": "Tyson Tan · Katie (2026) · CC BY-SA 4.0"
+    },
+    {
+      "id": "mc-kde-kori-src",
+      "title": "KDE 코리 공식 PNG",
+      "url": "https://community.kde.org/File:Mascot-kori-2026-noshadow.png",
+      "publisher": "KDE Community",
+      "language": "en",
+      "checked_at": "2026-12-18",
+      "scope": "page",
+      "observation": "Tyson Tan이 2026년 10월 30일 공개한 그림자 없는 도안입니다. 공식 축소본과 원본 PNG를 확인했습니다.",
+      "note": "Tyson Tan · Kori (2026) · CC BY-SA 4.0"
+    },
+    {
+      "id": "mc-kde-kori-license",
+      "title": "저작자표시-동일조건변경허락 4.0 국제",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ko",
+      "publisher": "Creative Commons",
+      "language": "ko",
+      "checked_at": "2026-12-18",
+      "scope": "page",
+      "observation": "CC BY-SA 4.0 · Kori(2026) 그림은 Tyson Tan이 그렸습니다. KDE Community Wiki의 공식 축소본을 그대로 표시합니다. 저작자와 출처, 라이선스 링크 및 변경 사항을 밝히면 상업적 이용과 재배포가 가능합니다. 수정한 그림을 공유할 때는 같은 라이선스를 적용하세요. KDE 이름과 로고의 상표권은 KDE e.V.에 있습니다.",
+      "note": "Tyson Tan · Kori (2026) · CC BY-SA 4.0"
+    },
+    {
+      "id": "mc-kde-kori-art",
+      "title": "KDE 캐릭터 자료실",
+      "url": "https://community.kde.org/Promo/Material/Mascots",
+      "publisher": "KDE Community",
+      "language": "en",
+      "checked_at": "2026-12-18",
+      "scope": "page",
+      "observation": "Tyson Tan이 그린 2026년형 도안입니다. 자료실의 이용 조건 중 CC BY-SA를 따릅니다.",
+      "note": "Tyson Tan · Kori (2026) · CC BY-SA 4.0"
+    },
+    {
+      "id": "mc-kde-kori-profile",
+      "title": "KDE 용 캐릭터 소개",
+      "url": "https://community.kde.org/Konqi",
+      "publisher": "KDE Community",
+      "language": "en",
+      "checked_at": "2026-12-18",
+      "scope": "page",
+      "observation": "코리는 파란 목도리를 두른 민트색 용입니다. 콘키의 옆집에 살며 다른 용들을 돕느라 자기 일이 밀릴 때도 있습니다. 앞쪽으로 뻗은 연노란색 뿔과 꼬리의 짧은 가시가 특징입니다.",
+      "note": "Tyson Tan · Kori (2026) · CC BY-SA 4.0"
+    },
+    {
+      "id": "mc-kde-kori-rights",
+      "title": "KDE 위키 저작권 고지",
+      "url": "https://community.kde.org/KDE_Community_Wiki:Copyrights",
+      "publisher": "KDE Community",
+      "language": "en",
+      "checked_at": "2026-12-18",
+      "scope": "page",
+      "observation": "기여물에 적용하는 CC BY-SA 4.0을 확인했습니다.",
+      "note": "Tyson Tan · Kori (2026) · CC BY-SA 4.0"
+    },
+    {
+      "id": "mc-kde-kori-brand",
+      "title": "KDE 상표",
+      "url": "https://ev.kde.org/activities/",
+      "publisher": "KDE e.V.",
+      "language": "en",
+      "checked_at": "2026-12-18",
+      "scope": "page",
+      "observation": "KDE와 K Desktop Environment 로고의 등록상표는 KDE e.V.가 보유합니다.",
+      "note": "Tyson Tan · Kori (2026) · CC BY-SA 4.0"
+    },
+    {
+      "id": "mc-kde-kori-press",
+      "title": "KDE 마스코트와 로고 사용 지침",
+      "url": "https://kde.org/stuff/clipart/",
+      "publisher": "KDE Community",
+      "language": "en",
+      "checked_at": "2026-12-18",
+      "scope": "page",
+      "observation": "KDE는 마스코트 이용 안내와 도안을 커뮤니티 위키에서 제공합니다. 로고 자체의 사용에는 별도 규정이 적용됩니다.",
+      "note": "Tyson Tan · Kori (2026) · CC BY-SA 4.0"
     }
   ]
 }
