@@ -57,7 +57,7 @@
 - build_adsense.js는 공개 페이지에 소유 확인용 메타를 넣고, 허용 목록에 있는 페이지에만 광고 영역과 로더를 추가한다. 광고가 꺼져 있으면 광고 스크립트·광고 영역을 생성하지 않는다.
 - 승인 + CMP 게시 + 2026-11-13 00:00 KST 이후 + adsEnabled=true가 모두 필요하다. 날짜만 지나도 자동으로 켜지지 않는다.
 - 메인 홈(index.html)은 목록 바깥 PC 여백에만 1개를 허용한다. 나머지 광고 대상은 guide.html, 명시한 주제 페이지 35개, 개별 폰트 상세 페이지 2463개의 하단 각 1개이며, 여백이 충분한 PC에 오른쪽 1개를 추가한다. 홈 검색 결과, 폰트 카드/다운로드 버튼, 상세 모달, 관리자, 로그인, 법적 안내, 필사 앱은 광고 대상이 아니다.
-- 실제 활성화 후에도 localhost, query/hash가 있는 URL, DNT/GPC 사용 환경에서는 로더가 Google에 요청하지 않는다.
+- localhost, 허용하지 않은 쿼리·해시, GPC 환경에서는 Google 광고를 요청하지 않는다. DNT는 아래의 2026-12-17 공지 기준을 따른다.
 - 광고는 접근 시 지연 로딩한다. 광고 표시와 최소 높이로 콘텐츠와 분리한다. 광고 미충전 시 광고 프레임을 조작하거나 재요청하지 않는다.
 - Google CMP는 계정에서 letsum.app만 선택해 게시해야 한다. 자체 동의 팝업은 Google 인증 CMP의 대체가 아니다.
 
@@ -140,7 +140,7 @@
 ## 2026-12-05 Chrome DNT diagnosis and normal-zoom listing rails
 
 - Native Chrome Network showed the loader (200) but no settings request. The browser's DNT signal was 1, which stopped the loader before any Google request. An automation-only ERR_BLOCKED_BY_CLIENT was not evidence of a normal-page extension block.
-- Default DNT/GPC behavior remains fail-closed. Admin advertising now exposes browser width and these signals, plus an explicit, local-only non-personalized advertising choice. GPC and Google's CMP are never bypassed. The choice can be revoked in the same UI; public pages apply changes on reload. NPA is set before loading Google's script.
+- At the time of this diagnosis both signals stopped ads by default. See the 2026-12-17 update for DNT. Admin advertising now exposes browser width and these signals, plus an explicit, local-only non-personalized advertising choice. GPC and Google's CMP are never bypassed. The choice can be revoked in the same UI; public pages apply changes on reload. NPA is set before loading Google's script.
 - Home/English/multilingual lists reserve symmetric ad gutters and adapt their container, keeping text sizes and a minimum 960px content width. 160px ads with a 32px gap require 1416px usable viewport; default admin minimum is 1400px. Larger ads and custom gaps automatically raise the safety threshold. Saved settings are not silently overwritten.
 - Search, URL filters, dialogs, book-widget collision checks, mobile hiding, and once-per-unit lazy requests remain in effect. Admin preview uses the same geometry as the public loader.
 - Verification: 29 automated checks passed; local 1440/1600/1920/390 layouts have no horizontal overflow, at least 24px screen clearance and a 32px content gap. Live browser evidence is recorded separately under /Volumes/AI_dev/web/output/ad-visibility-repair-20261205/.
@@ -183,3 +183,10 @@
 - Google의 data-ad-status가 unfilled인 동안에만 렛섬 추천을 표시한다. filled 또는 unfill-optimized이면 원래 Google 영역을 유지한다. 응답이 15초간 없거나 로딩이 실패하면 빈 영역을 접고 이후 상태가 도착하면 다시 표시한다.
 - 관리자 광고 배너에서 Google 읽기 전용 보고서의 요청·일치·게재율과 렛섬의 브라우저 진단을 구분한다. 지원되지 않는 지표는 공란으로 남긴다. 정책 센터 조회는 별도 버튼으로 요청하며 차단 설정과 자동 광고는 변경하지 않는다.
 - 브라우저 진단은 위치와 결과별 횟수만 집계한다. URL, 검색어, 클릭, 광고 내용은 보내지 않는다. DNT·GPC 신호가 있으면 보내지 않는다. 차단·통신 실패로 일부 누락될 수 있고 지연 후 정상 응답은 지연과 결과 양쪽에 기록된다. 관리자 조회 기간은 한국 시간 기준 1·7·28일이며 일별 집계는 매일 정리한다.
+
+## 2026-12-17 DNT 광고 기본값 변경 공지
+
+- 개인정보처리방침 제12항에 따라 12월 17일에 공지하고 2026-12-25 00:00 KST부터 적용한다. 그전에는 기존 기기에서 직접 선택한 경우만 DNT 중지를 해제한다.
+- 적용 시점 이후 DNT가 켜져 있으면 저장소 접근 여부와 관계없이 첫 요청 전에 `requestNonPersonalizedAds=1`을 설정한다. 사용자 선택을 자동 저장하지 않는다. 측면·하단·인피드 모두 같은 요청 함수를 쓴다.
+- GPC는 광고 요청을 중단한다. DNT 또는 GPC에서 렛섬 광고 진단은 계속 끈다. 전역 광고 중지와 Google 동의 절차는 유지한다. 공지 시점 전환을 위해 전체 광고 설정의 `privacyEffectiveAt`을 변경하지 않는다.
+- [Google AdSense 비개인화 요청 방법](https://support.google.com/adsense/answer/9042142?hl=ko) · [비개인화 광고의 쿠키 사용과 동의](https://support.google.com/adsense/answer/9007336?hl=ko)

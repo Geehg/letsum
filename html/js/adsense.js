@@ -1,6 +1,6 @@
 import {publicQuery,watchUnit} from './ad-delivery.js?v=2';
 import {record} from './ad-diagnostics.js?v=1';
-import {normalize, eligible, layoutCSS, PAGE_GROUPS, LISTING_GROUPS, LISTING_ANCHORS, sideSettings, readAdPreference, adPrivacy} from './ad-settings.js?v=8';
+import {normalize, eligible, layoutCSS, PAGE_GROUPS, LISTING_GROUPS, LISTING_ANCHORS, sideSettings, readAdPreference, adPrivacy} from './ad-settings.js?v=23f218f02a';
 
 const SLOP=1; // CSS px tolerance for subpixel layout
 
@@ -10,13 +10,13 @@ export async function initAds({document=globalThis.document, window=globalThis.w
   const key=document.querySelector('script[data-ls-feed]')?.dataset?.lsFeed;
   function mountLayout(options){
     if(!key||!window.IntersectionObserver||!window.ResizeObserver)return;
-    import('./feed-ads.js?v=4').then(({mountFeed})=>mountFeed({key,...options}))
+    import('./feed-ads.js?v=424b728faf').then(({mountFeed})=>mountFeed({key,...options}))
       .catch(()=>{/* Feed failures must not disable the existing banners. */});
   }
   const bannerURL=()=>!location.hash&&publicQuery(location.search);
   if(!bannerURL()&&!key)return;
-  const privacy=adPrivacy(navigator,readAdPreference(window));
-  if(privacy.blocked) return mountLayout();
+  const privacy=()=>adPrivacy(navigator,readAdPreference(window),window);
+  if(privacy().blocked) return mountLayout();
   const placements=Array.from(document.querySelectorAll('.ls-ad[data-page-group]'));
   if (!placements.length&&!key) return;
   let config,feed;
@@ -42,14 +42,19 @@ export async function initAds({document=globalThis.document, window=globalThis.w
     }
     await new Promise(resolve=>setTimeout(resolve,400));
   }
-  let scriptStarted=false,failed=false,loaded=false;
+  let scriptStarted=false,failed=false,loaded=false,npa=false;
   const onFailure=new Set();
   function request(collapse){
-    if(failed){collapse?.();return;}
+    // Recheck at lazy load, including subsequent feed cards. Never downgrade NPA on this page.
+    const current=privacy();
+    if(failed||current.blocked){collapse?.();return;}
     if(collapse&&!loaded)onFailure.add(collapse);
+    if(current.nonPersonalized&&!npa) {
+      (window.adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=1;
+      npa=true;
+    }
     if(!scriptStarted) {
       scriptStarted=true;
-      if(privacy.nonPersonalized) (window.adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=1;
       const script=document.createElement('script');script.async=true;script.crossOrigin='anonymous';
       script.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+config.publisher;
       // Google's published CMP handles applicable consent. No homemade consent bypass.

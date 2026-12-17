@@ -1,5 +1,5 @@
-import {mountReports} from './admin-ad-reports.js?v=dd2ad8dd1d';
-import {PUBLISHER, GROUPS, LISTING_GROUPS, LABELS, SIZES, copyDefaults, normalize, servingReason, eligible, sideMinWidth, dimensions, CONTENT_WIDTH, sideSettings, sideContentWidth, sideContentLeft, readAdPreference, adPrivacy, AD_PREFERENCE_KEY} from './ad-settings.js?v=14d38f112c';
+import {mountReports} from './admin-ad-reports.js?v=0cb425cd85';
+import {PUBLISHER, GROUPS, LISTING_GROUPS, LABELS, SIZES, copyDefaults, normalize, servingReason, eligible, sideMinWidth, dimensions, CONTENT_WIDTH, sideSettings, sideContentWidth, sideContentLeft, readAdPreference, adPrivacy, sendsDNT, DNT_NPA_FROM, AD_PREFERENCE_KEY} from './ad-settings.js?v=23f218f02a';
 
 import {FEED_KEYS,FEED_UNITS,feedDefaults,normalizeFeed} from './feed-settings.js?v=20d58d1bf3';
 function withFeed({feed,...config},fallback=feedDefaults()){
@@ -33,9 +33,10 @@ export async function mount(root, call) {
     </details>
     <details class="aa-card"><summary>이 브라우저의 광고 표시 조건</summary>
       <p id="aaBrowserStatus" class="aa-hint" role="status"></p>
-      <label class="aa-check"><input id="aaLocalAdConsent" type="checkbox"><span>이 브라우저에서 렛섬 비개인화 광고 허용</span></label>
-      <p class="note">브라우저 전체의 추적 방지 설정은 바꾸지 않습니다. 켜면 이 기기의 렛섬에서만 DNT 신호에 따른 광고 중지를 해제하고 Google에 비개인화 광고를 요청합니다. 비개인화 광고도 광고 제공·횟수 제한·측정·부정 사용 방지를 위해 쿠키와 기기 정보를 사용할 수 있습니다. GPC 신호와 Google 동의 메시지는 그대로 적용됩니다. DNT가 켜져 있으면 비개인화 광고를 허용해도 렛섬 진단 기록은 보내지 않습니다.</p>
-      <p class="note">선택은 이 브라우저에만 저장되며 다른 방문자에게 적용되지 않습니다. 해제하거나 렛섬 사이트 데이터를 지우면 기본 상태로 돌아갑니다. 선택 변경 후 공개 페이지를 새로고침하세요.</p>
+      <p class="note" id="aaDntPolicy"></p>
+      <label class="aa-check"><input id="aaLocalAdConsent" type="checkbox"><span id="aaLocalAdLabel"></span></label>
+      <p class="note">이 선택은 이 브라우저의 렛섬에만 저장됩니다. 해제하거나 사이트 데이터를 지우면 기본 설정으로 돌아갑니다. 변경 후 공개 페이지를 새로고침하세요.</p>
+      <p class="note">GPC가 켜지면 광고를 요청하지 않습니다. Google 동의 절차는 유지되며, 비개인화 광고도 횟수 제한과 집계에 쿠키를 사용할 수 있습니다. DNT 또는 GPC가 켜지면 렛섬 광고 진단 기록을 보내지 않습니다.</p>
     </details>
     <form id="aaForm"><fieldset id="aaFields" disabled>
       <section class="aa-card"><h3>전체 운영</h3><div class="aa-checks">${check('enabled','광고 사용')}${check('siteApproved','AdSense 사이트 승인 확인')}${check('cmpPublished','Google 동의 메시지 게시 확인')}</div>
@@ -79,8 +80,13 @@ export async function mount(root, call) {
   const consent=$('#aaLocalAdConsent');
   function browserStatus() {
     consent.checked=readAdPreference(window);
-    const p=adPrivacy(navigator,consent.checked);
-    $('#aaBrowserStatus').textContent=`페이지 표시 폭 ${document.documentElement.clientWidth}px · DNT ${navigator.doNotTrack==='1'?'켜짐':'없음'} · GPC ${navigator.globalPrivacyControl?'켜짐':'없음'} · ${p.reason}`;
+    const p=adPrivacy(navigator,consent.checked,window);
+    const active=Date.now()>=DNT_NPA_FROM;
+    $('#aaDntPolicy').textContent=active
+      ?'DNT가 켜진 브라우저에서는 별도 선택 없이 비개인화 광고만 요청합니다.'
+      :'2026년 12월 25일 0시(한국 시간)부터 DNT가 켜진 모든 브라우저에서 비개인화 광고를 자동 요청합니다. 그전에는 아래에서 선택한 브라우저에서만 DNT 중지를 해제합니다.';
+    $('#aaLocalAdLabel').textContent=active?'DNT가 꺼져 있어도 이 브라우저에서 비개인화 광고만 요청':'이 브라우저에서 비개인화 광고만 요청';
+    $('#aaBrowserStatus').textContent=`페이지 표시 폭 ${document.documentElement.clientWidth}px · DNT ${sendsDNT(navigator,window)?'켜짐':'없음'} · GPC ${navigator.globalPrivacyControl?'켜짐':'없음'} · ${p.reason}`;
   }
   consent.addEventListener('change',()=>{
     try {

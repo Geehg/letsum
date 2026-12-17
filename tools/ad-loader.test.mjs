@@ -29,14 +29,17 @@ async function harness(options={}) {
   if(listing){units.pop();rail.article={left:320,right:1600};rail.rect={...rail.rect,left:128,right:288};}
   class MutationObserver{constructor(fn){mutation=fn;}observe(){}}
   const document={documentElement:{get clientWidth(){return viewport.width;},classList:{contains:()=>overlay.open}},querySelector:s=>({'#qTop':options.group==='multilingual'?null:search,'#ml-search':options.group==='multilingual'?search:null,'#ml-count':{},'dialog[open]':dialog.open?dialog:null,'#overlay':overlay,'#overlay.open':overlay.open?overlay:null,'#results':{},'.wrap.body':{getBoundingClientRect:()=>rail.article},'.ml-directory':{getBoundingClientRect:()=>rail.article},'#bookRail':options.bookRail?{getBoundingClientRect:()=>({width:136,height:530,left:1620,right:1756})}:null}[s]),querySelectorAll:s=>s==='dialog'?[dialog]:units,
-    createElement:tag=>({tag}),head:{appendChild:item=>(item.tag==='script'?scripts:styles).push(item)}};
-  const window={localStorage:{getItem:key=>{assert.equal(key,AD_PREFERENCE_KEY);if(options.storageBlocked)throw new Error('blocked');return options.allowNonPersonalized?'allowed':null;}},innerHeight:900,IntersectionObserver,MutationObserver,addEventListener:(event,fn)=>callbacks[event]=fn};
+    createElement:tag=>({tag}),head:{appendChild:item=>{
+      if(item.tag==='script')item.npaAtLoad=window.adsbygoogle?.requestNonPersonalizedAds;
+      (item.tag==='script'?scripts:styles).push(item);
+    }}};
+  const window={doNotTrack:options.windowDNT,localStorage:{getItem:key=>{assert.equal(key,AD_PREFERENCE_KEY);if(options.storageBlocked)throw new Error('blocked');return options.allowNonPersonalized?'allowed':null;}},innerHeight:900,IntersectionObserver,MutationObserver,addEventListener:(event,fn)=>callbacks[event]=fn};
   const config=options.config||rightSideConfig();
   await initAds({document,window,location,navigator:options.navigator||{},fetch:async()=>{requests++;if(options.httpStatuses?.[requests-1])return {ok:false,status:options.httpStatuses[requests-1]};if(options.offline)throw new Error('offline');return{ok:!options.httpError,json:async()=>({config})};}});
   return {rail,bottom,scripts,styles,callbacks,window,viewport,observed,requests,search,overlay,dialog,location,mutate:()=>mutation?.(),notify:p=>notify?.([{target:p,isIntersecting:true}])};
 }
 test('privacy and unsupported URLs do not fetch settings or request ads',async()=>{
-  for(const options of [{location:{hostname:'localhost'}},{location:{search:'?q=test'}},{location:{hash:'#test'}},{navigator:{doNotTrack:'1'}},{navigator:{globalPrivacyControl:true}}]) {
+  for(const options of [{location:{hostname:'localhost'}},{location:{search:'?q=test'}},{location:{hash:'#test'}},{navigator:{globalPrivacyControl:true}}]) {
     const h=await harness(options);assert.equal(h.requests,0);assert.equal(h.scripts.length,0);assert(h.rail.hidden);assert(h.bottom.hidden);
   }
 });
@@ -122,16 +125,50 @@ test('English and multilingual rails remain independent and suppress searches an
   }
 });
 
-test('DNT requires an explicit local choice, requests NPA before Google loads, and never overrides GPC',async()=>{
+const rollout=Date.parse('2026-12-25T00:00:00+09:00');
+test('until the announced date DNT still requires a previous local selection',async t=>{
+  t.mock.method(Date,'now',()=>rollout-1);
+  for(const options of [{},{storageBlocked:true,allowNonPersonalized:true}]) {
+    const h=await harness({navigator:{doNotTrack:'1'},...options});
+    assert.equal(h.requests,0);assert.equal(h.scripts.length,0);
+  }
   const h=await harness({navigator:{doNotTrack:'1'},allowNonPersonalized:true});
-  h.notify(h.rail);assert.equal(h.scripts.length,1);assert.equal(h.window.adsbygoogle.requestNonPersonalizedAds,1);
-  h.callbacks.resize();assert.equal(h.window.adsbygoogle.length,1);
-  for(const options of [
-    {navigator:{doNotTrack:'1'},allowNonPersonalized:false},
-    {navigator:{doNotTrack:'1'},allowNonPersonalized:true,storageBlocked:true},
-    {navigator:{doNotTrack:'1',globalPrivacyControl:true},allowNonPersonalized:true}
-  ]){const blocked=await harness(options);assert.equal(blocked.requests,0);assert.equal(blocked.scripts.length,0);}
-  const plain=await harness();plain.notify(plain.rail);assert.equal(plain.window.adsbygoogle.requestNonPersonalizedAds,undefined);
+  h.notify(h.rail);assert.equal(h.scripts[0].npaAtLoad,1);
+});
+
+test('from midnight KST DNT requests NPA automatically, even with no local storage',async t=>{
+  t.mock.method(Date,'now',()=>rollout);
+  for(const options of [{navigator:{doNotTrack:'1'}},{windowDNT:'1'},
+      {navigator:{doNotTrack:'1'},storageBlocked:true},{navigator:{doNotTrack:'1'},allowNonPersonalized:true}]) {
+    const h=await harness(options);
+    h.notify(h.rail);assert.equal(h.scripts.length,1);assert.equal(h.scripts[0].npaAtLoad,1);
+    h.callbacks.resize();assert.equal(h.window.adsbygoogle.length,1);
+    h.bottom.rect={...h.bottom.rect,top:300,bottom:390};h.notify(h.bottom);
+    assert.equal(h.window.adsbygoogle.length,2);assert.equal(h.window.adsbygoogle.requestNonPersonalizedAds,1);
+    assert.equal(h.scripts.length,1);
+  }
+  const plain=await harness({navigator:{doNotTrack:'0'}});
+  plain.notify(plain.rail);assert.equal(plain.window.adsbygoogle.requestNonPersonalizedAds,undefined);
+  const manual=await harness({allowNonPersonalized:true});
+  manual.notify(manual.rail);assert.equal(manual.scripts[0].npaAtLoad,1);
+});
+
+test('DNT does not override GPC, CMP or site gates, including delayed ad requests',async t=>{
+  t.mock.method(Date,'now',()=>rollout+1);
+  for(const allowNonPersonalized of [false,true]){
+    const h=await harness({navigator:{doNotTrack:'1',globalPrivacyControl:true},allowNonPersonalized});
+    assert.equal(h.requests,0);assert.equal(h.scripts.length,0);
+  }
+  for(const gate of ['enabled','siteApproved','cmpPublished']){
+    const h=await harness({navigator:{doNotTrack:'1'},config:{...rightSideConfig(),[gate]:false}});
+    h.notify(h.rail);assert.equal(h.scripts.length,0);assert(h.rail.hidden);
+  }
+  const navigator={doNotTrack:'0'};
+  const late=await harness({navigator});
+  navigator.doNotTrack='1';late.notify(late.rail);assert.equal(late.scripts[0].npaAtLoad,1);
+  navigator.globalPrivacyControl=true;
+  late.bottom.rect={...late.bottom.rect,top:300,bottom:390};late.notify(late.bottom);
+  assert.equal(late.window.adsbygoogle.length,1);
 });
 
 test('ordinary detail ads disappear during auxiliary tools and resume without refreshing',async()=>{

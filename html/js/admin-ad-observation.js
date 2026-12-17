@@ -1,4 +1,4 @@
-import {OBSERVATION,observationSchedule} from './ad-observation.js?v=765fe35b55';
+import {OBSERVATION,observationSchedule} from './ad-observation.js?v=7b7a2ede8b';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const count=n=>new Intl.NumberFormat('ko-KR').format(n);
 const money=(n,c)=>new Intl.NumberFormat('ko-KR',{style:'currency',currency:c,maximumFractionDigits:c==='KRW'?0:4}).format(n);
