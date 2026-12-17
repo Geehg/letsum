@@ -1,6 +1,7 @@
-import {publicQuery,watchUnit} from './ad-delivery.js?v=2';
-import {FEED_UNITS,FEED_LAYOUT,normalizeFeed} from './feed-settings.js?v=1';
+import {publicQuery,watchUnit} from './ad-delivery.js?v=ef6ddee8d9';
+import {FEED_UNITS,FEED_LAYOUT,normalizeFeed} from './feed-settings.js?v=20d58d1bf3';
 import {servingReason,adPrivacy,readAdPreference} from './ad-settings.js?v=cd15372dea';
+import {chooseFeedVariant} from './feed-experiment.js?v=693b9176a1';
 export function feedRoute(key,location){
   const path=FEED_UNITS[key]?.path;
   if(!path||![path,path+'index.html'].includes(location.pathname))return false;
@@ -42,7 +43,14 @@ export function planRows(widths, columns, available) {
   return {spans, append};
 }
 const MARGIN=800;
-export function mountFeed({key,config,feed,request}){
+export function feedAttributes(publisher,placement,variant) {
+  const common={adClient:publisher,adSlot:variant?.slot??placement.slot};
+  // Confine responsive rectangles to the actual card, including on mobile.
+  return variant?.format==='display'
+    ?{...common,adFormat:'rectangle',fullWidthResponsive:'false'}
+    :{...common,adFormat:'fluid',adLayoutKey:FEED_LAYOUT};
+}
+export function mountFeed({key,config,feed,feedMode,request}){
   // Layout also runs in the absence of permission or settings, without
   // creating a single ad element in that case.
   let settings;
@@ -50,6 +58,8 @@ export function mountFeed({key,config,feed,request}){
   const placement=settings?.enabled&&settings.placements[key]?.enabled&&
     !servingReason(config)&&!config.excludedPaths.includes(FEED_UNITS[key].path)
     ?settings.placements[key]:null;
+  const variant=placement?chooseFeedVariant(feedMode):null;
+  if(variant)settings.interval=variant.interval;
   const directory=key==='feedLogos'||key==='feedMascots', multi=key==='feedMultilingual';
   const root=document.querySelector(directory?'#app':multi?'#ml-grid':'#results');
   if(!root)return;
@@ -76,7 +86,8 @@ export function mountFeed({key,config,feed,request}){
     const unit=document.createElement('ins');
     unit.className='adsbygoogle';
     unit.style.display='block';
-    Object.assign(unit.dataset,{adFormat:'fluid',adLayoutKey:FEED_LAYOUT,adClient:config.publisher,adSlot:placement.slot});
+    Object.assign(unit.dataset,feedAttributes(config.publisher,placement,variant));
+    if(variant)card.dataset.feedVariant=variant.id;
     space.append(unit);
     const failure=watchUnit(unit,card,key,state=>{
       delete card.dataset.filled;

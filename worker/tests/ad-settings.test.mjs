@@ -193,3 +193,34 @@ test('feed controls survive legacy writes and share the banner revision and hist
   assert.equal((await post(config,saved.revision)).status,200);
   assert.deepEqual((await(await read()).json()).feed,feed);
 });
+
+import {FEED_VARIANTS} from '../../html/js/feed-experiment.js';
+test('feed comparison is opt-in, validated, revisioned and preserved on old admin writes',async t=>{
+  const {request,read,post}=setup(t);
+  const base=await(await read()).json();
+  assert.equal(base.feedMode,'standard');assert.equal(base.feedModeSince,null);
+  const {config,feed}=base;
+  const write=(feedMode,expectedRevision=0,extra={})=>request('/api/admin/ad-settings',{
+    method:'POST',headers:{origin,'content-type':'application/json',authorization:'Bearer '+key},
+    body:JSON.stringify({config,feed,feedMode,expectedRevision,...extra})});
+  for(const bad of [null,1,{slot:'0000000000'},'native10','display18','<script>'])assert.equal((await write(bad)).status,400);
+  assert.equal((await write('compare',0,{mode:'compare'})).status,400);
+  const custom=structuredClone(feed);custom.placements.feedLogos.slot=FEED_VARIANTS[0].slot;
+  assert.equal((await write('compare',0,{feed:custom})).status,400);
+  const banner=structuredClone(config);banner.placements.guide.slot=FEED_VARIANTS[1].slot;
+  assert.equal((await write('standard',0,{config:banner})).status,400);
+  const start=await (await write('compare')).json();assert.equal(start.feedModeSince,start.revision);
+  assert.equal(start.history[0].feedMode,'standard');
+  const publicData=await(await request('/api/ad-settings')).json();
+  assert.equal(publicData.feedMode,'compare');assert.equal(publicData.feedModeSince,undefined);
+  assert.deepEqual(publicData.feed,feed);assert.deepEqual(publicData.config,config);
+  assert.equal((await write('display16')).status,409);
+  const legacy=await(await post(config,start.revision)).json();
+  assert.equal(legacy.feedMode,'compare');assert.equal(legacy.feedModeSince,start.revision);
+  let revision=legacy.revision;
+  for(const mode of [...FEED_VARIANTS.map(v=>v.id),'standard']){
+    const next=await(await write(mode,revision)).json();
+    assert.equal(next.feedMode,mode);assert.equal(next.feedModeSince,next.revision);
+    assert.deepEqual(next.feed,feed);revision=next.revision;
+  }
+});

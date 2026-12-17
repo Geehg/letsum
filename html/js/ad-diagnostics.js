@@ -1,4 +1,6 @@
 // First-party, best-effort counters. No click, user, URL, slot ID, ad content or free-form error data.
+import {FEED_VARIANTS} from './feed-experiment.js?v=693b9176a1';
+const variants=new Set(FEED_VARIANTS.map(v=>v.id));
 const positions = new Set([
   'home','english','multilingual','guide','topics','fonts','logos','mascots',
   'guide-side','topics-side','fonts-side','logos-side','mascots-side',
@@ -37,7 +39,11 @@ export function makeRecorder(scope) {
         const seen=units.get(unit);
         if(event==='request') {
           if(seen)return;
-          units.set(unit,{group});
+          // Bind the optional experiment once, even if the DOM changes before an outcome.
+          const id=unit.closest?.('.ls-feed-card')?.dataset.feedVariant;
+          const bucket=group.startsWith('feed')&&variants.has(id)?group+'-'+id:group;
+          units.set(unit,{group,bucket});
+          group=bucket;
         } else {
           if(!seen||seen.group!==group)return;
           if(event==='fallback'){
@@ -50,6 +56,7 @@ export function makeRecorder(scope) {
             if(seen.outcome)return;
             seen.outcome=event;
           }
+          group=seen.bucket;
         }
       }
       if(!watching){

@@ -91,3 +91,37 @@ test('admin refresh removes stale data and handles API errors',async()=>{
   assert.match(els['#aaDiagNote'].textContent,/가져오지 못했습니다/);
   assert.equal(els['#aaDiagResult'].innerHTML,'');assert.equal(days.disabled,false);
 });
+
+test('one experiment bucket per feed unit, frozen on request and privacy gated',()=>{
+  const {record,sent,handlers,scope}=browser();
+  const card={dataset:{feedVariant:'display12'}};
+  const unit={closest:()=>card,dataset:{adSlot:'never-send'}};
+  record('feedHome','request',unit);
+  card.dataset.feedVariant='native8';
+  record('feedHome','request',unit);
+  record('feedHome','unfilled',unit);
+  record('feedHome','fallback',unit);
+  record('home','request',{closest:()=>card});
+  record('feedLogos','request',{closest:()=>({dataset:{feedVariant:'unknown'}})});
+  handlers.pagehide();
+  assert.deepEqual(JSON.parse(sent[0][1].body),[
+    ...['request','unfilled','fallback'].map(s=>({e:'ad1',g:'feedHome-display12',s,n:1})),
+    {e:'ad1',g:'home',s:'request',n:1},{e:'ad1',g:'feedLogos',s:'request',n:1}
+  ]);
+  scope.navigator.doNotTrack='1';
+  record('feedHome','request',{closest:()=>card});
+  handlers.pagehide();assert.equal(sent.length,1);
+});
+
+test('experiment outcomes are a subset of page totals, not extra requests',()=>{
+  const report={...data,variantRows:[['filled',4],['unfilled',1],['unfill-optimized',3],['timeout',8]]
+    .map(([event,n])=>({variant:'native8',event,n}))};
+  const result=summarize(report);
+  assert.deepEqual(result.total,summarize(data).total);
+  assert.equal(result.byVariant.get('native8').filled,4);
+  const html=diagnosticsHTML(report).split('피드 실험 브라우저 진단')[2].split('</table>')[0];
+  assert.equal(html.match(/<th scope="row">/g).length,6);
+  assert.match(html,/50\.0%/);assert.match(html,/—/);
+  for(const bad of [{variant:'unknown'},{event:'click'},{n:-1},{event:'config-error'}])
+    assert.throws(()=>summarize({...data,variantRows:[{...report.variantRows[0],...bad}]}));
+});

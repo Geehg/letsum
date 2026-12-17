@@ -1,4 +1,5 @@
-import {isDiagnostic} from './ad-diagnostics.js?v=1';
+import {isDiagnostic} from './ad-diagnostics.js?v=527d0697d1';
+import {FEED_VARIANTS} from './feed-experiment.js?v=693b9176a1';
 
 const positions = new Map(Object.entries({
   home:'한글 폰트 측면',english:'영문 폰트 측면',multilingual:'다국어 폰트 측면',
@@ -31,7 +32,34 @@ export function summarize(data) {
     if(!byPosition.has(group))byPosition.set(group,empty());
     byPosition.get(group)[event]+=n;
   }
-  return {total,byPosition,byDay};
+  // Variant rows are already included in the daily and menu counters above.
+  const byVariant=new Map();
+  if(data.variantRows!==undefined&&!Array.isArray(data.variantRows))throw Error();
+  for(const {variant,event,n} of data.variantRows||[]){
+    if(!FEED_VARIANTS.some(v=>v.id===variant)||!isDiagnostic('feedHome',event)||!Number.isSafeInteger(n)||n<1)throw Error();
+    if(!byVariant.has(variant))byVariant.set(variant,empty());
+    byVariant.get(variant)[event]+=n;
+  }
+  return {total,byPosition,byDay,byVariant};
+}
+
+function experimentTable(byVariant){
+  const heads=['광고 유형 · 간격','요청 시도','배정','일반 미배정','Google 최적화','브라우저 배정률'];
+  const rows=FEED_VARIANTS.map(({id,label})=>{
+    const r=byVariant.get(id);
+    const responses=r && r.filled+r.unfilled+r['unfill-optimized'];
+    const cells=r?[count(r.request),count(r.filled),count(r.unfilled),count(r['unfill-optimized']),
+      responses?(100*r.filled/responses).toFixed(1)+'%':'—']:Array(5).fill('—');
+    return `<tr><th scope="row">${label}</th>${cells.map(value=>`<td>${value}</td>`).join('')}</tr>`;
+  });
+  return `<details class="ar-daily"${byVariant.size?' open':''}><summary>피드 실험 · 브라우저 배정률</summary>
+    <p class="note">전용 단위로 비교하거나 고정한 모든 메뉴를 합산합니다. 배정률은 배정·일반 미배정·Google 최적화로 응답한 자리 중 광고가 배정된 비율입니다. 기록이 없으면 —로 표시합니다.</p>
+    <div class="ar-table-wrap" tabindex="0" role="region" aria-label="피드 실험 브라우저 진단">
+      <table class="ar-table" aria-label="피드 실험 브라우저 진단">
+      <thead><tr>${heads.map(h=>`<th scope="col">${h}</th>`).join('')}</tr></thead>
+      <tbody>${rows.join('')}</tbody></table></div>
+    <p class="note">DNT·GPC가 켜진 브라우저는 집계에서 제외합니다. Google의 광고 요청 기준 배정률과 차이가 날 수 있으며 예상 수익은 Google 광고 성과에서 확인하세요.</p>
+  </details>`;
 }
 
 function table(title,rows,daily=false) {
@@ -48,7 +76,7 @@ function table(title,rows,daily=false) {
 }
 
 export function diagnosticsHTML(data) {
-  const {total:r,byPosition,byDay}=summarize(data);
+  const {total:r,byPosition,byDay,byVariant}=summarize(data);
   if(!byDay.size)return '<p class="aa-hint">선택한 기간에 도착한 진단 기록이 없습니다. 실제 광고 요청 수는 Google 광고 성과에서 확인하세요.</p>';
   const places=Array.from(positions,([key,label])=>[label,byPosition.get(key)]).filter(entry=>entry[1]);
   const dates=[...byDay.entries()].sort(([a],[b])=>b.localeCompare(a));
@@ -60,6 +88,7 @@ export function diagnosticsHTML(data) {
   ];
   return (requests(r)?`<div class="ar-kpis">${kpis.map(([label,value,note])=>`<div><span>${label}</span><strong>${value}</strong><small>${note}</small></div>`).join('')}</div>`:'')+
     `<p class="${r['config-error']||r['config-timeout']?'aa-hint':'note'}">광고 요청 전 설정 조회 오류 ${count(r['config-error'])}건 · 설정 응답 지연 ${count(r['config-timeout'])}건</p>
+    ${experimentTable(byVariant)}
     <details class="ar-daily"><summary>위치별·날짜별 진단 보기</summary>
       <p class="note">기록이 도착한 위치와 날짜만 표시합니다. 표를 옆으로 밀어 오류 유형을 확인하세요.</p>
       ${places.length?table('위치별 광고 진단',places):''}

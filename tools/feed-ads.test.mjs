@@ -46,7 +46,7 @@ test('48 results with six 8-card placements leave two real cards to append on de
 });
 
 test('complete rows without stretching ads, including double units, short searches and the final page',()=>{
-  for(let cols=1;cols<=5;cols++)for(const every of [4,7,8,25,100]){
+  for(let cols=1;cols<=5;cols++)for(const every of [4,7,8,12,16,25,100]){
     for(let n=1;n<=105;n++)for(let w=1;w<=Math.min(2,cols);w++){
       const input=sequence(n,every,w,[every*2,every*5]);
       for(const left of [0,1,cols-1]){
@@ -62,4 +62,21 @@ test('complete rows without stretching ads, including double units, short search
       }
     }
   }
+});
+
+import {FEED_VARIANTS,chooseFeedVariant,normalizeFeedMode} from '../html/js/feed-experiment.js';
+import {feedAttributes} from '../html/js/feed-ads.js';
+test('one equal-probability bucket per page with only the correct attributes for the chosen format',()=>{
+  const {publisher}=copyDefaults(),placement=feedDefaults().placements.feedHome;
+  assert.deepEqual(feedAttributes(publisher,placement),{adClient:publisher,adSlot:placement.slot,adFormat:'fluid',adLayoutKey:'-6t+ed+2i-1n-4w'});
+  for(const mode of [undefined,'standard','bad'])assert.equal(chooseFeedVariant(mode),undefined);
+  for(const [i,v] of FEED_VARIANTS.entries()){
+    assert.equal(chooseFeedVariant(normalizeFeedMode(v.id),()=>assert.fail()),v);
+    for(const start of [0.001,0.999])assert.equal(chooseFeedVariant('compare',()=>(i+start)/6),v);
+    assert.deepEqual(feedAttributes(publisher,placement,v),{
+      adClient:publisher,adSlot:v.slot,...(v.format==='display'
+        ?{adFormat:'rectangle',fullWidthResponsive:'false'}:{adFormat:'fluid',adLayoutKey:'-6t+ed+2i-1n-4w'})
+    });
+  }
+  for(const bad of [null,0,'native7','constructor',{},'display17'])assert.throws(()=>normalizeFeedMode(bad));
 });

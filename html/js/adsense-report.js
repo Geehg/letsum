@@ -4,7 +4,8 @@ export const SCOPE='https://www.googleapis.com/auth/adsense.readonly';
 export const ACCOUNT='accounts/'+PUBLISHER.replace(/^ca-/,'');
 export const CLIENT=PUBLISHER;
 const API='https://adsense.googleapis.com/v2/';
-import {FEED_KEYS,FEED_UNITS,feedDefaults} from './feed-settings.js?v=1';
+import {FEED_VARIANTS} from './feed-experiment.js?v=693b9176a1';
+import {FEED_KEYS,FEED_UNITS,feedDefaults} from './feed-settings.js?v=20d58d1bf3';
 export const POSITIONS={...Object.fromEntries(FEED_KEYS.map(k=>[k,FEED_UNITS[k].label+' 인피드'])),guide:'가이드 하단',topics:'주제별 모음 하단',fonts:'폰트 상세 하단',logos:'로고 상세 하단',mascots:'캐릭터 상세 하단',side:'본문 PC 옆 여백',home:'메인 홈 PC 옆 여백',english:'영문 폰트 PC 옆 여백',multilingual:'다국어 폰트 PC 옆 여백'};
 const KEYS=['IMPRESSIONS','CLICKS','ESTIMATED_EARNINGS'];
 const DELIVERY=['AD_REQUESTS','MATCHED_AD_REQUESTS'];
@@ -164,12 +165,28 @@ export function positionMap(settings,units) {
       if(!owners.has(slot))owners.set(slot,new Set());owners.get(slot).add(key);
     }
   }
+  // Dedicated test units remain distinct from legacy menu slots, even when
+  // the comparison is stopped or a different layout is selected later.
+  const labels={...POSITIONS};
+  for(const variant of FEED_VARIANTS){
+    const {slot,id,label}=variant;
+    if(!/^\d{10}$/.test(slot||''))continue;
+    const key='experiment:'+id;
+    labels[key]='피드 비교 · '+label;
+    if(!owners.has(slot))owners.set(slot,new Set());
+    owners.get(slot).add(key);
+  }
   const map=new Map();
   for(const unit of units) {
     const prefix=ACCOUNT+'/adclients/'+CLIENT+'/adunits/';
     if(!unit.name?.startsWith(prefix)||!unit.reportingDimensionId)continue;
     const slot=unit.name.slice(prefix.length),names=[...(owners.get(slot)||[])];
-    map.set(unit.reportingDimensionId,{slot,owners:names,key:names.length===1?names[0]:names.length>1?'shared:'+slot:'unmapped:'+unit.reportingDimensionId,label:names.length===1?POSITIONS[names[0]]:names.length>1?names.map(k=>POSITIONS[k]).join(' / ')+' (공유·위치 변경)':'위치 미연결 광고 단위',state:unit.state,name:unit.displayName||''});
+    const previous=map.get(unit.reportingDimensionId);
+    if(previous&&previous.slot!==slot){
+      map.set(unit.reportingDimensionId,{slot:'',owners:[],key:'unmapped:'+unit.reportingDimensionId,label:'보고서 ID 중복',name:''});
+      continue;
+    }
+    map.set(unit.reportingDimensionId,{slot,owners:names,key:names.length===1?names[0]:names.length>1?'shared:'+slot:'unmapped:'+unit.reportingDimensionId,label:names.length===1?labels[names[0]]:names.length>1?names.map(k=>labels[k]).join(' / ')+' (공유·위치 변경)':'위치 미연결 광고 단위',state:unit.state,name:unit.displayName||''});
   }
   return map;
 }
@@ -203,4 +220,37 @@ export function aggregate(report,mapping) {
 }
 export function toCSV(rows) {
   return '\uFEFF'+rows.map(row=>row.map(v=>{let s=String(v??'');if(/^[=+@\-\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';}).join(',')).join('\r\n');
+}
+
+// Reuse the official period report. Never divide pooled earnings between menus,
+// or combine an incomplete set of variants into a misleading total.
+export function feedComparison(current,mapping) {
+  const groups=new Map(current.groups.map(g=>[g.key,g]));
+  const bySlot=[...mapping.values()];
+  function summarize(label,variants) {
+    const totals=empty(),slot=variants.length===1?variants[0].slot:'';
+    let unlinked=false,small=false;
+    for(const v of variants){
+      const key='experiment:'+v.id;
+      const units=bySlot.filter(u=>u.slot===v.slot);
+      if(units.length!==1||units[0].key!==key){unlinked=true;continue;}
+      const g=groups.get(key);
+      if(!g?.records)continue;
+      if(g.units.length!==1||g.units[0].slot!==v.slot){unlinked=true;continue;}
+      add(totals,g);
+      if(g.requests!=null&&g.requests<1000)small=true;
+    }
+    const status=unlinked?'광고 단위 확인':!totals.records?'집계 대기':
+      totals.records!==variants.length?totals.records+'/'+variants.length+'개 집계':
+      totals.requests==null?'요청 수 미제공':!totals.requests?'요청 없음':small?'표본 부족':'';
+    const metrics=totals.records&&totals.records===variants.length&&!unlinked
+      ?{...rates(totals),requestRpm:totals.requests?totals.earnings*1000/totals.requests:null}
+      :null;
+    return {label,slot,status,metrics};
+  }
+  return {
+    pair:FEED_VARIANTS.map(v=>summarize(v.label,[v])),
+    format:['native','display'].map(fmt=>summarize(fmt==='native'?'인피드':'반응형 디스플레이',FEED_VARIANTS.filter(v=>v.format===fmt))),
+    interval:[8,12,16].map(n=>summarize(n+'개마다',FEED_VARIANTS.filter(v=>v.interval===n)))
+  };
 }

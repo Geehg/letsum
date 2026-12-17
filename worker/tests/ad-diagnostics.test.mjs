@@ -58,3 +58,20 @@ test('report and retention windows leave other daily counters alone',async t=>{
   assert.equal(db.prepare("SELECT count(*) AS n FROM events WHERE name GLOB 'ad1:*'").get().n,2);
   assert.equal(db.prepare("SELECT count(*) AS n FROM events WHERE name='visit'").get().n,4);
 });
+
+test('whitelist only exact feed experiments, fold totals for old clients and store each event once',async t=>{
+  const {post,read,db}=setup(t);
+  const requests=['feedHome-native8','feedEnglish-native8','feedHome-display16','feedHome',
+    'feedHome-display11','feedLogos-auto8','home-native8','fonts-side-native8','feedHome-native8:request']
+    .map(g=>({...row,g}));
+  await post(requests);
+  await post(requests,{dnt:'1'});await post(requests,{'sec-gpc':'1'});
+  assert.equal(db.prepare("SELECT SUM(n) AS n FROM events WHERE name GLOB 'ad1:*'").get().n,4);
+  const {rows,variantRows}=await (await read()).json();
+  assert.equal(rows.length,2);
+  assert.equal(rows.find(r=>r.group==='feedHome').n,3);
+  assert.equal(rows.find(r=>r.group==='feedEnglish').n,1);
+  assert.equal(variantRows.length,2);
+  assert.equal(variantRows.find(r=>r.variant==='native8'&&r.event==='request').n,2);
+  assert.equal(variantRows.find(r=>r.variant==='display16'&&r.event==='request').n,1);
+});

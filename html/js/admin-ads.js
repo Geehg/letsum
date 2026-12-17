@@ -1,9 +1,13 @@
-import {mountReports} from './admin-ad-reports.js?v=f0ed1768e9';
+import {mountReports} from './admin-ad-reports.js?v=6889d817f8';
 import {PUBLISHER, GROUPS, LISTING_GROUPS, LABELS, SIZES, copyDefaults, normalize, servingReason, eligible, sideMinWidth, dimensions, CONTENT_WIDTH, sideSettings, sideContentWidth, sideContentLeft, readAdPreference, adPrivacy, sendsDNT, AD_PREFERENCE_KEY} from './ad-settings.js?v=cd15372dea';
 
 import {FEED_KEYS,FEED_UNITS,feedDefaults,normalizeFeed} from './feed-settings.js?v=20d58d1bf3';
-function withFeed({feed,...config},fallback=feedDefaults()){
-  return {...normalize(config),feed:normalizeFeed(feed===undefined?fallback:feed)};
+import {FEED_VARIANTS,normalizeFeedMode,checkReservedUnits} from './feed-experiment.js?v=693b9176a1';
+const modeLabel=mode=>mode==='compare'?'6개 조합 비교':FEED_VARIANTS.find(v=>v.id===mode)?.label||'메뉴별 기본 설정';
+function withFeed({feed,feedMode='standard',...config},fallback=feedDefaults()){
+  const c={...normalize(config),feed:normalizeFeed(feed===undefined?fallback:feed),feedMode:normalizeFeedMode(feedMode)};
+  checkReservedUnits(c,c.feed);
+  return c;
 }
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const date=ms=>ms?new Intl.DateTimeFormat('ko-KR',{dateStyle:'medium',timeStyle:'medium',timeZone:'Asia/Seoul'}).format(ms)+' KST':'초기 배포 설정';
@@ -22,7 +26,7 @@ export async function mount(root, call) {
   root.innerHTML=`
     <div class="aa-heading"><div><h2>광고 배너</h2><p>위치·크기·운영 기간을 한 곳에서 관리합니다.</p></div><span id="aaStatus" class="aa-status">불러오는 중</span></div>
     <p class="aa-intro">저장한 설정은 방문자가 페이지를 새로 열거나 새로고침할 때 적용됩니다. 이미 열린 페이지의 광고는 자동으로 새로고침하지 않습니다.</p>
-    <div class="aa-toolbar"><button type="button" class="btn sm" id="aaReload">저장 설정 불러오기</button><button type="button" class="btn sm aa-danger" id="aaStop" disabled>광고 전체 즉시 중지</button><span id="aaUpdated" class="note"></span></div>
+    <div class="aa-toolbar"><button type="button" class="btn sm" id="aaReload">저장 설정 불러오기</button><button type="button" class="btn sm aa-danger" id="aaStop" disabled>광고 전체 즉시 중지</button><button type="button" class="btn sm" id="aaFeedJump">피드 운영 설정</button><span id="aaUpdated" class="note"></span></div>
     <p id="aaMessage" class="aa-message" role="status" aria-live="polite"></p>
     <section id="adDiagnosticPanel" class="aa-card"></section>
     <section id="adReportsPanel" class="aa-card"></section>
@@ -43,16 +47,23 @@ export async function mount(root, call) {
         <p class="note">승인·동의 메시지는 AdSense에서 확인한 사실을 기록하는 항목입니다. 여기서 체크해도 Google의 승인이나 동의 설정이 바뀌지는 않습니다.</p>
         <div class="aa-grid aa-three">${field('privacyEffectiveAt','개인정보 공지 시행 (한국 시간)','datetime-local','required')}${field('startsAt','시작 예약 (한국 시간, 비우면 즉시)','datetime-local')}${field('endsAt','종료 예약 (한국 시간, 비우면 계속)','datetime-local')}</div>
       </section>
-      <section class="aa-card" id="aaFeeds"><h3>인피드 광고</h3>
-        <p class="note">한글·영문·다국어·딩벳은 피드 보기, 로고·캐릭터는 카드 보기에 표시합니다. 검색과 필터를 적용한 뒤 보이는 콘텐츠만 셉니다. 광고 폭이 250px 미만이면 한 행을 사용합니다.</p>
+      <section class="aa-card" id="aaFeeds" tabindex="-1"><div class="aa-preview-heading"><h3>피드 광고 운영</h3><span class="aa-status" id="aaModeStatus"></span></div>
+        <p class="note">한글·영문·다국어·딩벳은 피드 보기, 로고·캐릭터는 카드 보기에 표시합니다. 검색과 필터를 적용한 뒤 보이는 콘텐츠만 셉니다. 한 칸이 250px보다 좁으면 두 칸을 사용하고 공간이 부족하면 광고를 요청하지 않습니다.</p>
         <div class="aa-grid aa-three">
-          ${check('feed.enabled','인피드 전체 사용')}
-          ${field('feed.interval','광고 사이 콘텐츠 수','number','min="4" max="100" required')}
-          <p id="aaFeedExample" class="aa-hint" role="status"></p>
+          ${check('feed.enabled','피드 광고 전체 사용')}
+          <label class="aa-field"><span>피드 운영 방식</span><select name="feedMode" id="aaFeedMode">
+            <option value="standard">메뉴별 기본 설정</option>
+            <option value="compare">6개 조합 균등 비교</option>
+            <optgroup label="한 조합으로 고정">${FEED_VARIANTS.map(v=>`<option value="${v.id}">${v.label} 간격 고정</option>`).join('')}</optgroup>
+          </select></label>
+          ${field('feed.interval','기본 설정에서 광고 사이 콘텐츠 수','number','min="4" max="100" required')}
         </div>
+        <p id="aaFeedExample" class="aa-hint" role="status"></p>
+        <p class="note">균등 비교는 페이지를 열 때마다 여섯 조합 중 하나를 같은 확률로 선택합니다. 스크롤하거나 필터를 바꿔도 해당 조합을 유지합니다. 비교와 고정은 전용 광고 단위를 사용하며 메뉴별 사용 여부와 기기 설정은 그대로 적용됩니다.</p>
+        <p class="note">전용 단위 수익은 메뉴를 합쳐 위의 피드 광고 비교에서 확인하세요. 고정 운영 기간도 같은 단위에 집계되므로 비교할 때는 균등 비교 기간만 선택하세요. 기본 설정으로 돌아가면 아래 ID와 기존 간격을 사용합니다.</p>
         <div class="aa-placement-grid">${FEED_KEYS.map(k=>`<div class="aa-placement"><h4>${FEED_UNITS[k].label}</h4>
           <div class="aa-checks">${check('feed.placements.'+k+'.enabled','사용')}${check('feed.placements.'+k+'.desktop','PC')}${check('feed.placements.'+k+'.mobile','모바일')}</div>
-          ${field('feed.placements.'+k+'.slot','인피드 광고 단위 ID','text','inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required')}
+          ${field('feed.placements.'+k+'.slot','기본 인피드 광고 단위 ID','text','inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required')}
         </div>`).join('')}</div>
         <p class="note">상단 이미지 템플릿과 동일한 레이아웃 키로 발급된 인피드 단위만 사용하세요. 여러 메뉴가 ID를 공유하면 실적이 합산됩니다. 전체 광고 중지와 기기별 개인정보 설정이 우선합니다.</p>
       </section>
@@ -77,6 +88,7 @@ export async function mount(root, call) {
     <details class="aa-card aa-management"><summary>백업·복원·변경 이력</summary><p class="note">가져오기·기본값·이력 복원은 편집값만 바꿉니다. 확인 후 저장해야 운영에 반영됩니다. 이전 설정 10개를 보관합니다.</p><div class="aa-toolbar"><button class="btn sm" type="button" id="aaExport" disabled>편집 설정 내보내기</button><label class="btn sm aa-import">JSON 가져오기<input id="aaImport" type="file" accept=".json,application/json" disabled></label><button class="btn sm" type="button" id="aaDefaults" disabled>초기 배치 불러오기</button></div><div id="aaHistory"></div></details>
     <section class="aa-card aa-links"><h3>연결된 AdSense 계정</h3><p>게시자 <code>${PUBLISHER}</code></p><div class="aa-toolbar"><a class="btn sm" target="_blank" rel="noopener noreferrer" href="${account}sites">사이트 승인·ads.txt 상태</a><a class="btn sm" target="_blank" rel="noopener noreferrer" href="${account}myads/units">광고 단위 관리</a><a class="btn sm" target="_blank" rel="noopener noreferrer" href="${account}reports">수익·노출 보고서</a><a class="btn sm" target="_blank" rel="noopener noreferrer" href="/ads.txt">게시된 ads.txt</a></div><p class="note">광고 단위 생성, 자동 광고, 동의 메시지, 차단 설정은 Google AdSense에서 관리합니다. 성과 보고서는 위의 광고 성과에서도 조회할 수 있습니다. 자동 광고는 꺼진 상태로 유지하세요. 본 화면은 사이트의 수동 배너를 제어합니다.</p></section>`;
   const $=s=>root.querySelector(s), form=$('#aaForm'), controls=[...form.querySelectorAll('[name]')];
+  $('#aaFeedJump').addEventListener('click',()=>{ $('#aaFeeds').focus({preventScroll:true});$('#aaFeeds').scrollIntoView({block:'center'}); });
   const consent=$('#aaLocalAdConsent');
   function browserStatus() {
     consent.checked=readAdPreference(window);
@@ -96,7 +108,7 @@ export async function mount(root, call) {
   let saved=null,revision=null,history=[],busy=false;
   const message=(text,error=false)=>{$('#aaMessage').textContent=text;$('#aaMessage').classList.toggle('error',error);};
   function readForm() {
-    const c={...copyDefaults(),feed:feedDefaults()};
+    const c={...copyDefaults(),feed:feedDefaults(),feedMode:'standard'};
     for(const el of controls) {
       let value=el.type==='checkbox'?el.checked:el.type==='number'?Number(el.value):el.value;
       if(el.type==='datetime-local') value=iso(el.value);
@@ -122,8 +134,12 @@ export async function mount(root, call) {
   function preview() {
     $('#aaDirty').textContent=differs()?'저장하지 않은 변경 있음':'저장된 설정';
     try {
-      const c=readForm(), n=c.feed.interval;
-      $('#aaFeedExample').textContent=servingReason(c)||(!c.feed.enabled?'인피드 중지':n+'·'+(2*n)+'·'+(3*n)+'번째 콘텐츠 뒤에 광고 한 칸');
+      const c=readForm(), variant=FEED_VARIANTS.find(v=>v.id===c.feedMode);
+      const n=variant?.interval??c.feed.interval;
+      for(const el of controls)if(el.name==='feed.interval'||(el.name.startsWith('feed.')&&el.name.endsWith('.slot')))el.readOnly=c.feedMode!=='standard';
+      $('#aaFeedExample').textContent=servingReason(c)||(!c.feed.enabled?'피드 광고 중지':c.feedMode==='compare'
+        ?'인피드와 반응형 디스플레이를 각각 8개·12개·16개 간격으로 비교합니다. 콘텐츠 48개를 볼 때 광고 자리는 각각 6개·4개·3개입니다.'
+        :(variant?variant.label+' 간격 · ':'')+n+'·'+(2*n)+'·'+(3*n)+'번째 콘텐츠 뒤에 광고 한 칸');
       const group=$('#aaPreviewGroup').value,width=Number($('#aaPreviewWidth').value);
       $('#aaSafeWidth').textContent=`현재 크기에 필요한 최소 폭: 가이드 ${sideMinWidth(c,'guide')}px · 폰트 상세 ${sideMinWidth(c,'fonts')}px · 주제 모음 ${sideMinWidth(c,'topics')}px${['logos','mascots',...LISTING_GROUPS].map(k=>' · '+LABELS[k].replace(' 하단','')+' '+sideMinWidth(c,k)+'px').join('')}`;
       const example={home:'/',english:'/en/',multilingual:'/multilingual/',guide:'/guide.html',topics:'/topics/commercial-free-korean-fonts.html',fonts:'/font/noto-serif-kr.html',logos:'/logos/brands/adobe-brand/',mascots:'/mascots/brands/mm-linefriends/'}[group];
@@ -139,10 +155,12 @@ export async function mount(root, call) {
     }catch(e) {$('#aaPreviewText').textContent=e.message;}
   }
   function accept(data) {
-    saved=withFeed({...data.config,feed:data.feed});revision=data.revision;history=data.history||[];
+    saved=withFeed({...data.config,feed:data.feed,feedMode:data.feedMode});
+    $('#aaModeStatus').textContent='저장된 방식 · '+modeLabel(saved.feedMode)+(data.feedModeSince?' · '+date(data.feedModeSince)+'부터':'');
+    revision=data.revision;history=data.history||[];
     $('#aaStatus').textContent=servingReason(saved)||'운영 중';
     $('#aaUpdated').textContent='마지막 저장: '+date(data.updated);
-    $('#aaHistory').innerHTML=history.length?history.map((h,i)=>`<div class="aa-history-row"><span>${esc(date(h.updated))} · ${esc(servingReason(h.config)||'광고 사용')}</span><button type="button" class="btn sm" data-restore="${i}">이 설정 불러오기</button></div>`).join(''):'<p class="note">아직 이전 설정이 없습니다.</p>';
+    $('#aaHistory').innerHTML=history.length?history.map((h,i)=>`<div class="aa-history-row"><span>${esc(date(h.updated))} · ${esc(modeLabel(h.feedMode))} · ${esc(servingReason(h.config)||'광고 사용')}</span><button type="button" class="btn sm" data-restore="${i}">이 설정 불러오기</button></div>`).join(''):'<p class="note">아직 이전 설정이 없습니다.</p>';
     fill(saved);
   }
   async function reload() {
@@ -155,8 +173,8 @@ export async function mount(root, call) {
     if(busy||!saved)return;
     lock(true);message('서버에 저장 중…');
     try {
-      const {feed,...config}=c;
-      const data=await call('ad-settings',{config,feed,expectedRevision:revision});
+      const {feed,feedMode,...config}=c;
+      const data=await call('ad-settings',{config,feed,feedMode,expectedRevision:revision});
       accept(data);message(stop?'전체 중지를 저장했습니다. 새로 열거나 새로고침한 페이지부터 광고 요청을 중지합니다.':'저장 완료. 새로 열거나 새로고침한 페이지부터 적용됩니다.');
       root.dispatchEvent(new CustomEvent('letsum:ad-settings-saved'));
     }catch(e){message('저장 확인 실패: '+e.message+' 저장 설정을 다시 불러와 반영 여부를 확인해 주세요.',true);}finally{lock(false);}
@@ -173,7 +191,7 @@ export async function mount(root, call) {
   $('#aaHistory').addEventListener('click',e=>{
     const b=e.target.closest('[data-restore]');if(!b||busy)return;
     if(differs()&&!window.confirm('현재 편집값을 선택한 이력으로 바꿀까요?'))return;
-    try{const old=history[Number(b.dataset.restore)];fill(withFeed({...old.config,feed:old.feed},saved.feed));message('이전 설정을 편집값으로 불러왔습니다. 확인 후 저장해 주세요.');}catch(x){message(x.message,true);}
+    try{const old=history[Number(b.dataset.restore)];fill(withFeed({...old.config,feed:old.feed,feedMode:old.feedMode},saved.feed));message('이전 설정을 편집값으로 불러왔습니다. 확인 후 저장해 주세요.');}catch(x){message(x.message,true);}
   });
   $('#aaExport').addEventListener('click',()=>{
     try{const c=readForm(),url=URL.createObjectURL(new Blob([JSON.stringify(c,null,2)],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='letsum-ad-settings-'+new Date(Date.now()+9*3600e3).toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}catch(e){message(e.message,true);}
@@ -184,7 +202,7 @@ export async function mount(root, call) {
   });
   window.addEventListener('beforeunload',e=>{if(saved&&differs()){e.preventDefault();e.returnValue='';}});
   await reload();
-  import('./admin-ad-diagnostics.js?v=bef549654d').then(({mountAdDiagnostics})=>mountAdDiagnostics($('#adDiagnosticPanel'),call))
+  import('./admin-ad-diagnostics.js?v=ed91064ea6').then(({mountAdDiagnostics})=>mountAdDiagnostics($('#adDiagnosticPanel'),call))
     .catch(()=>{$('#adDiagnosticPanel').textContent='진단 영역을 불러오지 못했습니다. 광고 설정은 계속 사용할 수 있습니다.';});
   mountReports($('#adReportsPanel'),call).catch(e=>{$('#adReportsPanel').textContent='성과 조회 화면을 준비하지 못했습니다. '+e.message;});
 }

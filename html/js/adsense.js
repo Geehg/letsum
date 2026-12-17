@@ -1,5 +1,5 @@
-import {publicQuery,watchUnit} from './ad-delivery.js?v=2';
-import {record} from './ad-diagnostics.js?v=1';
+import {publicQuery,watchUnit} from './ad-delivery.js?v=ef6ddee8d9';
+import {record} from './ad-diagnostics.js?v=527d0697d1';
 import {normalize, eligible, layoutCSS, PAGE_GROUPS, LISTING_GROUPS, LISTING_ANCHORS, sideSettings, readAdPreference, adPrivacy} from './ad-settings.js?v=cd15372dea';
 
 const SLOP=1; // CSS px tolerance for subpixel layout
@@ -10,7 +10,7 @@ export async function initAds({document=globalThis.document, window=globalThis.w
   const key=document.querySelector('script[data-ls-feed]')?.dataset?.lsFeed;
   function mountLayout(options){
     if(!key||!window.IntersectionObserver||!window.ResizeObserver)return;
-    import('./feed-ads.js?v=77c75396ab').then(({mountFeed})=>mountFeed({key,...options}))
+    import('./feed-ads.js?v=afc634e5bf').then(({mountFeed})=>mountFeed({key,...options}))
       .catch(()=>{/* Feed failures must not disable the existing banners. */});
   }
   const bannerURL=()=>!location.hash&&publicQuery(location.search);
@@ -19,7 +19,7 @@ export async function initAds({document=globalThis.document, window=globalThis.w
   if(privacy().blocked) return mountLayout();
   const placements=Array.from(document.querySelectorAll('.ls-ad[data-page-group]'));
   if (!placements.length&&!key) return;
-  let config,feed;
+  let config,feed,feedMode;
   // Retry only the read-only settings endpoint. Never retry an ad request.
   for(let attempt=0;attempt<2;attempt++){
     const controller=new AbortController(), timeout=setTimeout(()=>controller.abort(),5500);
@@ -30,6 +30,7 @@ export async function initAds({document=globalThis.document, window=globalThis.w
         const data=await response.json();
         config=normalize(data.config);
         feed=data.feed;
+        feedMode=data.feedMode;
         break;
       }
       retry=[502,503,504].includes(response.status);
@@ -69,7 +70,7 @@ export async function initAds({document=globalThis.document, window=globalThis.w
     try { (window.adsbygoogle=window.adsbygoogle||[]).push({}); }
     catch { onFailure.delete(collapse);collapse?.('push-error'); }
   }
-  mountLayout({config,feed,request});
+  mountLayout({config,feed,feedMode,request});
   if(!placements.length)return;
   const group=placements[0].dataset.pageGroup;
   if(!PAGE_GROUPS.includes(group)) return;

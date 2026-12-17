@@ -1,5 +1,5 @@
 // Operational review rules, not a statistical significance test or an ad experiment.
-import {aggregate, positionMap, todayIn, shiftDay} from './adsense-report.js?v=3508465b31';
+import {aggregate, positionMap, todayIn, shiftDay} from './adsense-report.js?v=95f4a5415f';
 
 export const OBSERVATION = Object.freeze({
   start:'2026-12-06', end:'2026-12-19', timeZone:'Asia/Seoul',
@@ -54,8 +54,9 @@ export function buildObservation(report,settings,units,now=Date.now()) {
     const sufficient=!!(a?.records&&b?.records&&a.impressions>=OBSERVATION.minWeeklyImpressions&&b.impressions>=OBSERVATION.minWeeklyImpressions&&firstDays>=OBSERVATION.minWeeklyReportedDays&&secondDays>=OBSERVATION.minWeeklyReportedDays);
     let state='collecting',label='관찰 중',action='현재 배치를 유지하며 완료된 날짜의 집계를 더 모읍니다.',priority=3,rpmChange=null;
     if(ambiguous){state='mapping';label='단위 확인';action='공유·변경된 광고 단위를 확인하고 위치별 비교에서 분리하세요.';priority=0;}
+    else if(g.key.startsWith('experiment:')){label='피드 비교';action='기간별 상세 조회에서 피드 광고 조합별 결과를 확인하세요.';}
     else if(stopped(settings.config,g.key,settings.feed)){state='paused';label='운영 중지';action='저장된 설정에서 꺼져 있습니다. 의도한 중지인지 확인하세요.';priority=4;}
-    else if(g.key.startsWith('feed')){state='collecting';label='신규 인피드';action='12월 12일에 추가한 위치입니다. 기존 관찰과 분리해 12월 13~26일의 실적을 위치별 보고서에서 확인하세요.';priority=3;}
+    else if(g.key.startsWith('feed')){state='collecting';label='메뉴별 인피드';action='비교 전용 단위의 실적은 피드 광고 비교에서 별도로 확인하세요.';priority=3;}
     else if(schedule.reference){state='pending';label='시작 전';action='오늘 집계는 참고값입니다. 12월 6일부터 관찰에 포함합니다.';priority=4;}
     else if(warnings.length){state='hold';label='자료 확인';action='보고서 경고와 실제 응답 기간을 확인한 뒤 비교하세요.';priority=0;}
     else if(changedDays.length){state='changed';label='설정 변경';action='관찰 중 설정이 바뀌었습니다. 변경 전후 기간을 나눠 검토하세요.';priority=1;}
