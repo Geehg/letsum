@@ -224,3 +224,131 @@ test('feed comparison is opt-in, validated, revisioned and preserved on old admi
     assert.deepEqual(next.feed,feed);revision=next.revision;
   }
 });
+
+const trialRevision=1797519366809;
+const progressAt=n=>Object.fromEntries(FEED_VARIANTS.map(v=>[v.id,n]));
+const complete={action:'record',expectedRevision:trialRevision,end:'2026-12-31',progress:progressAt(1000),leader:'display12',ready:true};
+async function trial(t) {
+  const api=setup(t);
+  let now=trialRevision;
+  t.mock.method(Date,'now',()=>now);
+  const at=when=>now=Date.parse(when+'+09:00');
+  const send=(path,data,extra={})=>api.request('/api/admin/'+path,{
+    method:'POST',headers:{origin,authorization:'Bearer '+key,'content-type':'application/json; charset=utf-8',...extra},
+    body:JSON.stringify(data)
+  });
+  const config=copyDefaults();config.bottom.marginDesktop=69;
+  const start=await(await send('ad-settings',{config,expectedRevision:0,feedMode:'compare'})).json();
+  assert.equal(start.revision,trialRevision);assert.equal(start.feedWatch,null);
+  at('2027-01-01T00:00:00');
+  return {...api,at,send,watch:(patch={},headers)=>send('feed-watch',{...complete,...patch},headers)};
+}
+test('feed watch requires authenticated same-origin JSON and only accepts the compact schema',async t=>{
+  const {watch,request,read}=await trial(t);
+  assert.equal((await watch({},{authorization:''})).status,401);
+  assert.equal((await watch({},{authorization:'Bearer wrong'})).status,401);
+  assert.equal((await watch({},{origin:'https://other.example'})).status,403);
+  assert.equal((await request('/api/admin/feed-watch',{method:'POST',headers:{authorization:'Bearer '+key,'content-type':'application/json'},body:JSON.stringify(complete)})).status,403);
+  for(const type of ['text/plain','application/jsonp'])assert.equal((await watch({},{'content-type':type})).status,415);
+  assert.equal((await watch({extra:'x'.repeat(2048)})).status,413);
+  for(const patch of [
+    {action:'save'},{leader:'compare'},{leader:'standard'},{ready:1},{end:undefined},{expectedRevision:String(trialRevision)},
+    {earnings:1},{requests:3},{accessToken:'invalid'},{config:copyDefaults()},{checkedAt:Date.now()},{appliedAt:Date.now()},
+    {progress:null},{progress:[]},{progress:{...complete.progress,requests:1}},
+    ...[undefined,'1000',-1,1.5,1001,true,{}].map(native8=>({progress:{...complete.progress,native8}}))
+  ])assert.equal((await watch(patch)).status,400,JSON.stringify(patch));
+  assert.equal((await(await read()).json()).feedWatch,null);
+});
+test('record keeps one admin-only check, leaves public revision and history intact, and enforces KST dates',async t=>{
+  const {at,watch,read,request,db}=await trial(t);
+  const before=await(await read()).json(),publicBefore=await(await request('/api/ad-settings')).json();
+  const first={end:'2026-12-18',progress:progressAt(null),leader:null,ready:false};
+  at('2026-12-17T23:59:59');assert.equal((await watch(first)).status,400);
+  at('2026-12-18T00:00:00');
+  assert.equal((await watch({...first,end:'2026-12-17'})).status,400);
+  const recorded=await(await watch(first)).json();
+  assert.deepEqual(recorded,{ok:true,...before,feedWatch:{...first,checkedAt:Date.now(),appliedAt:null}});
+  at('2026-12-19T00:00:00');
+  assert.equal((await watch({...first,end:'2026-12-19'})).status,400);
+  const next={...first,leader:'native8',progress:{...first.progress,native8:378,display12:0}};
+  assert.equal((await watch(next)).status,200);
+  assert.deepEqual(await(await read()).json(),{...before,feedWatch:{...next,checkedAt:Date.now(),appliedAt:null}});
+  assert.deepEqual(await(await request('/api/ad-settings')).json(),publicBefore);
+  assert.equal(JSON.stringify(publicBefore).includes('feedWatch'),false);
+  assert.equal(db.prepare('SELECT COUNT(*) AS n FROM settings').get().n,1);
+});
+test('application requires 14 full days, six complete samples and the same recent ready result',async t=>{
+  const {at,watch,read}=await trial(t);
+  const apply={action:'apply'};
+  at('2026-12-31T23:59:59');
+  assert.equal((await watch({end:'2026-12-30',ready:false})).status,200);
+  assert.equal((await watch({...apply,end:'2026-12-30'})).status,400);
+  at('2027-01-01T00:00:00');
+  assert.equal((await watch(apply)).status,409);
+  for(const partial of [{leader:null},{progress:{...complete.progress,display16:999}},{progress:{...complete.progress,native8:null}}]) {
+    assert.equal((await watch({...partial,ready:false})).status,200);
+    assert.equal((await watch({...partial,...apply})).status,400);
+  }
+  assert.equal((await watch({ready:false})).status,200);
+  assert.equal((await watch(apply)).status,409);
+  assert.equal((await watch()).status,200);
+  assert.equal((await watch({...apply,ready:false})).status,400);
+  assert.equal((await watch({...apply,leader:'native12'})).status,409);
+  at('2027-01-01T00:10:01');assert.equal((await watch(apply)).status,409);
+  at('2027-01-01T23:59:59');assert.equal((await watch()).status,200);
+  at('2027-01-02T00:00:00');
+  assert.equal((await watch(apply)).status,400);
+  assert.equal((await watch({...apply,end:'2027-01-01'})).status,409);
+  assert.equal((await(await read()).json()).revision,trialRevision);
+});
+test('one atomic apply changes only the mode, keeps history and survives later manual saves',async t=>{
+  const {at,watch,read,request,send,post}=await trial(t);
+  const before=await(await watch()).json();
+  const appliedAt=at('2027-01-01T00:02:00');
+  const responses=await Promise.all([watch({action:'apply'}),watch({action:'apply'})]);
+  assert.deepEqual(responses.map(r=>r.status).sort(),[200,409]);
+  const saved=await responses.find(r=>r.ok).json();
+  const {ok,status,history,feedWatch,...snapshot}=before;
+  const expected={...before,feedMode:complete.leader,revision:appliedAt,updated:appliedAt,feedModeSince:appliedAt,
+    history:[snapshot,...history],feedWatch:{...feedWatch,appliedAt}};
+  assert.deepEqual(saved,expected);
+  const published=await(await request('/api/ad-settings')).json();
+  assert.deepEqual(published,{config:before.config,feed:before.feed,feedMode:complete.leader,revision:appliedAt,updated:appliedAt});
+  assert.equal((await watch()).status,409);
+  const manual=await(await send('ad-settings',{config:saved.config,feedMode:'standard',expectedRevision:appliedAt})).json();
+  assert.deepEqual(manual.feedWatch,saved.feedWatch);
+  assert.equal(manual.feedMode,'standard');assert.notEqual(manual.feedModeSince,appliedAt);
+  assert.equal((await post({...saved.config,enabled:false},manual.revision)).status,200);
+  const current=await(await read()).json();assert.deepEqual(current.feedWatch,saved.feedWatch);
+  assert(!JSON.stringify(current.history).includes('feedWatch'));
+});
+test('a manual change cannot impersonate automatic application or restart the original trial',async t=>{
+  const {watch,send,read,db}=await trial(t);
+  assert.equal((await watch({expectedRevision:trialRevision-1})).status,409);
+  const recorded=await(await watch()).json();
+  const write=patch=>send('ad-settings',{config:recorded.config,expectedRevision:trialRevision,...patch});
+  assert.equal((await write({feedWatch:{...recorded.feedWatch,appliedAt:Date.now()}})).status,400);
+  const manual=await(await write({feedMode:complete.leader})).json();
+  assert.equal(manual.feedWatch.appliedAt,null);
+  assert.equal((await watch({action:'apply'})).status,409);
+  const restarted=await(await write({feedMode:'compare',expectedRevision:manual.revision})).json();
+  assert.equal((await watch({expectedRevision:restarted.revision})).status,409);
+  db.prepare('UPDATE settings SET updated=?').run(trialRevision);
+  assert.equal((await watch()).status,409); // even a matching revision cannot change a later trial
+  assert.equal((await(await read()).json()).feedWatch.appliedAt,null);
+});
+test('a newer check racing with application invalidates the read even at the same public revision',async t=>{
+  const {watch,read,db,env}=await trial(t);
+  assert.equal((await watch()).status,200);
+  const prepare=env.DB.prepare;
+  env.DB.prepare=sql=>{
+    if(sql.startsWith('UPDATE settings')) {
+      db.prepare("UPDATE settings SET data=json_set(data,'$.feedWatch.leader','native16')").run();
+    }
+    return prepare(sql);
+  };
+  assert.equal((await watch({action:'apply'})).status,409);
+  const latest=await(await read()).json();
+  assert.equal(latest.feedMode,'compare');assert.equal(latest.feedWatch.leader,'native16');
+  assert.equal(latest.revision,trialRevision);assert.equal(latest.feedWatch.appliedAt,null);
+});

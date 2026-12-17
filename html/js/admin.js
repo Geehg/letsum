@@ -123,7 +123,7 @@
   const loaders = {};
   loaders.ads = async () => {
     const panel = document.getElementById('adSettingsPanel');
-    try { const module = await import('./admin-ads.js?v=ff74668ee0'); await module.mount(panel, call); }
+    try { const module = await import('./admin-ads.js?v=829e485996'); await module.mount(panel, call); }
     catch (e) { panel.textContent = '광고 설정을 불러오지 못했습니다. 새로고침해 주세요. ' + e.message; }
   };
   function tab(name) {

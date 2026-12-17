@@ -1,4 +1,4 @@
-import { adSettingsGet, adSettingsSave } from './ad-settings.js';
+import { adSettingsGet, adSettingsSave, feedWatchSave } from './ad-settings.js';
 import { adEvent, adDiagnostics, pruneAdDiagnostics } from './ad-diagnostics.js';
 import { scanBoard } from './scan-board.js';
 import { contact } from './contact.js';
@@ -22,6 +22,7 @@ import { failureStatement, failureReport, previewEvent } from './preview-diagnos
 //       POST /api/admin/login { id, pw }   → { token, exp }  (관리자 로그인 → 12시간 통행증. 이후 Authorization: Bearer <token>)
 //       관리자(Authorization: Bearer ADMIN_KEY 또는 로그인 통행증):
 //       POST /api/admin/brand { id, theme | null } → 저장(검증) / null이면 삭제
+//       POST /api/admin/feed-watch         → 피드 비교 진행률 기록 또는 승자 적용
 //       GET  /api/admin/ad-diagnostics?days=7 → { from, to, rows: [{ day, group, event, n }] }
 //       GET  /api/admin/metrics?days=28    → { days: [...], rows: [{ day, name, font, n }] }
 //       GET  /api/admin/traffic?days=28    → 방문 통계(유입 채널·사이트·검색어·페이지·시간대·기기·국가)
@@ -455,6 +456,7 @@ async function admin(url, req, env) {
   if (req.method === "GET" && url.pathname === "/api/admin/ad-report-config") return json({clientId:env.ADSENSE_REPORT_CLIENT_ID || env.GOOGLE_CLIENT_ID || ""},200,{"cache-control":"no-store"});
   if (req.method === "GET" && url.pathname === "/api/admin/ad-settings") return adSettingsGet(env, true);
   if (req.method === "POST" && url.pathname === "/api/admin/ad-settings") return adSettingsSave(req, env);
+  if (req.method === "POST" && url.pathname === "/api/admin/feed-watch") return feedWatchSave(req, env);
   if (req.method === "GET" && url.pathname === "/api/admin/site-display") return siteDisplayGet(env);
   if (req.method === "POST" && url.pathname === "/api/admin/site-display") return siteDisplaySave(req, env);
   if (req.method === "POST" && url.pathname === "/api/admin/samples") return samplesSave(req, env);
