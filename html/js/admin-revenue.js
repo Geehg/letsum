@@ -145,7 +145,7 @@ export function mountRevenue(root,call){
           <button class="btn sm" type="submit" id="rvSave">운영비 저장</button><button id="rvRemove" type="button" hidden>삭제</button>
           <div id="rvEntries"></div>
         </fieldset></form><span role="status" id="rvFeedback"></span><button type="button" id="rvRetry" hidden>운영비 다시 조회</button>
-        <p>입력 기간은 ${range.start}부터 ${range.end}까지입니다. 입력한 운영비는 관리자 전용으로 저장됩니다. Google 토큰과 수익 보고서는 저장하지 않습니다.</p>
+        <p>입력 기간은 ${range.start}부터 ${range.end}까지입니다. 입력한 운영비는 관리자 전용으로 저장됩니다. 일별 광고 합계는 수익 전망에 저장됩니다. Google 토큰과 보고서 원문은 저장하지 않습니다.</p>
       </details>
       <div class="rv-panel">
         <div class="rv-row"><div class="rv-heading"><h4 id="rvDate"></h4><span class="rv-legend">예상 수익</span><span class="rv-legend bars">노출수</span></div>
