@@ -1,3 +1,4 @@
+import { adPayout } from './ad-payout.js';
 import { adOutlook } from './ad-outlook.js';
 import { adCosts } from './ad-costs.js';
 import { adSettingsGet, adSettingsSave, feedWatchSave } from './ad-settings.js';
@@ -24,6 +25,7 @@ import { failureStatement, failureReport, previewEvent } from './preview-diagnos
 //       POST /api/admin/login { id, pw }   → { token, exp }  (관리자 로그인 → 12시간 통행증. 이후 Authorization: Bearer <token>)
 //       관리자(Authorization: Bearer ADMIN_KEY 또는 로그인 통행증):
 //       POST /api/admin/brand { id, theme | null } → 저장(검증) / null이면 삭제
+//       GET·POST /api/admin/ad-payout    → 미지급 잔액과 계정 수익 요약
 //       GET·POST /api/admin/ad-outlook   → 일별 방문·광고 실적 조회 및 광고 합계 저장
 //       GET·POST /api/admin/ad-costs     → 렛섬 일별 운영비 조회·입력·삭제 (통화별)
 //       POST /api/admin/feed-watch         → 피드 비교 진행률 기록 또는 승자 적용
@@ -457,6 +459,7 @@ async function admin(url, req, env) {
     const preview = r.results.filter(r=>r.name.startsWith('pf_'));
     return json({ from, rows:r.results.filter(r=>!r.name.startsWith('pf_')), preview, diagnostics:await failureReport(env.DB,from) });
   }
+  if (url.pathname === "/api/admin/ad-payout") return adPayout(req, url, env.DB, json, bad);
   if (url.pathname === "/api/admin/ad-outlook") return adOutlook(req, url, env.DB, json, bad);
   if (url.pathname === "/api/admin/ad-costs") return adCosts(req, url, env.DB, json, bad);
   if (req.method === "GET" && url.pathname === "/api/admin/ad-report-config") return json({clientId:env.ADSENSE_REPORT_CLIENT_ID || env.GOOGLE_CLIENT_ID || ""},200,{"cache-control":"no-store"});

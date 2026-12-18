@@ -205,3 +205,19 @@
 .rvo-plot i.rvo-line-1{border-radius:2px;border-color:var(--rv-rise);width:8px;height:8px}
 .rvo-plot button[aria-pressed=true] i.rvo-line-1{background:var(--rv-rise)}
 @media(max-width:640px){.rv-modes.rvo-sites button{padding:9px 2px;white-space:nowrap}}
+
+#rvPayout{scroll-margin-top:78px;min-width:0}
+#rpTitle{font-size:19px;letter-spacing:-.4px;margin:0}
+#rpStatus:not(:empty){font-size:13px;color:var(--rv-muted);line-height:1.6}
+#rpStatus:not(:empty)+#rpOverview:not(:empty){margin-top:12px}
+#rvPayout[data-sync=failed] #rpStatus,#rvPayout .rp-notice{color:var(--rv-rise)}
+#rvPayout .rvo-kpis strong{font-size:clamp(17px,1.8vw,23px)}
+.rp-progress{display:flex;align-items:center;gap:14px;margin-top:16px;color:var(--rv-blue);font-size:14px}
+.rp-progress progress{flex:1;width:100%;min-width:0;appearance:none;height:9px;border-radius:8px;background:var(--rv-line);border:0;overflow:hidden}
+.rp-progress progress::-webkit-progress-bar{background:var(--rv-line)}
+.rp-progress progress::-webkit-progress-value{background:var(--rv-blue);border-radius:8px}
+.rp-progress progress::-moz-progress-bar{background:var(--rv-blue);border-radius:8px}
+@media(max-width:640px){
+  #rvPayout .rvo-kpis strong{font-size:clamp(14px,4.1vw,18px);word-break:keep-all}
+  .rp-progress b{font-size:12px}
+}

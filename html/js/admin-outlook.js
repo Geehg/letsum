@@ -19,7 +19,7 @@ const metrics={
   visits:{name:'방문',get:p=>p.visits,format:number},
 };
 function change(p,previous){
-  if(!p||!previous||!eta(p)||!eta(previous))return '—';
+  if(!p||!previous||!eta(p)||!eta(previous)||previous.rollingDays<7||p.rollingDays<7)return '—';
   const n=(Date.parse(p.eta)-Date.parse(previous.eta))/86400000;
   return n===0?'변동 없음':number(Math.abs(n))+'일 '+(n<0?'앞당김':'늦어짐');
 }
@@ -55,7 +55,7 @@ function summary(rows,scope){
       ${card('향후 30일 예상 수익',money(last?.forecast30),last?'일평균 '+money(last.pace)+' · '+last.rollingDays+'일 집계':'예상 수익 집계 대기')}
       ${card((last||p).end.slice(0,7).replace('-','년 ')+'월 말 예상',money(last?.monthForecast),last?'월 누적 '+last.monthDays+'일 반영':'집계 대기')}
       ${card((scope==='compare'?'합산':scopes[scope])+' 누적 수익',money(last?.cumulative),detail)}
-      ${card(last?.reached?'$100 도달일':'$100 도달 예상일'+(last?.provisional?' · 잠정':''),date(last?.eta),trend)}
+      ${card(last?.reached?'사이트 $100 달성일':'사이트 $100 예상일'+(last?.provisional?' · 잠정':''),date(last?.eta),trend)}
     </div>
     ${notes.length?'<p class="rvo-notice">'+notes.join(' ')+'</p>':''}`;
 }
@@ -130,6 +130,7 @@ export function mountOutlook(root,call){
       <div class="rv-modes rvo-sites" role="group" aria-label="통계 범위">
         ${Object.entries(scopes).map(([key,value])=>'<button type="button" data-scope="'+key+'" aria-pressed="'+(key==='letsum')+'">'+value+'</button>').join('')}
       </div>
+      <p class="rvo-caption">아래 $100 목표는 선택한 사이트 수익만 집계합니다. 계정 잔액을 포함한 지급 예상 기간은 위에서 확인하세요.</p>
       <p id="rvoStored"></p>
       <div id="rvoStatus" role="status">저장된 일별 실적을 불러오는 중…</div>
       <p id="rvoScope"></p><div id="rvoSummary"></div>
@@ -142,7 +143,7 @@ export function mountOutlook(root,call){
         </div>
         <div id="rvoHistory"></div>
       </div>
-      <details class="rvo-info"><summary>계산 기준과 실제 지급 시점</summary>
+      <details class="rvo-info"><summary>사이트 수익 계산 기준</summary>
         <p>한국 시간으로 어제까지의 실적입니다. 방문·페이지뷰는 렛섬 자체 통계, 광고 수익은 Google의 예상액(USD)입니다. 방문 RPM과 노출 RPM은 각각 수익과 해당 수치가 함께 있는 날의 합계로 계산한 1,000회당 수익입니다.</p>
         <p>각 기간 마지막 날까지 최근 30일 중 보고된 날의 평균 수익으로 다음 30일과 월말까지 남은 날을 추정합니다. 음수인 평균은 앞으로의 수익을 0으로 가정합니다. 월말 전망에는 해당 월에 보고된 금액을 더합니다. 주간은 월~일, 월간은 달력 기준이며 마감 다음 날부터 표시됩니다.</p>
         <p>2026년 12월 5일부터 누적한 예상 수익이 처음 $100에 이르는 날을 추정합니다. * 표시는 최근 30일에 수익 자료가 7일분 미만이거나 누락이 있는 잠정치입니다. —는 자료가 없거나 계산할 수 없는 값입니다. 수익이 정정되면 과거 전망도 당시까지의 자료로 다시 계산합니다.</p>
