@@ -299,7 +299,7 @@ const MOODS = ["단정한", "차분한", "따뜻한", "세련된", "고전적", 
 
 const LS_DETAIL = JSON.parse(document.getElementById("detailPreviewData").textContent);
 const FONTS = LS_DETAIL.fonts;
-const DETAIL_CATALOG = {"ko":"/data/detail-catalog-ko.json?v=d8bf5c30c4","en":"/data/detail-catalog-en.json?v=43d37be0a7","db":"/data/detail-catalog-db.json?v=942d5621ce"}[window.LS_LANG];
+const DETAIL_CATALOG = {"ko":"/data/detail-catalog-ko.json?v=8abfd2866d","en":"/data/detail-catalog-en.json?v=43d37be0a7","db":"/data/detail-catalog-db.json?v=942d5621ce"}[window.LS_LANG];
 const SAMPLE_LINES = [
   { cat: "시", t: "죽는 날까지 하늘을 우러러 한 점 부끄럼이 없기를", src: "윤동주 「서시」" },
   { cat: "시", t: "나 보기가 역겨워 가실 때에는 말없이 고이 보내 드리우리다", src: "김소월 「진달래꽃」" },

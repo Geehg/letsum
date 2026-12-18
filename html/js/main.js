@@ -138,8 +138,13 @@
     return sheet.promise;
   }
   // Same files already published in the mirror repository. Never send restricted /fonts-hosted/
-  // or other vendor URLs to a proxy. The CEF alternate is pinned to the same verified commit.
+  // or other vendor URLs to a proxy. Alternatives use the same verified commits.
   function alternatePreview(url) {
+    // Only allow these exact upstream WOFF2 files, byte-matched against the release.
+    if (url === 'https://raw.githubusercontent.com/foldedpress/bangulmo/c1eb12b499219324d756aa5a29d275ddcc1891b9/web/Bangulmo-Regular.woff2')
+      return 'https://cdn.jsdelivr.net/gh/foldedpress/bangulmo@c1eb12b499219324d756aa5a29d275ddcc1891b9/web/Bangulmo-Regular.woff2';
+    if (url === 'https://raw.githubusercontent.com/foldedpress/kiunmo/03460b101d46950ecb8673c379f86a0a1d05feaa/web/Kiunmo-Italic.woff2')
+      return 'https://cdn.jsdelivr.net/gh/foldedpress/kiunmo@03460b101d46950ecb8673c379f86a0a1d05feaa/web/Kiunmo-Italic.woff2';
     const prefix = 'https://geehg.github.io/letsum-mirror/webfonts/';
     if (url.startsWith(prefix) && /^[a-z0-9-]+\/[\w.-]+\.(?:ttf|otf|woff2?)$/i.test(url.slice(prefix.length)))
       return 'https://raw.githubusercontent.com/geehg/letsum-mirror/main/webfonts/' + url.slice(prefix.length);
@@ -1271,7 +1276,7 @@
     if (DB) return dbSlides(f, i, info);
     const ws = f.weights.length > 6 ? f.weights.filter((_, k) => k % 2 === 0 || k === f.weights.length - 1) : f.weights;
     return [
-      `<div class="ig-s ig-sample" style="background:${bg};color:${fg}"><div class="sm-t" style="font-family:${famOf(f)};font-weight:${wOf(f)};font-size:${sz}cqw">${esc(t)}</div><span class="ig-cap2">${esc(f.name)}</span></div>`,
+      `<div class="ig-s ig-sample" style="background:${bg};color:${fg}"><div class="sm-t" style="font-family:${famOf(f)};font-weight:${wOf(f)};font-size:var(--feed-specimen-size,${sz}cqw)">${esc(t)}</div><span class="ig-cap2">${esc(f.name)}</span></div>`,
       (FEED_POSTER[f.category] || FEED_POSTER["고딕"])(f, t, famOf(f)),
       fxSlide(f, t),
       info,
@@ -1887,6 +1892,7 @@
     const dl = dlFor(f);
     const detailHost = $("#fontDetail");
     const art = detailScenes[f.id]?.(f);
+    const previewSize = f.previewSize || 44;
     const titleWeight = f.weights[f.weights.length - 1];
     if (art) ensureFace(f, true, [titleWeight]);
     const terms = licInfo(f).short;
@@ -1906,9 +1912,9 @@
       </div>` : ""}
       <div class="font-modal-body">
       ${art ? "" : identity}
-      ${f.intro ? `${introBox(f, "big")}<div class="intro-why"><b>소개 전용 폰트</b> — ${esc(f.introReason || "")}${f.sourceOnly ? "" : " 우상단 받기 버튼으로 원 배포처에서 받을 수 있습니다."}</div>` : `<div id="previewNotice" class="fl-notice" role="status" hidden><span></span><button type="button" class="btn ghost">다시 시도</button><small>고정 견본 · 입력 문장과 선택 굵기는 적용되지 않습니다</small></div><div class="pv-big" id="pvBig" style="font-family:${f.family};font-size:44px;font-weight:${wOf(f)}${f.previewLineHeight ? `;line-height:${f.previewLineHeight}` : ""}">${pvText(f)}</div>
+      ${f.intro ? `${introBox(f, "big")}<div class="intro-why"><b>소개 전용 폰트</b> — ${esc(f.introReason || "")}${f.sourceOnly ? "" : " 우상단 받기 버튼으로 원 배포처에서 받을 수 있습니다."}</div>` : `<div id="previewNotice" class="fl-notice" role="status" hidden><span></span><button type="button" class="btn ghost">다시 시도</button><small>고정 견본 · 입력 문장과 선택 굵기는 적용되지 않습니다</small></div><div class="pv-big" id="pvBig" data-preview-id="${f.id}"${f.previewHint ? ` data-preview-hint="${esc(f.previewHint)}"` : ""} style="font-family:${f.family};font-size:${previewSize}px;font-weight:${wOf(f)}${f.previewLineHeight ? `;line-height:${f.previewLineHeight}` : ""}">${pvText(f)}</div>
       <div class="tester">
-        <div class="t-row"><span>크기</span><input type="range" id="tSize" min="12" max="110" value="44"><b id="tSizeV">44px</b>
+        <div class="t-row"><span>크기</span><input type="range" id="tSize" min="12" max="110" value="${previewSize}"><b id="tSizeV">${previewSize}px</b>
           <span>굵기</span><select id="tW">${f.weights.map((w) => `<option value="${w}"${w === wOf(f) ? " selected" : ""}>${w}</option>`).join("")}</select></div>
         <div class="t-row"><span>자간</span><input type="range" id="tLs" min="-5" max="20" value="0"><b id="tLsV">0px</b>
           <span>행간</span><input type="range" id="tLh" min="110" max="240" value="${Math.round((f.previewLineHeight || 1.4) * 100)}"><b id="tLhV">${Math.round((f.previewLineHeight || 1.4) * 100)}%</b></div>

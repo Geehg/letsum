@@ -29,7 +29,7 @@
     const box = document.createElement('section'); box.className = 'pr-panel';
     box.setAttribute('aria-label', '작은 글씨 미리보기'); box.append(controls());
     const note = document.createElement('p'); note.className = 'pr-note';
-    note.textContent = '환경에 따라 차이가 없거나 획이 가늘어질 수 있습니다. 픽셀 서체는 배포처 권장 크기로도 비교하세요.'; box.append(note);
+    note.textContent = source.dataset.previewHint || '환경에 따라 차이가 없거나 획이 가늘어질 수 있습니다. 픽셀 서체는 배포처 권장 크기로도 비교하세요.'; box.append(note);
     const details = document.createElement('details'); details.className = 'pr-compare';
     const summary = document.createElement('summary'); summary.textContent = '작은 크기 비교 · 12–24px'; details.append(summary);
     const label = document.createElement('label'); label.textContent = '비교 문장';
@@ -59,7 +59,7 @@
       if (!edited) input.value = sourceText();
       const style = getComputedStyle(source);
       for (const el of examples) {
-        for (const key of ['fontFamily', 'fontWeight', 'fontStyle', 'fontStretch', 'fontFeatureSettings', 'fontVariationSettings', 'fontVariantLigatures', 'letterSpacing']) el.style[key] = style[key];
+        for (const key of ['fontFamily', 'fontWeight', 'fontStyle', 'fontStretch', 'fontKerning', 'fontSynthesis', 'fontFeatureSettings', 'fontVariationSettings', 'fontVariantLigatures', 'letterSpacing']) el.style[key] = style[key];
         el.textContent = input.value;
       }
     }

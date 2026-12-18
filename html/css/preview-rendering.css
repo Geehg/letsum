@@ -23,3 +23,33 @@ html[data-preview-rendering="smooth"] :is(.r-pv,.pv-big,.ig-sample,.fp .sample,.
 
 /* 홈 미리보기 바의 "기울임" 버튼: 미리보기 글자만 기울임 */
 html[data-pv-italic] :is(#results [style*="font-family"],.r-pv,.pv-big,.ig-sample,.fp .sample,.cmp .pv){font-style:italic}
+
+/* 접힌프레스 원본 픽셀 서체. 격자 안의 간격과 기운 획의 양끝을 보존한다. */
+:is([data-id="k-bangulmo"],[data-id="k-kiunmo"]) :is(.sm-t,.r-pv,.sp-title,.sp-type),
+:is([data-preview-id="k-bangulmo"],[data-preview-id="k-kiunmo"]) {
+  font-kerning:normal;letter-spacing:normal;overflow-wrap:anywhere;
+}
+/* 4:3 피드 안에서 마지막 줄의 일부만 남지 않게 완전한 줄 단위로 생략한다. */
+:is([data-id="k-bangulmo"],[data-id="k-kiunmo"]) .ig-sample .sm-t {
+  -webkit-line-clamp:3;line-clamp:3;flex-shrink:0;
+}
+@container (max-width:190px) {
+  [data-id="k-bangulmo"] .ig-sample .sm-t {-webkit-line-clamp:2;line-clamp:2}
+}
+[data-id="k-bangulmo"] .sm-t {--feed-specimen-size:max(24px,11cqw);line-height:1.45}
+[data-id="k-bangulmo"] .r-pv {line-height:1.5}
+[data-id="k-bangulmo"] .sp-title {color:var(--fg)}
+[data-id="k-bangulmo"] .sp-type {font-size:24px}
+[data-id="k-kiunmo"] [style*="font-family"],[data-preview-id="k-kiunmo"],[data-cid="k-kiunmo"] .pv {
+  font-synthesis:none;
+}
+[data-id="k-kiunmo"] :is(.r-pv,.sm-t,.sp-title,.sp-type) {padding-inline:.28em;line-height:1.3}
+[data-id="k-kiunmo"] .sp-type {font-size:16px}
+[data-id="k-kiunmo"] .sp-title {font-size:48px}
+@media(min-width:960px){[data-id="k-kiunmo"] .sp-title {font-size:64px}}
+@media(min-width:1400px){[data-id="k-kiunmo"] .sp-title {font-size:80px}}
+/* .ig-media is the query container. Keep the sample on whole 16px steps through column changes. */
+[data-id="k-kiunmo"] .sm-t {--feed-specimen-size:16px}
+@container (min-width:230px){[data-id="k-kiunmo"] .sm-t {--feed-specimen-size:32px}}
+@container (min-width:370px){[data-id="k-kiunmo"] .sm-t {--feed-specimen-size:48px}}
+@container (min-width:510px){[data-id="k-kiunmo"] .sm-t {--feed-specimen-size:64px}}
