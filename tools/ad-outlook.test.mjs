@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {buildOutlook} from '../html/js/ad-outlook.js';
+import {buildOutlook,combineDays,comparePeriod} from '../html/js/ad-outlook.js';
 
 const date=i=>new Date(Date.UTC(2026,11,5+i)).toISOString().slice(0,10);
 const day=(i,earnings=0.1,visits=20,impressions=50)=>({date:date(i),visits,views:60,earnings,impressions,clicks:1});
@@ -104,6 +104,45 @@ test('invalid and duplicate data cannot silently inflate forecasts',()=>{
   assert.throws(()=>buildOutlook([], '2026-12-32'));
 });
 
+test('combined earnings line up by date and exclude missing partners and all traffic',()=>{
+  const a=[day(3,50),day(1,0.1),day(0,10),day(4,0)];
+  const b=[day(2,30),day(1,0.2),day(3,null),day(4,0.7)];
+  const combined=combineDays(a,b);
+  assert.deepEqual(combined.map(d=>d.date),[0,1,2,3,4].map(date));
+  assert.deepEqual(combined.map(d=>d.earnings),[null,0.3,null,null,0.7]);
+  for(const d of combined){
+    assert.equal(d.visits,null);
+    assert.equal(d.views,null);
+    assert.equal(d.clicks,d.earnings==null?null:2);
+    assert.equal(d.impressions,d.earnings==null?null:100);
+  }
+  const last=buildOutlook(combined,date(4)).daily.at(-1);
+  assert.equal(last.visitRpm,null);
+  assert.equal(last.cumulative,1);
+  assert.equal(last.cumulativeDays,2);
+  assert.equal(last.forecast30,15);
+  assert.equal(last.eta,date(202));
+  assert.equal(last.provisional,true);
+  assert.throws(()=>combineDays(a,[...b,b[0]]));
+});
+
+test('site totals use the same overlapping dates within the inclusive range and weighted RPM',()=>{
+  const a=[day(0,40),day(1,0.1,10,100),day(2,50),day(3,0.2,20,50),day(4,20)];
+  const b=[day(0,30),day(1,0,0,0),day(3,0.3,0,300),day(4,20)];
+  assert.deepEqual(comparePeriod(a,b,date(1),date(3)),{
+    pairedDays:2,
+    letsum:{earnings:0.3,impressions:150,clicks:2,impressionRpm:2},
+    tistory:{earnings:0.3,impressions:300,clicks:2,impressionRpm:1},
+    combined:{earnings:0.6,impressions:450,clicks:4,impressionRpm:1.333333333}
+  });
+  const empty={earnings:null,impressions:null,clicks:null,impressionRpm:null};
+  assert.deepEqual(comparePeriod(a,b,date(2),date(2)),{pairedDays:0,letsum:empty,tistory:empty,combined:empty});
+  const zero={...day(1,0,0,0),clicks:0};
+  assert.deepEqual(comparePeriod([zero],[zero],date(1),date(1)).combined,
+    {earnings:0,impressions:0,clicks:0,impressionRpm:null});
+  assert.throws(()=>comparePeriod(a,b,date(3),date(1)));
+});
+
 import {dailyPayload} from '../html/js/admin-outlook.js';
 
 test('archive carries only closed site totals, never ad units, credentials or empty days',()=>{
@@ -118,4 +157,32 @@ test('archive carries only closed site totals, never ad units, credentials or em
   assert.throws(()=>dailyPayload({...view,zone:'UTC'},fetched));
   assert.throws(()=>dailyPayload({...view,report:{...view.report,currency:'KRW'}},fetched));
   assert.throws(()=>dailyPayload(view,fetched+86400000));
+});
+
+import {parseTistoryDays,fetchTistoryDays} from '../html/js/ad-tistory.js';
+import {CLIENT,ACCOUNT} from '../html/js/adsense-report.js';
+const domainRow=(host,amount)=>({cells:[host,'2026-12-06',amount,'50','2'].map(value=>({value}))});
+const domainReport={headers:['DOMAIN_CODE','DATE','ESTIMATED_EARNINGS','IMPRESSIONS','CLICKS'].map(name=>({name,currencyCode:'USD'})),
+  rows:[domainRow('tistory.com','0.12'),domainRow('a.tistory.com','0.13'),domainRow('nottistory.com','18'),
+    domainRow('tistory.com.other.org','20'),domainRow('letsum.app','30')]};
+
+test('Tistory query keeps its client and host filters, discards lookalikes and never stores blog names',async()=>{
+  const opts={fetchImpl:async(url,options)=>{
+    const u=new URL(url);
+    assert.equal(u.origin+u.pathname,'https://adsense.googleapis.com/v2/'+ACCOUNT+'/reports:generate');
+    assert.deepEqual(u.searchParams.getAll('filters'),['AD_CLIENT_ID=='+CLIENT,'DOMAIN_CODE=@tistory.com']);
+    assert.deepEqual(u.searchParams.getAll('dimensions'),['DATE','DOMAIN_CODE']);
+    assert.equal(options.cache,'no-store');
+    return Response.json(domainReport);
+  }};
+  const result=await fetchTistoryDays({start:'2026-12-05',end:'2026-12-07'},'mock',opts);
+  assert.deepEqual(result,{hostCount:2,days:[{date:'2026-12-06',earnings:.25,impressions:100,clicks:4}]});
+});
+test('Tistory report fails closed for truncated, malformed, duplicate and mixed-currency data',()=>{
+  const parse=patch=>parseTistoryDays({...domainReport,...patch},'2026-12-05','2026-12-07');
+  assert.deepEqual(parse({rows:[]}),{hostCount:0,days:[]});
+  assert.throws(()=>parse({totalMatchedRows:'12'}));
+  assert.throws(()=>parse({rows:[domainReport.rows[0],domainReport.rows[0]]}));
+  assert.throws(()=>parse({rows:[domainRow('tistory.com','')]}));
+  assert.throws(()=>parse({headers:domainReport.headers.map(h=>({...h,currencyCode:'KRW'}))}));
 });

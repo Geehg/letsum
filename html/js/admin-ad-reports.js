@@ -1,6 +1,7 @@
+import {fetchTistoryDays} from './ad-tistory.js?v=afc2eb96bd';
 import {revenueRange,sliceReport} from './ad-revenue.js?v=ff4b5f5024';
-import {mountOutlook} from './admin-outlook.js?v=eed1586ff1';
-import {mountRevenue} from './admin-revenue.js?v=3ce8d2a057';
+import {mountOutlook} from './admin-outlook.js?v=25854f5777';
+import {mountRevenue} from './admin-revenue.js?v=e8c79a9e20';
 import {SCOPE,dateRange,validateRange,previousRange,fetchReport,loadMetadata,loadPolicySummary,positionMap,aggregate,feedComparison,toCSV} from './adsense-report.js?v=95f4a5415f';
 import {observationRequest,buildObservation} from './ad-observation.js?v=9da40bded9';
 import {mountFeedComparison} from './feed-comparison.js?v=eb5108cea0';
@@ -33,7 +34,7 @@ export async function mountReports(root,call,watch,overview) {
     </div>
     <div class="rv-row rv-links"><span id="arStatus" role="status" aria-live="polite">조회 연결을 준비하는 중…</span>
       <div class="rv-tools"><button type="button" id="rvWatch">피드 모니터링 ↓</button><button type="button" id="arFeedJump" aria-controls="arFeedComparison">피드 광고 비교 보기</button></div></div>
-    <section id="rvOutlook" aria-labelledby="aoTitle"></section>
+    <section id="rvOutlook" aria-labelledby="rvoTitle"></section>
     <div id="rvBody" hidden></div>`;
   root.innerHTML=`<h3>광고 성과</h3>
     <p class="note">Google AdSense가 집계한 <b>letsum.app</b>의 요청·게재율·노출수·클릭수·예상 수익입니다. 수익은 최종 지급액과 다를 수 있습니다.</p>
@@ -54,7 +55,7 @@ export async function mountReports(root,call,watch,overview) {
       <p class="note">CTR = 클릭수 ÷ 노출수 · 노출 RPM = 노출 1,000회당 예상 수익. 같은 광고 단위를 여러 위치에서 썼다면 위치별로 나눌 수 없습니다. 현재 설정과 최근 10개 변경 이력·최초 배치를 대조하며, 미연결 단위도 합계에 포함합니다.</p>
       <details class="ar-daily"><summary>일별 추이·상세</summary><div class="aa-toolbar"><label class="aa-field"><span>추이 지표</span><select id="arChartMetric"><option value="impressions">노출수</option><option value="clicks">클릭수</option><option value="earnings">예상 수익</option></select></label></div><div id="arChart" class="ar-chart"></div><div class="ar-table-wrap" role="region" aria-label="광고 일별 성과 표" tabindex="0"><table class="ar-table"><thead><tr><th scope="col">날짜</th>${deliveryHeaders}<th scope="col">노출수</th><th scope="col">클릭수</th><th scope="col">CTR</th><th scope="col">예상 수익</th></tr></thead><tbody id="arDays"></tbody></table></div><p class="note">Google이 반환한 날짜만 표시합니다. 행이 없는 날짜는 0으로 채우지 않습니다.</p></details>
     </div>
-    <details class="ar-help"><summary>연결·집계 안내</summary><p class="note">AdSense 운영 계정으로 로그인하고 <b>AdSense 데이터 보기</b>만 허용해 주세요. 연결하면 렛섬의 일별 예상 수익·노출수·클릭수와 조회 시각을 관리자 전용으로 저장합니다. 토큰과 Google 원본 보고서는 이 탭 메모리에서만 사용합니다. 일반 방문자에게는 공개되지 않습니다. Google이 반영 중인 최근 수치는 바뀔 수 있으며, 조회 실패·집계 행 없음은 0으로 표시하지 않습니다.</p><p class="note">최초 연결 시 Google Cloud의 letsum 프로젝트에서 AdSense Management API와 승인된 JavaScript 원본 <code>https://letsum.app</code> 설정이 필요합니다. Google 연결 권한 자체를 철회하려면 <a class="linklike" href="https://myaccount.google.com/connections" target="_blank" rel="noopener noreferrer">Google 계정의 연결 관리 ↗</a>를 이용하세요.</p></details>`;
+    <details class="ar-help"><summary>연결·집계 안내</summary><p class="note">AdSense 운영 계정으로 로그인하고 <b>AdSense 데이터 보기</b>만 허용해 주세요. 연결하면 렛섬과 티스토리의 일별 예상 수익·노출수·클릭수와 조회 시각을 관리자 전용으로 저장합니다. 토큰과 Google 원본 보고서는 이 탭 메모리에서만 사용합니다. 위치별 실적과 비용은 기존대로 렛섬만 집계합니다. 일반 방문자에게는 공개되지 않습니다. Google이 반영 중인 최근 수치는 바뀔 수 있으며, 조회 실패·집계 행 없음은 0으로 표시하지 않습니다.</p><p class="note">최초 연결 시 Google Cloud의 letsum 프로젝트에서 AdSense Management API와 승인된 JavaScript 원본 <code>https://letsum.app</code> 설정이 필요합니다. Google 연결 권한 자체를 철회하려면 <a class="linklike" href="https://myaccount.google.com/connections" target="_blank" rel="noopener noreferrer">Google 계정의 연결 관리 ↗</a>를 이용하세요.</p></details>`;
   const $=s=>overview.querySelector(s)||root.querySelector(s);
   const outlook=mountOutlook($('#rvOutlook'),call);
   const revenue=mountRevenue($('#rvBody'),call);
@@ -187,7 +188,9 @@ export async function mountReports(root,call,watch,overview) {
       const fetched=Date.now();
       const view={report,range,fetched,zone:metadata.timeZone,mapping:positionMap(settings,metadata.units)};
       revenue.render(view);
-      void outlook.sync(view,started);
+      const signal=abort.signal;
+      const period={start:range.start<'2026-12-05'?'2026-12-05':range.start,end:range.end};
+      void outlook.sync(view,started,()=>fetchTistoryDays(period,token,{signal}));
       revenueCache={report,range,fetched};
       return revenueCache;
     }catch(e){
@@ -288,7 +291,7 @@ export async function mountReports(root,call,watch,overview) {
           expiryTimer=setTimeout(()=>{clear();status('Google 조회 연결이 만료되었습니다. 다시 연결해 주세요.',true);},(seconds-30)*1000);
           metadata=null;cache.clear();observationCache=null;$('#arConnection').textContent='읽기 전용 연결됨';$('#arDisconnect').hidden=false;lock(false);query();
         },error_callback:()=>{lock(false);status('Google 연결 창이 닫혔거나 열리지 않았습니다. 다시 연결해 주세요.',true);}});
-      lock(false);status('읽기 전용 연결 시 렛섬의 일별 합계를 저장하고 수익 전망을 갱신합니다.');
+      lock(false);status('읽기 전용 연결 시 렛섬과 티스토리의 일별 합계를 저장하고 수익 전망을 갱신합니다.');
     }catch(e){status(e.message,true);lock(false);$('#arConnect').disabled=false;watch.clear('Google 연결 준비 실패 · '+e.message);}
   }
   $('#arConnect').addEventListener('click',()=>{

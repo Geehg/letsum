@@ -1,5 +1,5 @@
 // Calendar dates are already closed days in the site's reporting zone.
-// This measures the first $100 in letsum.app estimated earnings only.
+// The $100 milestone applies to the selected series, not the account balance.
 const FIRST='2026-12-05',DAY=86400000,TARGET=100,PRECISION=1e9;
 const counts=['visits','views','impressions','clicks'];
 const round=value=>Math.round(value*PRECISION)/PRECISION;
@@ -42,17 +42,52 @@ function estimatedDay(t,remaining,income,samples){
   return when<=Date.parse('9999-12-31')?iso(when):null;
 }
 
-export function buildOutlook(days,end){
-  const last=dayTime(end),byDate=new Map();
+function indexDays(days,start,end){
+  const byDate=new Map();
   for(const day of days){
     dayTime(day.date);
-    if(day.date<FIRST||day.date>end)continue;
+    if((start&&day.date<start)||(end&&day.date>end))continue;
     if(byDate.has(day.date)||day.earnings!=null&&!Number.isFinite(day.earnings)||
        counts.some(k=>day[k]!=null&&(!Number.isSafeInteger(day[k])||day[k]<0))){
       throw new Error('날짜별 방문·수익 집계를 확인해 주세요.');
     }
     byDate.set(day.date,day);
   }
+  return byDate;
+}
+
+// Only a pair of actual reports can contribute to a combined series.
+// Tistory has no visit data here, so LETSUM visits cannot serve as its denominator.
+function sitePairs(letsumDays,tistoryDays,start,end){
+  const a=indexDays(letsumDays,start,end),b=indexDays(tistoryDays,start,end);
+  const dates=new Set([...a.keys(),...b.keys()]);
+  return [...dates].sort().map(date=>{
+    const letsum=a.get(date),tistory=b.get(date);
+    const matched=letsum?.earnings!=null&&tistory?.earnings!=null;
+    const add=key=>matched&&letsum[key]!=null&&tistory[key]!=null?letsum[key]+tistory[key]:null;
+    const combined={date,visits:null,views:null,earnings:matched?round(add('earnings')):null,
+      impressions:add('impressions'),clicks:add('clicks')};
+    return {letsum,tistory,combined};
+  });
+}
+
+export function combineDays(letsumDays,tistoryDays){
+  return sitePairs(letsumDays,tistoryDays).map(pair=>pair.combined);
+}
+
+export function comparePeriod(letsumDays,tistoryDays,start,end){
+  if(dayTime(start)>dayTime(end))throw new Error('비교할 기간을 확인해 주세요.');
+  const pairs=sitePairs(letsumDays,tistoryDays,start,end).filter(p=>p.combined.earnings!=null);
+  function summary(site){
+    const rows=pairs.map(p=>p[site]);
+    const {earnings,impressions,clicks,impressionRpm}=period(rows,start,end,pairs.length);
+    return {earnings,impressions,clicks,impressionRpm};
+  }
+  return {pairedDays:pairs.length,letsum:summary('letsum'),tistory:summary('tistory'),combined:summary('combined')};
+}
+
+export function buildOutlook(days,end){
+  const last=dayTime(end),byDate=indexDays(days,FIRST,end);
   const daily=[],weekly=[],monthly=[];
   let cumulative=null,cumulativeDays=0,hit=null,monthIncome=0,monthDays=0,monthSpan=0;
   for(let t=dayTime(FIRST);t<=last;t+=DAY){

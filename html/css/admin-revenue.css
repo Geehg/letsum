@@ -194,3 +194,14 @@
   .rvo-table small{max-width:110px;white-space:normal}
   .rvo-kpis>div{padding:8px}
 }
+
+#rvoScope:empty,#rvoStored:empty{display:none}
+#rvoScope:not(:empty){color:var(--rv-ink);margin:0 0 14px;line-height:1.6}
+#rvoStored{margin:10px 0;font-size:12px}
+.rvo-legend{display:flex;justify-content:center;gap:18px;font-size:13px;margin-top:15px}
+.rvo-legend span::before{content:'';display:inline-block;width:20px;border-top:2px solid var(--rv-blue);vertical-align:middle;margin-right:5px}
+.rvo-legend span+span::before{border-top:2px dashed var(--rv-rise)}
+.rvo-plot path+path{color:var(--rv-rise)}
+.rvo-plot i.rvo-line-1{border-radius:2px;border-color:var(--rv-rise);width:8px;height:8px}
+.rvo-plot button[aria-pressed=true] i.rvo-line-1{background:var(--rv-rise)}
+@media(max-width:640px){.rv-modes.rvo-sites button{padding:9px 2px;white-space:nowrap}}

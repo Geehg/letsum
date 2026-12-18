@@ -1,6 +1,7 @@
-// Mounted behind admin authorization. Only letsum.app daily USD totals are persisted.
+// Mounted behind admin authorization. Persist only per-site daily USD totals.
 // Visits stay in traffic, whose 400-day lifetime follows the site's privacy notice.
-const START = '2026-12-05', PREFIX = 'ad-outlook:letsum.app:USD:';
+const START = '2026-12-05', LETSUM = 'letsum.app', TISTORY = 'tistory.com';
+const prefix = site => 'ad-outlook:' + site + ':USD:';
 const DAY = 86400000, LIMIT = 32768;
 const iso = ms => new Date(ms).toISOString().slice(0, 10);
 const kst = ms => ms + 9 * 3600000;
@@ -28,9 +29,9 @@ export async function adOutlook(req, url, db, json, bad) {
     if (source.length > LIMIT) return bad('일별 자료가 너무 큽니다.', 413);
     let body;
     try { body = JSON.parse(source); } catch { return bad('입력 형식을 확인해 주세요.'); }
-    if (!exact(body, fields) || body.site !== 'letsum.app' || body.currency !== 'USD' ||
+    if (!exact(body, fields) || ![LETSUM, TISTORY].includes(body.site) || body.currency !== 'USD' ||
         body.zone !== 'Asia/Seoul' || !Array.isArray(body.days) || body.days.length > 190) {
-      return bad('렛섬의 한국 시간 기준 일별 USD 집계만 190일 이내로 저장할 수 있습니다.');
+      return bad('렛섬 또는 티스토리의 한국 시간 기준 일별 USD 집계를 최대 190일까지 저장할 수 있습니다.');
     }
     const {fetched, days} = body;
     if (!Number.isSafeInteger(fetched) || fetched < now - DAY || fetched > now + 300000) {
@@ -47,35 +48,44 @@ export async function adOutlook(req, url, db, json, bad) {
       SELECT ? || json_extract(value, '$.date'), value, ? FROM json_each(?) WHERE 1
       ON CONFLICT(key) DO UPDATE SET data = excluded.data, updated = excluded.updated
       WHERE excluded.updated > settings.updated
-    `).bind(PREFIX, fetched, JSON.stringify(days)));
+    `).bind(prefix(body.site), fetched, JSON.stringify(days)));
   } else if (req.method !== 'GET') {
     return bad('허용되지 않은 요청입니다.', 405);
   }
 
   const from = iso(kst(now) - 400 * DAY);
+  const select = site => db.prepare('SELECT key, data, updated FROM settings WHERE key BETWEEN ? AND ?')
+    .bind(prefix(site) + START, prefix(site) + end);
   statements.push(
-    db.prepare('SELECT key, data, updated FROM settings WHERE key BETWEEN ? AND ?')
-      .bind(PREFIX + START, PREFIX + end),
+    select(LETSUM), select(TISTORY),
     db.prepare("SELECT day, dim, SUM(n) n FROM traffic WHERE dim IN ('visit', 'pv') AND day BETWEEN ? AND ? GROUP BY day, dim")
       .bind(from < START ? START : from, end)
   );
-  const [ads, traffic] = (await db.batch(statements)).slice(-2);
+  const [letsum, tistory, traffic] = (await db.batch(statements)).slice(-3);
+  return json({
+    ...dailySeries(LETSUM, end, letsum.results, traffic.results),
+    tistory:dailySeries(TISTORY, end, tistory.results)
+  });
+}
+
+function dailySeries(site, end, ads, traffic = []) {
   const calendar = new Map();
-  for (let ms = Date.parse(START); ms <= Date.parse(end); ms += DAY) {
+  const last = Date.parse(end);
+  for (let ms = Date.parse(START); ms <= last; ms += DAY) {
     const date = iso(ms);
     calendar.set(date, {date, visits:null, views:null, earnings:null, impressions:null, clicks:null});
   }
   let updated = null;
-  for (const row of ads.results) {
+  for (const row of ads) {
     const result = JSON.parse(row.data);
-    if (!validRow(result, end) || PREFIX + result.date !== row.key || !count(row.updated)) {
+    if (!validRow(result, end) || prefix(site) + result.date !== row.key || !count(row.updated)) {
       throw new Error('일별 수익 기록을 확인할 수 없습니다.');
     }
     Object.assign(calendar.get(result.date), result);
     updated = Math.max(updated || 0, row.updated);
   }
-  for (const {day, dim, n} of traffic.results) {
+  for (const {day, dim, n} of traffic) {
     if (calendar.has(day)) calendar.get(day)[dim === 'visit' ? 'visits' : 'views'] = n;
   }
-  return json({days:[...calendar.values()], updated});
+  return {days:[...calendar.values()], updated};
 }

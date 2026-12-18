@@ -68,6 +68,29 @@ test('KST dates start on Dec 5 and exclude today, with missing metrics distinct 
   assert.deepEqual(JSON.parse(db.prepare("SELECT data FROM settings WHERE key LIKE 'ad-outlook:%'").get().data), day);
 });
 
+test('Tistory never inherits LETSUM traffic, ad data or its last update, even on the same date', async t => {
+  const {save, get, db} = setup(t);
+  const site = 'tistory.com', blog = {...day, earnings:0.46, impressions:200, clicks:1};
+  db.exec("INSERT INTO traffic VALUES ('2027-06-12','visit','',7), ('2027-06-12','pv','',22)");
+  const initial = await (await save()).json();
+  assert.equal(initial.tistory.updated, null);
+  assert.equal(initial.tistory.days[0].date, '2026-12-05');
+  assert.deepEqual(initial.tistory.days.at(-1), {date:day.date, earnings:null, impressions:null, clicks:null, visits:null, views:null});
+  const both = await (await save({site, days:[blog], fetched:now-400})).json();
+  assert.equal(both.updated, now);
+  assert.equal(both.tistory.updated, now-400);
+  assert.deepEqual(both.days.at(-1), {...day, visits:7, views:22});
+  assert.deepEqual(both.tistory.days.at(-1), {...blog, visits:null, views:null});
+  assert.deepEqual(both.days, initial.days);
+  assert.deepEqual(await (await get()).json(), both);
+  assert.deepEqual(await (await save({site, days:[day], fetched:now-500})).json(), both);
+  assert.equal((await save({site, days:[{...blog, views:42}]})).status, 400);
+  assert.equal((await save({site:'random.tistory.com'})).status, 400);
+  const corrected = await (await save({site, days:[{...blog, earnings:0}]})).json();
+  assert.deepEqual(corrected.days, initial.days);
+  assert.equal(corrected.tistory.days.at(-1).earnings, 0);
+});
+
 test('reject unknown fields, wrong scope, stale or incomplete input and duplicate dates atomically', async t => {
   const {save, get} = setup(t);
   for (const patch of [{token:'secret'}, {site:'another.example'}, {currency:'KRW'}, {zone:'UTC'},
