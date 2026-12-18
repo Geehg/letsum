@@ -216,6 +216,7 @@ ${layout.assets}</head><body>${layout.header}
 <h1>${esc(doc.name)} <span class="tp-n">${items.length}${doc.slug?'종':'개 모음'}</span></h1>
 <p class="lead">${esc(doc.lead)}</p>
 ${body}
+<p class="tp-links"><a href="/new.html">신규 등록 보기 →</a></p>
 </main>${layout.footer}<script src="/js/common.js" data-base="/" defer></script>${layout.pv}</body></html>
 `;
 }

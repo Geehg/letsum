@@ -323,7 +323,9 @@ const fillSeo = (h, kind) => h.replace(/<!--SEO:INTRO-->[\s\S]*?<!--\/SEO:INTRO-
   const pp = path.join(ROOT, "pairing.html");
   if (fs.existsSync(pp)) fs.writeFileSync(pp, fs.readFileSync(pp, "utf8").replace(/js\/data\.js\?v=[\w.-]+/, "js/data.js?v=" + md5("data.js")).replace(/js\/data_en\.js\?v=[\w.-]+/, "js/data_en.js?v=" + md5("data_en.js")));
 }
-const today = new Date().toISOString().slice(0, 10);
+// Match Korean first-publication dates even for daily releases before 09:00.
+const recent = require("./build_recent.cjs");
+const today = recent.koreanDay();
 function topicPage(t, list) {
   const n = list.length, url = `${SITE}/topics/${t.slug}.html`, title = `${t.title(n)} | LETSUM`;
   const others = TOPIC_LISTS.filter(([o]) => o !== t);
@@ -368,7 +370,7 @@ ${t.source ? `  <p class="tp-links"><a href="${esc(t.source[0])}">${esc(t.source
   <h2>자주 묻는 질문</h2>
   <div class="tp-faq">${t.faq.map((k) => `<div><h3>${esc(Q[k][0])}</h3><p>${esc(Q[k][1])}</p></div>`).join("")}</div>
   <h2>다른 무료 폰트 목록</h2>
-  <p class="tp-links">${others.map(([o, l]) => `<a href="${o.slug}.html">${esc(o.short)} <span>${l.length}</span></a>`).join("")}</p>
+  <p class="tp-links"><a href="/new.html">신규 등록 보기 →</a>${others.map(([o, l]) => `<a href="${o.slug}.html">${esc(o.short)} <span>${l.length}</span></a>`).join("")}</p>
   <p class="disclaimer">※ 사용 범위는 참고용이며, 정확한 범위는 이용 전 저작권자의 원문 라이선스로 확인하세요. 모든 폰트의 저작권은 각 저작권자에게 있습니다.</p>
 </main>
 <footer><div class="wrap"><p class="fine">LETSUM(렛섬) — 상업용 무료 폰트 · <a href="/">전체 한글 폰트</a> · <a href="../en/">영문 폰트</a> · <a href="../dingbat/">딩벳 폰트</a> · <a href="../guide.html">라이선스 가이드</a> · <a href="../notice.html">저작권·라이선스 고지</a></p></div></footer>
@@ -474,8 +476,7 @@ require("./build_ui_language.js");
 require("node:child_process").execFileSync(process.execPath, [path.join(__dirname,"build_logos.mjs")], {stdio:"inherit"});
 require("node:child_process").execFileSync(process.execPath, [path.join(__dirname,"build_mascots.mjs")], {stdio:"inherit"});
 
-const recent = require("./build_recent.cjs");
-const recentURLs = recent.build({root:ROOT, site:SITE, fonts:[...FONTS,...FONTS_EN,...FONTS_DB]});
+const recentURLs = recent.build({root:ROOT, site:SITE, today, fonts:[...FONTS,...FONTS_EN,...FONTS_DB]});
 require('./build_discovery.cjs').build({root:ROOT,site:SITE,fonts:[...FONTS,...FONTS_EN,...FONTS_DB]});
 // Collections are emitted after the normal UI/ads pass. Include old files to strip stale placements.
 require('./build_adsense.js').build(ROOT,fs.readdirSync(path.join(ROOT,'collections'))

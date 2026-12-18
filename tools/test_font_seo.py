@@ -1,7 +1,7 @@
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urljoin,urlparse
-import xml.etree.ElementTree as ET,json,collections,subprocess
+import xml.etree.ElementTree as ET,json,collections,subprocess,re
 r=Path(__file__).resolve().parents[1]/'html'
 class Page(HTMLParser):
  def __init__(self,s):
@@ -76,12 +76,17 @@ for slug in ['human-myeongjo-alternatives','baemin-fonts','small-korean-ui-fonts
   if target not in docs or target not in [urljoin(url,v) for v in p.links] or url not in [urljoin(target,v) for v in docs[target].links]:errors.append([slug,fid,'missing reciprocal link'])
 if '/fonts/' not in home.links:errors.append(['home missing directory link'])
 # Visible directory navigation must work even without the client application.
+recent_nav={}
 for path in ['','en/','dingbat/','logos/','mascots/']:
  html=(r/path/'index.html').read_text()
  marker='<nav class="wrap browse-index"'
  if marker not in html or '{search_term_string}' in html:
   errors.append([path,'missing browse links or stale search template']);continue
- links=set(Page(html.split(marker,1)[1].split('</nav>',1)[0]).links)
+ nav=html.split(marker,1)[1].split('</nav>',1)[0]
+ row=re.findall(r'<!--LS-RECENT-->(.*?)<!--/LS-RECENT-->',nav,re.S)
+ if len(row)>1:errors.append([path,'duplicate latest section'])
+ recent_nav[path]=Page(''.join(row)).links
+ links=set(Page(re.sub(r'<!--LS-RECENT-->.*?<!--/LS-RECENT-->','',nav,flags=re.S)).links)
  if '/new.html' not in links:errors.append([path,'missing recent catalog'])
  links.discard('/new.html')
  if '/collections/' not in links or 'https://letsum.app/collections/' not in urls:errors.append([path,'missing collections'])
@@ -101,10 +106,28 @@ def sitemap_entries(name):
  return {u.find('s:loc',ns).text:u.find('s:lastmod',ns).text for u in ET.parse(r/name).findall('s:url',ns)}
 main=sitemap_entries('sitemap.xml'); focused=sitemap_entries('sitemap-fonts.xml')
 recent=sitemap_entries('sitemap-recent.xml')
+first_listed=json.loads((r.parent/'tools/state/detail_first_listed.json').read_text())
+for u,modified in main.items():
+ path=urlparse(u).path
+ if path in first_listed and modified<first_listed[path]:errors.append([path,'lastmod predates publication'])
 new='https://letsum.app/new.html'
 listing=Page((r/'new.html').read_text())
 recent_links={urljoin(new,x) for x in listing.links if x.startswith(('/font/','/logos/brands/','/mascots/brands/'))}
 if not recent_links or recent_links|{new}!=set(recent) or any(main.get(k)!=v for k,v in recent.items()):errors.append(['recent sitemap mismatch'])
+for u in urls:
+ path=urlparse(u).path
+ if path.startswith(('/fonts/','/topics/','/collections/','/multilingual/')):
+  page=docs.get(u) or Page((r/path.lstrip('/')/('index.html' if path.endswith('/') else '')).read_text())
+  if '/new.html' not in page.links:errors.append([path,'missing new catalog navigation'])
+for section,links in recent_nav.items():
+ if len(set(links))!=len(links) or any(urljoin(new,v) not in recent_links for v in links):
+  errors.append([section,'invalid latest links'])
+ if section in ('en/','dingbat/','logos/','mascots/'):
+  prefix={'en/':'/font/e-', 'dingbat/':'/font/d-', 'logos/':'/logos/brands/', 'mascots/':'/mascots/brands/'}[section]
+  if any(not v.startswith(prefix) for v in links):errors.append([section,'wrong latest category'])
+for prefix in ('/font/','/logos/brands/','/mascots/brands/'):
+ if any(urlparse(u).path.startswith(prefix) for u in recent_links) and not any(x.startswith(prefix) and urljoin(new,x) in recent_links for x in home.links):
+  errors.append([prefix,'missing home shortcut'])
 if listing.canonical!=[new] or listing.h1!=1 or listing.robots:errors.append(['recent page metadata'])
 if set(focused)!=set(docs):errors.append(['font sitemap coverage mismatch'])
 if any(main.get(u)!=date for u,date in focused.items()):errors.append(['sitemap lastmod mismatch'])
