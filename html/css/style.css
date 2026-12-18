@@ -375,6 +375,28 @@ footer .fine{margin-top:22px;font-size:12px;color:var(--ink3);line-height:1.7;bo
 
 /* 소개 전용 폰트(미리보기 웹폰트 없음) */
 .pill.intro{color:var(--ink2);border-style:dashed}
+/* 그리운 고정 견본. 원본 안의 글자 영역만 비율을 유지해 보여 준다. */
+.gr-sample{display:flex;flex-direction:column;justify-content:center;min-width:0;min-height:0;flex:1;position:relative;background:#f8f6ef;color:#555d54;padding:18px 4%;isolation:isolate}
+.gr-art{container-type:inline-size;width:100%;max-width:760px;margin-inline:auto;mix-blend-mode:darken}
+.gr-pair{display:flex;align-items:flex-start;justify-content:center;--span:var(--wide)}
+.gr-line{display:block;position:relative;overflow:hidden;width:100%;aspect-ratio:var(--w)/var(--h);flex:none}
+.gr-pair .gr-line{width:calc(100% * var(--w) / var(--span))}
+.gr-line img{position:absolute;display:block;max-width:none;max-height:none;height:auto;width:calc(100% * var(--source) / var(--w));left:calc(-100% * var(--x) / var(--w));top:calc(-100% * var(--y) / var(--h))}
+@container (max-width:480px){
+  .gr-pair{flex-direction:column;align-items:center;--span:var(--narrow)}
+}
+.gr-caption{font:500 11px/1.3 var(--sans);margin-top:9px}
+.gr-detail{padding:clamp(18px,3vw,36px) 4% 0;margin:16px 0;border:1px solid var(--rule2)}
+.gr-tools{display:flex;align-items:baseline;justify-content:space-between;gap:6px 16px;flex-wrap:wrap;margin-top:clamp(14px,2vw,26px);border-top:1px solid var(--rule);font:500 12px/1.55 var(--sans);padding-block:10px}
+.gr-tools details{flex:1 1 145px}
+.gr-tools summary{cursor:pointer;word-break:keep-all}
+.gr-tools p{font-size:13px;line-height:1.65;margin:8px 0 0}
+.gr-tools a{font-weight:600;text-decoration:underline;text-underline-offset:3px;margin-left:auto}
+.gr-tools a:hover,.gr-tools summary:hover{color:var(--ink)}
+:root[data-theme="dark"] .gr-sample{background:#181b1c;color:#c5c8c4}
+:root[data-theme="dark"] .gr-art{filter:invert(1);mix-blend-mode:lighten}
+[data-font-detail^="k-griun-"] .fl-notice .fl-specimen:not([hidden]){width:100%;order:-1}
+
 .intro-pv{flex:1;display:flex;flex-direction:column;justify-content:center;gap:6px;min-height:84px;padding:10px 12px;border:1px dashed var(--rule2);background:var(--paper)}
 .intro-pv img{display:block;max-width:100%;height:auto;max-height:96px;object-fit:contain;object-position:left center}
 .intro-pv.none b{font-size:22px;font-weight:800;color:var(--ink3);letter-spacing:-.01em}
@@ -517,6 +539,15 @@ body.feed-mode{--feed-bg:#eeeeeb;--card:#ffffff;--card-sh:0 1px 2px rgba(20,20,1
 :root[data-theme="dark"] .feed-mode .ig-mock,:root[data-theme="dark"] .feed-mode .ig-weights{background:#2a2a26;color:var(--ink)}
 .feed-mode .ig-info{background:var(--card)}
 .feed-mode .ig-intro{background:var(--card)}
+.ig[data-id^="k-griun-"] .ig-intro{padding:0}
+.ig-intro .gr-sample{padding:0 5%;height:100%}
+.ig-intro .gr-caption{position:absolute;top:5%;left:5%;margin:0;font-size:clamp(10px,3.6cqw,12px)}
+.ig[data-id^="k-griun-"]:has(.gr-sample) .ig-nav{top:auto;bottom:5px;transform:none;width:26px;height:26px}
+@container (max-width:245px){
+  .ig-intro .gr-sample{padding-inline:10%}
+  .ig[data-id^="k-griun-"]:has(.gr-sample) .ig-nav{width:22px;height:22px;bottom:3px}
+}
+
 .feed-mode .intro-pv{border-radius:10px}
 .feed-mode .ig-nav{border:none;box-shadow:0 2px 8px rgba(0,0,0,.18);background:rgba(255,255,255,.95);color:#111}
 .feed-mode .ig-dots i{background:#fff;opacity:.6;box-shadow:0 0 2px rgba(0,0,0,.35)}

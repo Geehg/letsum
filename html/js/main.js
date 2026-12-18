@@ -40,11 +40,11 @@
   // outline: 브라우저가 웹폰트로 열지 못하는 원본 파일 — 원본 글자 윤곽으로 입력 문장을 그린다(outline-preview.js, 파일 수정 없음)
   const OL_SIZE = { big: [44, 4], ctx: [36, 4], slide: [32, 3] };
   const olWeight = (f) => { const ws = Object.keys(f.outline).map(Number); return ws.includes(400) ? 400 : ws.reduce((a, b) => (Math.abs(b - 400) < Math.abs(a - 400) ? b : a)); };
-  const introBox = (f, cls) => f.outline
+  const introBox = (f, cls) => griunSpecimen(f, esc) || (f.outline
     ? `<div class="intro-pv ol${cls ? " " + cls : ""}" data-ol-url="${esc(f.outline[olWeight(f)])}" data-ol-text="${esc(state.text || f.name)}" data-ol-name="${esc(f.name)}" data-ol-size="${(OL_SIZE[cls] || [28, 3])[0]}" data-ol-lines="${(OL_SIZE[cls] || [28, 3])[1]}">${f.specimen ? `<img src="${f.specimen}" alt="${esc(f.name)} 견본" loading="lazy">` : ""}<span class="i-cap">원본 폰트 파일로 그린 미리보기 · 입력 문장 적용</span></div>`
     : f.specimen
     ? `<div class="intro-pv${cls ? " " + cls : ""}"><img src="${f.specimen}" alt="${esc(f.name)} 견본" loading="lazy"><span class="i-cap">${f.sourceOnly ? "소스 빌드 견본" : "원본 폰트 견본 이미지"} · 입력 문장 미적용</span></div>`
-    : `<div class="intro-pv none${cls ? " " + cls : ""}"><b>${esc(f.name)}</b><span class="i-cap">미리보기 미제공 · 배포처에서 생김새 확인</span></div>`;
+    : `<div class="intro-pv none${cls ? " " + cls : ""}"><b>${esc(f.name)}</b><span class="i-cap">미리보기 미제공 · 배포처에서 생김새 확인</span></div>`);
   // 출시일 표기: 확인된 정밀도까지만 (2009 → 2009년, 2016-10 → 2016년 10월, 2014-07-15 → 2014.07.15)
   const fmtRel = (d) => !d ? "" : d.length === 4 ? d + "년" : d.length === 7 ? `${d.slice(0, 4)}년 ${+d.slice(5)}월` : d.replace(/-/g, ".");
   // One queue entry per family/file. All weights mapped to one variable font share one face.
@@ -1338,7 +1338,8 @@
     const kOf = () => Math.round(tr.scrollLeft / tr.clientWidth);
     // 진행 중인 부드러운 넘김·스냅을 끊고 첫 장으로 순간 이동
     const jump0 = () => { if (disposed) return; tr.style.scrollSnapType = "none"; tr.scrollLeft = 0; requestAnimationFrame(() => { if (disposed) return; tr.scrollLeft = 0; tr.style.scrollSnapType = ""; }); };
-    if (canHover && count() > 1) {
+    // 고정 견본은 읽는 동안 유지하고 버튼과 스와이프로만 다음 장을 보인다.
+    if (canHover && count() > 1 && !tr.querySelector(".gr-sample")) {
       const cl = tr.children[0].cloneNode(true); cl.setAttribute("aria-hidden", "true"); cl.classList.add("ig-clone"); tr.appendChild(cl);
       const card = m.closest(".ig") || m;
       const step = () => { if (disposed || !m.isConnected || document.hidden) { stop(); return; } const real = count(); let k = kOf(); if (k >= real) { tr.style.scrollSnapType = "none"; tr.scrollLeft = 0; tr.style.scrollSnapType = ""; k = 0; } tr.scrollTo({ left: (k + 1) * tr.clientWidth, behavior: lessMotion ? "auto" : "smooth" }); };
@@ -1912,7 +1913,7 @@
       </div>` : ""}
       <div class="font-modal-body">
       ${art ? "" : identity}
-      ${f.intro ? `${introBox(f, "big")}<div class="intro-why"><b>소개 전용 폰트</b> — ${esc(f.introReason || "")}${f.sourceOnly ? "" : " 우상단 받기 버튼으로 원 배포처에서 받을 수 있습니다."}</div>` : `<div id="previewNotice" class="fl-notice" role="status" hidden><span></span><button type="button" class="btn ghost">다시 시도</button><small>고정 견본 · 입력 문장과 선택 굵기는 적용되지 않습니다</small></div><div class="pv-big" id="pvBig" data-preview-id="${f.id}"${f.previewHint ? ` data-preview-hint="${esc(f.previewHint)}"` : ""} style="font-family:${f.family};font-size:${previewSize}px;font-weight:${wOf(f)}${f.previewLineHeight ? `;line-height:${f.previewLineHeight}` : ""}">${pvText(f)}</div>
+      ${f.intro ? griunSpecimen(f, esc, true) || `${introBox(f, "big")}<div class="intro-why"><b>소개 전용 폰트</b> — ${esc(f.introReason || "")}${f.sourceOnly ? "" : " 우상단 받기 버튼으로 원 배포처에서 받을 수 있습니다."}</div>` : `<div id="previewNotice" class="fl-notice" role="status" hidden><span></span><button type="button" class="btn ghost">다시 시도</button><small>고정 견본 · 입력 문장과 선택 굵기는 적용되지 않습니다</small></div><div class="pv-big" id="pvBig" data-preview-id="${f.id}"${f.previewHint ? ` data-preview-hint="${esc(f.previewHint)}"` : ""} style="font-family:${f.family};font-size:${previewSize}px;font-weight:${wOf(f)}${f.previewLineHeight ? `;line-height:${f.previewLineHeight}` : ""}">${pvText(f)}</div>
       <div class="tester">
         <div class="t-row"><span>크기</span><input type="range" id="tSize" min="12" max="110" value="${previewSize}"><b id="tSizeV">${previewSize}px</b>
           <span>굵기</span><select id="tW">${f.weights.map((w) => `<option value="${w}"${w === wOf(f) ? " selected" : ""}>${w}</option>`).join("")}</select></div>

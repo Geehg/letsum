@@ -282,6 +282,67 @@ function licenseTable(f, escape, icon = () => "") {
   <tbody>${body.join("\n  ")}</tbody></table>${links ? `<div class="usage-sources">${links}</div>` : ""}`;
 }
 
+// 그리운 정적 견본의 원본 좌표 [두 번째 단어 뒤 공백의 중앙, 문장 오른쪽 여백].
+// 원본 한 장에서 공백 양쪽을 각각 보여 좁은 카드에서도 획이나 단어가 잘리지 않게 한다.
+const GRIUN_LINES = {
+  "602":[412,888], "ahyoungshandwritein2019":[367,817], "allahyuna":[294,646],
+  "anna":[299,646], "baenge":[401,829], "banguri":[408,869],
+  "bbangsim":[444,928], "bora":[387,834], "cherry1spoon":[370,815],
+  "dolce":[385,840], "donguri":[382,843], "dujundujun":[367,790],
+  "equal":[383,835], "everydayjeong":[359,746], "fromsol":[349,771],
+  "gellyroll":[390,820], "hajefont":[396,828], "hanahanadool":[335,737],
+  "hangeul-cwshandwriting":[373,809], "hangeul-dahl":[409,843], "hangeul-fter":[413,877],
+  "hangeul-gowoon":[400,842], "hangeul-shincat":[378,826], "hangeulaforeignhand":[441,906],
+  "hangeulddurae":[375,822], "hangeulmin":[403,861], "hangeulochungikim":[344,777],
+  "hangeulsarangseureoun":[380,855], "happysung2":[407,868], "hoisin":[380,831],
+  "hyoje":[351,742], "jeong":[366,797], "kimtang":[376,829],
+  "leftsg":[309,654], "memyself":[381,816], "migahandwriting":[364,796],
+  "moji":[362,786], "myoamrikicheori":[434,909], "naerijjoenhyunju":[401,881],
+  "naram":[383,849], "neathandwriting":[375,791], "noltotaenggu":[365,780],
+  "nulnul":[365,784], "oksooni":[374,822], "omiri":[385,816],
+  "onhandwriting":[366,782], "polfairness":[432,910], "polhumanrights":[469,991],
+  "polsensibility":[418,881], "pont":[366,769], "popcorn":[348,762],
+  "puhafont":[443,935], "resinnykkuuk":[357,784], "sein":[367,791],
+  "sejongbaragikimchaeeun":[352,763], "semfafa":[433,879], "seowonfont":[381,815],
+  "shakshakshak":[417,876], "solyfont":[400,876], "songlesongeulheullim":[404,824],
+  "yaongeommafont":[381,831], "yeeun":[414,858], "yujuzzang":[323,703],
+  "yuridaggu":[356,799],
+};
+
+// 상세 페이지의 정적 HTML과 동적 목록에서 같은 견본을 쓴다.
+function griunSpecimen(f, escape, detail = false) {
+  if (!f.intro || f.outline || !f.specimen || !f.id.startsWith("k-griun-")) return "";
+  const key = f.id.slice("k-griun-".length);
+  const url = "/" + escape(f.specimen);
+  // x, y, w, h are in source pixels. Keep original proportions and one cacheable URL.
+  const frame = (sourceWidth, x, y, w, h) =>
+    `<span class="gr-line" style="--x:${x};--y:${y};--w:${w};--h:${h};--source:${sourceWidth}"><img src="${url}" alt=""${detail ? "" : ' loading="lazy"'}></span>`;
+  let sample;
+  if (Object.hasOwn(GRIUN_LINES, key)) {
+    const [split, end] = GRIUN_LINES[key];
+    const start = 56;
+    // The small weight label starts at y=208. Leave room for the comma on the right.
+    sample = `<span class="gr-pair" style="--narrow:${Math.max(split-start, end-split)};--wide:${end-start}">${frame(1600,start,107,split-start,key === "naram" ? 102 : 100)}${frame(1600,split,107,end-split,111)}</span>`;
+  } else {
+    // The remaining sheets have several lines or weights, laid out differently.
+    switch (key) {
+      case "mongtori": sample = frame(1600, 48, 103, 810, 308); break;
+      case "sobokhee": sample = frame(1500, 48, 32, 580, 217); break;
+      case "myoeun-ddobak": sample = frame(1500, 48, 28, 614, 226); break;
+      case "myoeun-heullim": sample = frame(1200, 55, 200, 650, 217); break;
+      case "songyang": case "yeonwooharu": case "duksoon": case "cocochoitoon":
+        sample = frame(1600, 55, 205, 842, 218); break;
+      default: return ""; // A new sheet keeps the original, uncropped layout until checked.
+    }
+  }
+  const label = escape(f.name) + " 견본";
+  const art = `<div class="gr-art" role="img" aria-label="${label}">${sample}</div>`;
+  if (!detail) return `<div class="gr-sample">${art}<span class="gr-caption">고정 견본</span></div>`;
+  return `<div class="gr-sample gr-detail">${art}
+    <div class="gr-tools"><details><summary>고정 견본 · 입력 문장 미적용</summary><p>${escape(f.introReason || "")}</p></details>
+    <a href="${url}" target="_blank" rel="noopener">원본 이미지 ↗</a></div></div>`;
+}
+
 const OFL_ALL_OK = { print: "ok", web: "ok", video: "ok", embed: "ok", bici: "ok", package: "ok", ofl: "ok" };
 
 // 한글 폰트와 짝지을 라틴 폰트 (한글 폰트의 영문·숫자가 약할 때 조합) — Google Fonts
