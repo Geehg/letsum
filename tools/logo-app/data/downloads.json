@@ -15277,6 +15277,54 @@
     "bytes": 3297,
     "filename": "rust-logo.svg"
    }
+  ],
+  "kr-geumsan-kumbit-market": [
+   {
+    "format": "JPG",
+    "url": "https://www.geumsan.go.kr/kr/html/sub02/02021102.html?mode=D&no=8921498bae6116ce7857bbf24c089d7f&file_id=56025",
+    "bytes": 18175,
+    "filename": "로고01_1.jpg",
+    "label": "일반형"
+   },
+   {
+    "format": "JPG",
+    "url": "https://www.geumsan.go.kr/kr/html/sub02/02021102.html?mode=D&no=8921498bae6116ce7857bbf24c089d7f&file_id=56026",
+    "bytes": 17170,
+    "filename": "로고02_1.jpg",
+    "label": "청년몰"
+   },
+   {
+    "format": "JPG",
+    "url": "https://www.geumsan.go.kr/kr/html/sub02/02021102.html?mode=D&no=8921498bae6116ce7857bbf24c089d7f&file_id=56024",
+    "bytes": 35715,
+    "filename": "시그니쳐_1.jpg",
+    "label": "심벌 조합"
+   }
+  ],
+  "oss-cargo": [
+   {
+    "format": "PNG",
+    "url": "https://doc.rust-lang.org/stable/cargo/images/Cargo-Logo-Small.png",
+    "bytes": 58168,
+    "filename": "Cargo-Logo-Small.png",
+    "label": "상자 심벌"
+   }
+  ],
+  "oss-lua": [
+   {
+    "format": "EPS",
+    "url": "https://www.lua.org/images/lua-logo-nolabel.ps",
+    "bytes": 2923,
+    "filename": "lua-logo-nolabel.ps",
+    "label": "기본형"
+   },
+   {
+    "format": "EPS",
+    "url": "https://www.lua.org/images/lua-logo-label.ps",
+    "bytes": 4793,
+    "filename": "lua-logo-label.ps",
+    "label": "powered by 문구형"
+   }
   ]
  }
 }

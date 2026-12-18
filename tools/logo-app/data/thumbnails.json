@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "updated_at": "2026-12-18",
+ "updated_at": "2026-12-19",
  "thumbnails": {
   "adobe-brand": {
    "mode": "image",
@@ -12390,6 +12390,51 @@
    "file": "/logos/thumbs/oss-rust.png",
    "sha256": "8cdc4b755c58d9055e772411ad6fb1159a4adab1a51c9c35801fe1ca9c94132f",
    "bytes": 24025
+  },
+  "kr-geumsan-kumbit-market": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://www.geumsan.go.kr/kr/html/sub02/02021102.html?mode=D&no=8921498bae6116ce7857bbf24c089d7f&file_id=56025",
+   "page_url": "https://www.geumsan.go.kr/kr/html/sub02/02021102.html?mode=V&no=8921498bae6116ce7857bbf24c089d7f",
+   "license": "공공누리 제1유형",
+   "author": "충청남도 금산군 · 2022년 「금빛시장 로고」 중 로고01_1.jpg 원본",
+   "fetched_at": "2026-12-19",
+   "tone": "normal",
+   "file": "/logos/thumbs/kr-geumsan-kumbit-market.jpg",
+   "sha256": "d11d1d3c1fee311aa72e79739983d28a16ce21e907cb58a7286d396af3e6f009",
+   "bytes": 18175
+  },
+  "oss-cargo": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://doc.rust-lang.org/stable/cargo/images/Cargo-Logo-Small.png",
+   "page_url": "https://doc.rust-lang.org/stable/cargo/",
+   "license": "CC BY 4.0 및 Rust Foundation 상표 정책",
+   "author": "Rust Foundation · The Cargo Book의 PNG 원본 그대로",
+   "fetched_at": "2026-12-19",
+   "tone": "normal",
+   "file": "/logos/thumbs/oss-cargo.png",
+   "sha256": "b049b899f6e55fbbd9a80a31a44c7689068b1ac7050ec5a1a6d425e50cfde69f",
+   "bytes": 58168
+  },
+  "oss-lua": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://www.lua.org/images/lua-logo.gif",
+   "page_url": "https://www.lua.org/images/",
+   "license": "Lua.org 로고 이용 조건",
+   "author": "© 1998 Lua.org · 디자인 Alexandre Nakonechnyj · GIF 원본 그대로",
+   "fetched_at": "2026-12-19",
+   "tone": "normal",
+   "file": "/logos/thumbs/oss-lua.gif",
+   "sha256": "9c3a3208ef05e12110f9b7b491cef676e650e4ebf3d36c4414268666bcc95d8a",
+   "bytes": 4232
   }
  }
 }

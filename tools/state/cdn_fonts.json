@@ -4813,5 +4813,72 @@
   },
   "source": "접힌프레스 · 한하람 공식 WOFF2 원본",
   "license": "https://raw.githubusercontent.com/foldedpress/semokkol/3ce9fec38843b0de937cfc412269aa3a93d3971b/OFL.txt"
+ },
+ "e-ffwd-sans": {
+  "page": "https://ffwd.oknice.dev",
+  "files": {
+   "300": "https://raw.githubusercontent.com/oknicedev/ffwd/d5241dafececa5a96d1eaf2a992e0f309c5bd079/fonts/woff2/FFWDSans-Light.woff2",
+   "400": "https://raw.githubusercontent.com/oknicedev/ffwd/d5241dafececa5a96d1eaf2a992e0f309c5bd079/fonts/woff2/FFWDSans-Regular.woff2",
+   "500": "https://raw.githubusercontent.com/oknicedev/ffwd/d5241dafececa5a96d1eaf2a992e0f309c5bd079/fonts/woff2/FFWDSans-Medium.woff2",
+   "700": "https://raw.githubusercontent.com/oknicedev/ffwd/d5241dafececa5a96d1eaf2a992e0f309c5bd079/fonts/woff2/FFWDSans-Bold.woff2"
+  },
+  "source": "OK, Nice! 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/oknicedev/ffwd/d5241dafececa5a96d1eaf2a992e0f309c5bd079/OFL.txt"
+ },
+ "e-ffwd-mono": {
+  "page": "https://ffwd.oknice.dev",
+  "files": {
+   "300": "https://raw.githubusercontent.com/oknicedev/ffwd/d5241dafececa5a96d1eaf2a992e0f309c5bd079/fonts/woff2/FFWDMono-Light.woff2",
+   "400": "https://raw.githubusercontent.com/oknicedev/ffwd/d5241dafececa5a96d1eaf2a992e0f309c5bd079/fonts/woff2/FFWDMono-Regular.woff2",
+   "500": "https://raw.githubusercontent.com/oknicedev/ffwd/d5241dafececa5a96d1eaf2a992e0f309c5bd079/fonts/woff2/FFWDMono-Medium.woff2",
+   "700": "https://raw.githubusercontent.com/oknicedev/ffwd/d5241dafececa5a96d1eaf2a992e0f309c5bd079/fonts/woff2/FFWDMono-Bold.woff2"
+  },
+  "source": "OK, Nice! 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/oknicedev/ffwd/d5241dafececa5a96d1eaf2a992e0f309c5bd079/OFL.txt"
+ },
+ "e-peitzer-fraktur": {
+  "page": "https://github.com/matthiasnattke/peitzer-fraktur",
+  "files": {
+   "400": "https://raw.githubusercontent.com/matthiasnattke/peitzer-fraktur/aaa946d9021affdd6eae8e4fb05ae2baccee03ac/fonts/webfonts/PeitzerFraktur-Regular.woff2",
+   "700": "https://raw.githubusercontent.com/matthiasnattke/peitzer-fraktur/aaa946d9021affdd6eae8e4fb05ae2baccee03ac/fonts/webfonts/PeitzerFraktur-Bold.woff2"
+  },
+  "source": "Matthias Nattke · Uwe Ackermann 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/matthiasnattke/peitzer-fraktur/aaa946d9021affdd6eae8e4fb05ae2baccee03ac/OFL.txt"
+ },
+ "e-karawangsans": {
+  "page": "https://github.com/karawangdev/karawang-font/tree/3b698119056a1cf76582eeefa4a11df274a6e48d/dist/ttf",
+  "files": {
+   "200": "https://raw.githubusercontent.com/karawangdev/karawang-font/3b698119056a1cf76582eeefa4a11df274a6e48d/dist/woff2/KarawangSans-ExtraLight.woff2",
+   "300": "https://raw.githubusercontent.com/karawangdev/karawang-font/3b698119056a1cf76582eeefa4a11df274a6e48d/dist/woff2/KarawangSans-Light.woff2",
+   "400": "https://raw.githubusercontent.com/karawangdev/karawang-font/3b698119056a1cf76582eeefa4a11df274a6e48d/dist/woff2/KarawangSans-Regular.woff2",
+   "500": "https://raw.githubusercontent.com/karawangdev/karawang-font/3b698119056a1cf76582eeefa4a11df274a6e48d/dist/woff2/KarawangSans-Medium.woff2",
+   "600": "https://raw.githubusercontent.com/karawangdev/karawang-font/3b698119056a1cf76582eeefa4a11df274a6e48d/dist/woff2/KarawangSans-SemiBold.woff2",
+   "700": "https://raw.githubusercontent.com/karawangdev/karawang-font/3b698119056a1cf76582eeefa4a11df274a6e48d/dist/woff2/KarawangSans-Bold.woff2",
+   "800": "https://raw.githubusercontent.com/karawangdev/karawang-font/3b698119056a1cf76582eeefa4a11df274a6e48d/dist/woff2/KarawangSans-ExtraBold.woff2"
+  },
+  "source": "KarawangDev 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/karawangdev/karawang-font/3b698119056a1cf76582eeefa4a11df274a6e48d/OFL.txt"
+ },
+ "k-traject": {
+  "page": "https://github.com/dongna16/Traject/releases/tag/sans-v1.5.0",
+  "source": "제작자 공식 WOFF2 원본 · jsDelivr",
+  "license": "https://raw.githubusercontent.com/dongna16/Traject/sans-v1.5.0/LICENSE",
+  "files": {
+   "700": "https://cdn.jsdelivr.net/gh/dongna16/Traject@sans-v1.5.0/web/static/Traject-Bold.woff2",
+   "800": "https://cdn.jsdelivr.net/gh/dongna16/Traject@sans-v1.5.0/web/static/Traject-ExtraBold.woff2",
+   "300": "https://cdn.jsdelivr.net/gh/dongna16/Traject@sans-v1.5.0/web/static/Traject-Light.woff2",
+   "500": "https://cdn.jsdelivr.net/gh/dongna16/Traject@sans-v1.5.0/web/static/Traject-Medium.woff2",
+   "400": "https://cdn.jsdelivr.net/gh/dongna16/Traject@sans-v1.5.0/web/static/Traject-Regular.woff2",
+   "600": "https://cdn.jsdelivr.net/gh/dongna16/Traject@sans-v1.5.0/web/static/Traject-SemiBold.woff2"
+  }
+ },
+ "k-traject-mono-pilot": {
+  "page": "https://github.com/dongna16/Traject/releases/tag/mono-v0.1.0",
+  "source": "제작자 공식 TTF 원본 · jsDelivr",
+  "license": "https://raw.githubusercontent.com/dongna16/Traject/mono-v0.1.0/mono/LICENSE",
+  "files": {
+   "700": "https://cdn.jsdelivr.net/gh/dongna16/Traject@mono-v0.1.0/mono/fonts/TrajectMonoPilot-Bold.ttf",
+   "400": "https://cdn.jsdelivr.net/gh/dongna16/Traject@mono-v0.1.0/mono/fonts/TrajectMonoPilot-Regular.ttf"
+  }
  }
 }

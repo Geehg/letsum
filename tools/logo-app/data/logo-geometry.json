@@ -4028,5 +4028,20 @@
   "ratio": 1.0,
   "tone": "normal",
   "sha": "8cdc4b755c58d905"
+ },
+ "kr-geumsan-kumbit-market.jpg": {
+  "ratio": 3.589,
+  "tone": "normal",
+  "sha": "d11d1d3c1fee311a"
+ },
+ "oss-cargo.png": {
+  "ratio": 1.1127,
+  "tone": "normal",
+  "sha": "b049b899f6e55fbb"
+ },
+ "oss-lua.gif": {
+  "ratio": 1.0,
+  "tone": "normal",
+  "sha": "9c3a3208ef05e121"
  }
 }

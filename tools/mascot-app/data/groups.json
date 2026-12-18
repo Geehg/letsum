@@ -672,6 +672,9 @@
   "mc-kada-tonton": "public/institution",
   "mc-gimpo-mom": "local/city",
   "mc-kde-katie": "business/tech",
-  "mc-kde-kori": "business/tech"
+  "mc-kde-kori": "business/tech",
+  "mc-cuk-hayangi": "education/university",
+  "mc-gtec-gt": "education/university",
+  "mc-gcf-gimpo-history": "public/institution"
  }
 }

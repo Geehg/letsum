@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "version": "0.1.0",
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "scope_note": "기관·기업·행사의 공식 캐릭터·마스코트 안내를 모은 자료입니다. 이미지는 식별용 미리보기이며 이용 조건은 공식 출처 원문을 따릅니다.",
   "records": [
     {
@@ -23808,6 +23808,148 @@
       "review": {
         "status": "source-reviewed",
         "checked_at": "2026-12-18",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-cuk-hayangi",
+      "kind": "mascot",
+      "organization_id": "mc-cuk-hayangi",
+      "organization_name": "가톨릭대학교",
+      "name": "하양이",
+      "name_en": null,
+      "aliases": [
+        "가톨릭대 하양이",
+        "가톨릭대학교 마스코트",
+        "가톨릭대학교 캐릭터",
+        "CUK 하양이"
+      ],
+      "category": "education",
+      "sectors": [
+        "education"
+      ],
+      "country": "KR",
+      "region": null,
+      "summary": "어린양을 모티브로 한 가톨릭대학교 마스코트입니다. 성심교정의 하양이는 학교 점퍼, 성의교정은 의사 가운, 성신교정은 사제복을 입습니다.",
+      "source_ids": [
+        "mc-cuk-hayangi-src",
+        "mc-cuk-hayangi-license"
+      ],
+      "source_url": "https://www.cuk.ac.kr/ko/about/mascot.do",
+      "guideline_url": "https://www.cuk.ac.kr/ko/about/mascot.do",
+      "assets": [],
+      "usage": {
+        "summary": "저작권과 상표권은 가톨릭대학교에 있습니다. 대학 홍보와 평판 향상 목적으로만 사용할 수 있으며 상업적 이용과 임의 변경은 금지됩니다. PNG 파일은 대학 공식 페이지에서 제공하며 재배포 가능 여부는 대학에 확인하세요.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.cuk.ac.kr/ko/about/mascot.do"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-19",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-gtec-gt",
+      "kind": "mascot",
+      "organization_id": "mc-gtec-gt",
+      "organization_name": "경기과학기술대학교",
+      "name": "지티",
+      "name_en": "G.T",
+      "aliases": [
+        "경기과기대 지티",
+        "경기과학기술대학교 마스코트",
+        "경기과학기술대학교 캐릭터",
+        "GTEC 지티"
+      ],
+      "category": "education",
+      "sectors": [
+        "education"
+      ],
+      "country": "KR",
+      "region": null,
+      "summary": "경기과학기술대학교 구성원들의 제안으로 태어난 마스코트입니다. 지티라는 이름은 영문 교명의 첫 글자 G와 기술을 뜻하는 Technology의 T를 합쳤습니다.",
+      "source_ids": [
+        "mc-gtec-gt-src",
+        "mc-gtec-gt-license"
+      ],
+      "source_url": "https://www.gtec.ac.kr/cms/FrCon/index.do?MENU_ID=2650",
+      "guideline_url": "https://www.gtec.ac.kr/cms/FrCon/index.do?CONTENTS_NO=2&MENU_ID=2650",
+      "assets": [],
+      "usage": {
+        "summary": "경기과학기술대학교 홍보지원팀과 사용 전에 협의하고 학교 가이드를 준수하세요. 지정 색상과 형태의 임의 변경, 2차 저작물 제작 및 상업적 이용은 금지됩니다. 도안 재배포는 허용 여부를 별도로 확인하세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.gtec.ac.kr/cms/FrCon/index.do?CONTENTS_NO=2&MENU_ID=2650"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": "2023-11-14",
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-19",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-gcf-gimpo-history",
+      "kind": "mascot",
+      "organization_id": "mc-gcf-gimpo-history",
+      "organization_name": "김포문화재단",
+      "name": "조강신·애기·덕포대장·문수산성이",
+      "name_en": null,
+      "aliases": [
+        "조강신",
+        "애기",
+        "덕포대장",
+        "문수산성이",
+        "김포 역사자원 캐릭터",
+        "김포문화재단 캐릭터",
+        "애기봉 애기"
+      ],
+      "category": "public-organization",
+      "sectors": [
+        "culture-arts",
+        "tourism"
+      ],
+      "country": "KR",
+      "region": null,
+      "summary": "김포문화재단이 만든 네 캐릭터는 김포의 역사 명소를 하나씩 맡고 있습니다. 조강신은 조강을 지키고 애기는 애기봉 설화의 그리움을 전합니다. 덕포진과 문수산성은 덕포대장과 문수산성이가 지킵니다.",
+      "source_ids": [
+        "mc-gcf-gimpo-history-src",
+        "mc-gcf-gimpo-history-license"
+      ],
+      "source_url": "https://www.gcf.or.kr/main/content/view.do?sn=95",
+      "guideline_url": "https://www.gcf.or.kr/main/content/view.do?sn=96",
+      "assets": [],
+      "usage": {
+        "summary": "김포문화재단의 사용승인 신청서를 제출하세요. 개인과 기관 모두 물품 제작이나 행사에 활용하려면 승인이 필요하며, 승인 후 재단이 디자인 파일을 개별 발송합니다. 상업적 사용과 파일 재배포 가능 여부는 승인 범위에서 확인하세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.gcf.or.kr/main/content/view.do?sn=96"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-19",
         "source_scope": "page"
       },
       "related_fonts": []

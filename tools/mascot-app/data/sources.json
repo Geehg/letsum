@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "sources": [
     {
       "id": "mc-q20714-src",
@@ -6754,6 +6754,72 @@
       "scope": "page",
       "observation": "KDE는 마스코트 이용 안내와 도안을 커뮤니티 위키에서 제공합니다. 로고 자체의 사용에는 별도 규정이 적용됩니다.",
       "note": "Tyson Tan · Kori (2026) · CC BY-SA 4.0"
+    },
+    {
+      "id": "mc-cuk-hayangi-src",
+      "title": "가톨릭대학교 하양이 공식 소개",
+      "url": "https://www.cuk.ac.kr/ko/about/mascot.do",
+      "publisher": "가톨릭대학교",
+      "language": "ko",
+      "checked_at": "2026-12-19",
+      "scope": "page",
+      "observation": "어린양을 모티브로 한 가톨릭대학교 마스코트입니다. 성심교정의 하양이는 학교 점퍼, 성의교정은 의사 가운, 성신교정은 사제복을 입습니다.",
+      "note": "공식 소개 및 사용 조건만 연결합니다. 이미지와 원본 파일은 제공하지 않습니다."
+    },
+    {
+      "id": "mc-cuk-hayangi-license",
+      "title": "가톨릭대학교 하양이 사용 안내",
+      "url": "https://www.cuk.ac.kr/ko/about/mascot.do",
+      "publisher": "가톨릭대학교",
+      "language": "ko",
+      "checked_at": "2026-12-19",
+      "scope": "page",
+      "observation": "저작권과 상표권은 가톨릭대학교에 있습니다. 대학 홍보와 평판 향상 목적으로만 사용할 수 있으며 상업적 이용과 임의 변경은 금지됩니다. PNG 파일은 대학 공식 페이지에서 제공하며 재배포 가능 여부는 대학에 확인하세요.",
+      "note": "공식 소개 및 사용 조건만 연결합니다. 이미지와 원본 파일은 제공하지 않습니다."
+    },
+    {
+      "id": "mc-gtec-gt-src",
+      "title": "경기과학기술대학교 지티 공식 소개",
+      "url": "https://www.gtec.ac.kr/cms/FrCon/index.do?MENU_ID=2650",
+      "publisher": "경기과학기술대학교",
+      "language": "ko",
+      "checked_at": "2026-12-19",
+      "scope": "page",
+      "observation": "경기과학기술대학교 구성원들의 제안으로 태어난 마스코트입니다. 지티라는 이름은 영문 교명의 첫 글자 G와 기술을 뜻하는 Technology의 T를 합쳤습니다.",
+      "note": "공식 소개 및 사용 조건만 연결합니다. 이미지와 원본 파일은 제공하지 않습니다."
+    },
+    {
+      "id": "mc-gtec-gt-license",
+      "title": "경기과학기술대학교 지티 사용 안내",
+      "url": "https://www.gtec.ac.kr/cms/FrCon/index.do?CONTENTS_NO=2&MENU_ID=2650",
+      "publisher": "경기과학기술대학교",
+      "language": "ko",
+      "checked_at": "2026-12-19",
+      "scope": "page",
+      "observation": "경기과학기술대학교 홍보지원팀과 사용 전에 협의하고 학교 가이드를 준수하세요. 지정 색상과 형태의 임의 변경, 2차 저작물 제작 및 상업적 이용은 금지됩니다. 도안 재배포는 허용 여부를 별도로 확인하세요.",
+      "note": "공식 소개 및 사용 조건만 연결합니다. 이미지와 원본 파일은 제공하지 않습니다."
+    },
+    {
+      "id": "mc-gcf-gimpo-history-src",
+      "title": "김포문화재단 조강신·애기·덕포대장·문수산성이 공식 소개",
+      "url": "https://www.gcf.or.kr/main/content/view.do?sn=95",
+      "publisher": "김포문화재단",
+      "language": "ko",
+      "checked_at": "2026-12-19",
+      "scope": "page",
+      "observation": "김포문화재단이 만든 네 캐릭터는 김포의 역사 명소를 하나씩 맡고 있습니다. 조강신은 조강을 지키고 애기는 애기봉 설화의 그리움을 전합니다. 덕포진과 문수산성은 덕포대장과 문수산성이가 지킵니다.",
+      "note": "공식 소개 및 사용 조건만 연결합니다. 이미지와 원본 파일은 제공하지 않습니다."
+    },
+    {
+      "id": "mc-gcf-gimpo-history-license",
+      "title": "김포문화재단 조강신·애기·덕포대장·문수산성이 사용 안내",
+      "url": "https://www.gcf.or.kr/main/content/view.do?sn=96",
+      "publisher": "김포문화재단",
+      "language": "ko",
+      "checked_at": "2026-12-19",
+      "scope": "page",
+      "observation": "김포문화재단의 사용승인 신청서를 제출하세요. 개인과 기관 모두 물품 제작이나 행사에 활용하려면 승인이 필요하며, 승인 후 재단이 디자인 파일을 개별 발송합니다. 상업적 사용과 파일 재배포 가능 여부는 승인 범위에서 확인하세요.",
+      "note": "공식 소개 및 사용 조건만 연결합니다. 이미지와 원본 파일은 제공하지 않습니다."
     }
   ]
 }

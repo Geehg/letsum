@@ -508,5 +508,15 @@
   "date": "2026-12-17",
   "src": "제작자 v0.600 공개 배포일(한국 시간)",
   "url": "https://github.com/foldedpress/semokkol/releases/tag/v0.600"
+ },
+ "k-traject": {
+  "date": "2026-12-18",
+  "src": "제작자 sans-v1.5.0 공개일(한국 시간)",
+  "url": "https://github.com/dongna16/Traject/releases/tag/sans-v1.5.0"
+ },
+ "k-traject-mono-pilot": {
+  "date": "2026-12-18",
+  "src": "제작자 mono-v0.1.0 공개일(한국 시간)",
+  "url": "https://github.com/dongna16/Traject/releases/tag/mono-v0.1.0"
  }
 }

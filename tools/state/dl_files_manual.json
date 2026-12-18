@@ -522,5 +522,15 @@
   "keep_re": [
    "/Semokkol\\.zip$"
   ]
+ },
+ "k-traject": {
+  "keep_re": [
+   "/TrajectSans\\-v1\\.5\\.0\\.zip$"
+  ]
+ },
+ "k-traject-mono-pilot": {
+  "keep_re": [
+   "/TrajectMono\\-v0\\.1\\.0\\.zip$"
+  ]
  }
 }
