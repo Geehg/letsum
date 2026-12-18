@@ -1,5 +1,5 @@
 import {mountFeedWatch} from './admin-feed-watch.js?v=73e8fd92b5';
-import {mountReports} from './admin-ad-reports.js?v=ee56bb882e';
+import {mountReports} from './admin-ad-reports.js?v=0f7baf9494';
 import {PUBLISHER, GROUPS, LISTING_GROUPS, LABELS, SIZES, copyDefaults, normalize, servingReason, eligible, sideMinWidth, dimensions, CONTENT_WIDTH, sideSettings, sideContentWidth, sideContentLeft, readAdPreference, adPrivacy, sendsDNT, AD_PREFERENCE_KEY} from './ad-settings.js?v=cd15372dea';
 
 import {FEED_KEYS,FEED_UNITS,feedDefaults,normalizeFeed} from './feed-settings.js?v=20d58d1bf3';
@@ -25,7 +25,8 @@ export async function mount(root, call) {
   if(root.dataset.mounted==='true') return;
   root.dataset.mounted='true';
   root.innerHTML=`
-    <div class="aa-heading"><div><h2>광고 배너</h2><p>위치·크기·운영 기간을 한 곳에서 관리합니다.</p></div><span id="aaStatus" class="aa-status">불러오는 중</span></div>
+    <div class="aa-heading"><div><h2>광고 배너</h2><p>렛섬의 광고 실적과 운영비를 확인하고 배너를 관리합니다.</p></div><span id="aaStatus" class="aa-status">불러오는 중</span></div>
+    <section id="aaRevenue" aria-labelledby="rvTitle"></section>
     <section id="aaFeedWatch" class="aa-card fw-panel" aria-labelledby="fwTitle"></section>
     <p class="aa-intro">저장한 설정은 방문자가 페이지를 새로 열거나 새로고침할 때 적용됩니다. 이미 열린 페이지의 광고는 자동으로 새로고침하지 않습니다.</p>
     <div class="aa-toolbar"><button type="button" class="btn sm" id="aaReload">저장 설정 불러오기</button><button type="button" class="btn sm aa-danger" id="aaStop" disabled>광고 전체 즉시 중지</button><button type="button" class="btn sm" id="aaFeedJump">피드 운영 설정</button><span id="aaUpdated" class="note"></span></div>
@@ -215,5 +216,5 @@ export async function mount(root, call) {
   await reload();
   import('./admin-ad-diagnostics.js?v=ed91064ea6').then(({mountAdDiagnostics})=>mountAdDiagnostics($('#adDiagnosticPanel'),call))
     .catch(()=>{$('#adDiagnosticPanel').textContent='진단 영역을 불러오지 못했습니다. 광고 설정은 계속 사용할 수 있습니다.';});
-  mountReports($('#adReportsPanel'),call,watch).catch(e=>{$('#adReportsPanel').textContent='성과 조회 화면을 준비하지 못했습니다. '+e.message;});
+  mountReports($('#adReportsPanel'),call,watch,$('#aaRevenue')).catch(e=>{$('#adReportsPanel').textContent='성과 조회 화면을 준비하지 못했습니다. '+e.message;});
 }
