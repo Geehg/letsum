@@ -1177,6 +1177,10 @@
   "oss-rust": "global/nonprofit",
   "kr-geumsan-kumbit-market": "local/county",
   "oss-cargo": "global/nonprofit",
-  "oss-lua": "business/it"
+  "oss-lua": "business/it",
+  "oss-qgis": "global/nonprofit",
+  "oss-scikit-learn": "business/it",
+  "oss-gem-bench": "business/it",
+  "oss-gitmoji-regex": "business/it"
  }
 }

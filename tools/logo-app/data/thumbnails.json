@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "updated_at": "2026-12-19",
+ "updated_at": "2026-12-20",
  "thumbnails": {
   "adobe-brand": {
    "mode": "image",
@@ -12435,6 +12435,66 @@
    "file": "/logos/thumbs/oss-lua.gif",
    "sha256": "9c3a3208ef05e12110f9b7b491cef676e650e4ebf3d36c4414268666bcc95d8a",
    "bytes": 4232
+  },
+  "oss-qgis": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://qgis.org/styleguide/visual/qgis-logo.png",
+   "page_url": "https://qgis.org/styleguide/",
+   "license": "QGIS.ORG 상표·브랜드 지침",
+   "author": "QGIS 프로젝트 · QGIS.ORG 시각 지침의 기본형 PNG 원본",
+   "fetched_at": "2026-12-20",
+   "tone": "normal",
+   "file": "/logos/thumbs/oss-qgis.png",
+   "sha256": "d646a04d9044f5035059c18dd025d73a913a9949e4932bca7381cb6e98b36c21",
+   "bytes": 17817
+  },
+  "oss-scikit-learn": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/f1a7d9c526c9aef06718ec2269e55a8e10ea5c95/doc/logos/scikit-learn-logo.png",
+   "page_url": "https://scikit-learn.org/stable/about.html",
+   "license": "scikit-learn 상표 지침",
+   "author": "Inria · PROBABL 독점 상표 사용권 · scikit-learn 프로젝트 공식 PNG 원본",
+   "fetched_at": "2026-12-20",
+   "tone": "normal",
+   "file": "/logos/thumbs/oss-scikit-learn.png",
+   "sha256": "adbc9a763bb131c04a949f3427ef201ead9e0e50d4cbf37409b441537c9d32e0",
+   "bytes": 10879
+  },
+  "oss-gem-bench": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://logos.galtzo.com/assets/images/galtzo-floss/gem_bench/logo.png",
+   "page_url": "https://github.com/galtzo-floss/gem_bench",
+   "license": "CC BY-SA 4.0",
+   "author": "© 2025 Aboling0 · Galtzo FLOSS · gem_bench PNG 원본 그대로",
+   "fetched_at": "2026-12-20",
+   "tone": "normal",
+   "file": "/logos/thumbs/oss-gem-bench.png",
+   "sha256": "4b8383cdadb4c2a79721f57c0bd8735636d3448ef03ab6f75bad537e2c3778c5",
+   "bytes": 25772
+  },
+  "oss-gitmoji-regex": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://logos.galtzo.com/assets/images/galtzo-floss/gitmoji-regex/logo.png",
+   "page_url": "https://github.com/galtzo-floss/gitmoji-regex",
+   "license": "CC BY-SA 4.0",
+   "author": "© 2025 Aboling0 · Galtzo FLOSS · gitmoji-regex PNG 원본 그대로",
+   "fetched_at": "2026-12-20",
+   "tone": "normal",
+   "file": "/logos/thumbs/oss-gitmoji-regex.png",
+   "sha256": "2b3cc3896b58b0f7c0de8b9589bc79d4152aea8f08ee81829d9cae5b892c8d6f",
+   "bytes": 28820
   }
  }
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "version": "0.1.0",
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "scope_note": "기관·기업·행사의 공식 캐릭터·마스코트 안내를 모은 자료입니다. 이미지는 식별용 미리보기이며 이용 조건은 공식 출처 원문을 따릅니다.",
   "records": [
     {
@@ -23950,6 +23950,461 @@
       "review": {
         "status": "source-reviewed",
         "checked_at": "2026-12-19",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-jp-gunma-gunmachan",
+      "kind": "mascot",
+      "organization_id": "mc-jp-gunma",
+      "organization_name": "일본 군마현",
+      "name": "군마짱",
+      "name_en": "Gunmachan",
+      "aliases": [
+        "ぐんまちゃん",
+        "군마찬",
+        "군마짱 마스코트",
+        "군마짱 캐릭터",
+        "군마현 마스코트",
+        "군마현 캐릭터",
+        "群馬県"
+      ],
+      "category": "local-government",
+      "sectors": [
+        "culture-arts",
+        "tourism"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "군마현의 홍보부장으로 일하는 군마짱은 온천에서 쉬고 친구들과 어울리는 것을 좋아합니다. 사람으로 치면 일곱 살쯤이고, 주변 사람의 마음을 편안하게 해 주는 힘이 있습니다.",
+      "source_ids": [
+        "mc-jp-gunma-gunmachan-src",
+        "mc-jp-gunma-gunmachan-license",
+        "mc-jp-gunma-gunmachan-gupdf"
+      ],
+      "source_url": "https://gunmachan-official.jp/profile/",
+      "guideline_url": "https://gunmachan-official.jp/guideline/",
+      "assets": [],
+      "usage": {
+        "summary": "군마현에 먼저 상담하고 도안 사용 허가를 받으세요. 일반 군마짱과 로고는 사용료가 없지만 관련 캐릭터와 애니메이션판은 원칙적으로 유료입니다. 그림 옆에 저작권과 허가 번호를 표시하고 완성품 사진을 제출하세요. 파일 재배포는 별도로 확인하세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://gunmachan-official.jp/guideline/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-20",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-jp-ehime-mican",
+      "kind": "mascot",
+      "organization_id": "mc-jp-ehime",
+      "organization_name": "일본 에히메현",
+      "name": "미캰",
+      "name_en": "Mican",
+      "aliases": [
+        "みきゃん",
+        "미컁",
+        "에히메현 마스코트",
+        "에히메현 캐릭터",
+        "愛媛県"
+      ],
+      "category": "local-government",
+      "sectors": [
+        "culture-arts",
+        "tourism"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "하트 모양 코와 귤꽃 꼬리가 특징인 에히메현의 홍보 캐릭터입니다. 미캰이라는 이름은 일본어로 귤을 뜻하는 미칸의 첫소리와 강아지가 짖는 소리인 캰을 합쳤습니다.",
+      "source_ids": [
+        "mc-jp-ehime-mican-src",
+        "mc-jp-ehime-mican-license",
+        "mc-jp-ehime-mican-ehpdf"
+      ],
+      "source_url": "https://www.pref.ehime.jp/site/mican/16898.html",
+      "guideline_url": "https://www.pref.ehime.jp/site/mican/16840.html",
+      "assets": [],
+      "usage": {
+        "summary": "에히메현이 사용 권리를 관리합니다. 상품 제작은 사전 허가를 받아야 하며 사용료는 없습니다. 원칙적으로 지정 명칭과 허가 번호를 표시하고 완성품을 제출하세요. 허가 내용 변경은 재승인이 필요하며 사용권 양도와 대여는 금지됩니다.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.pref.ehime.jp/site/mican/16840.html"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-20",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-jp-yamaguchi-choruru",
+      "kind": "mascot",
+      "organization_id": "mc-jp-yamaguchi",
+      "organization_name": "일본 야마구치현",
+      "name": "초루루",
+      "name_en": null,
+      "aliases": [
+        "ちょるる",
+        "Choruru",
+        "쵸루루",
+        "조루루",
+        "야마구치현 마스코트",
+        "야마구치현 캐릭터",
+        "山口県"
+      ],
+      "category": "local-government",
+      "sectors": [
+        "culture-arts",
+        "tourism"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "야마구치현을 알리는 요정입니다. 머리는 산을 뜻하는 山, 얼굴은 입을 뜻하는 口를 닮아 두 글자를 합치면 지명인 山口가 됩니다. 이름은 현지 사투리의 말끝에서 따왔습니다.",
+      "source_ids": [
+        "mc-jp-yamaguchi-choruru-src",
+        "mc-jp-yamaguchi-choruru-license",
+        "mc-jp-yamaguchi-choruru-chpdf",
+        "mc-jp-yamaguchi-choruru-chdr"
+      ],
+      "source_url": "https://choruru.jp/profile",
+      "guideline_url": "https://choruru.jp/apply_design",
+      "assets": [],
+      "usage": {
+        "summary": "야마구치현이 공개한 도안만 사용하세요. 판매 상품과 그 밖의 사용은 신청 양식이 다릅니다. 사용료는 현재 없으며 그림과 사진에 ©山口県을 표시하고 판매 상품에는 승인 번호도 적어야 합니다. 무단 색상·형태 변경과 승인 권한 양도·대여는 금지됩니다.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://choruru.jp/apply_design"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-20",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-jp-hikone-hikonyan",
+      "kind": "mascot",
+      "organization_id": "mc-jp-hikone",
+      "organization_name": "일본 히코네시",
+      "name": "히코냥",
+      "name_en": "Hikonyan",
+      "aliases": [
+        "ひこにゃん",
+        "히코냥 마스코트",
+        "히코네시 마스코트",
+        "히코네성 고양이",
+        "彦根市"
+      ],
+      "category": "local-government",
+      "sectors": [
+        "culture-arts",
+        "tourism"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "히코네의 영주를 손짓으로 불러 뇌우를 피하게 했다는 고양이 설화에서 태어난 캐릭터입니다. 머리에 쓴 빨간 투구는 이이 가문의 붉은 갑옷 부대를 상징합니다.",
+      "source_ids": [
+        "mc-jp-hikone-hikonyan-src",
+        "mc-jp-hikone-hikonyan-license",
+        "mc-jp-hikone-hikonyan-hikapplication"
+      ],
+      "source_url": "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/5/3/4_1/21928.html",
+      "guideline_url": "https://www.city.hikone.lg.jp/jigyosha/hikonyan_shohyo/5015.html",
+      "assets": [],
+      "usage": {
+        "summary": "시 공식 그림과 사진은 히코네시 대리인에게 신청해 허가서를 받은 뒤 ©彦根市 또는 ©HIKONE을 표시하세요. 비율·색상 변경, 말풍선 추가, 무관한 상품 홍보는 금지됩니다. 그림책 삽화는 별도 신청과 관리 수수료가 필요합니다. 파일 재배포는 별도로 확인하세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.city.hikone.lg.jp/jigyosha/hikonyan_shohyo/5015.html"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-20",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-jp-hamamatsu-ieyasu",
+      "kind": "mascot",
+      "organization_id": "mc-jp-hamamatsu",
+      "organization_name": "일본 하마마쓰시",
+      "name": "이에야스군",
+      "name_en": null,
+      "aliases": [
+        "出世大名家康くん",
+        "家康くん",
+        "Ieyasu-kun",
+        "Shusse Daimyo Ieyasu-kun",
+        "출세다이묘 이에야스군",
+        "이에야스쿤",
+        "하마마쓰시 이에야스군",
+        "하마마츠 이에야스군"
+      ],
+      "category": "local-government",
+      "sectors": [
+        "culture-arts",
+        "tourism"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "하마마쓰성에서 17년간 거주한 도쿠가와 이에야스를 모티브로 한 하마마쓰시 마스코트입니다. 도시를 찾는 사람에게 출세의 행운을 나눠 준다는 설정으로, 2015년 유루캬라 그랑프리에서 우승했습니다.",
+      "source_ids": [
+        "mc-jp-hamamatsu-ieyasu-src",
+        "mc-jp-hamamatsu-ieyasu-license",
+        "mc-jp-hamamatsu-ieyasu-hapdf"
+      ],
+      "source_url": "https://www.city.hamamatsu.shizuoka.jp/kanko/intro/100year/100chara.html",
+      "guideline_url": "https://www.city.hamamatsu.shizuoka.jp/kanko/intro/100year/siyou.html",
+      "assets": [],
+      "usage": {
+        "summary": "하마마쓰시의 이에야스군 디자인 지침에 맞춰 시안을 제출하세요. 승인을 받은 뒤 사용료 없이 원칙적으로 3년간 사용할 수 있습니다. 상품·포장과 광고에 Ⓒ浜松市를 표시하고 완성 보고를 해야 합니다. 제공받은 자료를 제삼자에게 무단으로 제공할 수 없습니다.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.city.hamamatsu.shizuoka.jp/kanko/intro/100year/siyou.html"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-20",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-jp-hamamatsu-naotora",
+      "kind": "mascot",
+      "organization_id": "mc-jp-hamamatsu",
+      "organization_name": "일본 하마마쓰시",
+      "name": "나오토라짱",
+      "name_en": null,
+      "aliases": [
+        "出世法師直虎ちゃん",
+        "直虎ちゃん",
+        "Naotora-chan",
+        "Shusse Hoshi Naotora-chan",
+        "출세법사 나오토라짱",
+        "나오토라찬",
+        "하마마쓰시 나오토라짱",
+        "하마마츠 나오토라짱"
+      ],
+      "category": "local-government",
+      "sectors": [
+        "culture-arts",
+        "tourism"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "하마마쓰 출신의 여성 성주 이이 나오토라를 모티브로 한 시 마스코트입니다. 장어를 닮은 창을 휘둘러 행운을 전하며 이에야스군과 함께 하마마쓰를 알립니다.",
+      "source_ids": [
+        "mc-jp-hamamatsu-naotora-src",
+        "mc-jp-hamamatsu-naotora-license",
+        "mc-jp-hamamatsu-naotora-hapdf"
+      ],
+      "source_url": "https://www.city.hamamatsu.shizuoka.jp/kanko/intro/naotorachan/index.html",
+      "guideline_url": "https://www.city.hamamatsu.shizuoka.jp/kanko/intro/100year/siyou.html",
+      "assets": [],
+      "usage": {
+        "summary": "하마마쓰시의 나오토라짱 디자인 지침에 맞춰 시안을 제출하세요. 승인을 받은 뒤 사용료 없이 원칙적으로 3년간 사용할 수 있습니다. 상품·포장과 광고에 Ⓒ浜松市를 표시하고 완성 보고를 해야 합니다. 제공받은 자료를 제삼자에게 무단으로 제공할 수 없습니다.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.city.hamamatsu.shizuoka.jp/kanko/intro/100year/siyou.html"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-20",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-jp-saitama-kobaton",
+      "kind": "mascot",
+      "organization_id": "mc-jp-saitama",
+      "organization_name": "일본 사이타마현",
+      "name": "코바톤",
+      "name_en": "Kobaton",
+      "aliases": [
+        "コバトン",
+        "고바톤",
+        "사이타마현 코바톤",
+        "사이타마현 마스코트 코바톤",
+        "埼玉県 コバトン"
+      ],
+      "category": "local-government",
+      "sectors": [
+        "culture-arts",
+        "tourism"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "사이타마현을 상징하는 비둘기 시라코바토를 본뜬 연보라색 마스코트입니다. 고등학생이 체육대회 공모전에 낸 그림에서 출발해 지금은 사이타마현을 알리는 홍보부장으로 활동합니다.",
+      "source_ids": [
+        "mc-jp-saitama-kobaton-src",
+        "mc-jp-saitama-kobaton-license",
+        "mc-jp-saitama-kobaton-sapdf"
+      ],
+      "source_url": "https://www.pref.saitama.lg.jp/a0301/kobaton/tanjo.html",
+      "guideline_url": "https://www.pref.saitama.lg.jp/a0301/kobaton/design-rules.html",
+      "assets": [],
+      "usage": {
+        "summary": "상품·포장 등 영리 목적과 비영리 입체물·공개 영상은 사이타마현의 사전 승인이 필요합니다. 영리 목적 입체물은 예외 승인 외에는 금지됩니다. 공식 도안과 지정 색상을 유지하고 높이 8mm 이상으로 쓰세요. 원칙적으로 埼玉県マスコット「コバトン」를 표시하고 승인 권한을 양도하거나 대여하지 마세요.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.pref.saitama.lg.jp/a0301/kobaton/design-rules.html"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-20",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-jp-saitama-saitamatch",
+      "kind": "mascot",
+      "organization_id": "mc-jp-saitama",
+      "organization_name": "일본 사이타마현",
+      "name": "사이타맛치",
+      "name_en": "Saitamatch",
+      "aliases": [
+        "さいたまっち",
+        "사이타맛찌",
+        "사이타마치",
+        "사이타마현 사이타맛치",
+        "사이타마현 마스코트 사이타맛치",
+        "埼玉県 さいたまっち"
+      ],
+      "category": "local-government",
+      "sectors": [
+        "culture-arts",
+        "tourism"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "동그란 눈과 배의 줄무늬가 특징인 사이타마현 마스코트입니다. 코바톤 별에서 왔고, 라이벌인 코바톤과 함께 사이타마현을 알립니다. 점프 한 번으로 어디든 갈 수 있습니다.",
+      "source_ids": [
+        "mc-jp-saitama-saitamatch-src",
+        "mc-jp-saitama-saitamatch-license",
+        "mc-jp-saitama-saitamatch-sapdf"
+      ],
+      "source_url": "https://www.pref.saitama.lg.jp/a0301/kobaton/saitamatch-b.html",
+      "guideline_url": "https://www.pref.saitama.lg.jp/a0301/kobaton/design-rules.html",
+      "assets": [],
+      "usage": {
+        "summary": "상품·포장 등 영리 목적과 비영리 입체물·공개 영상은 사이타마현의 사전 승인이 필요합니다. 영리 목적 입체물은 예외 승인 외에는 금지됩니다. 공식 도안과 지정 색상을 유지하고 높이 8mm 이상으로 쓰세요. 원칙적으로 埼玉県マスコット「さいたまっち」를 표시하고 승인 권한을 양도하거나 대여하지 마세요.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.pref.saitama.lg.jp/a0301/kobaton/design-rules.html"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": "2014-11-14",
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-20",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-jp-wakayama-kiichan",
+      "kind": "mascot",
+      "organization_id": "mc-jp-wakayama",
+      "organization_name": "일본 와카야마현",
+      "name": "키이짱",
+      "name_en": null,
+      "aliases": [
+        "きいちゃん",
+        "Kii-chan",
+        "키이찬",
+        "기이짱",
+        "와카야마현 캐릭터",
+        "와카야마현 마스코트",
+        "和歌山県"
+      ],
+      "category": "local-government",
+      "sectors": [
+        "culture-arts",
+        "tourism"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "와카야마의 자연과 운동을 좋아하는 기슈견 마스코트입니다. 몸에 그려진 녹색 무늬는 와카야마의 영문 첫 글자 W와 푸른 자연을 함께 나타냅니다.",
+      "source_ids": [
+        "mc-jp-wakayama-kiichan-src",
+        "mc-jp-wakayama-kiichan-license",
+        "mc-jp-wakayama-kiichan-wakapdf"
+      ],
+      "source_url": "https://www.pref.wakayama.lg.jp/prefg/000200/wakayamaprcharacter/kiichan_profile.html",
+      "guideline_url": "https://www.pref.wakayama.lg.jp/prefg/000200/wakayamaprcharacter/kiichan_shiyou/kiichan_shiyou.html",
+      "assets": [],
+      "usage": {
+        "summary": "개인적으로 즐기는 경우에는 신청이 필요 없습니다. 상업적 사용은 와카야마현의 사전 승인을 받아야 하며 사용료는 없습니다. 일부 학교 교육과 보도 목적 등은 신고 대상입니다. 승인 내용 변경은 사전 신청하고 사용권을 양도하거나 대여하지 마세요.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.pref.wakayama.lg.jp/prefg/000200/wakayamaprcharacter/kiichan_shiyou/kiichan_shiyou.html"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-20",
         "source_scope": "page"
       },
       "related_fonts": []

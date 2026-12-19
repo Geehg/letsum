@@ -4043,5 +4043,25 @@
   "ratio": 1.0,
   "tone": "normal",
   "sha": "9c3a3208ef05e121"
+ },
+ "oss-qgis.png": {
+  "ratio": 2.0898,
+  "tone": "normal",
+  "sha": "d646a04d9044f503"
+ },
+ "oss-scikit-learn.png": {
+  "ratio": 1.6133,
+  "tone": "normal",
+  "sha": "adbc9a763bb131c0"
+ },
+ "oss-gem-bench.png": {
+  "ratio": 1.0,
+  "tone": "normal",
+  "sha": "4b8383cdadb4c2a7"
+ },
+ "oss-gitmoji-regex.png": {
+  "ratio": 1.0,
+  "tone": "normal",
+  "sha": "2b3cc3896b58b0f7"
  }
 }

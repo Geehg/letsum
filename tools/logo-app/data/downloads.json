@@ -15325,6 +15325,84 @@
     "filename": "lua-logo-label.ps",
     "label": "powered by 문구형"
    }
+  ],
+  "oss-qgis": [
+   {
+    "format": "PNG",
+    "url": "https://qgis.org/styleguide/visual/qgis-logo.png",
+    "bytes": 17817,
+    "filename": "qgis-logo.png",
+    "label": "기본형"
+   },
+   {
+    "format": "SVG",
+    "url": "https://qgis.org/styleguide/visual/qgis-logo.svg",
+    "bytes": 5534,
+    "filename": "qgis-logo.svg",
+    "label": "기본형"
+   },
+   {
+    "format": "PNG",
+    "url": "https://qgis.org/styleguide/visual/qgis-logo-monochrome.png",
+    "bytes": 11836,
+    "filename": "qgis-logo-monochrome.png",
+    "label": "단색형"
+   },
+   {
+    "format": "SVG",
+    "url": "https://qgis.org/styleguide/visual/qgis-logo-monochrome.svg",
+    "bytes": 2119,
+    "filename": "qgis-logo-monochrome.svg",
+    "label": "단색형"
+   }
+  ],
+  "oss-scikit-learn": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/f1a7d9c526c9aef06718ec2269e55a8e10ea5c95/doc/logos/scikit-learn-logo.png",
+    "bytes": 10879,
+    "filename": "scikit-learn-logo.png",
+    "label": "기본형"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/f1a7d9c526c9aef06718ec2269e55a8e10ea5c95/doc/logos/scikit-learn-logo.svg",
+    "bytes": 4699,
+    "filename": "scikit-learn-logo.svg",
+    "label": "영문 부제 포함"
+   }
+  ],
+  "oss-gem-bench": [
+   {
+    "format": "PNG",
+    "url": "https://logos.galtzo.com/assets/images/galtzo-floss/gem_bench/logo.png",
+    "bytes": 25772,
+    "filename": "logo.png",
+    "label": "육각형 로고"
+   },
+   {
+    "format": "SVG",
+    "url": "https://logos.galtzo.com/assets/images/galtzo-floss/gem_bench/logo.svg",
+    "bytes": 50983,
+    "filename": "logo.svg",
+    "label": "육각형 로고"
+   }
+  ],
+  "oss-gitmoji-regex": [
+   {
+    "format": "PNG",
+    "url": "https://logos.galtzo.com/assets/images/galtzo-floss/gitmoji-regex/logo.png",
+    "bytes": 28820,
+    "filename": "logo.png",
+    "label": "육각형 로고"
+   },
+   {
+    "format": "SVG",
+    "url": "https://logos.galtzo.com/assets/images/galtzo-floss/gitmoji-regex/logo.svg",
+    "bytes": 63165,
+    "filename": "logo.svg",
+    "label": "육각형 로고"
+   }
   ]
  }
 }

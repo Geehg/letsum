@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "sources": [
     {
       "id": "gok-symbol",
@@ -11528,6 +11528,138 @@
       "scope": "page",
       "observation": "웹페이지에 로고를 쓸 때 연결하는 공식 사이트입니다.",
       "note": "Lua.org에서 로고의 이용 조건을 확인하세요."
+    },
+    {
+      "id": "oss-qgis-src",
+      "title": "QGIS 시각 지침과 원본",
+      "url": "https://qgis.org/styleguide/",
+      "publisher": "QGIS.ORG",
+      "language": "en",
+      "checked_at": "2026-12-20",
+      "scope": "page",
+      "observation": "문자 Q와 화살표를 결합한 기본형과 단색형을 안내합니다.",
+      "note": "원본 두 종류를 각각 PNG와 SVG로 확인했습니다."
+    },
+    {
+      "id": "oss-qgis-license",
+      "title": "QGIS 상표 및 브랜드 지침",
+      "url": "https://qgis.org/community/organisation/guidelines/",
+      "publisher": "QGIS.ORG",
+      "language": "en",
+      "checked_at": "2026-12-20",
+      "scope": "page",
+      "observation": "정확한 소개와 공식 사이트 연결에 허용되는 범위가 정해져 있습니다.",
+      "note": "제품명, 변형, 제휴 표시에는 별도 제한이 있습니다."
+    },
+    {
+      "id": "oss-qgis-home",
+      "title": "QGIS 프로젝트",
+      "url": "https://qgis.org/",
+      "publisher": "QGIS.ORG",
+      "language": "en",
+      "checked_at": "2026-12-20",
+      "scope": "page",
+      "observation": "공간 정보를 관리하고 지도를 그리는 오픈 소스 프로젝트입니다.",
+      "note": "출처를 표시할 때 연결하는 공식 사이트입니다."
+    },
+    {
+      "id": "oss-scikit-learn-src",
+      "title": "scikit-learn 공식 브랜드 자료",
+      "url": "https://scikit-learn.org/stable/about.html",
+      "publisher": "scikit-learn 프로젝트",
+      "language": "en",
+      "checked_at": "2026-12-20",
+      "scope": "page",
+      "observation": "공식 설명서가 원본 저장소와 상표 지침을 안내합니다.",
+      "note": "소프트웨어 이용 조건과 로고 지침을 구분했습니다."
+    },
+    {
+      "id": "oss-scikit-learn-files",
+      "title": "scikit-learn 원본 저장소",
+      "url": "https://github.com/scikit-learn/scikit-learn/tree/main/doc/logos",
+      "publisher": "scikit-learn 프로젝트",
+      "language": "en",
+      "checked_at": "2026-12-20",
+      "scope": "page",
+      "observation": "공식 로고의 PNG와 SVG를 배포합니다.",
+      "note": "PNG와 부제 있는 SVG를 확인했습니다."
+    },
+    {
+      "id": "oss-scikit-learn-license",
+      "title": "scikit-learn 상표 지침 · 2025년 2월",
+      "url": "https://blog.scikit-learn.org/assets/brand_guidelines/2025-02-scikit-learn-brand-guidelines.pdf",
+      "publisher": "PROBABL",
+      "language": "en",
+      "checked_at": "2026-12-20",
+      "scope": "page",
+      "observation": "상표권자는 Inria이며 PROBABL이 독점 사용권을 보유합니다.",
+      "note": "대상을 정확히 소개하는 경우와 별도 허가가 필요한 경우를 구분합니다."
+    },
+    {
+      "id": "oss-gem-bench-src",
+      "title": "gem_bench 공식 프로젝트",
+      "url": "https://github.com/galtzo-floss/gem_bench",
+      "publisher": "Galtzo FLOSS",
+      "language": "en",
+      "checked_at": "2026-12-20",
+      "scope": "page",
+      "observation": "루비 패키지의 버전별 성능을 비교할 때 쓰는 gem_bench의 로고입니다.",
+      "note": "프로젝트 이름과 로고 자료를 대조했습니다."
+    },
+    {
+      "id": "oss-gem-bench-files",
+      "title": "gem_bench 원본·저작자 기록",
+      "url": "https://github.com/galtzo-floss/logos",
+      "publisher": "Galtzo FLOSS",
+      "language": "en",
+      "checked_at": "2026-12-20",
+      "scope": "page",
+      "observation": "2025년 Aboling0이 만든 로고에 CC BY-SA 4.0을 명시합니다.",
+      "note": "같은 이름의 프로젝트 디렉터리에서 PNG와 SVG 원본을 확인했습니다."
+    },
+    {
+      "id": "oss-gem-bench-license",
+      "title": "저작자표시·동일조건변경허락 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-20",
+      "scope": "page",
+      "observation": "조건을 지키면 영리 목적의 공유와 변경도 허용합니다.",
+      "note": "저작자와 출처, 이용 조건, 변경 여부를 표시하고 변경본은 동일 조건으로 공유합니다."
+    },
+    {
+      "id": "oss-gitmoji-regex-src",
+      "title": "gitmoji-regex 공식 프로젝트",
+      "url": "https://github.com/galtzo-floss/gitmoji-regex",
+      "publisher": "Galtzo FLOSS",
+      "language": "en",
+      "checked_at": "2026-12-20",
+      "scope": "page",
+      "observation": "커밋 메시지에 쓰이는 깃모지 기호를 정규식으로 찾는 루비 패키지의 로고입니다.",
+      "note": "프로젝트 이름과 로고 자료를 대조했습니다."
+    },
+    {
+      "id": "oss-gitmoji-regex-files",
+      "title": "gitmoji-regex 원본·저작자 기록",
+      "url": "https://github.com/galtzo-floss/logos",
+      "publisher": "Galtzo FLOSS",
+      "language": "en",
+      "checked_at": "2026-12-20",
+      "scope": "page",
+      "observation": "2025년 Aboling0이 만든 로고에 CC BY-SA 4.0을 명시합니다.",
+      "note": "같은 이름의 프로젝트 디렉터리에서 PNG와 SVG 원본을 확인했습니다."
+    },
+    {
+      "id": "oss-gitmoji-regex-license",
+      "title": "저작자표시·동일조건변경허락 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-20",
+      "scope": "page",
+      "observation": "조건을 지키면 영리 목적의 공유와 변경도 허용합니다.",
+      "note": "저작자와 출처, 이용 조건, 변경 여부를 표시하고 변경본은 동일 조건으로 공유합니다."
     }
   ]
 }

@@ -675,6 +675,15 @@
   "mc-kde-kori": "business/tech",
   "mc-cuk-hayangi": "education/university",
   "mc-gtec-gt": "education/university",
-  "mc-gcf-gimpo-history": "public/institution"
+  "mc-gcf-gimpo-history": "public/institution",
+  "mc-jp-gunma-gunmachan": "world/city",
+  "mc-jp-ehime-mican": "world/city",
+  "mc-jp-yamaguchi-choruru": "world/city",
+  "mc-jp-hikone-hikonyan": "world/city",
+  "mc-jp-hamamatsu-ieyasu": "world/city",
+  "mc-jp-hamamatsu-naotora": "world/city",
+  "mc-jp-saitama-kobaton": "world/city",
+  "mc-jp-saitama-saitamatch": "world/city",
+  "mc-jp-wakayama-kiichan": "world/city"
  }
 }

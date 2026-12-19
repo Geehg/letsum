@@ -4880,5 +4880,74 @@
    "700": "https://cdn.jsdelivr.net/gh/dongna16/Traject@mono-v0.1.0/mono/fonts/TrajectMonoPilot-Bold.ttf",
    "400": "https://cdn.jsdelivr.net/gh/dongna16/Traject@mono-v0.1.0/mono/fonts/TrajectMonoPilot-Regular.ttf"
   }
+ },
+ "e-centrion-serif": {
+  "page": "https://github.com/centrion-llc/centrion-fonts/tree/28a46cb8103954b22d6476cc9c52186cb3bc4b3d/centrionserif",
+  "files": {
+   "400": "https://raw.githubusercontent.com/centrion-llc/centrion-fonts/28a46cb8103954b22d6476cc9c52186cb3bc4b3d/centrionserif/CentrionSerif-Regular.woff2"
+  },
+  "source": "Centrion 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/centrion-llc/centrion-fonts/28a46cb8103954b22d6476cc9c52186cb3bc4b3d/OFL.txt"
+ },
+ "e-centrion-text": {
+  "page": "https://github.com/centrion-llc/centrion-fonts/tree/28a46cb8103954b22d6476cc9c52186cb3bc4b3d/centriontext",
+  "files": {
+   "400": "https://raw.githubusercontent.com/centrion-llc/centrion-fonts/28a46cb8103954b22d6476cc9c52186cb3bc4b3d/centriontext/CentrionText-Regular.woff2"
+  },
+  "source": "Centrion 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/centrion-llc/centrion-fonts/28a46cb8103954b22d6476cc9c52186cb3bc4b3d/OFL.txt"
+ },
+ "e-in-rainbow-kids": {
+  "page": "https://github.com/yauheniya-ai/in-rainbow-kids/tree/e6051bf97728f7c06fc28f87796b36b8e9d1385a/fonts/ttf",
+  "files": {
+   "400": "https://raw.githubusercontent.com/yauheniya-ai/in-rainbow-kids/e6051bf97728f7c06fc28f87796b36b8e9d1385a/fonts/webfonts/InRainbowKids-Regular.woff2"
+  },
+  "source": "Yauheniya Varabyova 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/yauheniya-ai/in-rainbow-kids/e6051bf97728f7c06fc28f87796b36b8e9d1385a/OFL.txt"
+ },
+ "e-in-rainbow-kids-tracing": {
+  "page": "https://github.com/yauheniya-ai/in-rainbow-kids/tree/e6051bf97728f7c06fc28f87796b36b8e9d1385a/fonts/ttf",
+  "files": {
+   "400": "https://raw.githubusercontent.com/yauheniya-ai/in-rainbow-kids/e6051bf97728f7c06fc28f87796b36b8e9d1385a/fonts/webfonts/InRainbowKidsTracing-Regular.woff2"
+  },
+  "source": "Yauheniya Varabyova 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/yauheniya-ai/in-rainbow-kids/e6051bf97728f7c06fc28f87796b36b8e9d1385a/OFL.txt"
+ },
+ "e-fizono": {
+  "page": "https://github.com/d-sargent/fizono/tree/ba393e3421c31e73004c6c941c40faf9355bc50e/fonts/ttf",
+  "files": {
+   "300": "https://raw.githubusercontent.com/d-sargent/fizono/ba393e3421c31e73004c6c941c40faf9355bc50e/fonts/webfonts/Fizono-Light.woff2",
+   "400": "https://raw.githubusercontent.com/d-sargent/fizono/ba393e3421c31e73004c6c941c40faf9355bc50e/fonts/webfonts/Fizono-Regular.woff2",
+   "500": "https://raw.githubusercontent.com/d-sargent/fizono/ba393e3421c31e73004c6c941c40faf9355bc50e/fonts/webfonts/Fizono-Medium.woff2",
+   "600": "https://raw.githubusercontent.com/d-sargent/fizono/ba393e3421c31e73004c6c941c40faf9355bc50e/fonts/webfonts/Fizono-Semibold.woff2",
+   "700": "https://raw.githubusercontent.com/d-sargent/fizono/ba393e3421c31e73004c6c941c40faf9355bc50e/fonts/webfonts/Fizono-Bold.woff2",
+   "800": "https://raw.githubusercontent.com/d-sargent/fizono/ba393e3421c31e73004c6c941c40faf9355bc50e/fonts/webfonts/Fizono-Extrabold.woff2",
+   "900": "https://raw.githubusercontent.com/d-sargent/fizono/ba393e3421c31e73004c6c941c40faf9355bc50e/fonts/webfonts/Fizono-Black.woff2"
+  },
+  "source": "David Sargent 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/d-sargent/fizono/ba393e3421c31e73004c6c941c40faf9355bc50e/OFL.txt"
+ },
+ "e-curto-serif": {
+  "page": "https://github.com/dqev/curto/tree/dc4119f1e8af93cec51654140023944efd668c5e/fonts/ttf",
+  "files": {
+   "400": "https://raw.githubusercontent.com/dqev/curto/dc4119f1e8af93cec51654140023944efd668c5e/fonts/webfonts/CurtoSerif-Regular.woff2",
+   "500": "https://raw.githubusercontent.com/dqev/curto/dc4119f1e8af93cec51654140023944efd668c5e/fonts/webfonts/CurtoSerif-Medium.woff2",
+   "600": "https://raw.githubusercontent.com/dqev/curto/dc4119f1e8af93cec51654140023944efd668c5e/fonts/webfonts/CurtoSerif-SemiBold.woff2",
+   "700": "https://raw.githubusercontent.com/dqev/curto/dc4119f1e8af93cec51654140023944efd668c5e/fonts/webfonts/CurtoSerif-Bold.woff2"
+  },
+  "source": "Dev Chauhan 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/dqev/curto/dc4119f1e8af93cec51654140023944efd668c5e/OFL.txt"
+ },
+ "e-coddy-round": {
+  "page": "https://github.com/coddytech/coddy-round/tree/d429d47be4209dcb7d65072a72c3a841cf0b10a5/fonts/ttf",
+  "files": {
+   "400": "https://raw.githubusercontent.com/coddytech/coddy-round/d429d47be4209dcb7d65072a72c3a841cf0b10a5/fonts/webfonts/CoddyRound-Regular.woff2",
+   "500": "https://raw.githubusercontent.com/coddytech/coddy-round/d429d47be4209dcb7d65072a72c3a841cf0b10a5/fonts/webfonts/CoddyRound-Medium.woff2",
+   "600": "https://raw.githubusercontent.com/coddytech/coddy-round/d429d47be4209dcb7d65072a72c3a841cf0b10a5/fonts/webfonts/CoddyRound-SemiBold.woff2",
+   "700": "https://raw.githubusercontent.com/coddytech/coddy-round/d429d47be4209dcb7d65072a72c3a841cf0b10a5/fonts/webfonts/CoddyRound-Bold.woff2",
+   "800": "https://raw.githubusercontent.com/coddytech/coddy-round/d429d47be4209dcb7d65072a72c3a841cf0b10a5/fonts/webfonts/CoddyRound-ExtraBold.woff2"
+  },
+  "source": "Coddy · Brian J. Bonislawsky (Audiowide) 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/coddytech/coddy-round/d429d47be4209dcb7d65072a72c3a841cf0b10a5/OFL.txt"
  }
 }
