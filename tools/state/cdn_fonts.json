@@ -4949,5 +4949,89 @@
   },
   "source": "Coddy · Brian J. Bonislawsky (Audiowide) 공식 WOFF2 원본",
   "license": "https://raw.githubusercontent.com/coddytech/coddy-round/d429d47be4209dcb7d65072a72c3a841cf0b10a5/OFL.txt"
+ },
+ "e-parithi-earth": {
+  "page": "https://github.com/Parithi/parithi-earth/tree/dba689c7026494becb10a730820d87d1fc0fb46e/fonts/ttf",
+  "files": {
+   "400": "https://raw.githubusercontent.com/Parithi/parithi-earth/dba689c7026494becb10a730820d87d1fc0fb46e/fonts/webfonts/ParithiEarth-Regular.woff2"
+  },
+  "source": "ElamParithi Arul 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/Parithi/parithi-earth/dba689c7026494becb10a730820d87d1fc0fb46e/OFL.txt"
+ },
+ "e-scrivi": {
+  "page": "https://github.com/r1zr7/scrivi/tree/28045158b2832f3960720e94a51169686bd9edc8/fonts/ttf",
+  "files": {
+   "400": "https://raw.githubusercontent.com/r1zr7/scrivi/28045158b2832f3960720e94a51169686bd9edc8/fonts/webfonts/Scrivi-Regular.woff2"
+  },
+  "source": "Alessandro Resch 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/r1zr7/scrivi/28045158b2832f3960720e94a51169686bd9edc8/OFL.txt"
+ },
+ "e-fluma": {
+  "page": "https://github.com/baturaykocatepe/Fluma-Font/tree/c62b2aba72b09052a9df63bdef7edd96b5c37624/fonts/ttf",
+  "files": {
+   "400": "https://raw.githubusercontent.com/baturaykocatepe/Fluma-Font/c62b2aba72b09052a9df63bdef7edd96b5c37624/fonts/woff2/Fluma-Regular.woff2"
+  },
+  "source": "Baturay Kocatepe 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/baturaykocatepe/Fluma-Font/c62b2aba72b09052a9df63bdef7edd96b5c37624/OFL.txt"
+ },
+ "e-lytkin": {
+  "page": "https://github.com/collectivetypeworks/Lytkin/tree/b9516fb5ff1afcf347be471a18725f05d9d0a353/fonts/ttf",
+  "files": {
+   "200": "https://raw.githubusercontent.com/collectivetypeworks/Lytkin/b9516fb5ff1afcf347be471a18725f05d9d0a353/fonts/webfonts/Lytkin-ExtraLight.woff2",
+   "300": "https://raw.githubusercontent.com/collectivetypeworks/Lytkin/b9516fb5ff1afcf347be471a18725f05d9d0a353/fonts/webfonts/Lytkin-Light.woff2",
+   "400": "https://raw.githubusercontent.com/collectivetypeworks/Lytkin/b9516fb5ff1afcf347be471a18725f05d9d0a353/fonts/webfonts/Lytkin-Regular.woff2",
+   "500": "https://raw.githubusercontent.com/collectivetypeworks/Lytkin/b9516fb5ff1afcf347be471a18725f05d9d0a353/fonts/webfonts/Lytkin-Medium.woff2",
+   "600": "https://raw.githubusercontent.com/collectivetypeworks/Lytkin/b9516fb5ff1afcf347be471a18725f05d9d0a353/fonts/webfonts/Lytkin-SemiBold.woff2",
+   "700": "https://raw.githubusercontent.com/collectivetypeworks/Lytkin/b9516fb5ff1afcf347be471a18725f05d9d0a353/fonts/webfonts/Lytkin-Bold.woff2"
+  },
+  "source": "Danilo Borovinić, Antonina Samokhina 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/collectivetypeworks/Lytkin/b9516fb5ff1afcf347be471a18725f05d9d0a353/OFL.txt"
+ },
+ "e-letterwell-infant": {
+  "page": "https://github.com/markpaik/letterwell-fonts/tree/2730dfa03a4c76ebb12680c404c8dec08d76a085/fonts/ttf",
+  "files": {
+   "400": "https://raw.githubusercontent.com/markpaik/letterwell-fonts/2730dfa03a4c76ebb12680c404c8dec08d76a085/fonts/webfonts/LetterwellInfant-Regular.woff2",
+   "700": "https://raw.githubusercontent.com/markpaik/letterwell-fonts/2730dfa03a4c76ebb12680c404c8dec08d76a085/fonts/webfonts/LetterwellInfant-Bold.woff2"
+  },
+  "source": "The Letterwell Project Authors 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/markpaik/letterwell-fonts/2730dfa03a4c76ebb12680c404c8dec08d76a085/OFL.txt"
+ },
+ "e-letterwell-reader": {
+  "page": "https://github.com/markpaik/letterwell-fonts/tree/2730dfa03a4c76ebb12680c404c8dec08d76a085/fonts/ttf",
+  "files": {
+   "400": "https://raw.githubusercontent.com/markpaik/letterwell-fonts/2730dfa03a4c76ebb12680c404c8dec08d76a085/fonts/webfonts/LetterwellReader-Regular.woff2",
+   "700": "https://raw.githubusercontent.com/markpaik/letterwell-fonts/2730dfa03a4c76ebb12680c404c8dec08d76a085/fonts/webfonts/LetterwellReader-Bold.woff2"
+  },
+  "source": "The Letterwell Project Authors 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/markpaik/letterwell-fonts/2730dfa03a4c76ebb12680c404c8dec08d76a085/OFL.txt"
+ },
+ "e-petricor": {
+  "page": "https://github.com/marioluciofjr/petricor/tree/ff7f87790542f6a7a836bb529f63bdd36e5cfdaa/fonts/ttf",
+  "files": {
+   "100": "https://raw.githubusercontent.com/marioluciofjr/petricor/ff7f87790542f6a7a836bb529f63bdd36e5cfdaa/fonts/webfonts/Petricor-Thin.woff2",
+   "200": "https://raw.githubusercontent.com/marioluciofjr/petricor/ff7f87790542f6a7a836bb529f63bdd36e5cfdaa/fonts/webfonts/Petricor-ExtraLight.woff2",
+   "300": "https://raw.githubusercontent.com/marioluciofjr/petricor/ff7f87790542f6a7a836bb529f63bdd36e5cfdaa/fonts/webfonts/Petricor-Light.woff2",
+   "400": "https://raw.githubusercontent.com/marioluciofjr/petricor/ff7f87790542f6a7a836bb529f63bdd36e5cfdaa/fonts/webfonts/Petricor-Regular.woff2",
+   "500": "https://raw.githubusercontent.com/marioluciofjr/petricor/ff7f87790542f6a7a836bb529f63bdd36e5cfdaa/fonts/webfonts/Petricor-Medium.woff2",
+   "600": "https://raw.githubusercontent.com/marioluciofjr/petricor/ff7f87790542f6a7a836bb529f63bdd36e5cfdaa/fonts/webfonts/Petricor-SemiBold.woff2",
+   "700": "https://raw.githubusercontent.com/marioluciofjr/petricor/ff7f87790542f6a7a836bb529f63bdd36e5cfdaa/fonts/webfonts/Petricor-Bold.woff2",
+   "800": "https://raw.githubusercontent.com/marioluciofjr/petricor/ff7f87790542f6a7a836bb529f63bdd36e5cfdaa/fonts/webfonts/Petricor-ExtraBold.woff2",
+   "900": "https://raw.githubusercontent.com/marioluciofjr/petricor/ff7f87790542f6a7a836bb529f63bdd36e5cfdaa/fonts/webfonts/Petricor-Black.woff2"
+  },
+  "source": "Mário Lúcio 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/marioluciofjr/petricor/ff7f87790542f6a7a836bb529f63bdd36e5cfdaa/OFL.txt"
+ },
+ "e-petricor-caligrafia": {
+  "page": "https://github.com/marioluciofjr/petricor/tree/ff7f87790542f6a7a836bb529f63bdd36e5cfdaa/fonts/ttf",
+  "files": {
+   "100": "https://raw.githubusercontent.com/marioluciofjr/petricor/ff7f87790542f6a7a836bb529f63bdd36e5cfdaa/fonts/webfonts/PetricorCaligrafia-Thin.woff2",
+   "200": "https://raw.githubusercontent.com/marioluciofjr/petricor/ff7f87790542f6a7a836bb529f63bdd36e5cfdaa/fonts/webfonts/PetricorCaligrafia-ExtraLight.woff2",
+   "300": "https://raw.githubusercontent.com/marioluciofjr/petricor/ff7f87790542f6a7a836bb529f63bdd36e5cfdaa/fonts/webfonts/PetricorCaligrafia-Light.woff2",
+   "400": "https://raw.githubusercontent.com/marioluciofjr/petricor/ff7f87790542f6a7a836bb529f63bdd36e5cfdaa/fonts/webfonts/PetricorCaligrafia-Regular.woff2",
+   "500": "https://raw.githubusercontent.com/marioluciofjr/petricor/ff7f87790542f6a7a836bb529f63bdd36e5cfdaa/fonts/webfonts/PetricorCaligrafia-Medium.woff2",
+   "600": "https://raw.githubusercontent.com/marioluciofjr/petricor/ff7f87790542f6a7a836bb529f63bdd36e5cfdaa/fonts/webfonts/PetricorCaligrafia-SemiBold.woff2"
+  },
+  "source": "Mário Lúcio 공식 WOFF2 원본",
+  "license": "https://raw.githubusercontent.com/marioluciofjr/petricor/ff7f87790542f6a7a836bb529f63bdd36e5cfdaa/OFL.txt"
  }
 }

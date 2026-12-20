@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-19T23:10:03.641Z",
+  "built_at": "2026-12-20T23:17:50.207Z",
   "catalog_version": "0.1.0",
-  "catalog_sha256": "e5d684b1a4769baaadea84eccbd4b2038ac717cb0b4c1f67b78b186ed1722f83",
+  "catalog_sha256": "cb329435e412006a70ee509ecac4582a140512dac89b3d97ec51cb563dcd4894",
   "canonical_base_url": "https://letsum.app/mascots/",
   "html_pages": [
     {
@@ -187,6 +187,10 @@
     {
       "file": "brands/mc-q50355/index.html",
       "route": "/brand/mc-q50355"
+    },
+    {
+      "file": "brands/mc-sanrio-gudetama/index.html",
+      "route": "/brand/mc-sanrio-gudetama"
     },
     {
       "file": "brands/mw-d00a42e520/index.html",
@@ -625,6 +629,10 @@
       "route": "/brand/mw-0144403ec0"
     },
     {
+      "file": "brands/mc-sanrio-mymelody/index.html",
+      "route": "/brand/mc-sanrio-mymelody"
+    },
+    {
       "file": "brands/mc-q50326/index.html",
       "route": "/brand/mc-q50326"
     },
@@ -735,6 +743,10 @@
     {
       "file": "brands/mc-q11232933/index.html",
       "route": "/brand/mc-q11232933"
+    },
+    {
+      "file": "brands/mc-sanrio-badtzmaru/index.html",
+      "route": "/brand/mc-sanrio-badtzmaru"
     },
     {
       "file": "brands/mc-q6973584/index.html",
@@ -1065,6 +1077,10 @@
       "route": "/brand/mw-4d8895bd31"
     },
     {
+      "file": "brands/mc-sanrio-cinnamoroll/index.html",
+      "route": "/brand/mc-sanrio-cinnamoroll"
+    },
+    {
       "file": "brands/mc-q24867044/index.html",
       "route": "/brand/mc-q24867044"
     },
@@ -1323,6 +1339,10 @@
     {
       "file": "brands/mc-q482562/index.html",
       "route": "/brand/mc-q482562"
+    },
+    {
+      "file": "brands/mc-kr-dobong-friends/index.html",
+      "route": "/brand/mc-kr-dobong-friends"
     },
     {
       "file": "brands/mc-q50315/index.html",
@@ -1621,6 +1641,10 @@
       "route": "/brand/mc-cncf-keddy"
     },
     {
+      "file": "brands/mc-sanrio-keroppi/index.html",
+      "route": "/brand/mc-sanrio-keroppi"
+    },
+    {
       "file": "brands/mc-q12623242/index.html",
       "route": "/brand/mc-q12623242"
     },
@@ -1647,6 +1671,10 @@
     {
       "file": "brands/mw-89565d9b3f/index.html",
       "route": "/brand/mw-89565d9b3f"
+    },
+    {
+      "file": "brands/mc-sanrio-kuromi/index.html",
+      "route": "/brand/mc-sanrio-kuromi"
     },
     {
       "file": "brands/mc-q482692/index.html",
@@ -1695,6 +1723,10 @@
     {
       "file": "brands/mw-64a9155c0d/index.html",
       "route": "/brand/mw-64a9155c0d"
+    },
+    {
+      "file": "brands/mc-sanrio-tuxedosam/index.html",
+      "route": "/brand/mc-sanrio-tuxedosam"
     },
     {
       "file": "brands/mc-q42082/index.html",
@@ -1773,6 +1805,10 @@
       "route": "/brand/mw-aeb9cf07ba"
     },
     {
+      "file": "brands/mc-sanrio-pochacco/index.html",
+      "route": "/brand/mc-sanrio-pochacco"
+    },
+    {
       "file": "brands/mc-q42155/index.html",
       "route": "/brand/mc-q42155"
     },
@@ -1787,6 +1823,10 @@
     {
       "file": "brands/mw-5d717c55d9/index.html",
       "route": "/brand/mw-5d717c55d9"
+    },
+    {
+      "file": "brands/mc-sanrio-pompompurin/index.html",
+      "route": "/brand/mc-sanrio-pompompurin"
     },
     {
       "file": "brands/mc-q56148/index.html",
@@ -1867,6 +1907,10 @@
     {
       "file": "brands/mc-q50421/index.html",
       "route": "/brand/mc-q50421"
+    },
+    {
+      "file": "brands/mc-sanrio-hangyodon/index.html",
+      "route": "/brand/mc-sanrio-hangyodon"
     },
     {
       "file": "brands/mc-q16192199/index.html",
@@ -2253,7 +2297,7 @@
       "route": "/brand/mw-689b1c2153"
     }
   ],
-  "public_records": 560,
+  "public_records": 571,
   "warnings": [
     "record mc-q104099625: needs review; research metadata does not authorize publication",
     "record mc-q11232850: needs review; research metadata does not authorize publication",

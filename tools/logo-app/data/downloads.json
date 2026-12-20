@@ -15403,6 +15403,97 @@
     "filename": "logo.svg",
     "label": "육각형 로고"
    }
+  ],
+  "kr-ansan-anniversary-40": [
+   {
+    "format": "ZIP",
+    "url": "https://www.ansan.go.kr/common/file/directFileDown.do?path=Globals.cntsDownload&file_nm=%EC%8B%9C%20%EC%8A%B9%EA%B2%A9%2040%EC%A3%BC%EB%85%84%20%EA%B8%B0%EB%85%90%20%EC%97%A0%EB%B8%94%EB%9F%BC%20%ED%8C%8C%EC%9D%BC.png.zip",
+    "bytes": 141698,
+    "filename": "시 승격 40주년 기념 엠블럼 파일.png.zip",
+    "label": "엠블럼·슬로건 6종",
+    "inner": [
+     "PNG"
+    ]
+   },
+   {
+    "format": "AI",
+    "url": "https://www.ansan.go.kr/common/file/directFileDown.do?path=Globals.cntsDownload&file_nm=%EC%8B%9C%20%EC%8A%B9%EA%B2%A9%2040%EC%A3%BC%EB%85%84%20%EA%B8%B0%EB%85%90%20%EC%97%A0%EB%B8%94%EB%9F%BC%20%EA%B0%80%EC%9D%B4%EB%93%9C(%EA%B8%B0%EB%B3%B8%ED%98%95).ai",
+    "bytes": 6069262,
+    "filename": "시 승격 40주년 기념 엠블럼 가이드(기본형).ai",
+    "label": "기본형 가이드"
+   },
+   {
+    "format": "PDF",
+    "url": "https://www.ansan.go.kr/common/file/directFileDown.do?path=Globals.cntsDownload&file_nm=%EC%8B%9C%20%EC%8A%B9%EA%B2%A9%2040%EC%A3%BC%EB%85%84%20%EA%B8%B0%EB%85%90%20%EC%97%A0%EB%B8%94%EB%9F%BC%20%EA%B0%80%EC%9D%B4%EB%93%9C(%EA%B8%B0%EB%B3%B8%ED%98%95).pdf",
+    "bytes": 5175724,
+    "filename": "시 승격 40주년 기념 엠블럼 가이드(기본형).pdf",
+    "label": "기본형 가이드"
+   }
+  ],
+  "kr-ansan-city-brand": [
+   {
+    "format": "ZIP",
+    "url": "https://www.ansan.go.kr/common/file/directFileDown.do?path=Globals.cntsDownload&file_nm=signature_file2.zip",
+    "bytes": 967246,
+    "filename": "signature_file2.zip",
+    "label": "시그니처 묶음",
+    "inner": [
+     "PNG",
+     "JPG"
+    ]
+   },
+   {
+    "format": "AI",
+    "url": "https://www.ansan.go.kr/common/file/directFileDown.do?path=Globals.cntsDownload&file_nm=signature_file1.ai",
+    "bytes": 1146137,
+    "filename": "signature_file1.ai",
+    "label": "시그니처"
+   },
+   {
+    "format": "PDF",
+    "url": "https://www.ansan.go.kr/common/file/directFileDown.do?path=Globals.cntsDownload&file_nm=city_file2.pdf",
+    "bytes": 1776334,
+    "filename": "city_file2.pdf",
+    "label": "도시브랜드 매뉴얼"
+   }
+  ],
+  "oss-ruby": [
+   {
+    "format": "ZIP",
+    "url": "https://cache.ruby-lang.org/pub/misc/logo/ruby-logo-kit.zip",
+    "bytes": 345610,
+    "filename": "ruby-logo-kit.zip",
+    "label": "Ruby 로고 키트",
+    "inner": [
+     "AI",
+     "PNG",
+     "JPG",
+     "PDF"
+    ]
+   }
+  ],
+  "oss-ocaml": [
+   {
+    "format": "PNG",
+    "url": "https://raw.githubusercontent.com/ocaml/ocaml-logo/18923642786f54c91f9ff07140ab5738d81771d0/Colour/PNG/colour-logo.png",
+    "bytes": 40403,
+    "filename": "colour-logo.png",
+    "label": "컬러 기본형"
+   },
+   {
+    "format": "SVG",
+    "url": "https://raw.githubusercontent.com/ocaml/ocaml-logo/18923642786f54c91f9ff07140ab5738d81771d0/Colour/SVG/colour-logo.svg",
+    "bytes": 12731,
+    "filename": "colour-logo.svg",
+    "label": "컬러 기본형"
+   },
+   {
+    "format": "JPG",
+    "url": "https://raw.githubusercontent.com/ocaml/ocaml-logo/18923642786f54c91f9ff07140ab5738d81771d0/Colour/JPEG/colour-logo.jpg",
+    "bytes": 176274,
+    "filename": "colour-logo.jpg",
+    "label": "컬러 기본형"
+   }
   ]
  }
 }

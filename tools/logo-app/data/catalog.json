@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "version": "0.1.0",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "scope_note": "공식 페이지 본문을 확인한 초기 안내 데이터입니다. source-reviewed는 출처 검토 상태이며 최신 로고·이용허락·실제 파일 다운로드 검증을 뜻하지 않습니다. 제3자 로고 이미지는 포함하지 않았고 모든 파일 메타데이터 및 직접 다운로드 URL은 미검증으로 null입니다.",
   "records": [
     {
@@ -46310,6 +46310,544 @@
       "review": {
         "status": "source-reviewed",
         "checked_at": "2026-12-20",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "kr-ansan-anniversary-40",
+      "organization_id": "kr-q42117",
+      "organization_name": "안산시",
+      "name": "안산시 승격 40주년 기념 BI",
+      "name_en": "Ansan 40th Anniversary Emblem",
+      "aliases": [
+        "안산 40주년",
+        "안산시 40주년 로고",
+        "안산시 승격 40주년 엠블럼",
+        "Ansan 40"
+      ],
+      "category": "local-government",
+      "kind": "anniversary",
+      "sectors": [
+        "administration",
+        "culture-arts"
+      ],
+      "country": "KR",
+      "region": "경기도",
+      "summary": "숫자 4의 가로획이 0의 윗부분으로 이어집니다. 직선과 곡선은 도시가 닦아 온 기반과 앞으로의 성장을, 0 위의 두 빛은 새로운 도약을 나타냅니다.",
+      "source_ids": [
+        "kr-ansan-anniversary-40-src0",
+        "kr-ansan-anniversary-40-src1"
+      ],
+      "source_url": "https://www.ansan.go.kr/www/common/cntnts/selectContents.do?cntnts_id=www01818",
+      "guideline_url": "https://www.kogl.or.kr/info/licenseType3.do",
+      "assets": [
+        {
+          "id": "kr-ansan-anniversary-40-file-0",
+          "label": "안산시 승격 40주년 기념 BI 엠블럼·슬로건 6종 ZIP",
+          "form": "emblem",
+          "listed_formats": [
+            "ZIP",
+            "PNG"
+          ],
+          "verified_format": "ZIP",
+          "size_bytes": 141698,
+          "sha256": "fe5670987eebebd7314ff41f9da8d3ee0299f942a25e46fe087c723d3cf13537",
+          "download_url": "https://www.ansan.go.kr/common/file/directFileDown.do?path=Globals.cntsDownload&file_nm=%EC%8B%9C%20%EC%8A%B9%EA%B2%A9%2040%EC%A3%BC%EB%85%84%20%EA%B8%B0%EB%85%90%20%EC%97%A0%EB%B8%94%EB%9F%BC%20%ED%8C%8C%EC%9D%BC.png.zip",
+          "access": "public",
+          "source_id": "kr-ansan-anniversary-40-src0",
+          "file_verification": "file-verified"
+        },
+        {
+          "id": "kr-ansan-anniversary-40-file-1",
+          "label": "안산시 승격 40주년 기념 BI 기본형 가이드 AI",
+          "form": "guide",
+          "listed_formats": [
+            "AI"
+          ],
+          "verified_format": "AI",
+          "size_bytes": 6069262,
+          "sha256": "31460f356a12feb01f4595a4ff233df177ab06f61a8b6ec6410429f9a1e72b55",
+          "download_url": "https://www.ansan.go.kr/common/file/directFileDown.do?path=Globals.cntsDownload&file_nm=%EC%8B%9C%20%EC%8A%B9%EA%B2%A9%2040%EC%A3%BC%EB%85%84%20%EA%B8%B0%EB%85%90%20%EC%97%A0%EB%B8%94%EB%9F%BC%20%EA%B0%80%EC%9D%B4%EB%93%9C(%EA%B8%B0%EB%B3%B8%ED%98%95).ai",
+          "access": "public",
+          "source_id": "kr-ansan-anniversary-40-src0",
+          "file_verification": "file-verified"
+        },
+        {
+          "id": "kr-ansan-anniversary-40-file-2",
+          "label": "안산시 승격 40주년 기념 BI 기본형 가이드 PDF",
+          "form": "guide",
+          "listed_formats": [
+            "PDF"
+          ],
+          "verified_format": "PDF",
+          "size_bytes": 5175724,
+          "sha256": "27008fd620444c93141eaec04f7c733968f3e2d8262ec5d8a30507a2a3ccee95",
+          "download_url": "https://www.ansan.go.kr/common/file/directFileDown.do?path=Globals.cntsDownload&file_nm=%EC%8B%9C%20%EC%8A%B9%EA%B2%A9%2040%EC%A3%BC%EB%85%84%20%EA%B8%B0%EB%85%90%20%EC%97%A0%EB%B8%94%EB%9F%BC%20%EA%B0%80%EC%9D%B4%EB%93%9C(%EA%B8%B0%EB%B3%B8%ED%98%95).pdf",
+          "access": "public",
+          "source_id": "kr-ansan-anniversary-40-src0",
+          "file_verification": "file-verified"
+        }
+      ],
+      "usage": {
+        "summary": "공공누리 제3유형 · 안산시와 공식 출처를 밝히고 링크를 표시하세요. 상업적으로 이용할 수 있지만 도안을 변경하거나 시의 후원을 암시하면 안 됩니다. 엠블럼은 가로 20mm 이상으로 사용하세요.",
+        "approval": "conditional",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://www.kogl.or.kr/info/licenseType3.do"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-21",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "kr-ansan-city-brand",
+      "organization_id": "kr-q42117",
+      "organization_name": "안산시",
+      "name": "안산시 도시브랜드 BI",
+      "name_en": "Ansan City Brand",
+      "aliases": [
+        "안산 도시브랜드",
+        "안산시 BI",
+        "안산 미소",
+        "안산 행복한 미소로 빛나다"
+      ],
+      "category": "local-government",
+      "kind": "city-brand",
+      "sectors": [
+        "administration",
+        "culture-arts"
+      ],
+      "country": "KR",
+      "region": "경기도",
+      "summary": "안과 산의 받침 ㄴ을 각각 파랑과 분홍의 곡선으로 그려 미소를 만들었습니다. 한글 시그니처에는 작은 빛이 더해집니다. 기울어진 타원과 원 세 개를 쓰는 시청 심벌과 구분됩니다.",
+      "source_ids": [
+        "kr-ansan-city-brand-src0",
+        "kr-ansan-city-brand-src1"
+      ],
+      "source_url": "https://www.ansan.go.kr/www/common/cntnts/selectContents.do?cntnts_id=C0001549",
+      "guideline_url": "https://www.kogl.or.kr/info/licenseType3.do",
+      "assets": [
+        {
+          "id": "kr-ansan-city-brand-file-0",
+          "label": "안산시 도시브랜드 BI 시그니처 묶음 ZIP",
+          "form": "signature",
+          "listed_formats": [
+            "ZIP",
+            "PNG",
+            "JPG"
+          ],
+          "verified_format": "ZIP",
+          "size_bytes": 967246,
+          "sha256": "d1f82d84737a1649bd1fdc9b954c74ea99a8793957434cb02f2334c2cf2b9f5c",
+          "download_url": "https://www.ansan.go.kr/common/file/directFileDown.do?path=Globals.cntsDownload&file_nm=signature_file2.zip",
+          "access": "public",
+          "source_id": "kr-ansan-city-brand-src0",
+          "file_verification": "file-verified"
+        },
+        {
+          "id": "kr-ansan-city-brand-file-1",
+          "label": "안산시 도시브랜드 BI 시그니처 AI",
+          "form": "signature",
+          "listed_formats": [
+            "AI"
+          ],
+          "verified_format": "AI",
+          "size_bytes": 1146137,
+          "sha256": "b56f2f4caaa06f71ffeed7ce74a4b30357cca3f8d8c8209925007a3a976d85fa",
+          "download_url": "https://www.ansan.go.kr/common/file/directFileDown.do?path=Globals.cntsDownload&file_nm=signature_file1.ai",
+          "access": "public",
+          "source_id": "kr-ansan-city-brand-src0",
+          "file_verification": "file-verified"
+        },
+        {
+          "id": "kr-ansan-city-brand-file-2",
+          "label": "안산시 도시브랜드 BI 도시브랜드 매뉴얼 PDF",
+          "form": "guide",
+          "listed_formats": [
+            "PDF"
+          ],
+          "verified_format": "PDF",
+          "size_bytes": 1776334,
+          "sha256": "cc3a598cade1aefb4bd10ce25c028370a80a930000188662eff1c01c1d1144e0",
+          "download_url": "https://www.ansan.go.kr/common/file/directFileDown.do?path=Globals.cntsDownload&file_nm=city_file2.pdf",
+          "access": "public",
+          "source_id": "kr-ansan-city-brand-src0",
+          "file_verification": "file-verified"
+        }
+      ],
+      "usage": {
+        "summary": "공공누리 제3유형 · 안산시와 공식 출처를 밝히고 링크를 표시하세요. 상업적으로 이용할 수 있지만 도안을 변경하거나 시의 후원을 암시하면 안 됩니다. 시그니처의 비례와 간격을 지키세요. 물품 제작이나 행사 등에 쓰려면 시에 상징물 사용 승인 신청서를 제출하고 승인을 받아야 합니다.",
+        "approval": "conditional",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://www.kogl.or.kr/info/licenseType3.do"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-21",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-ruby",
+      "organization_id": "ruby-language",
+      "organization_name": "Ruby 프로젝트",
+      "name": "루비 로고",
+      "name_en": "Ruby Logo",
+      "aliases": [
+        "Ruby 언어",
+        "루비 프로그래밍 언어",
+        "Ruby Language",
+        "루비 보석 로고"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "비스듬한 타원형 윗면 둘레에 흰빛이 반사되고, 오른쪽 아래로 갈수록 삼각형의 짙은 붉은 면이 모입니다. 공식 로고 키트에 인쇄용과 화면용 원본이 함께 들어 있습니다.",
+      "source_ids": [
+        "oss-ruby-src0",
+        "oss-ruby-src1"
+      ],
+      "source_url": "https://www.ruby-lang.org/ko/about/logo/",
+      "guideline_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "assets": [
+        {
+          "id": "oss-ruby-file-0",
+          "label": "루비 로고 Ruby 로고 키트 ZIP",
+          "form": "symbol",
+          "listed_formats": [
+            "ZIP",
+            "AI",
+            "PNG",
+            "JPG",
+            "PDF"
+          ],
+          "verified_format": "ZIP",
+          "size_bytes": 345610,
+          "sha256": "7f0a980e09874d35d80b958949dc2460e683957de3d2494a1499aea9d9989055",
+          "download_url": "https://cache.ruby-lang.org/pub/misc/logo/ruby-logo-kit.zip",
+          "access": "public",
+          "source_id": "oss-ruby-src0",
+          "file_verification": "file-verified"
+        }
+      ],
+      "usage": {
+        "summary": "CC BY-SA 2.5 · © 2006 Yukihiro Matsumoto. 저작자·출처와 이용 조건 링크를 표시하면 상업적 공유와 수정이 가능합니다. 수정본은 변경 사실을 밝히고 같은 조건으로 배포하세요. 제작팀은 Ruby 언어 이외의 대상을 나타내는 데 쓰지 말 것을 요청합니다.",
+        "approval": "conditional",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://creativecommons.org/licenses/by-sa/2.5/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-21",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-ocaml",
+      "organization_id": "ocaml",
+      "organization_name": "OCaml 프로젝트",
+      "name": "OCaml 로고",
+      "name_en": "OCaml Logo",
+      "aliases": [
+        "오캐멀",
+        "오캐멀 로고",
+        "오카멜",
+        "Objective Caml",
+        "오캐믈"
+      ],
+      "category": "business",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "주황색 사각형의 빈 공간이 오른쪽을 향한 쌍봉낙타의 윤곽을 만듭니다. 오른편에는 O와 C를 대문자로 쓴 짙은 회색 글자가 자리합니다.",
+      "source_ids": [
+        "oss-ocaml-src0",
+        "oss-ocaml-src1",
+        "oss-ocaml-src2",
+        "oss-ocaml-src3",
+        "oss-ocaml-src4"
+      ],
+      "source_url": "https://ocaml.org/logo",
+      "guideline_url": "https://github.com/ocaml/ocaml-logo/blob/18923642786f54c91f9ff07140ab5738d81771d0/UNLICENSE.md",
+      "assets": [
+        {
+          "id": "oss-ocaml-file-0",
+          "label": "OCaml 로고 컬러 기본형 PNG",
+          "form": "signature",
+          "listed_formats": [
+            "PNG"
+          ],
+          "verified_format": "PNG",
+          "size_bytes": 40403,
+          "sha256": "fc2fe29814e3dfdb22e0ed9ae08dff601b8529ebf6043f9b83a7eb952da683eb",
+          "download_url": "https://raw.githubusercontent.com/ocaml/ocaml-logo/18923642786f54c91f9ff07140ab5738d81771d0/Colour/PNG/colour-logo.png",
+          "access": "public",
+          "source_id": "oss-ocaml-src1",
+          "file_verification": "file-verified"
+        },
+        {
+          "id": "oss-ocaml-file-1",
+          "label": "OCaml 로고 컬러 기본형 SVG",
+          "form": "signature",
+          "listed_formats": [
+            "SVG"
+          ],
+          "verified_format": "SVG",
+          "size_bytes": 12731,
+          "sha256": "2de8314f66e39412fe74f6f45b0bdbd538ccbdd2e936acd3598fa3b69af72dc7",
+          "download_url": "https://raw.githubusercontent.com/ocaml/ocaml-logo/18923642786f54c91f9ff07140ab5738d81771d0/Colour/SVG/colour-logo.svg",
+          "access": "public",
+          "source_id": "oss-ocaml-src1",
+          "file_verification": "file-verified"
+        },
+        {
+          "id": "oss-ocaml-file-2",
+          "label": "OCaml 로고 컬러 기본형 JPG",
+          "form": "signature",
+          "listed_formats": [
+            "JPG"
+          ],
+          "verified_format": "JPG",
+          "size_bytes": 176274,
+          "sha256": "884912cd35551325efdb4dd6881f5230c4d079760da7a07609e9028093ce2cb0",
+          "download_url": "https://raw.githubusercontent.com/ocaml/ocaml-logo/18923642786f54c91f9ff07140ab5738d81771d0/Colour/JPEG/colour-logo.jpg",
+          "access": "public",
+          "source_id": "oss-ocaml-src1",
+          "file_verification": "file-verified"
+        }
+      ],
+      "usage": {
+        "summary": "Unlicense · OCaml 프로젝트는 로고의 상업적 사용, 복제, 수정과 배포를 허용합니다. 웹에 표시할 때는 공식 사이트 ocaml.org로 연결하라는 브랜드 지침을 따르세요. 상표 사용 권한은 별개입니다.",
+        "approval": "not-stated",
+        "redistribution": "conditional",
+        "preview": "conditional",
+        "policy_url": "https://github.com/ocaml/ocaml-logo/blob/18923642786f54c91f9ff07140ab5738d81771d0/UNLICENSE.md"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-21",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "kr-dobong-city-brand",
+      "organization_id": "kr-q50374",
+      "organization_name": "도봉구",
+      "name": "도봉구 도시브랜드 BI",
+      "name_en": "Dobong City Brand",
+      "aliases": [
+        "도봉구 BI",
+        "도봉 도시브랜드",
+        "같이 변화 행복한 도봉",
+        "Dobong BI"
+      ],
+      "category": "local-government",
+      "kind": "city-brand",
+      "sectors": [
+        "administration",
+        "culture-arts"
+      ],
+      "country": "KR",
+      "region": "서울특별시",
+      "summary": "영문 dobong의 동그란 부분을 분홍색으로 이어 놓고 글자 위아래로 뻗는 획을 남색으로 표시했습니다. 아래에는 ‘같이 변화, 행복한 도봉’이라는 한글 슬로건이 들어갑니다.",
+      "source_ids": [
+        "kr-dobong-city-brand-src0"
+      ],
+      "source_url": "https://www.dobong.go.kr/Contents.asp?code=10010166",
+      "guideline_url": "https://www.dobong.go.kr/Contents.asp?code=10010166",
+      "assets": [],
+      "usage": {
+        "summary": "도봉구가 디자인 권리를 보유합니다. 비율이나 색상 등을 임의로 바꾸거나 허가 없이 영리 목적으로 쓸 수 없습니다. 상징물 사용 승인 신청서를 작성해 담당자에게 이메일로 제출하세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.dobong.go.kr/Contents.asp?code=10010166"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-21",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "kr-daejeon-is-u",
+      "organization_id": "kr-q20921",
+      "organization_name": "대전광역시",
+      "name": "대전이즈유",
+      "name_en": "Daejeon is U",
+      "aliases": [
+        "대전 이즈 유",
+        "대전 브랜드 슬로건",
+        "대전 도시브랜드",
+        "대전이즈유 로고"
+      ],
+      "category": "local-government",
+      "kind": "city-brand",
+      "sectors": [
+        "administration",
+        "culture-arts"
+      ],
+      "country": "KR",
+      "region": "대전광역시",
+      "summary": "Daejeon의 끝 두 글자 on을 초록색으로 쓰고 그 아래 웃는 입 모양을 그렸습니다. 전원을 켠다는 뜻과 미소를 함께 담았고, 파랑과 초록은 첨단 과학과 녹색 도시를 나타냅니다.",
+      "source_ids": [
+        "kr-daejeon-is-u-src0",
+        "kr-daejeon-is-u-src1",
+        "kr-daejeon-is-u-src2"
+      ],
+      "source_url": "https://www.daejeon.go.kr/djBrand/ContentsHtmlView.do?menuSeq=7847",
+      "guideline_url": "https://www.daejeon.go.kr/djBrand/ContentsHtmlView.do?menuSeq=7851",
+      "assets": [],
+      "usage": {
+        "summary": "대전광역시장의 사전 승인이 필요합니다. 신청서를 제출하고 지정한 기준에 따라 원본 비례와 여백을 유지하세요. 가로 18mm 미만으로 줄이거나 자신의 상표나 의장으로 사용하면 안 됩니다.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.daejeon.go.kr/djBrand/ContentsHtmlView.do?menuSeq=7851"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": "2020-09-24",
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-21",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-gnome",
+      "organization_id": "gnome-foundation",
+      "organization_name": "GNOME Foundation",
+      "name": "그놈 로고",
+      "name_en": "GNOME® Logo",
+      "aliases": [
+        "그놈 데스크톱",
+        "그놈 재단",
+        "GNOME Foundation",
+        "GNOME Desktop"
+      ],
+      "category": "nonprofit",
+      "kind": "organization",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "발가락 네 개와 둥글게 말린 발바닥이 한 발자국을 이룹니다. 세로형은 글자를 발자국 아래에, 가로형은 발자국 오른편에 배치합니다.",
+      "source_ids": [
+        "oss-gnome-src0",
+        "oss-gnome-src1"
+      ],
+      "source_url": "https://foundation.gnome.org/trademark-and-logo/",
+      "guideline_url": "https://foundation.gnome.org/trademark-and-logo/",
+      "assets": [],
+      "usage": {
+        "summary": "GNOME®은 GNOME 재단의 등록상표입니다. 사실을 설명하는 글에 이름만 인용하는 경우와 달리, 로고를 쓰려면 재단에서 사전에 서면 허가를 받아야 합니다. 허가 없이 재단의 후원이나 지지를 암시하면 안 됩니다.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://foundation.gnome.org/trademark-and-logo/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-21",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-drupal",
+      "organization_id": "drupal-association",
+      "organization_name": "Drupal Association",
+      "name": "드루팔 로고",
+      "name_en": "Drupal Logo",
+      "aliases": [
+        "드루팔",
+        "드루팔 CMS",
+        "Drupal CMS",
+        "Drupal Drop"
+      ],
+      "category": "nonprofit",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "파란 물방울 안쪽에 굽은 선을 두어 대문자 D가 보입니다. 프로젝트 이름을 나타내는 글자형, 소프트웨어를 나타내는 물방울과 조합형, 커뮤니티를 나타내는 얼굴 그림은 용도가 서로 다릅니다.",
+      "source_ids": [
+        "oss-drupal-src0",
+        "oss-drupal-src1",
+        "oss-drupal-src2"
+      ],
+      "source_url": "https://classic.drupal.org/about/media-kit/logo-wordmark-guidelines",
+      "guideline_url": "https://classic.drupal.org/about/media-kit/copyright-and-trademark",
+      "assets": [],
+      "usage": {
+        "summary": "Drupal은 Dries Buytaert의 등록상표이고 로고 저작권은 Drupal Association에 있습니다. 상표 정책의 자동 허가 요건을 충족하지 않으면 별도로 허가를 신청하세요. 협회 승인 없이 변형하거나 다른 제품을 홍보하는 데 쓸 수 없습니다. 소프트웨어의 GPL 조건이 로고에 그대로 적용되지 않습니다.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://classic.drupal.org/about/media-kit/copyright-and-trademark"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-21",
         "source_scope": "page"
       },
       "related_fonts": []

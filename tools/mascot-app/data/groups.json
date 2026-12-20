@@ -684,6 +684,17 @@
   "mc-jp-hamamatsu-naotora": "world/city",
   "mc-jp-saitama-kobaton": "world/city",
   "mc-jp-saitama-saitamatch": "world/city",
-  "mc-jp-wakayama-kiichan": "world/city"
+  "mc-jp-wakayama-kiichan": "world/city",
+  "mc-kr-dobong-friends": "local/district",
+  "mc-sanrio-cinnamoroll": "business/brand",
+  "mc-sanrio-kuromi": "business/brand",
+  "mc-sanrio-mymelody": "business/brand",
+  "mc-sanrio-pompompurin": "business/brand",
+  "mc-sanrio-pochacco": "business/brand",
+  "mc-sanrio-hangyodon": "business/brand",
+  "mc-sanrio-keroppi": "business/brand",
+  "mc-sanrio-tuxedosam": "business/brand",
+  "mc-sanrio-badtzmaru": "business/brand",
+  "mc-sanrio-gudetama": "business/brand"
  }
 }

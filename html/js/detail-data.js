@@ -14,6 +14,9 @@ const LICENSE_CATS = [
 
 // 라이선스별 표기 — 화면에서 라이선스 이름·조건을 이 표로 보여준다
 const LICENSE_INFO = {
+  "숙명눈꽃체 라이선스": {"full": "숙명눈꽃체 라이선스", "short": "인쇄·웹·영상 허용 · 로고 사용 금지", "url": "https://www.sookmyung.ac.kr/cms/etcResourceOpen.do?site=%24cms%24NYJyA&key=%24cms%24MoWQqg+sB2D2DuAzANgQwNYFMIBkCWAxptAM6YB0ADgCaJA", "note": "숙명여자대학교는 개인과 기업의 인쇄·웹·영상 작업, 서버 내 글꼴 탑재와 전자책 제작을 허용합니다. 회사명·브랜드명·상품명·로고·슬로건에는 쓸 수 없습니다. 파일 판매·수정·재배포와 불법 사이트, 허위·과장 광고, 공서양속에 어긋나는 인쇄물·광고에 사용하지 마세요. 학교가 인쇄물·광고 이미지를 홍보에 쓸 수 있으며 원치 않으면 제외를 요청할 수 있습니다."},
+  "공게임즈 이사만루체 이용조건": {"full": "공게임즈 이사만루체 이용조건", "short": "상업용 제작 허용 · 파일 수정·재배포 금지", "url": "https://www.gonggames.com/", "note": "공게임즈는 상업용 인쇄·웹·영상·상품 포장·로고 제작, 서버 내 글꼴 탑재와 전자책 제작을 허용합니다. 글꼴 파일을 수정·복제·재배포하거나 유료로 판매하지 마세요. 공게임즈는 출처 표기를 권장하며 인쇄물과 온라인 광고 등의 이미지를 홍보에 활용할 수 있습니다. 표에 없는 용도는 공게임즈에 확인하세요."},
+  "함초롬체 이용조건": {"full": "함초롬체 이용조건", "short": "출판물과 저작물에 무료 사용 · 출처 표기 권장", "url": "https://www.hancom.com/support/faqCenter/faq/detail/2109", "note": "한컴이 별도로 공개한 함초롬바탕과 함초롬돋움은 개인과 기업이 인쇄물과 화면용 저작물에 무료로 쓸 수 있습니다. 한컴은 출처 표기를 권장합니다. 글꼴을 임의로 수정하거나 영리 목적으로 배포할 수 없습니다. 이 조건은 한컴오피스에 포함된 다른 글꼴까지 적용되지 않습니다."},
   "한림체 사용 규정": {"full": "한림체 사용 규정", "short": "제작물 사용 가능 · 글꼴 변경 금지", "url": "https://www.hallym.ac.kr/hallym/410/subview.do", "note": "학교법인일송학원은 개인과 기업의 인쇄·출판·영상·웹·모바일 작업에 한림체 사용을 허용합니다. 글꼴의 임의 변경·개작·개명과 변경본 배포, 무단 유상 판매·대여, 유해 매체 사용을 금지합니다. 별도 출처 표기 의무는 명시하지 않았습니다."},
   "신식수공업 글꼴 이용조건": {"full": "신식수공업체·본판 사용 조건 1.0", "short": "신식수공업 무료 이용", "url": "https://github.com/sinsickworks/sinsick-font/blob/main/LICENSE.txt", "note": "인쇄·영상·로고·포장 등 상업용 작업에 무료로 쓸 수 있으며 결과물에 출처를 적을 의무는 없습니다. 문서 표시용 임베딩과 운영 사이트에서 제공된 WOFF2 원본 사용을 허용합니다. 앱·서비스에 파일을 넣어 배포하거나 파일을 수정·변환·재배포·판매하려면 신식수공업의 사전 허락을 받으세요."},
   "코딩 글꼴과 아이콘 이용조건": {"full": "일반 글자 OFL 1.1 · 아이콘 별도", "short": "일반 글자 OFL · 아이콘 별도 확인", "note": "일반 글자는 SIL OFL 1.1에 따라 상업용 인쇄물·영상·로고·포장에 쓸 수 있습니다. Nerd Fonts 아이콘과 상표는 이 안내에서 제외합니다. 아이콘마다 출처 표시 등 별도 조건을 확인하세요.", "url": "https://openfontlicense.org/open-font-license-official-text/"},
@@ -361,7 +364,7 @@ const MOODS = ["단정한", "차분한", "따뜻한", "세련된", "고전적", 
 
 const LS_DETAIL = JSON.parse(document.getElementById("detailPreviewData").textContent);
 const FONTS = LS_DETAIL.fonts;
-const DETAIL_CATALOG = {"ko":"/data/detail-catalog-ko.json?v=028e8026f1","en":"/data/detail-catalog-en.json?v=0189e4e931","db":"/data/detail-catalog-db.json?v=942d5621ce"}[window.LS_LANG];
+const DETAIL_CATALOG = {"ko":"/data/detail-catalog-ko.json?v=d6695f34c3","en":"/data/detail-catalog-en.json?v=e7473591f4","db":"/data/detail-catalog-db.json?v=942d5621ce"}[window.LS_LANG];
 const SAMPLE_LINES = [
   { cat: "시", t: "죽는 날까지 하늘을 우러러 한 점 부끄럼이 없기를", src: "윤동주 「서시」" },
   { cat: "시", t: "나 보기가 역겨워 가실 때에는 말없이 고이 보내 드리우리다", src: "김소월 「진달래꽃」" },

@@ -518,5 +518,25 @@
   "date": "2026-12-18",
   "src": "제작자 mono-v0.1.0 공개일(한국 시간)",
   "url": "https://github.com/dongna16/Traject/releases/tag/mono-v0.1.0"
+ },
+ "k-smu-snowflake": {
+  "date": "2022-12-29",
+  "src": "숙명여자대학교 공식 발표",
+  "url": "https://www.sookmyung.ac.kr/kr/news/sm-news.do?articleNo=53759&mode=view"
+ },
+ "k-esamanru": {
+  "date": "2020-10",
+  "src": "공게임즈 2020년 한글날 공개 안내",
+  "url": "https://www.gonggames.com/"
+ },
+ "k-hcr-batang": {
+  "date": "2010-02-17",
+  "src": "한글과컴퓨터 무료 배포 보도자료",
+  "url": "https://www.newswire.co.kr/newsRead.php?no=457267"
+ },
+ "k-hcr-dotum": {
+  "date": "2010-02-17",
+  "src": "한글과컴퓨터 무료 배포 보도자료",
+  "url": "https://www.newswire.co.kr/newsRead.php?no=457267"
  }
 }

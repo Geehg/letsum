@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "updated_at": "2026-12-20",
+ "updated_at": "2026-12-21",
  "thumbnails": {
   "adobe-brand": {
    "mode": "image",
@@ -12495,6 +12495,66 @@
    "file": "/logos/thumbs/oss-gitmoji-regex.png",
    "sha256": "2b3cc3896b58b0f7c0de8b9589bc79d4152aea8f08ee81829d9cae5b892c8d6f",
    "bytes": 28820
+  },
+  "kr-ansan-anniversary-40": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://www.ansan.go.kr/common/file/directFileDown.do?path=Globals.cntsDownload&file_nm=%EC%8B%9C%20%EC%8A%B9%EA%B2%A9%2040%EC%A3%BC%EB%85%84%20%EA%B8%B0%EB%85%90%20%EC%97%A0%EB%B8%94%EB%9F%BC%20%ED%8C%8C%EC%9D%BC.png.zip",
+   "page_url": "https://www.ansan.go.kr/www/common/cntnts/selectContents.do?cntnts_id=www01818",
+   "license": "공공누리 제3유형",
+   "author": "2025년 안산시 제작 · 시 승격 40주년 기념 BI · 01_엠블럼_원본.png",
+   "fetched_at": "2026-12-21",
+   "tone": "normal",
+   "file": "/logos/thumbs/kr-ansan-anniversary-40.png",
+   "sha256": "be04f164cf94ebdef9e622bc94be5ff03c9e69ad55fde6806cfe1091c33076a9",
+   "bytes": 27879
+  },
+  "kr-ansan-city-brand": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://www.ansan.go.kr/common/file/directFileDown.do?path=Globals.cntsDownload&file_nm=signature_file2.zip",
+   "page_url": "https://www.ansan.go.kr/www/common/cntnts/selectContents.do?cntnts_id=C0001549",
+   "license": "공공누리 제3유형",
+   "author": "2022년 안산시 제작 · 도시브랜드 BI · 시그니처_상A.png",
+   "fetched_at": "2026-12-21",
+   "tone": "normal",
+   "file": "/logos/thumbs/kr-ansan-city-brand.png",
+   "sha256": "ea2c45b74c3a1d5ec2bd5669935790757b3f09edcef9ac421662c82549519d24",
+   "bytes": 7978
+  },
+  "oss-ruby": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://cache.ruby-lang.org/pub/misc/logo/ruby-logo-kit.zip",
+   "page_url": "https://www.ruby-lang.org/ko/about/logo/",
+   "license": "CC BY-SA 2.5",
+   "author": "© 2006 Yukihiro Matsumoto · Ruby 로고 키트의 ruby.png 원본",
+   "fetched_at": "2026-12-21",
+   "tone": "normal",
+   "file": "/logos/thumbs/oss-ruby.png",
+   "sha256": "ab8e70c3da9472ac11d943bd25e93f6a68ac9f157196ff988afd93d0caaee5da",
+   "bytes": 196597
+  },
+  "oss-ocaml": {
+   "mode": "image",
+   "bg": null,
+   "ink": null,
+   "source": "official-page-image",
+   "source_url": "https://raw.githubusercontent.com/ocaml/ocaml-logo/18923642786f54c91f9ff07140ab5738d81771d0/Colour/PNG/colour-logo.png",
+   "page_url": "https://ocaml.org/logo",
+   "license": "Unlicense",
+   "author": "OCaml 프로젝트 · 컬러 로고 PNG 원본",
+   "fetched_at": "2026-12-21",
+   "tone": "normal",
+   "file": "/logos/thumbs/oss-ocaml.png",
+   "sha256": "fc2fe29814e3dfdb22e0ed9ae08dff601b8529ebf6043f9b83a7eb952da683eb",
+   "bytes": 40403
   }
  }
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "sources": [
     {
       "id": "mc-q20714-src",
@@ -7128,6 +7128,248 @@
       "scope": "page",
       "observation": "제3조부터 제7조까지의 사전 승인과 변경 신청, 사용료 및 준수 사항을 확인하세요.",
       "note": "공식 소개 및 사용 조건만 연결합니다. 이미지와 원본 파일은 제공하지 않습니다."
+    },
+    {
+      "id": "mc-kr-dobong-friends-src",
+      "title": "도봉구 은봉이와 학봉이 공식 소개",
+      "url": "https://www.dobong.go.kr/Contents.asp?code=10010068",
+      "publisher": "도봉구",
+      "language": "ko",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "방학동 은행나무 잎에서 태어난 은봉이와 중랑천에서 태어난 학봉이는 도봉구를 함께 누비는 단짝입니다. 은봉이는 당황하면 얼굴이 노랗게 변하고, 학봉이는 화가 나면 머리 위 하트가 커집니다.",
+      "note": "도봉구가 캐릭터 디자인의 권리를 보유합니다. 상징물 사용 승인 신청서를 작성해 구청 담당자에게 이메일로 제출하고 허가를 받으세요. 비율과 색상 등 디자인을 임의로 바꾸거나 허가 없이 영리 목적으로 사용할 수 없습니다."
+    },
+    {
+      "id": "mc-kr-dobong-friends-en",
+      "title": "도봉구 영문 캐릭터 소개",
+      "url": "https://www.dobong.go.kr/Contents.asp?code=10010132",
+      "publisher": "도봉구",
+      "language": "en",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "공식 영문 이름은 Eunbongi와 Hakbongi입니다.",
+      "note": "구청이 두 캐릭터의 이름과 사용 승인 절차를 안내합니다."
+    },
+    {
+      "id": "mc-sanrio-cinnamoroll-src",
+      "title": "산리오 시나모롤 공식 소개",
+      "url": "https://www.sanrio.co.jp/characters/cinnamon/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "2002년에 데뷔한 흰 강아지입니다. 돌돌 말린 꼬리가 시나몬 롤을 닮아 시나몬이라는 이름을 얻었습니다. 큰 귀를 날갯짓하듯 움직여 하늘을 납니다.",
+      "note": "이미지는 산리오 공식 소개에서 확인하세요."
+    },
+    {
+      "id": "mc-sanrio-cinnamoroll-rules",
+      "title": "산리오 공식 사이트 이용 조건",
+      "url": "https://www.sanrio.co.jp/legal_notices/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+      "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
+    },
+    {
+      "id": "mc-sanrio-kuromi-src",
+      "title": "산리오 쿠로미 공식 소개",
+      "url": "https://www.sanrio.co.jp/characters/kuromi/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "2005년에 데뷔한 마이멜로디의 자칭 라이벌입니다. 검은 두건 앞에 분홍색 해골 장식이 있습니다. 일기를 쓰고 연애소설을 읽는 것을 좋아합니다.",
+      "note": "이미지는 산리오 공식 소개에서 확인하세요."
+    },
+    {
+      "id": "mc-sanrio-kuromi-rules",
+      "title": "산리오 공식 사이트 이용 조건",
+      "url": "https://www.sanrio.co.jp/legal_notices/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+      "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
+    },
+    {
+      "id": "mc-sanrio-mymelody-src",
+      "title": "산리오 마이멜로디 공식 소개",
+      "url": "https://www.sanrio.co.jp/characters/mymelody/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "1975년에 데뷔한 산리오 캐릭터입니다. 남동생을 아끼고 어머니와 함께 쿠키 굽기를 좋아합니다. 늘 쓰고 다니는 두건은 할머니가 만들어 준 보물입니다.",
+      "note": "이미지는 산리오 공식 소개에서 확인하세요."
+    },
+    {
+      "id": "mc-sanrio-mymelody-rules",
+      "title": "산리오 공식 사이트 이용 조건",
+      "url": "https://www.sanrio.co.jp/legal_notices/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+      "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
+    },
+    {
+      "id": "mc-sanrio-pompompurin-src",
+      "title": "산리오 폼폼푸린 공식 소개",
+      "url": "https://www.sanrio.co.jp/characters/pompompurin/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "1996년에 데뷔한 골든리트리버입니다. 짙은 갈색 베레모를 쓰고 다니며, 가족의 구두와 샌들을 한 짝씩 몰래 숨겨 모읍니다.",
+      "note": "이미지는 산리오 공식 소개에서 확인하세요."
+    },
+    {
+      "id": "mc-sanrio-pompompurin-rules",
+      "title": "산리오 공식 사이트 이용 조건",
+      "url": "https://www.sanrio.co.jp/legal_notices/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+      "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
+    },
+    {
+      "id": "mc-sanrio-pochacco-src",
+      "title": "산리오 포차코 공식 소개",
+      "url": "https://www.sanrio.co.jp/characters/pochacco/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "1989년에 데뷔한 호기심 많은 강아지입니다. 산책 중에 여기저기 들르는 걸 좋아합니다. 키는 좋아하는 바나나 아이스크림 큰 컵 네 개를 쌓은 높이입니다.",
+      "note": "이미지는 산리오 공식 소개에서 확인하세요."
+    },
+    {
+      "id": "mc-sanrio-pochacco-rules",
+      "title": "산리오 공식 사이트 이용 조건",
+      "url": "https://www.sanrio.co.jp/legal_notices/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+      "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
+    },
+    {
+      "id": "mc-sanrio-hangyodon-src",
+      "title": "산리오 한교동 공식 소개",
+      "url": "https://www.sanrio.co.jp/characters/hangyodon/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "1985년에 데뷔한 중국 출신의 반어인입니다. 남들을 잘 웃기지만 외로움도 많이 탑니다. 문어 사유리와 단짝이고 늘 영웅이 되는 꿈을 꿉니다.",
+      "note": "이미지는 산리오 공식 소개에서 확인하세요."
+    },
+    {
+      "id": "mc-sanrio-hangyodon-rules",
+      "title": "산리오 공식 사이트 이용 조건",
+      "url": "https://www.sanrio.co.jp/legal_notices/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+      "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
+    },
+    {
+      "id": "mc-sanrio-keroppi-src",
+      "title": "산리오 케로케로케로피 공식 소개",
+      "url": "https://www.sanrio.co.jp/characters/keroppi/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "1988년에 데뷔한 도넛 연못의 개구리입니다. 세쌍둥이 중 한 명으로 모험과 노래를 좋아합니다. 수영할 때는 개구리헤엄보다 자유형에 능합니다.",
+      "note": "이미지는 산리오 공식 소개에서 확인하세요."
+    },
+    {
+      "id": "mc-sanrio-keroppi-rules",
+      "title": "산리오 공식 사이트 이용 조건",
+      "url": "https://www.sanrio.co.jp/legal_notices/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+      "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
+    },
+    {
+      "id": "mc-sanrio-tuxedosam-src",
+      "title": "산리오 턱시도샘 공식 소개",
+      "url": "https://www.sanrio.co.jp/characters/tuxedosam/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "1979년에 데뷔한 남극 턱시도섬 출신 펭귄입니다. 영국에서 공부한 적이 있고, 멋을 내기 좋아해 나비넥타이를 365개나 가지고 있습니다.",
+      "note": "이미지는 산리오 공식 소개에서 확인하세요."
+    },
+    {
+      "id": "mc-sanrio-tuxedosam-rules",
+      "title": "산리오 공식 사이트 이용 조건",
+      "url": "https://www.sanrio.co.jp/legal_notices/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+      "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
+    },
+    {
+      "id": "mc-sanrio-badtzmaru-src",
+      "title": "산리오 배드바츠마루 공식 소개",
+      "url": "https://www.sanrio.co.jp/characters/badtzmaru/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "1993년에 데뷔한 장난꾸러기 펭귄입니다. 악역으로 유명한 스타들의 사진을 모으고, 커서는 사장이 되고 싶어 합니다.",
+      "note": "이미지는 산리오 공식 소개에서 확인하세요."
+    },
+    {
+      "id": "mc-sanrio-badtzmaru-rules",
+      "title": "산리오 공식 사이트 이용 조건",
+      "url": "https://www.sanrio.co.jp/legal_notices/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+      "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
+    },
+    {
+      "id": "mc-sanrio-gudetama-src",
+      "title": "산리오 구데타마 공식 소개",
+      "url": "https://www.sanrio.co.jp/characters/gudetama/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "2013년에 데뷔한 달걀 캐릭터입니다. 삶은 달걀이나 달걀프라이, 날달걀로도 등장하며 어떤 모습일 때든 축 늘어진 채 의욕이 없습니다.",
+      "note": "이미지는 산리오 공식 소개에서 확인하세요."
+    },
+    {
+      "id": "mc-sanrio-gudetama-rules",
+      "title": "산리오 공식 사이트 이용 조건",
+      "url": "https://www.sanrio.co.jp/legal_notices/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+      "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
     }
   ]
 }

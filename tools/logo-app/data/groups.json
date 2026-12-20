@@ -1181,6 +1181,14 @@
   "oss-qgis": "global/nonprofit",
   "oss-scikit-learn": "business/it",
   "oss-gem-bench": "business/it",
-  "oss-gitmoji-regex": "business/it"
+  "oss-gitmoji-regex": "business/it",
+  "kr-ansan-anniversary-40": "local/city",
+  "kr-ansan-city-brand": "local/city",
+  "oss-ruby": "business/it",
+  "oss-ocaml": "business/it",
+  "kr-dobong-city-brand": "local/district",
+  "kr-daejeon-is-u": "local/metro",
+  "oss-gnome": "global/nonprofit",
+  "oss-drupal": "global/nonprofit"
  }
 }

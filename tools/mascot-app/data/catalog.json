@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "version": "0.1.0",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "scope_note": "기관·기업·행사의 공식 캐릭터·마스코트 안내를 모은 자료입니다. 이미지는 식별용 미리보기이며 이용 조건은 공식 출처 원문을 따릅니다.",
   "records": [
     {
@@ -24405,6 +24405,514 @@
       "review": {
         "status": "source-reviewed",
         "checked_at": "2026-12-20",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-kr-dobong-friends",
+      "kind": "mascot",
+      "organization_id": "mc-q50374",
+      "organization_name": "도봉구",
+      "name": "은봉이와 학봉이",
+      "name_en": "Eunbongi and Hakbongi",
+      "aliases": [
+        "은봉이",
+        "학봉이",
+        "Eunbongi",
+        "Hakbongi",
+        "도봉구 캐릭터",
+        "도봉구 마스코트",
+        "은봉이 학봉이"
+      ],
+      "category": "local-government",
+      "sectors": [
+        "culture-arts"
+      ],
+      "country": "KR",
+      "region": "서울특별시",
+      "summary": "방학동 은행나무 잎에서 태어난 은봉이와 중랑천에서 태어난 학봉이는 도봉구를 함께 누비는 단짝입니다. 은봉이는 당황하면 얼굴이 노랗게 변하고, 학봉이는 화가 나면 머리 위 하트가 커집니다.",
+      "source_ids": [
+        "mc-kr-dobong-friends-src",
+        "mc-kr-dobong-friends-en"
+      ],
+      "source_url": "https://www.dobong.go.kr/Contents.asp?code=10010068",
+      "guideline_url": "https://www.dobong.go.kr/Contents.asp?code=10010068",
+      "assets": [],
+      "usage": {
+        "summary": "도봉구가 캐릭터 디자인의 권리를 보유합니다. 상징물 사용 승인 신청서를 작성해 구청 담당자에게 이메일로 제출하고 허가를 받으세요. 비율과 색상 등 디자인을 임의로 바꾸거나 허가 없이 영리 목적으로 사용할 수 없습니다.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.dobong.go.kr/Contents.asp?code=10010068"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-21",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-sanrio-cinnamoroll",
+      "kind": "mascot",
+      "organization_id": "mc-sanrio",
+      "organization_name": "산리오",
+      "name": "시나모롤",
+      "name_en": "Cinnamoroll",
+      "aliases": [
+        "シナモロール",
+        "シナモン",
+        "시나몬",
+        "시나몬롤",
+        "산리오 시나모롤"
+      ],
+      "category": "business",
+      "sectors": [
+        "culture-arts"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "2002년에 데뷔한 흰 강아지입니다. 돌돌 말린 꼬리가 시나몬 롤을 닮아 시나몬이라는 이름을 얻었습니다. 큰 귀를 날갯짓하듯 움직여 하늘을 납니다.",
+      "source_ids": [
+        "mc-sanrio-cinnamoroll-src",
+        "mc-sanrio-cinnamoroll-rules"
+      ],
+      "source_url": "https://www.sanrio.co.jp/characters/cinnamon/",
+      "guideline_url": "https://www.sanrio.co.jp/legal_notices/",
+      "assets": [],
+      "usage": {
+        "summary": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.sanrio.co.jp/legal_notices/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-21",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-sanrio-kuromi",
+      "kind": "mascot",
+      "organization_id": "mc-sanrio",
+      "organization_name": "산리오",
+      "name": "쿠로미",
+      "name_en": "Kuromi",
+      "aliases": [
+        "クロミ",
+        "산리오 쿠로미",
+        "쿠로미 캐릭터"
+      ],
+      "category": "business",
+      "sectors": [
+        "culture-arts"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "2005년에 데뷔한 마이멜로디의 자칭 라이벌입니다. 검은 두건 앞에 분홍색 해골 장식이 있습니다. 일기를 쓰고 연애소설을 읽는 것을 좋아합니다.",
+      "source_ids": [
+        "mc-sanrio-kuromi-src",
+        "mc-sanrio-kuromi-rules"
+      ],
+      "source_url": "https://www.sanrio.co.jp/characters/kuromi/",
+      "guideline_url": "https://www.sanrio.co.jp/legal_notices/",
+      "assets": [],
+      "usage": {
+        "summary": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.sanrio.co.jp/legal_notices/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-21",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-sanrio-mymelody",
+      "kind": "mascot",
+      "organization_id": "mc-sanrio",
+      "organization_name": "산리오",
+      "name": "마이멜로디",
+      "name_en": "My Melody",
+      "aliases": [
+        "マイメロディ",
+        "마이 멜로디",
+        "산리오 마이멜로디",
+        "마멜"
+      ],
+      "category": "business",
+      "sectors": [
+        "culture-arts"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "1975년에 데뷔한 산리오 캐릭터입니다. 남동생을 아끼고 어머니와 함께 쿠키 굽기를 좋아합니다. 늘 쓰고 다니는 두건은 할머니가 만들어 준 보물입니다.",
+      "source_ids": [
+        "mc-sanrio-mymelody-src",
+        "mc-sanrio-mymelody-rules"
+      ],
+      "source_url": "https://www.sanrio.co.jp/characters/mymelody/",
+      "guideline_url": "https://www.sanrio.co.jp/legal_notices/",
+      "assets": [],
+      "usage": {
+        "summary": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.sanrio.co.jp/legal_notices/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-21",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-sanrio-pompompurin",
+      "kind": "mascot",
+      "organization_id": "mc-sanrio",
+      "organization_name": "산리오",
+      "name": "폼폼푸린",
+      "name_en": "Pompompurin",
+      "aliases": [
+        "ポムポムプリン",
+        "폼폼 푸린",
+        "산리오 폼폼푸린"
+      ],
+      "category": "business",
+      "sectors": [
+        "culture-arts"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "1996년에 데뷔한 골든리트리버입니다. 짙은 갈색 베레모를 쓰고 다니며, 가족의 구두와 샌들을 한 짝씩 몰래 숨겨 모읍니다.",
+      "source_ids": [
+        "mc-sanrio-pompompurin-src",
+        "mc-sanrio-pompompurin-rules"
+      ],
+      "source_url": "https://www.sanrio.co.jp/characters/pompompurin/",
+      "guideline_url": "https://www.sanrio.co.jp/legal_notices/",
+      "assets": [],
+      "usage": {
+        "summary": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.sanrio.co.jp/legal_notices/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-21",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-sanrio-pochacco",
+      "kind": "mascot",
+      "organization_id": "mc-sanrio",
+      "organization_name": "산리오",
+      "name": "포차코",
+      "name_en": "Pochacco",
+      "aliases": [
+        "ポチャッコ",
+        "포챠코",
+        "산리오 포차코"
+      ],
+      "category": "business",
+      "sectors": [
+        "culture-arts"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "1989년에 데뷔한 호기심 많은 강아지입니다. 산책 중에 여기저기 들르는 걸 좋아합니다. 키는 좋아하는 바나나 아이스크림 큰 컵 네 개를 쌓은 높이입니다.",
+      "source_ids": [
+        "mc-sanrio-pochacco-src",
+        "mc-sanrio-pochacco-rules"
+      ],
+      "source_url": "https://www.sanrio.co.jp/characters/pochacco/",
+      "guideline_url": "https://www.sanrio.co.jp/legal_notices/",
+      "assets": [],
+      "usage": {
+        "summary": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.sanrio.co.jp/legal_notices/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-21",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-sanrio-hangyodon",
+      "kind": "mascot",
+      "organization_id": "mc-sanrio",
+      "organization_name": "산리오",
+      "name": "한교동",
+      "name_en": "Hangyodon",
+      "aliases": [
+        "ハンギョドン",
+        "항교돈",
+        "산리오 한교동"
+      ],
+      "category": "business",
+      "sectors": [
+        "culture-arts"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "1985년에 데뷔한 중국 출신의 반어인입니다. 남들을 잘 웃기지만 외로움도 많이 탑니다. 문어 사유리와 단짝이고 늘 영웅이 되는 꿈을 꿉니다.",
+      "source_ids": [
+        "mc-sanrio-hangyodon-src",
+        "mc-sanrio-hangyodon-rules"
+      ],
+      "source_url": "https://www.sanrio.co.jp/characters/hangyodon/",
+      "guideline_url": "https://www.sanrio.co.jp/legal_notices/",
+      "assets": [],
+      "usage": {
+        "summary": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.sanrio.co.jp/legal_notices/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-21",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-sanrio-keroppi",
+      "kind": "mascot",
+      "organization_id": "mc-sanrio",
+      "organization_name": "산리오",
+      "name": "케로케로케로피",
+      "name_en": "Kerokerokeroppi",
+      "aliases": [
+        "けろけろけろっぴ",
+        "케로피",
+        "Keroppi",
+        "케로케로 케로피",
+        "산리오 케로피"
+      ],
+      "category": "business",
+      "sectors": [
+        "culture-arts"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "1988년에 데뷔한 도넛 연못의 개구리입니다. 세쌍둥이 중 한 명으로 모험과 노래를 좋아합니다. 수영할 때는 개구리헤엄보다 자유형에 능합니다.",
+      "source_ids": [
+        "mc-sanrio-keroppi-src",
+        "mc-sanrio-keroppi-rules"
+      ],
+      "source_url": "https://www.sanrio.co.jp/characters/keroppi/",
+      "guideline_url": "https://www.sanrio.co.jp/legal_notices/",
+      "assets": [],
+      "usage": {
+        "summary": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.sanrio.co.jp/legal_notices/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-21",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-sanrio-tuxedosam",
+      "kind": "mascot",
+      "organization_id": "mc-sanrio",
+      "organization_name": "산리오",
+      "name": "턱시도샘",
+      "name_en": "Tuxedosam",
+      "aliases": [
+        "タキシードサム",
+        "턱시도 샘",
+        "턱시도삼",
+        "Tuxedo Sam",
+        "산리오 턱시도샘"
+      ],
+      "category": "business",
+      "sectors": [
+        "culture-arts"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "1979년에 데뷔한 남극 턱시도섬 출신 펭귄입니다. 영국에서 공부한 적이 있고, 멋을 내기 좋아해 나비넥타이를 365개나 가지고 있습니다.",
+      "source_ids": [
+        "mc-sanrio-tuxedosam-src",
+        "mc-sanrio-tuxedosam-rules"
+      ],
+      "source_url": "https://www.sanrio.co.jp/characters/tuxedosam/",
+      "guideline_url": "https://www.sanrio.co.jp/legal_notices/",
+      "assets": [],
+      "usage": {
+        "summary": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.sanrio.co.jp/legal_notices/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-21",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-sanrio-badtzmaru",
+      "kind": "mascot",
+      "organization_id": "mc-sanrio",
+      "organization_name": "산리오",
+      "name": "배드바츠마루",
+      "name_en": "Bad Badtz-Maru",
+      "aliases": [
+        "バッドばつ丸",
+        "바츠마루",
+        "배드 바츠마루",
+        "Badtz-Maru",
+        "산리오 배드바츠마루"
+      ],
+      "category": "business",
+      "sectors": [
+        "culture-arts"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "1993년에 데뷔한 장난꾸러기 펭귄입니다. 악역으로 유명한 스타들의 사진을 모으고, 커서는 사장이 되고 싶어 합니다.",
+      "source_ids": [
+        "mc-sanrio-badtzmaru-src",
+        "mc-sanrio-badtzmaru-rules"
+      ],
+      "source_url": "https://www.sanrio.co.jp/characters/badtzmaru/",
+      "guideline_url": "https://www.sanrio.co.jp/legal_notices/",
+      "assets": [],
+      "usage": {
+        "summary": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.sanrio.co.jp/legal_notices/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-21",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-sanrio-gudetama",
+      "kind": "mascot",
+      "organization_id": "mc-sanrio",
+      "organization_name": "산리오",
+      "name": "구데타마",
+      "name_en": "Gudetama",
+      "aliases": [
+        "ぐでたま",
+        "구데 타마",
+        "산리오 구데타마"
+      ],
+      "category": "business",
+      "sectors": [
+        "culture-arts"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "2013년에 데뷔한 달걀 캐릭터입니다. 삶은 달걀이나 달걀프라이, 날달걀로도 등장하며 어떤 모습일 때든 축 늘어진 채 의욕이 없습니다.",
+      "source_ids": [
+        "mc-sanrio-gudetama-src",
+        "mc-sanrio-gudetama-rules"
+      ],
+      "source_url": "https://www.sanrio.co.jp/characters/gudetama/",
+      "guideline_url": "https://www.sanrio.co.jp/legal_notices/",
+      "assets": [],
+      "usage": {
+        "summary": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.sanrio.co.jp/legal_notices/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-21",
         "source_scope": "page"
       },
       "related_fonts": []

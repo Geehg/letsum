@@ -4063,5 +4063,25 @@
   "ratio": 1.0,
   "tone": "normal",
   "sha": "2b3cc3896b58b0f7"
+ },
+ "kr-ansan-anniversary-40.png": {
+  "ratio": 1.3025,
+  "tone": "normal",
+  "sha": "be04f164cf94ebde"
+ },
+ "kr-ansan-city-brand.png": {
+  "ratio": 1.9844,
+  "tone": "normal",
+  "sha": "ea2c45b74c3a1d5e"
+ },
+ "oss-ruby.png": {
+  "ratio": 0.999,
+  "tone": "normal",
+  "sha": "ab8e70c3da9472ac"
+ },
+ "oss-ocaml.png": {
+  "ratio": 3.6389,
+  "tone": "normal",
+  "sha": "fc2fe29814e3dfdb"
  }
 }

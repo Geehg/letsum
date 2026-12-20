@@ -1462,5 +1462,13 @@
   "글자 모양을 임의로 바꾸면 안 됩니다. 로고 제작과 상표 등록 범위는 한림대학교에 확인하세요.": "Do not alter letterforms. Confirm logo and trademark use with Hallym University.",
   "인쇄물 제작은 허용됩니다. 판매용 상품의 포장에 쓰는 경우는 한림대학교에 확인하세요.": "Print use is allowed. Confirm packaging for commercial products with Hallym University.",
   "개작·개명 금지": "No modification or renaming",
-  "파일 수정과 변경본 배포는 금지됩니다. 원본 재배포는 학교에 확인하고 허락 없이 판매하거나 대여하지 마세요.": "Do not modify or distribute altered fonts. Ask before sharing originals. Sale or rental requires permission."
+  "파일 수정과 변경본 배포는 금지됩니다. 원본 재배포는 학교에 확인하고 허락 없이 판매하거나 대여하지 마세요.": "Do not modify or distribute altered fonts. Ask before sharing originals. Sale or rental requires permission.",
+  "포장 문구 확인": "Check packaging text",
+  "상품명·로고에는 쓸 수 없습니다. 그 외 상품 포장 문구는 숙명여자대학교에 확인하세요.": "Do not use for product names or logos. Ask Sookmyung Women’s University about other packaging text.",
+  "웹에 올릴 이미지에는 쓸 수 있습니다. 글꼴 파일을 웹서버에 올리기 전에는 한컴에 확인하세요.": "You may publish rendered images. Ask Hancom before hosting the font on a web server.",
+  "앱·게임·전자책에 글꼴 파일을 넣어 배포하려면 한컴에 허용 범위를 확인하세요.": "Ask Hancom before including font files in an app, game or e-book.",
+  "로고와 상표에 대한 별도 규정은 한컴에 확인하세요.": "Check logo and trademark use with Hancom.",
+  "출판물과 인쇄물은 허용됩니다. 판매용 상품의 포장에 쓸 때는 한컴에 확인하세요.": "Publishing and print are allowed. Ask Hancom about packaging for retail products.",
+  "원본만 비영리 배포": "Noncommercial sharing only",
+  "수정하지 않은 원본을 비영리 목적으로만 배포하세요. 파일의 임의 수정과 영리 목적 재배포는 금지됩니다.": "Share only the original files for noncommercial purposes. Do not modify them or redistribute them for profit."
 }

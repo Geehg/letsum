@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "sources": [
     {
       "id": "gok-symbol",
@@ -11660,6 +11660,226 @@
       "scope": "page",
       "observation": "조건을 지키면 영리 목적의 공유와 변경도 허용합니다.",
       "note": "저작자와 출처, 이용 조건, 변경 여부를 표시하고 변경본은 동일 조건으로 공유합니다."
+    },
+    {
+      "id": "kr-ansan-anniversary-40-src0",
+      "title": "안산시 시 승격 40주년 기념 BI",
+      "url": "https://www.ansan.go.kr/www/common/cntnts/selectContents.do?cntnts_id=www01818",
+      "publisher": "안산시",
+      "language": "ko",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "엠블럼은 가로 20mm 이상으로 사용하세요.",
+      "note": "숫자 4의 가로획이 0의 윗부분으로 이어집니다. 직선과 곡선은 도시가 닦아 온 기반과 앞으로의 성장을, 0 위의 두 빛은 새로운 도약을 나타냅니다."
+    },
+    {
+      "id": "kr-ansan-anniversary-40-src1",
+      "title": "공공누리 제3유형 이용 조건",
+      "url": "https://www.kogl.or.kr/info/licenseType3.do",
+      "publisher": "공공누리",
+      "language": "ko",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "출처를 표시하고 원형을 유지하면 상업적 이용도 가능합니다. 후원 관계로 오인하게 표시하면 안 됩니다.",
+      "note": "안산시와 공식 출처를 밝히고 링크를 표시하세요. 상업적으로 이용할 수 있지만 도안을 변경하거나 시의 후원을 암시하면 안 됩니다. 엠블럼은 가로 20mm 이상으로 사용하세요."
+    },
+    {
+      "id": "kr-ansan-city-brand-src0",
+      "title": "안산시 도시브랜드 BI",
+      "url": "https://www.ansan.go.kr/www/common/cntnts/selectContents.do?cntnts_id=C0001549",
+      "publisher": "안산시",
+      "language": "ko",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "시그니처의 비례와 간격을 지키세요. 물품 제작이나 행사 등에 쓰려면 시에 상징물 사용 승인 신청서를 제출하고 승인을 받아야 합니다.",
+      "note": "안과 산의 받침 ㄴ을 각각 파랑과 분홍의 곡선으로 그려 미소를 만들었습니다. 한글 시그니처에는 작은 빛이 더해집니다. 기울어진 타원과 원 세 개를 쓰는 시청 심벌과 구분됩니다."
+    },
+    {
+      "id": "kr-ansan-city-brand-src1",
+      "title": "공공누리 제3유형 이용 조건",
+      "url": "https://www.kogl.or.kr/info/licenseType3.do",
+      "publisher": "공공누리",
+      "language": "ko",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "출처를 표시하고 원형을 유지하면 상업적 이용도 가능합니다. 후원 관계로 오인하게 표시하면 안 됩니다.",
+      "note": "안산시와 공식 출처를 밝히고 링크를 표시하세요. 상업적으로 이용할 수 있지만 도안을 변경하거나 시의 후원을 암시하면 안 됩니다. 시그니처의 비례와 간격을 지키세요. 물품 제작이나 행사 등에 쓰려면 시에 상징물 사용 승인 신청서를 제출하고 승인을 받아야 합니다."
+    },
+    {
+      "id": "oss-ruby-src0",
+      "title": "Ruby 로고와 원본 키트",
+      "url": "https://www.ruby-lang.org/ko/about/logo/",
+      "publisher": "Ruby 프로젝트",
+      "language": "ko",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "원작자와 배포 조건을 명시하며 공식 키트를 제공합니다.",
+      "note": "비스듬한 타원형 윗면 둘레에 흰빛이 반사되고, 오른쪽 아래로 갈수록 삼각형의 짙은 붉은 면이 모입니다. 공식 로고 키트에 인쇄용과 화면용 원본이 함께 들어 있습니다."
+    },
+    {
+      "id": "oss-ruby-src1",
+      "title": "저작자표시·동일조건변경허락 2.5",
+      "url": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "publisher": "Creative Commons",
+      "language": "en",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "공유와 변경을 허용하며 저작자 표시 및 동일조건변경허락이 필요합니다.",
+      "note": "© 2006 Yukihiro Matsumoto. 저작자·출처와 이용 조건 링크를 표시하면 상업적 공유와 수정이 가능합니다. 수정본은 변경 사실을 밝히고 같은 조건으로 배포하세요. 제작팀은 Ruby 언어 이외의 대상을 나타내는 데 쓰지 말 것을 요청합니다."
+    },
+    {
+      "id": "oss-ocaml-src0",
+      "title": "OCaml 로고와 사용 지침",
+      "url": "https://ocaml.org/logo",
+      "publisher": "OCaml 프로젝트",
+      "language": "en",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "공식 사이트로 연결하는 방법과 컬러 원본 경로를 안내합니다.",
+      "note": "주황색 사각형의 빈 공간이 오른쪽을 향한 쌍봉낙타의 윤곽을 만듭니다. 오른편에는 O와 C를 대문자로 쓴 짙은 회색 글자가 자리합니다."
+    },
+    {
+      "id": "oss-ocaml-src1",
+      "title": "OCaml 공식 로고 저장소",
+      "url": "https://github.com/ocaml/ocaml-logo",
+      "publisher": "OCaml 프로젝트",
+      "language": "en",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "컬러 원본과 단색 버전을 제공합니다.",
+      "note": "주황색 사각형의 빈 공간이 오른쪽을 향한 쌍봉낙타의 윤곽을 만듭니다. 오른편에는 O와 C를 대문자로 쓴 짙은 회색 글자가 자리합니다."
+    },
+    {
+      "id": "oss-ocaml-src2",
+      "title": "로고 저장소의 Unlicense 원문",
+      "url": "https://github.com/ocaml/ocaml-logo/blob/18923642786f54c91f9ff07140ab5738d81771d0/UNLICENSE.md",
+      "publisher": "OCaml 프로젝트",
+      "language": "en",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "사용 목적과 관계없이 복제, 수정, 배포를 허용합니다.",
+      "note": "OCaml 프로젝트는 로고의 상업적 사용, 복제, 수정과 배포를 허용합니다. 웹에 표시할 때는 공식 사이트 ocaml.org로 연결하라는 브랜드 지침을 따르세요. 상표 사용 권한은 별개입니다."
+    },
+    {
+      "id": "oss-ocaml-src3",
+      "title": "OCaml 공식 사이트의 자료별 사용 조건",
+      "url": "https://github.com/ocaml/ocaml.org",
+      "publisher": "OCaml 프로젝트",
+      "language": "en",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "공식 사이트는 로고에 적용하는 Unlicense를 본문과 구분합니다.",
+      "note": "주황색 사각형의 빈 공간이 오른쪽을 향한 쌍봉낙타의 윤곽을 만듭니다. 오른편에는 O와 C를 대문자로 쓴 짙은 회색 글자가 자리합니다."
+    },
+    {
+      "id": "oss-ocaml-src4",
+      "title": "OCaml 홈페이지",
+      "url": "https://ocaml.org/",
+      "publisher": "OCaml 프로젝트",
+      "language": "en",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "공식 지침에 따라 웹에서 연결하는 홈페이지입니다.",
+      "note": "주황색 사각형의 빈 공간이 오른쪽을 향한 쌍봉낙타의 윤곽을 만듭니다. 오른편에는 O와 C를 대문자로 쓴 짙은 회색 글자가 자리합니다."
+    },
+    {
+      "id": "kr-dobong-city-brand-src0",
+      "title": "도봉구 도시브랜드와 사용 승인 안내",
+      "url": "https://www.dobong.go.kr/Contents.asp?code=10010166",
+      "publisher": "도봉구",
+      "language": "ko",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "심벌, 슬로건, 기본형, 색상 기준과 신청서를 제공합니다.",
+      "note": "도봉구가 디자인 권리를 보유합니다. 비율이나 색상 등을 임의로 바꾸거나 허가 없이 영리 목적으로 쓸 수 없습니다. 상징물 사용 승인 신청서를 작성해 담당자에게 이메일로 제출하세요."
+    },
+    {
+      "id": "kr-daejeon-is-u-src0",
+      "title": "대전이즈유의 의미와 선포일",
+      "url": "https://www.daejeon.go.kr/djBrand/ContentsHtmlView.do?menuSeq=7847",
+      "publisher": "대전광역시",
+      "language": "ko",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "선포일과 글자, 색상을 결정한 배경을 소개합니다.",
+      "note": "Daejeon의 끝 두 글자 on을 초록색으로 쓰고 그 아래 웃는 입 모양을 그렸습니다. 전원을 켠다는 뜻과 미소를 함께 담았고, 파랑과 초록은 첨단 과학과 녹색 도시를 나타냅니다."
+    },
+    {
+      "id": "kr-daejeon-is-u-src1",
+      "title": "대전이즈유 사용 승인 절차",
+      "url": "https://www.daejeon.go.kr/djBrand/ContentsHtmlView.do?menuSeq=7851",
+      "publisher": "대전광역시",
+      "language": "ko",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "신청 절차와 승인 거부 사유를 안내합니다.",
+      "note": "대전광역시장의 사전 승인이 필요합니다. 신청서를 제출하고 지정한 기준에 따라 원본 비례와 여백을 유지하세요. 가로 18mm 미만으로 줄이거나 자신의 상표나 의장으로 사용하면 안 됩니다."
+    },
+    {
+      "id": "kr-daejeon-is-u-src2",
+      "title": "대전이즈유 활용 규정",
+      "url": "https://www.daejeon.go.kr/drh/DrhContentsHtmlView.do?menuSeq=2026",
+      "publisher": "대전광역시",
+      "language": "ko",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "가로 18mm 이상으로 원본의 비례를 유지합니다.",
+      "note": "Daejeon의 끝 두 글자 on을 초록색으로 쓰고 그 아래 웃는 입 모양을 그렸습니다. 전원을 켠다는 뜻과 미소를 함께 담았고, 파랑과 초록은 첨단 과학과 녹색 도시를 나타냅니다."
+    },
+    {
+      "id": "oss-gnome-src0",
+      "title": "GNOME 재단의 로고와 상표 지침",
+      "url": "https://foundation.gnome.org/trademark-and-logo/",
+      "publisher": "GNOME Foundation",
+      "language": "en",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "가로형과 세로형, 여백과 서면 허가 절차를 안내합니다.",
+      "note": "GNOME®은 GNOME 재단의 등록상표입니다. 사실을 설명하는 글에 이름만 인용하는 경우와 달리, 로고를 쓰려면 재단에서 사전에 서면 허가를 받아야 합니다. 허가 없이 재단의 후원이나 지지를 암시하면 안 됩니다."
+    },
+    {
+      "id": "oss-gnome-src1",
+      "title": "제삼자용 GNOME 상표 사용 지침",
+      "url": "https://foundation.gnome.org/trademark-guidelines/",
+      "publisher": "GNOME Foundation",
+      "language": "en",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "사실 전달을 위한 이름 사용과 도안 사용을 구분합니다.",
+      "note": "발가락 네 개와 둥글게 말린 발바닥이 한 발자국을 이룹니다. 세로형은 글자를 발자국 아래에, 가로형은 발자국 오른편에 배치합니다."
+    },
+    {
+      "id": "oss-drupal-src0",
+      "title": "Drupal 공식 로고 유형별 지침",
+      "url": "https://classic.drupal.org/about/media-kit/logo-wordmark-guidelines",
+      "publisher": "Drupal Association",
+      "language": "en",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "프로젝트, 소프트웨어, 커뮤니티의 표지를 구분합니다.",
+      "note": "파란 물방울 안쪽에 굽은 선을 두어 대문자 D가 보입니다. 프로젝트 이름을 나타내는 글자형, 소프트웨어를 나타내는 물방울과 조합형, 커뮤니티를 나타내는 얼굴 그림은 용도가 서로 다릅니다."
+    },
+    {
+      "id": "oss-drupal-src1",
+      "title": "브랜드 자료의 저작권과 상표 정책",
+      "url": "https://classic.drupal.org/about/media-kit/copyright-and-trademark",
+      "publisher": "Drupal Association",
+      "language": "en",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "로고의 권리자와 도안 변경 제한을 안내합니다.",
+      "note": "Drupal은 Dries Buytaert의 등록상표이고 로고 저작권은 Drupal Association에 있습니다. 상표 정책의 자동 허가 요건을 충족하지 않으면 별도로 허가를 신청하세요. 협회 승인 없이 변형하거나 다른 제품을 홍보하는 데 쓸 수 없습니다. 소프트웨어의 GPL 조건이 로고에 그대로 적용되지 않습니다."
+    },
+    {
+      "id": "oss-drupal-src2",
+      "title": "Drupal 상표 사용 정책",
+      "url": "https://classic.drupal.org/about/trademark",
+      "publisher": "Dries Buytaert",
+      "language": "en",
+      "checked_at": "2026-12-21",
+      "scope": "page",
+      "observation": "자동 사용 허가 요건과 별도 허가 절차를 안내합니다.",
+      "note": "파란 물방울 안쪽에 굽은 선을 두어 대문자 D가 보입니다. 프로젝트 이름을 나타내는 글자형, 소프트웨어를 나타내는 물방울과 조합형, 커뮤니티를 나타내는 얼굴 그림은 용도가 서로 다릅니다."
     }
   ]
 }
