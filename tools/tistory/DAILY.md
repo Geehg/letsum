@@ -1,71 +1,24 @@
-# 티스토리 로고 글 매일 게시 절차
+# 미니마이닝 로고 글 일일 공개 절차
 
-블로그 https://leicax.tistory.com 의 '로고_Logo' 카테고리에 렛섬 로고 모음 글을 하루 30건씩 올린다.
-2026-11-12 운영자 요청("매일 꾸준히 20건씩"). 첫 20건은 그날 직접 올렸다(posted.json).
-2026-11-16 운영자가 하루 30건(티스토리 한도)으로 늘렸다.
-2026-11-22 잠시 25건으로 바꿨다가 2026-11-23 운영자가 다시 하루 30건으로 정했다.
-2026-11-27 발행 때마다 카카오 CAPTCHA가 떠서 세 번 연속 0건이 되자, 운영자가 하루 10건·글 사이 1~3분(매번 다르게)으로 줄였다.
+2026년 12월 20일부터 이 작업은 Codex가 사용자 Chrome으로 전담한다. 기존 Claude 예약은 작업을 수행하지 않고 종료한다. 예전 upload/posts.json에는 이미 공개된 글이 있다. 그 파일로 발행하지 않는다.
 
-## 원칙
-- 하루 30건까지만(2026-11-29 운영자가 10건에서 되돌림 — CAPTCHA를 운영자가 직접 푸니 건수를 줄일 의미가 없음). 티스토리 자체 한도가 **하루 새 공개글 30개** — 넘기면 post.json이 403 "하루에 새롭게 공개 발행할 수 있는 글은 최대 30개까지입니다."(2026-11-15 확인). 이 응답이 오면 즉시 멈추고 그때까지 올린 것만 기록한다. 밀린 분량이 있어도 그날 합계 30건을 넘기지 않는다. 글 사이에 일부러 쉬지 않는다(2026-11-29 운영자 결정 — 글마다 CAPTCHA를 운영자가 직접 풀어 주므로 간격은 의미 없음). 발행 때 CAPTCHA(dkaptcha.kakao.com 등)가 뜨면 직접 풀지 않는다. 창을 그대로 두고 운영자에게 알린 뒤 기다린다(운영자가 직접 풀어 줌, 2026-11-27). 10초마다 확인해 풀리면 바로 발행 여부를 확인하고 이어 가며, 30분이 지나도 그대로면 그때까지 올린 것만 기록하고 멈춘다. 같은 기관을 두 번 올리지 않는다(posted.json 확인).
-- 파일은 블로그에 올리지 않고 공식 배포처 링크만(초안이 그렇게 만들어져 있음). 본문은 초안 그대로.
-- 공개 발행, 카테고리 '로고_Logo', 대표이미지(썸네일) = 그 글의 로고 이미지.
-- 로그인은 운영자 몫. 로그인 화면이 나오면 멈추고 운영자에게 로그인을 부탁한다(비밀번호 입력 금지).
-- 오류·화면 변경 등으로 절차가 안 맞으면 억지로 진행하지 말고 멈춰서 보고한다.
+## 발행 전
 
-## 1. 오늘 묶음 만들기 (저장소 /Volumes/Works/LETSUM/letsum)
-```bash
-tools/run.sh start claude-tistory
-python3 -I tools/tistory/build_drafts.py --next 30
-git add tools/tistory/upload && git commit -m "티스토리 게시 묶음 $(date +%F)" && git push
-```
-(커밋 메시지 끝에 Co-Authored-By 줄. 잠금이 이미 있으면 다른 작업 중이니 멈추고 보고.)
-push 후 `curl -sI https://raw.githubusercontent.com/Geehg/letsum/main/tools/tistory/upload/posts.json`이 200인지 확인.
-남은 기관이 0이면 "모두 게시 완료"를 보고하고 끝낸다.
+1. 한국 시간으로 매일 오전 10시에 시작하고 오후 6시에 남은 수량만 보충한다. 오늘 새로 공개하는 글은 전체 블로그 합계 30건 이내다. 날짜가 바뀌면 멈춘다. 다른 발행 작업이나 저장소 잠금이 있으면 중복 실행하지 않는다.
+2. 작업 폴더는 /Volumes/Works/LETSUM/letsum 이다. AGENTS.md와 이 문서를 읽고 git status를 확인한다. 사용자 Chrome의 새 탭에서 https://leicax.tistory.com/manage/posts 에 접속해 미니마이닝 계정과 로그인을 확인한다. 로그인·본인 확인은 운영자가 한다. 임시저장 복원 창이나 다른 작성 중 글은 건드리지 않는다.
+3. 글 관리의 보기 메뉴에서 공개를 선택한다. 모든 카테고리의 오늘 공개 글 수와 로고_Logo 공개 글 수를 각각 날짜순으로 확인한다. 두 번째 페이지까지 필요한 만큼 읽고 게시 기록의 오늘 건수도 함께 본다. 삭제·비공개 전환 등으로 수가 맞지 않으면 보수적으로 더 큰 수를 쓴다. 30개면 종료한다. https://leicax.tistory.com/manage/posts?category=1010108 에서 비공개와 예약을 포함하여 같은 기관을 다룬 글이 이미 있는지 검사한다. 같은 이름의 지자체는 광역 단위까지 확인한다. 다른 표기와 약칭도 비교한다. 비공개·예약 글은 별도 지시가 없는 한 변경하지 않는다.
+4. 공개 목록을 tools/tistory/posted.json과 대조한다. 최신 기록과 겹칠 때까지 과거로 확인하고 이전에 누락한 공개 글도 기관 ID와 실제 제목·주소·발행일을 확인한 경우만 보완한다. 주소는 제목으로 추측하지 않는다. 수정은 작업 잠금을 획득한 뒤에만 한다. 작업 트리에 관련 없는 변경이 있으면 일괄 커밋하지 않는다.
 
-## 2. 브라우저로 게시 (운영자의 Chrome — Claude in Chrome, 운영자가 로그인해 둔 상태)
-2026-11-29부터 Chrome에서 한다(내장 브라우저는 카카오 로그인 정보가 며칠마다 지워져 매번 로그인이 풀렸다). mcp__claude-in-chrome__* 도구를 쓰고, tabs_context_mcp(createIfEmpty) → 새 탭을 만들어 그 탭에서만 작업하며 끝나면 그 탭을 닫는다. 운영자가 열어 둔 다른 탭은 건드리지 않는다.
-글쓰기 화면은 로컬 파일을 직접 못 올리므로, 화면 안 스크립트가 GitHub raw에서 이미지·본문을 읽어 티스토리에 붙인다.
-창 크기는 1280x900 정도로 두면 버튼이 다 보인다(Chrome은 운영자 창이므로 크기를 바꿨다면 끝날 때 되돌린다).
+## 초안과 이미지
 
-글 n(0~29, 오늘 이미 올린 수를 뺀 만큼)마다:
-1. `https://leicax.tistory.com/manage/newpost` 로 이동. 로그인 화면이면 멈춤.
-2. 준비 스크립트 실행 — 카테고리 선택, 본문 대표 이미지 업로드, 본문 넣기, 제목 칸에 커서:
-```js
-const n=N; const sleep=t=>new Promise(s=>setTimeout(s,t)); const R='https://raw.githubusercontent.com/Geehg/letsum/main/tools/tistory/upload/';
-const p=(await (await fetch(R+'posts.json')).json())[n]; const btn=document.querySelector('#category-btn'); btn.click(); await sleep(400);
-[...document.querySelectorAll('[role=option]')].find(e=>e.textContent.trim()==='로고_Logo').click(); await sleep(300);
-const ed=tinymce.activeEditor; ed.setContent(''); let body=p.body.replace('<p>@@IMAGE@@</p>','');
-if(p.image){ const b=await (await fetch(R+p.image)).blob(); const type=p.image.endsWith('.png')?'image/png':(p.image.endsWith('.gif')?'image/gif':'image/jpeg');
-  const dt=new DataTransfer(); dt.items.add(new File([b],p.image,{type})); ed.focus();
-  ed.getBody().dispatchEvent(new ClipboardEvent('paste',{clipboardData:dt,bubbles:true,cancelable:true}));
-  let tok=null; for(let i=0;i<40&&!tok;i++){await sleep(500); const m=ed.getContent().match(/\[##_Image\|[^\]]*_##\]/); if(m) tok=m[0];}
-  if(!tok) throw new Error('image upload failed'); body=p.body.replace('@@IMAGE@@',tok); }
-ed.setContent(body); document.querySelector('[placeholder="제목을 입력하세요"]').focus();
-({cat:btn.innerText.trim().split('\n')[0], title:p.title, tags:p.tags.join(','), image:p.image})
-```
-3. 제목을 키보드로 입력(스크립트 결과의 title 그대로).
-4. `document.querySelector('[placeholder="태그입력"]').focus()` 후 태그를 쉼표로 이어 키보드로 입력하고 Enter(결과의 tags).
-5. 발행 창 열기 + 공개 + 대표이미지 지정 + 확인:
-```js
-const n=N; const sleep=t=>new Promise(s=>setTimeout(s,t)); const R='https://raw.githubusercontent.com/Geehg/letsum/main/tools/tistory/upload/';
-const p=(await (await fetch(R+'posts.json')).json())[n];
-[...document.querySelectorAll('button')].find(b=>b.innerText.trim()==='완료').click(); await sleep(1200);
-document.getElementById('open20').click(); await sleep(400); let thumb=false;
-if(p.image){ const b=await (await fetch(R+p.image)).blob(); const type=p.image.endsWith('.png')?'image/png':(p.image.endsWith('.gif')?'image/gif':'image/jpeg');
-  const dt=new DataTransfer(); dt.items.add(new File([b],p.image,{type})); const inp=document.querySelector('.box_thumb input[type=file]');
-  inp.files=dt.files; inp.dispatchEvent(new Event('change',{bubbles:true}));
-  for(let i=0;i<20&&!thumb;i++){await sleep(500); thumb=!!document.querySelector('.box_thumb .thumb_g');} }
-({title:document.querySelector('[placeholder="제목을 입력하세요"]').value, want:p.title,
-  tags:[...document.querySelectorAll('*')].filter(e=>e.children.length===0&&/^#./.test(e.textContent)).length,
-  cat:document.querySelector('#category-btn').innerText.split('\n')[0], open:document.getElementById('open20').checked, thumb,
-  pub:!![...document.querySelectorAll('button')].find(b=>b.innerText.trim()==='공개 발행')})
-```
-   title==want, cat=='로고_Logo', open, (이미지가 있으면) thumb, pub 가 모두 맞을 때만 다음으로.
-6. 발행: `setTimeout(()=>[...document.querySelectorAll('button')].find(b=>b.innerText.trim()==='공개 발행').click(),50)` → 6초 기다림 → 바로 다음 글.
+- tools/run.sh start codex-tistory 로 작업을 잠근다. 같은 프로세스에서는 한 번만 잠근다. 잠금이 이미 있으면 그 소유자를 확인하고 임의 해제하지 않는다. 네트워크 문제나 권한 요청으로 작업을 중단한 경우 원인과 진행 수를 남긴다.
+- python3 -IB tools/tistory/prepare_chrome.py --count 40 --dest /private/tmp/새로운작업폴더 를 실행한다. --exclude 에 제외할 로고 ID를 쉼표로 구분해 전달할 수 있다. 이전 글과 이번 후보 간 기관 중복, 이미지 출처, 본문과 링크의 일치 여부를 검토한다. 자료가 부족하거나 잘못된 글은 보류하고 다음 후보를 쓴다. 후보가 소진돼도 미게시 기관이 전부 완료됐다고 표시하지 않는다.
+- 임시 폴더의 posts.json과 이미지 파일만 사용한다. 필요하면 해당 폴더만 python3 -m http.server 8765 --bind 127.0.0.1 --directory /private/tmp/새로운작업폴더 로 잠시 열어 Chrome에서 JSON 문서를 읽는다. 끝나면 직접 시작한 서버를 종료한다. 브라우저 자동화는 제공된 Chrome 화면 도구만 쓴다. 쿠키와 토큰을 추출하거나 발행 API를 직접 호출하지 않는다.
 
-## 3. 마무리
-- 카테고리 목록(`/category/로고_Logo?page=1..`)에서 오늘 제목이 모두 있는지, 중복이 없는지 확인.
-- 실제로 올라간 글의 id만: `python3 -I tools/tistory/build_drafts.py --mark-posted id1,id2,...`
-- `tools/run.sh finish "티스토리 로고 글 게시 기록 $(date +%F) (N건)"` (Co-Authored-By 줄 포함)
-- 보고: 올린 건수·제목, 실패/건너뛴 것과 이유, 남은 기관 수.
+## 게시와 검증
+
+1. https://leicax.tistory.com/manage/newpost 에서 로고_Logo를 선택하고 실제 기관명과 제목을 확인한다. 대표 이미지를 본문에 사진으로 첨부한다. 본문에는 해당 이미지와 기관별 안내, 출처, 이용 주의사항과 링크가 있어야 한다. HTML 붙여넣기 또는 편집기의 HTML 모드를 사용하며 @@IMAGE@@ 기호나 작성용 주석, 깨진 서식이 남지 않게 확인한다. 로고 원본 파일은 첨부하지 않는다. 태그는 각 글의 tags를 쓴다.
+2. 완료 창에서 공개, 카테고리, 제목, 대표 이미지를 확인한 후 한 번만 공개 발행한다. 글을 올릴 때마다 글 관리에서 공개 결과와 새 글 주소를 확인하고 기록한다. 게시 여부가 모호하면 재발행하지 않는다. 로그인·CAPTCHA가 필요하면 해결하거나 우회하지 않는다. 해당 탭을 보존하고 사용자에게 직접 인증을 요청한다. 일일 한도, 권한 오류나 화면 변경 시 중지하고 이미 공개된 글만 기록한다.
+3. 확인한 내용을 id, title, url, date 필드의 JSON 배열로 임시 파일에 적는다. date는 실제 한국 시간 발행일 YYYY-MM-DD이다. python3 -IB tools/tistory/record_chrome.py /private/tmp/확인목록.json 으로 검증하고 --write 로 적용한다. 같은 기록은 다시 추가되지 않는다. tools/tistory/upload, out과 기존 게시물은 수정하지 않는다.
+4. 중단 시에도 가능한 범위에서 공개 결과를 대조하고 변경 내역을 확인한다. 자신의 변경만 있을 때 tools/run.sh finish "티스토리 로고 글 공개 기록 날짜와 건수" 로 검증·커밋·푸시하고 잠금을 해제한다. 실패나 대기 중 장기 잠금을 방치하지 않는다. 관련 없는 변경은 보존한다. 인증 대기 탭 외에 작업 중 직접 만든 탭과 로컬 서버를 정리한다.
+5. 한국어로 오늘 공개 누계와 이번에 확인한 글, 남은 수, 보류·중단 원인 및 기록 동기화 결과를 보고한다.

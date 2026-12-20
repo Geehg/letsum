@@ -1,5 +1,5 @@
 {
- "note": "티스토리 게시 기록(build_drafts.py --mark-posted가 추가). id = 로고 모음 기록 id.",
+ "note": "티스토리 공개 글 기록. id는 렛섬 로고 기록 ID. Chrome 글 관리에서 공개를 확인한 뒤 record_chrome.py로 추가한다.",
  "posted": [
   {
    "id": "google-brand",
