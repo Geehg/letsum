@@ -1,5 +1,6 @@
 """Chrome 게시용 로컬 묶음 생성. 기존 게시 기록과 upload, out은 변경하지 않는다."""
 import argparse
+import base64
 import html
 import json
 import re
@@ -113,6 +114,8 @@ def make_item(b, group, ctx, dest, index):
     body = re.sub(r"<!--.*?-->\s*", "", body, flags=re.S)
     body = re.sub(r"<p>\[대표 이미지: [^\]]*\]</p>", "<p>@@IMAGE@@</p>", body)
     body = body.replace("공식 CI 안내 페이지", "공식 누리집").replace(">RGB </td>", "></td>")
+    # 티스토리의 기본 편집기는 붙여넣은 th 텍스트를 표 밖으로 이동시킨다.
+    body = re.sub(r"<th[^>]*>(.*?)</th>", r"<td><strong>\1</strong></td>", body)
     body = re.sub(r'<span style="[^"]*background:"></span>', "", body)
     if body.count("<p>@@IMAGE@@</p>") != 1 or UNSAFE.search(unquote(html.unescape(body)).replace("\n", "")):
         return
@@ -151,6 +154,17 @@ def main():
                 if len(posts) >= args.count:
                     break
     (dest / "posts.json").write_text(json.dumps(posts, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    cards = ['<meta charset="utf-8"><title>로고 원본 검토</title>',
+             '<style>body{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}'
+             'figure{text-align:center;margin:12px}img{width:100%;height:85px;object-fit:contain}</style>']
+    for p in posts:
+        image = dest / p["image"]
+        kind = {".jpg": "jpeg", ".jpeg": "jpeg", ".png": "png", ".gif": "gif"}[image.suffix]
+        data = base64.b64encode(image.read_bytes()).decode("ascii")
+        org = html.escape(p["org"])
+        cards.append(f'<figure><img src="data:image/{kind};base64,{data}" alt="{org}">'
+                     f'<figcaption>{org}</figcaption></figure>')
+    (dest / "logos.html").write_text("\n".join(cards), encoding="utf-8")
     print(f"{len(posts)}건 준비 완료 → {dest}")
 
 
