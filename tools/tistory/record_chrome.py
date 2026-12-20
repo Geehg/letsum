@@ -23,7 +23,9 @@ def reconcile(data, rows, catalog):
             raise ValueError(f'발행일 확인 필요 {day}')
         rec = catalog[rid]
         org = rec['organization_name']
-        if not re.match(re.escape(org) + r'(?:\([^()]+\))? (?:CI|BI|HI|MI|UI|SI) 로고 소개', title):
+        # 운영자가 직접 올린 글에는 약어가 없거나 교표·심볼마크가 함께 표기되기도 한다.
+        suffix = r'(?:\([^()]+\))? (?:(?:CI|BI|HI|MI|UI|SI|교표·UI) |심볼마크·)?로고 소개(?= |$)'
+        if not re.match(re.escape(org) + suffix, title):
             raise ValueError(f'기관과 제목 확인 필요 {org} {title}')
         link = urlsplit(href)
         if link.scheme != 'https' or link.netloc != 'leicax.tistory.com' or not re.fullmatch(r'/entry/[^/]+|/\d+',link.path) or link.query or link.fragment:
