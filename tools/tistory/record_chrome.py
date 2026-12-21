@@ -24,7 +24,11 @@ def reconcile(data, rows, catalog):
         rec = catalog[rid]
         org = rec['organization_name']
         # 운영자가 직접 올린 글에는 약어가 없거나 교표·심볼마크가 함께 표기되기도 한다.
-        suffix = r'(?:\([^()]+\))? (?:(?:CI|BI|HI|MI|UI|SI|교표·UI) |심볼마크·)?로고 소개(?= |$)'
+        suffix = (
+            r'(?:\([^()]+\))? (?:'
+            r'(?:(?:CI|BI|HI|MI|UI|SI|교표·UI|심볼·UI|심볼마크·UI) )?로고'
+            r'|(?:UI )?심볼마크·로고|UI 심볼마크) 소개(?= |$)'
+        )
         if not re.match(re.escape(org) + suffix, title):
             raise ValueError(f'기관과 제목 확인 필요 {org} {title}')
         link = urlsplit(href)
