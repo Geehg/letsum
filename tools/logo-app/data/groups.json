@@ -1189,6 +1189,9 @@
   "kr-dobong-city-brand": "local/district",
   "kr-daejeon-is-u": "local/metro",
   "oss-gnome": "global/nonprofit",
-  "oss-drupal": "global/nonprofit"
+  "oss-drupal": "global/nonprofit",
+  "oss-postgresql-slonik": "global/nonprofit",
+  "oss-openstreetmap": "global/nonprofit",
+  "kr-ulsan-rising-city": "local/metro"
  }
 }

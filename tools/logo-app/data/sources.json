@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "sources": [
     {
       "id": "gok-symbol",
@@ -11880,6 +11880,61 @@
       "scope": "page",
       "observation": "자동 사용 허가 요건과 별도 허가 절차를 안내합니다.",
       "note": "파란 물방울 안쪽에 굽은 선을 두어 대문자 D가 보입니다. 프로젝트 이름을 나타내는 글자형, 소프트웨어를 나타내는 물방울과 조합형, 커뮤니티를 나타내는 얼굴 그림은 용도가 서로 다릅니다."
+    },
+    {
+      "id": "oss-postgresql-slonik-src0",
+      "title": "PostgreSQL 로고 원본과 변형",
+      "url": "https://wiki.postgresql.org/wiki/Logo",
+      "publisher": "PostgreSQL Global Development Group",
+      "language": "en",
+      "checked_at": "2026-12-22",
+      "scope": "page",
+      "observation": "코끼리 로고의 명칭과 색상별 공식 형식을 소개합니다.",
+      "note": "슬로닉이라는 이름의 코끼리 얼굴을 선으로 그렸습니다. 프로젝트 공식 위키에서 세 가지 색을 쓴 기본형과 단색형을 비교할 수 있습니다."
+    },
+    {
+      "id": "oss-postgresql-slonik-src1",
+      "title": "PostgreSQL 상표 정책",
+      "url": "https://www.postgresql.org/about/policies/trademarks/",
+      "publisher": "PostgreSQL Community Association of Canada",
+      "language": "en",
+      "checked_at": "2026-12-22",
+      "scope": "page",
+      "observation": "공정한 사용의 예와 사전 승인 대상, 표시 방법을 명시합니다.",
+      "note": "PostgreSQL 상표 정책에 명시된 정보 제공과 행사 등 허용 범위를 먼저 확인하세요. 정책에 없는 사용과 도안 변경은 사전 승인이 필요합니다. 다른 상표와 결합하거나 공식 후원으로 오인시키지 마세요."
+    },
+    {
+      "id": "oss-openstreetmap-src0",
+      "title": "OpenStreetMap 공식 로고",
+      "url": "https://wiki.openstreetmap.org/wiki/Logos",
+      "publisher": "OpenStreetMap contributors",
+      "language": "en",
+      "checked_at": "2026-12-22",
+      "scope": "page",
+      "observation": "공식 로고와 이전 판, 파생 프로젝트 로고를 구분합니다.",
+      "note": "공식 위키에서 현재 로고의 SVG와 PNG를 제공합니다. 2011년 4월 이전에 쓰던 구형 로고도 별도로 구분해 두었습니다."
+    },
+    {
+      "id": "oss-openstreetmap-src1",
+      "title": "OpenStreetMap 재단 상표 정책",
+      "url": "https://osmfoundation.org/wiki/Trademark_Policy",
+      "publisher": "OpenStreetMap Foundation",
+      "language": "en",
+      "checked_at": "2026-12-22",
+      "scope": "page",
+      "observation": "허용하는 용도와 별도 허가가 필요한 특별 용도를 구분합니다.",
+      "note": "뉴스와 논평 등 정책에서 허용한 용도는 조건에 맞게 사용할 수 있습니다. 로고 변형은 지정된 도구나 지역 공동체 등으로 제한됩니다. 상품 판매 등 허용 범위를 벗어난 사용은 재단의 허락이 필요합니다. 공식 제휴로 오해될 표현은 피하세요."
+    },
+    {
+      "id": "kr-ulsan-rising-city-src0",
+      "title": "울산광역시 브랜드슬로건과 사용규정",
+      "url": "https://www.ulsan.go.kr/u/rep/contents.ulsan?mId=001005005002000000",
+      "publisher": "울산광역시",
+      "language": "ko",
+      "checked_at": "2026-12-22",
+      "scope": "page",
+      "observation": "기본형과 가로형 파일, 사용 규정과 공공누리 제4유형 조건을 확인할 수 있습니다.",
+      "note": "공공누리 제4유형입니다. 울산광역시와 출처를 표시하고 비상업적 목적으로만 원형 그대로 사용하세요. 글꼴·굵기·비율·자간을 바꿀 수 없습니다. 상하형은 가로 10mm 초과, 좌우형은 가로 25mm 초과로 사용하세요. 상업 이용은 별도 허락이 필요합니다."
     }
   ]
 }

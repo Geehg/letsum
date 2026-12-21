@@ -2716,6 +2716,33 @@
    ],
    "source_url": "https://classic.drupal.org/about/media-kit/logo-wordmark-guidelines",
    "checked_at": "2026-12-21"
+  },
+  "oss-postgresql-slonik": {
+   "lead": "데이터베이스 PostgreSQL을 나타내는 코끼리 로고입니다.",
+   "body": [
+    "슬로닉이라는 이름의 코끼리 얼굴을 선으로 그렸습니다. 프로젝트 공식 위키에서 세 가지 색을 쓴 기본형과 단색형을 비교할 수 있습니다.",
+    "PostgreSQL 상표 정책에 명시된 정보 제공과 행사 등 허용 범위를 먼저 확인하세요. 정책에 없는 사용과 도안 변경은 사전 승인이 필요합니다. 다른 상표와 결합하거나 공식 후원으로 오인시키지 마세요."
+   ],
+   "source_url": "https://wiki.postgresql.org/wiki/Logo",
+   "checked_at": "2026-12-22"
+  },
+  "oss-openstreetmap": {
+   "lead": "접힌 지도와 돋보기로 표현한 오픈스트리트맵의 상징입니다.",
+   "body": [
+    "공식 위키에서 현재 로고의 SVG와 PNG를 제공합니다. 2011년 4월 이전에 쓰던 구형 로고도 별도로 구분해 두었습니다.",
+    "뉴스와 논평 등 정책에서 허용한 용도는 조건에 맞게 사용할 수 있습니다. 로고 변형은 지정된 도구나 지역 공동체 등으로 제한됩니다. 상품 판매 등 허용 범위를 벗어난 사용은 재단의 허락이 필요합니다. 공식 제휴로 오해될 표현은 피하세요."
+   ],
+   "source_url": "https://wiki.openstreetmap.org/wiki/Logos",
+   "checked_at": "2026-12-22"
+  },
+  "kr-ulsan-rising-city": {
+   "lead": "이니셜 U와 THE RISING CITY를 결합한 울산의 브랜드 슬로건입니다.",
+   "body": [
+    "기둥을 잇는 곡선은 시민의 미소를 나타냅니다. 공식 페이지에서 상하형과 좌우형의 최소 공간과 지정 색상을 확인할 수 있습니다.",
+    "공공누리 제4유형입니다. 울산광역시와 출처를 표시하고 비상업적 목적으로만 원형 그대로 사용하세요. 글꼴·굵기·비율·자간을 바꿀 수 없습니다. 상하형은 가로 10mm 초과, 좌우형은 가로 25mm 초과로 사용하세요. 상업 이용은 별도 허락이 필요합니다."
+   ],
+   "source_url": "https://www.ulsan.go.kr/u/rep/contents.ulsan?mId=001005005002000000",
+   "checked_at": "2026-12-22"
   }
  }
 }

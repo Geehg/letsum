@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "version": "0.1.0",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "scope_note": "공식 페이지 본문을 확인한 초기 안내 데이터입니다. source-reviewed는 출처 검토 상태이며 최신 로고·이용허락·실제 파일 다운로드 검증을 뜻하지 않습니다. 제3자 로고 이미지는 포함하지 않았고 모든 파일 메타데이터 및 직접 다운로드 URL은 미검증으로 null입니다.",
   "records": [
     {
@@ -46848,6 +46848,146 @@
       "review": {
         "status": "source-reviewed",
         "checked_at": "2026-12-21",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-postgresql-slonik",
+      "organization_id": "postgresql-community-association",
+      "organization_name": "PostgreSQL Community Association of Canada",
+      "name": "포스트그레SQL 로고",
+      "name_en": "PostgreSQL Elephant Logo",
+      "aliases": [
+        "Postgres",
+        "PostgreSQL",
+        "슬로닉",
+        "Slonik",
+        "포스트그레스큐엘",
+        "포스트그레스"
+      ],
+      "category": "nonprofit",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "슬로닉이라는 이름의 코끼리 얼굴을 선으로 그렸습니다. 프로젝트 공식 위키에서 세 가지 색을 쓴 기본형과 단색형을 비교할 수 있습니다.",
+      "source_ids": [
+        "oss-postgresql-slonik-src0",
+        "oss-postgresql-slonik-src1"
+      ],
+      "source_url": "https://wiki.postgresql.org/wiki/Logo",
+      "guideline_url": "https://www.postgresql.org/about/policies/trademarks/",
+      "assets": [],
+      "usage": {
+        "summary": "PostgreSQL 상표 정책에 명시된 정보 제공과 행사 등 허용 범위를 먼저 확인하세요. 정책에 없는 사용과 도안 변경은 사전 승인이 필요합니다. 다른 상표와 결합하거나 공식 후원으로 오인시키지 마세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.postgresql.org/about/policies/trademarks/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-22",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-openstreetmap",
+      "organization_id": "openstreetmap-foundation",
+      "organization_name": "OpenStreetMap Foundation",
+      "name": "오픈스트리트맵 로고",
+      "name_en": "OpenStreetMap Logo",
+      "aliases": [
+        "OpenStreetMap",
+        "오픈 스트리트 맵",
+        "OSM 로고",
+        "OSM Logo"
+      ],
+      "category": "nonprofit",
+      "kind": "product",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "공식 위키에서 현재 로고의 SVG와 PNG를 제공합니다. 2011년 4월 이전에 쓰던 구형 로고도 별도로 구분해 두었습니다.",
+      "source_ids": [
+        "oss-openstreetmap-src0",
+        "oss-openstreetmap-src1"
+      ],
+      "source_url": "https://wiki.openstreetmap.org/wiki/Logos",
+      "guideline_url": "https://osmfoundation.org/wiki/Trademark_Policy",
+      "assets": [],
+      "usage": {
+        "summary": "뉴스와 논평 등 정책에서 허용한 용도는 조건에 맞게 사용할 수 있습니다. 로고 변형은 지정된 도구나 지역 공동체 등으로 제한됩니다. 상품 판매 등 허용 범위를 벗어난 사용은 재단의 허락이 필요합니다. 공식 제휴로 오해될 표현은 피하세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://osmfoundation.org/wiki/Trademark_Policy"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-22",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "kr-ulsan-rising-city",
+      "organization_id": "kr-q41278",
+      "organization_name": "울산광역시",
+      "name": "울산 브랜드 슬로건",
+      "name_en": "Ulsan The Rising City",
+      "aliases": [
+        "더 라이징 시티",
+        "울산 도시브랜드",
+        "울산 브랜드슬로건",
+        "THE RISING CITY"
+      ],
+      "category": "local-government",
+      "kind": "city-brand",
+      "sectors": [
+        "administration",
+        "culture-arts"
+      ],
+      "country": "KR",
+      "region": "울산광역시",
+      "summary": "기둥을 잇는 곡선은 시민의 미소를 나타냅니다. 공식 페이지에서 상하형과 좌우형의 최소 공간과 지정 색상을 확인할 수 있습니다.",
+      "source_ids": [
+        "kr-ulsan-rising-city-src0"
+      ],
+      "source_url": "https://www.ulsan.go.kr/u/rep/contents.ulsan?mId=001005005002000000",
+      "guideline_url": "https://www.ulsan.go.kr/u/rep/contents.ulsan?mId=001005005002000000",
+      "assets": [],
+      "usage": {
+        "summary": "공공누리 제4유형입니다. 울산광역시와 출처를 표시하고 비상업적 목적으로만 원형 그대로 사용하세요. 글꼴·굵기·비율·자간을 바꿀 수 없습니다. 상하형은 가로 10mm 초과, 좌우형은 가로 25mm 초과로 사용하세요. 상업 이용은 별도 허락이 필요합니다.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.ulsan.go.kr/u/rep/contents.ulsan?mId=001005005002000000"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-22",
         "source_scope": "page"
       },
       "related_fonts": []

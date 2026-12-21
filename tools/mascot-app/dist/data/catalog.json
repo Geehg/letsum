@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "version": "0.1.0",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "scope_note": "기관·기업·행사의 공식 캐릭터·마스코트 안내를 모은 자료입니다. 이미지는 식별용 미리보기이며 이용 조건은 공식 출처 원문을 따릅니다.",
   "records": [
     {
@@ -24913,6 +24913,376 @@
       "review": {
         "status": "source-reviewed",
         "checked_at": "2026-12-21",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-sanrio-wishmemell",
+      "kind": "mascot",
+      "organization_id": "mc-sanrio",
+      "organization_name": "산리오",
+      "name": "위시미멜",
+      "name_en": "Wish Me Mell",
+      "aliases": [
+        "ウィッシュミーメル",
+        "위시 미 멜",
+        "산리오 위시미멜",
+        "メル"
+      ],
+      "category": "business",
+      "sectors": [
+        "culture-arts"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "2010년에 데뷔한 무지갯빛 꼬리를 가진 프랑스 출신 토끼입니다. 소중한 편지를 배달해 준 루츠를 동경해 메르시 힐즈에서 우편 배달을 돕습니다.",
+      "source_ids": [
+        "mc-sanrio-wishmemell-src",
+        "mc-sanrio-wishmemell-rules"
+      ],
+      "source_url": "https://www.sanrio.co.jp/characters/wishmemell/",
+      "guideline_url": "https://www.sanrio.co.jp/legal_notices/",
+      "assets": [],
+      "usage": {
+        "summary": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.sanrio.co.jp/legal_notices/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-22",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-sanrio-mysweetpiano",
+      "kind": "mascot",
+      "organization_id": "mc-sanrio",
+      "organization_name": "산리오",
+      "name": "마이스위트피아노",
+      "name_en": "My Sweet Piano",
+      "aliases": [
+        "マイスウィートピアノ",
+        "마이 스위트 피아노",
+        "피아노짱",
+        "산리오 피아노"
+      ],
+      "category": "business",
+      "sectors": [
+        "culture-arts"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "1980년에 데뷔한 연분홍 털이 복슬복슬한 양입니다. 머랭 쿠키를 좋아하고 친구 마이멜로디와 들판에서 꽃을 따며 이야기하기를 즐깁니다.",
+      "source_ids": [
+        "mc-sanrio-mysweetpiano-src",
+        "mc-sanrio-mysweetpiano-rules"
+      ],
+      "source_url": "https://www.sanrio.co.jp/characters/mysweetpiano/",
+      "guideline_url": "https://www.sanrio.co.jp/legal_notices/",
+      "assets": [],
+      "usage": {
+        "summary": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.sanrio.co.jp/legal_notices/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-22",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-sanrio-kikilala",
+      "kind": "mascot",
+      "organization_id": "mc-sanrio",
+      "organization_name": "산리오",
+      "name": "리틀트윈스타",
+      "name_en": "Little Twin Stars",
+      "aliases": [
+        "リトルツインスターズ",
+        "리틀 트윈 스타즈",
+        "키키와 라라",
+        "키키라라",
+        "Kiki and Lala",
+        "キキ＆ララ"
+      ],
+      "category": "business",
+      "sectors": [
+        "culture-arts"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "1975년에 데뷔한 쌍둥이 별 키키와 라라입니다. 호기심 많은 동생 키키와 겁이 많은 누나 라라는 멋지게 빛나는 별이 되기 위해 먼 별나라에서 왔습니다.",
+      "source_ids": [
+        "mc-sanrio-kikilala-src",
+        "mc-sanrio-kikilala-rules"
+      ],
+      "source_url": "https://www.sanrio.co.jp/characters/kikilala/",
+      "guideline_url": "https://www.sanrio.co.jp/legal_notices/",
+      "assets": [],
+      "usage": {
+        "summary": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.sanrio.co.jp/legal_notices/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-22",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-sanrio-hanamaruobake",
+      "kind": "mascot",
+      "organization_id": "mc-sanrio",
+      "organization_name": "산리오",
+      "name": "하나마루오바케",
+      "name_en": "Hanamaruobake",
+      "aliases": [
+        "はなまるおばけ",
+        "하나마루 오바케",
+        "산리오 마루마루",
+        "まるまる"
+      ],
+      "category": "business",
+      "sectors": [
+        "culture-arts"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "2023년에 데뷔한 신비한 유령입니다. 하루 동안 애쓴 사람 곁에 살며시 나타나 꽃 모양 동그라미를 그려 주며 칭찬합니다.",
+      "source_ids": [
+        "mc-sanrio-hanamaruobake-src",
+        "mc-sanrio-hanamaruobake-rules"
+      ],
+      "source_url": "https://www.sanrio.co.jp/characters/hanamaruobake/",
+      "guideline_url": "https://www.sanrio.co.jp/legal_notices/",
+      "assets": [],
+      "usage": {
+        "summary": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.sanrio.co.jp/legal_notices/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-22",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-sanrio-cogimyun",
+      "kind": "mascot",
+      "organization_id": "mc-sanrio",
+      "organization_name": "산리오",
+      "name": "코기뮹",
+      "name_en": "Cogimyun",
+      "aliases": [
+        "こぎみゅん",
+        "산리오 코기뮹",
+        "코기뮨"
+      ],
+      "category": "business",
+      "sectors": [
+        "culture-arts"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "2015년에 데뷔한 밀가루 요정입니다. 주먹밥이 어떻게 생겼는지도 모르면서 주먹밥이 되기를 꿈꾸고, 사소한 일에도 가루처럼 흩어집니다.",
+      "source_ids": [
+        "mc-sanrio-cogimyun-src",
+        "mc-sanrio-cogimyun-rules"
+      ],
+      "source_url": "https://www.sanrio.co.jp/characters/cogimyun/",
+      "guideline_url": "https://www.sanrio.co.jp/legal_notices/",
+      "assets": [],
+      "usage": {
+        "summary": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.sanrio.co.jp/legal_notices/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-22",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-sanrio-marumofubiyori",
+      "kind": "mascot",
+      "organization_id": "mc-sanrio",
+      "organization_name": "산리오",
+      "name": "마루모후비요리",
+      "name_en": "Marumofubiyori",
+      "aliases": [
+        "まるもふびより",
+        "마루모후 비요리",
+        "산리오 모프",
+        "모프",
+        "モップ"
+      ],
+      "category": "business",
+      "sectors": [
+        "culture-arts"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "2017년에 데뷔한 흰곰 모프의 이야기입니다. 좋아하는 담요를 끌고 다니는 모습이 걸레로 바닥을 닦는 것 같아 모프라는 이름이 붙었습니다.",
+      "source_ids": [
+        "mc-sanrio-marumofubiyori-src",
+        "mc-sanrio-marumofubiyori-rules"
+      ],
+      "source_url": "https://www.sanrio.co.jp/characters/marumofubiyori/",
+      "guideline_url": "https://www.sanrio.co.jp/legal_notices/",
+      "assets": [],
+      "usage": {
+        "summary": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.sanrio.co.jp/legal_notices/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-22",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-sanrio-tabo",
+      "kind": "mascot",
+      "organization_id": "mc-sanrio",
+      "organization_name": "산리오",
+      "name": "모두의 타아보",
+      "name_en": "Minna no Tābō",
+      "aliases": [
+        "みんなのたあ坊",
+        "민나노타아보",
+        "타아보",
+        "Minna no Tabo",
+        "산리오 타보"
+      ],
+      "category": "business",
+      "sectors": [
+        "culture-arts"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "1984년에 데뷔한 솔직하고 쾌활한 소년입니다. 실수할 때도 있지만 무엇이든 열심히 하며 친구가 많고 남동생 마군을 무척 좋아합니다.",
+      "source_ids": [
+        "mc-sanrio-tabo-src",
+        "mc-sanrio-tabo-rules"
+      ],
+      "source_url": "https://www.sanrio.co.jp/characters/tabo/",
+      "guideline_url": "https://www.sanrio.co.jp/legal_notices/",
+      "assets": [],
+      "usage": {
+        "summary": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.sanrio.co.jp/legal_notices/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-22",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "mc-sanrio-chococat",
+      "kind": "mascot",
+      "organization_id": "mc-sanrio",
+      "organization_name": "산리오",
+      "name": "초코캣",
+      "name_en": "Chococat",
+      "aliases": [
+        "チョコキャット",
+        "초코 캣",
+        "산리오 초코캣"
+      ],
+      "category": "business",
+      "sectors": [
+        "culture-arts"
+      ],
+      "country": "JP",
+      "region": null,
+      "summary": "1996년에 데뷔한 호기심 많은 검은 고양이입니다. 조금 덜렁대지만 안테나처럼 생긴 수염으로 여러 소식을 재빨리 알아챕니다.",
+      "source_ids": [
+        "mc-sanrio-chococat-src",
+        "mc-sanrio-chococat-rules"
+      ],
+      "source_url": "https://www.sanrio.co.jp/characters/chococat/",
+      "guideline_url": "https://www.sanrio.co.jp/legal_notices/",
+      "assets": [],
+      "usage": {
+        "summary": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+        "approval": "required",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.sanrio.co.jp/legal_notices/"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-22",
         "source_scope": "page"
       },
       "related_fonts": []

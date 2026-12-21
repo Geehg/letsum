@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-20T23:17:50.207Z",
+  "built_at": "2026-12-21T23:23:43.814Z",
   "catalog_version": "0.1.0",
-  "catalog_sha256": "cb329435e412006a70ee509ecac4582a140512dac89b3d97ec51cb563dcd4894",
+  "catalog_sha256": "6dbaaaa8e2dd87acafc41cc164528160abc7670c724aaa1d66dfdf0d696ecf08",
   "canonical_base_url": "https://letsum.app/mascots/",
   "html_pages": [
     {
@@ -609,12 +609,20 @@
       "route": "/brand/mc-lisp-alien"
     },
     {
+      "file": "brands/mc-sanrio-kikilala/index.html",
+      "route": "/brand/mc-sanrio-kikilala"
+    },
+    {
       "file": "brands/mc-peach-rinky/index.html",
       "route": "/brand/mc-peach-rinky"
     },
     {
       "file": "brands/mc-cncf-linky/index.html",
       "route": "/brand/mc-cncf-linky"
+    },
+    {
+      "file": "brands/mc-sanrio-marumofubiyori/index.html",
+      "route": "/brand/mc-sanrio-marumofubiyori"
     },
     {
       "file": "brands/mc-saemaul-maru-saeromi/index.html",
@@ -631,6 +639,10 @@
     {
       "file": "brands/mc-sanrio-mymelody/index.html",
       "route": "/brand/mc-sanrio-mymelody"
+    },
+    {
+      "file": "brands/mc-sanrio-mysweetpiano/index.html",
+      "route": "/brand/mc-sanrio-mysweetpiano"
     },
     {
       "file": "brands/mc-q50326/index.html",
@@ -671,6 +683,10 @@
     {
       "file": "brands/mw-c7c2056c05/index.html",
       "route": "/brand/mw-c7c2056c05"
+    },
+    {
+      "file": "brands/mc-sanrio-tabo/index.html",
+      "route": "/brand/mc-sanrio-tabo"
     },
     {
       "file": "brands/mw-37b4ca8f2a/index.html",
@@ -1321,6 +1337,10 @@
       "route": "/brand/mm-woori-wibee"
     },
     {
+      "file": "brands/mc-sanrio-wishmemell/index.html",
+      "route": "/brand/mc-sanrio-wishmemell"
+    },
+    {
       "file": "brands/mc-wikipe-tan/index.html",
       "route": "/brand/mc-wikipe-tan"
     },
@@ -1561,6 +1581,10 @@
       "route": "/brand/mc-jp-yamaguchi-choruru"
     },
     {
+      "file": "brands/mc-sanrio-chococat/index.html",
+      "route": "/brand/mc-sanrio-chococat"
+    },
+    {
       "file": "brands/mc-q5115985/index.html",
       "route": "/brand/mc-q5115985"
     },
@@ -1651,6 +1675,10 @@
     {
       "file": "brands/mw-93a6fce45f/index.html",
       "route": "/brand/mw-93a6fce45f"
+    },
+    {
+      "file": "brands/mc-sanrio-cogimyun/index.html",
+      "route": "/brand/mc-sanrio-cogimyun"
     },
     {
       "file": "brands/mc-q6431749/index.html",
@@ -1875,6 +1903,10 @@
     {
       "file": "brands/mw-918aaaba48/index.html",
       "route": "/brand/mw-918aaaba48"
+    },
+    {
+      "file": "brands/mc-sanrio-hanamaruobake/index.html",
+      "route": "/brand/mc-sanrio-hanamaruobake"
     },
     {
       "file": "brands/mc-q42159/index.html",
@@ -2297,7 +2329,7 @@
       "route": "/brand/mw-689b1c2153"
     }
   ],
-  "public_records": 571,
+  "public_records": 579,
   "warnings": [
     "record mc-q104099625: needs review; research metadata does not authorize publication",
     "record mc-q11232850: needs review; research metadata does not authorize publication",
