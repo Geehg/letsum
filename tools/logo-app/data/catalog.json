@@ -5827,15 +5827,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "나무와 십자가, 아홉 가지 열매",
       "source_ids": [
         "kr-q5562681-src"
       ],
-      "source_url": "http://www.gimcheon.ac.kr/new_web/language/english/main/main.php",
-      "guideline_url": null,
+      "source_url": "https://vnm.gimcheon.ac.kr/site/english/html/sub1/0104.html",
+      "guideline_url": "https://vnm.gimcheon.ac.kr/site/english/html/sub1/0104.html",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 김천대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -5847,8 +5847,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -7399,12 +7399,13 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "방패와 원 안의 한글·영문 이니셜",
       "source_ids": [
+        "kr-q482651-symbol",
         "kr-q482651-src"
       ],
-      "source_url": "https://www.pcu.ac.kr/kor/contents/83",
-      "guideline_url": "https://www.pcu.ac.kr/kor/contents/83",
+      "source_url": "https://www.pcu.ac.kr/kor/contents/82",
+      "guideline_url": "https://www.pcu.ac.kr/kor/contents/82",
       "assets": [
         {
           "id": "kr-q482651-asset-1",
@@ -7425,7 +7426,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 배재대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -7437,8 +7438,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -7519,12 +7520,13 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "성지 가지와 물결 위의 상아탑",
       "source_ids": [
+        "kr-q5053266-symbol",
         "kr-q5053266-src"
       ],
-      "source_url": "https://www.cup.ac.kr/entrance/home/front/symbols/mark.do",
-      "guideline_url": "https://www.cup.ac.kr/entrance/home/front/symbols/mark.do",
+      "source_url": "https://www.cup.ac.kr/entrance/home/front/conts/107004005000000.do",
+      "guideline_url": "https://www.cup.ac.kr/entrance/home/front/conts/107004005000000.do",
       "assets": [
         {
           "id": "kr-q5053266-asset-1",
@@ -7543,7 +7545,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 부산가톨릭대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -7555,8 +7557,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -9191,15 +9193,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "손을 맞잡은 S와 H",
       "source_ids": [
         "kr-q16097602-src"
       ],
-      "source_url": "https://www.shinhan.ac.kr/kr/87/subview.do",
-      "guideline_url": "https://www.shinhan.ac.kr/kr/87/subview.do",
+      "source_url": "https://www.shinhan.ac.kr/kr/88/subview.do",
+      "guideline_url": "https://www.shinhan.ac.kr/kr/88/subview.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 신한대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -9211,8 +9213,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -10665,15 +10667,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "방패와 횃불 속 제주 풍경",
       "source_ids": [
         "kr-q487855-src"
       ],
-      "source_url": "http://www.jejunu.ac.kr/schoolinfo/univinfo/schoolsong/symbol.htm",
-      "guideline_url": "http://www.jejunu.ac.kr/schoolinfo/univinfo/schoolsong/symbol.htm",
+      "source_url": "http://www.jejunu.ac.kr/promotion/designcenter/ui.htm",
+      "guideline_url": "http://www.jejunu.ac.kr/promotion/designcenter/ui.htm",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 제주대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -10685,8 +10687,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -11289,15 +11291,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "세 겹으로 펼친 성경과 1901",
       "source_ids": [
         "kr-q482654-src"
       ],
-      "source_url": "http://www.chongshin.ac.kr/index.do",
-      "guideline_url": null,
+      "source_url": "https://www.csu.ac.kr/main/intro/chongshin-ui.do",
+      "guideline_url": "https://www.csu.ac.kr/main/intro/chongshin-ui.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 총신대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -11309,8 +11311,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -11431,12 +11433,13 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "두 펜촉과 두 겹의 테두리",
       "source_ids": [
+        "kr-q489488-symbol",
         "kr-q489488-src"
       ],
-      "source_url": "https://plus.cnu.ac.kr/html/kr/sub01/sub01_010502.html",
-      "guideline_url": "https://plus.cnu.ac.kr/html/kr/sub01/sub01_010502.html",
+      "source_url": "https://plus.cnu.ac.kr/html/kr/sub01/sub01_010503.html",
+      "guideline_url": "https://plus.cnu.ac.kr/html/kr/sub01/sub01_010503.html",
       "assets": [
         {
           "id": "kr-q489488-asset-1",
@@ -11456,7 +11459,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 충남대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -11468,8 +11471,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -11490,12 +11493,13 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "개신의 이념을 담은 방패",
       "source_ids": [
+        "kr-q491714-symbol",
         "kr-q491714-src"
       ],
-      "source_url": "https://www.cbnu.ac.kr/www/selectWebSymbol.do?key=598&symbol=5",
-      "guideline_url": "https://www.cbnu.ac.kr/www/selectWebSymbol.do?key=598&symbol=5",
+      "source_url": "https://www.cbnu.ac.kr/www/selectWebSymbol.do?key=594&symbol=1",
+      "guideline_url": "https://www.cbnu.ac.kr/www/selectWebSymbol.do?key=594&symbol=1",
       "assets": [
         {
           "id": "kr-q491714-asset-1",
@@ -11515,7 +11519,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 충북대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -11527,8 +11531,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -12087,12 +12091,13 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "교표의 탑과 개교 70주년 엠블럼",
       "source_ids": [
+        "kr-q626053-symbol",
         "kr-q626053-src"
       ],
-      "source_url": "https://www.hannam.ac.kr/kor/about/about_08_3.html",
-      "guideline_url": "https://www.hannam.ac.kr/kor/about/about_08_3.html",
+      "source_url": "https://www.hannam.ac.kr/kor/about/about_08_5.html",
+      "guideline_url": "https://www.hannam.ac.kr/kor/about/about_08_5.html",
       "assets": [
         {
           "id": "kr-q626053-asset-1",
@@ -12111,7 +12116,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한남대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -12123,8 +12128,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -12371,15 +12376,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "두 마리 비둘기와 감람나무 잎",
       "source_ids": [
         "kr-q626067-src"
       ],
-      "source_url": "https://hansei.ac.kr/view.do?no=10248",
-      "guideline_url": "https://hansei.ac.kr/view.do?no=10248",
+      "source_url": "https://hansei.ac.kr/view.do?no=10250",
+      "guideline_url": "https://hansei.ac.kr/view.do?no=10250",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한세대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -12391,8 +12396,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -14246,15 +14251,15 @@
       ],
       "country": "KR",
       "region": "경기도",
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 기초자치단체.",
+      "summary": "나비의 두 날개와 주황색 점선",
       "source_ids": [
         "kr-q42064-src"
       ],
-      "source_url": "https://www.gccity.go.kr/portal/contents.do?mId=0511020000",
-      "guideline_url": "https://www.gccity.go.kr/portal/contents.do?mId=0511020000",
+      "source_url": "https://www.gccity.go.kr:443/portal/contents.do?mId=0511020100",
+      "guideline_url": "https://www.gccity.go.kr:443/portal/contents.do?mId=0511020100",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 과천시 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -14266,8 +14271,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -14929,7 +14934,7 @@
       ],
       "country": "KR",
       "region": "충청남도",
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 기초자치단체.",
+      "summary": "떠오르는 해를 그린 인삼 열매",
       "source_ids": [
         "kr-q50216-src"
       ],
@@ -14954,7 +14959,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 금산군 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -14966,8 +14971,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -15605,7 +15610,7 @@
       ],
       "country": "KR",
       "region": "충청남도",
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 기초자치단체.",
+      "summary": "도시 브랜드의 기본형과 활용형",
       "source_ids": [
         "kr-q42088-src"
       ],
@@ -15630,7 +15635,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 논산시 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -15642,8 +15647,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -17013,15 +17018,15 @@
       ],
       "country": "KR",
       "region": "전남광주통합특별시",
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 기초자치단체.",
+      "summary": "황토 땅의 사각형과 공동체의 원",
       "source_ids": [
         "kr-q50241-src"
       ],
-      "source_url": "http://www.muan.go.kr/www/abountmuan/symbol/brand/city",
-      "guideline_url": "http://www.muan.go.kr/www/abountmuan/symbol/brand/city",
+      "source_url": "https://www.muan.go.kr/www/abountmuan/symbol/emblem",
+      "guideline_url": "https://www.muan.go.kr/www/abountmuan/symbol/emblem",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 무안군 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -17033,8 +17038,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -17318,12 +17323,13 @@
       ],
       "country": "KR",
       "region": "전남광주통합특별시",
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 기초자치단체.",
+      "summary": "녹차 잎과 보성소리를 그린 마름모",
       "source_ids": [
+        "kr-q50243-symbol",
         "kr-q50243-src"
       ],
-      "source_url": "https://www.boseong.go.kr/www/introduce/intro/represent",
-      "guideline_url": "https://www.boseong.go.kr/www/introduce/intro/represent",
+      "source_url": "https://www.boseong.go.kr/www/introduce/intro/represent/symbolic_mark",
+      "guideline_url": "https://www.boseong.go.kr/www/introduce/intro/represent/symbolic_mark",
       "assets": [
         {
           "id": "kr-q50243-asset-1",
@@ -17343,7 +17349,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 보성군 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -17355,8 +17361,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -18165,15 +18171,15 @@
       ],
       "country": "KR",
       "region": "경상남도",
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 기초자치단체.",
+      "summary": "천(川)과 바다를 그린 세 선",
       "source_ids": [
         "kr-q42100-src"
       ],
-      "source_url": "https://www.sacheon.go.kr/intro/01096/03763.web",
-      "guideline_url": "https://www.sacheon.go.kr/intro/01096/03763.web",
+      "source_url": "https://www.sacheon.go.kr/intro/01096/02416.web",
+      "guideline_url": "https://www.sacheon.go.kr/intro/01096/02416.web",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 사천시 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -18185,8 +18191,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -21507,7 +21513,7 @@
       ],
       "country": "KR",
       "region": "울산광역시",
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 시도교육청.",
+      "summary": "울산의 풍경을 담은 원과 선",
       "source_ids": [
         "kr-q16164847-src"
       ],
@@ -21532,7 +21538,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 울산광역시교육청 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -21544,8 +21550,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -22367,12 +22373,13 @@
       ],
       "country": "KR",
       "region": "전북특별자치도",
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 기초자치단체.",
+      "summary": "두 강의 발원지와 지역의 첫물",
       "source_ids": [
+        "kr-q50321-symbol",
         "kr-q50321-src"
       ],
-      "source_url": "https://www.jangsu.go.kr/index.jangsu?menuCd=DOM_000000103002006000",
-      "guideline_url": "https://www.jangsu.go.kr/index.jangsu?menuCd=DOM_000000103002006000",
+      "source_url": "https://www.jangsu.go.kr/index.jangsu?menuCd=DOM_000000103002006009",
+      "guideline_url": "https://www.jangsu.go.kr/index.jangsu?menuCd=DOM_000000103002006009",
       "assets": [
         {
           "id": "kr-q50321-asset-1",
@@ -22391,7 +22398,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 장수군 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -22403,8 +22410,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -22618,15 +22625,15 @@
       ],
       "country": "KR",
       "region": "전남광주통합특별시",
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기초자치단체.",
+      "summary": "도약하는 사람과 빛",
       "source_ids": [
         "kr-q50392-src"
       ],
-      "source_url": "http://www.bukgu.gwangju.kr/",
-      "guideline_url": null,
+      "source_url": "https://bukgu.gwangju.kr/menu.es?mid=a10601020200",
+      "guideline_url": "https://bukgu.gwangju.kr/menu.es?mid=a10601020200",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 전남광주통합특별시 북구 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -22638,8 +22645,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -22720,12 +22727,13 @@
       ],
       "country": "KR",
       "region": "전남광주통합특별시",
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 시도교육청.",
+      "summary": "책 위에서 빛나는 아이",
       "source_ids": [
+        "kr-q12615090-symbol",
         "kr-q12615090-src"
       ],
-      "source_url": "https://www.jge.go.kr/jgemain/cm/cntnts/cntntsView.do?mi=2199&cntntsId=698",
-      "guideline_url": "https://www.jge.go.kr/jgemain/cm/cntnts/cntntsView.do?mi=2199&cntntsId=698",
+      "source_url": "https://www.jge.go.kr/jgemain/cm/cntnts/cntntsView.do?mi=2199&cntntsId=1009",
+      "guideline_url": "https://www.jge.go.kr/jgemain/cm/cntnts/cntntsView.do?mi=2199&cntntsId=1009",
       "assets": [
         {
           "id": "kr-q12615090-asset-1",
@@ -22744,7 +22752,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 전남광주통합특별시교육청 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -22756,8 +22764,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -23632,15 +23640,15 @@
       ],
       "country": "KR",
       "region": "충청남도",
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 기초자치단체.",
+      "summary": "천안의 첫 글자 C와 흥타령",
       "source_ids": [
         "kr-q42146-src"
       ],
-      "source_url": "https://www.cheonan.go.kr/kor/sub04_01_04.do",
-      "guideline_url": "https://www.cheonan.go.kr/kor/sub04_01_04.do",
+      "source_url": "https://www.cheonan.go.kr/kor/sub04_01_05.do",
+      "guideline_url": "https://www.cheonan.go.kr/kor/sub04_01_05.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 천안시 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -23652,8 +23660,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -23969,15 +23977,15 @@
       ],
       "country": "KR",
       "region": "충청남도",
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 광역자치단체.",
+      "summary": "CN 전용색의 인쇄와 화면 표기",
       "source_ids": [
         "kr-q41070-src"
       ],
-      "source_url": "https://www.chungnam.go.kr/cnci.do",
-      "guideline_url": "https://www.chungnam.go.kr/cnci.do",
+      "source_url": "https://www.chungnam.go.kr/cnci/basic_system/basic.do",
+      "guideline_url": "https://www.chungnam.go.kr/cnci/basic_system/basic.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 충청남도 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -23989,8 +23997,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -24280,15 +24288,15 @@
       ],
       "country": "KR",
       "region": "경상남도",
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기초자치단체.",
+      "summary": "갈매기와 태극, 통영의 바다",
       "source_ids": [
         "kr-q42152-src"
       ],
-      "source_url": "http://eng.tongyeong.go.kr/main/default.asp",
-      "guideline_url": null,
+      "source_url": "https://www.tongyeong.go.kr/00001/00054/00056.web",
+      "guideline_url": "https://www.tongyeong.go.kr/00001/00054/00056.web",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 통영시 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -24300,8 +24308,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -24887,7 +24895,7 @@
       ],
       "country": "KR",
       "region": "충청남도",
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 기초자치단체.",
+      "summary": "조양문을 둘러싼 여섯 대륙과 다섯 대양",
       "source_ids": [
         "kr-q50343-src"
       ],
@@ -24895,7 +24903,7 @@
       "guideline_url": "https://hongseong.go.kr/kor/sub04_010701.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 홍성군 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -24907,8 +24915,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -29753,15 +29761,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "기술과 품질을 잇는 T와 Q",
       "source_ids": [
         "kr-q127811913-src"
       ],
-      "source_url": "https://dtaq.re.kr/ko/index.jsp",
-      "guideline_url": null,
+      "source_url": "https://dtaq.re.kr/ko/contents/info3-1.do",
+      "guideline_url": "https://dtaq.re.kr/ko/contents/info3-1.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 국방기술품질원 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -29773,8 +29781,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -29999,15 +30007,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "연구개발의 파장과 떠오르는 구",
       "source_ids": [
         "kr-q18815349-src"
       ],
-      "source_url": "https://www.kaia.re.kr/KAIA/main/index.do",
-      "guideline_url": null,
+      "source_url": "https://www.kaia.re.kr/KAIA/contents/K70203000000.do",
+      "guideline_url": "https://www.kaia.re.kr/KAIA/contents/K70203000000.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 국토교통과학기술진흥원 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -30019,8 +30027,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -30489,15 +30497,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "IPET과 연구 관리의 원칙",
       "source_ids": [
         "kr-q16219823-src"
       ],
-      "source_url": "http://eng.ipet.re.kr/",
-      "guideline_url": null,
+      "source_url": "https://www.ipet.re.kr/Introduce/Introci.asp",
+      "guideline_url": "https://www.ipet.re.kr/Introduce/Introci.asp",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 농림식품기술기획평가원 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -30509,8 +30517,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -30532,15 +30540,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "농림산업을 지키는 파란 원",
       "source_ids": [
         "kr-q12590587-src"
       ],
-      "source_url": "https://www.apfs.kr/front/user/main.do",
-      "guideline_url": null,
+      "source_url": "https://www.apfs.kr/front/contents/sub.do?contId=73&menuId=5343",
+      "guideline_url": "https://www.apfs.kr/front/contents/sub.do?contId=73&menuId=5343",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 농업정책보험금융원 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -30552,8 +30560,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -30974,15 +30982,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "K와 I를 잇는 두 선",
       "source_ids": [
         "kr-q12615121-src"
       ],
-      "source_url": "https://www.kosti.or.kr/kosti_eng/main/index.do",
-      "guideline_url": null,
+      "source_url": "https://www.kosti.or.kr/cms/content/view/375",
+      "guideline_url": "https://www.kosti.or.kr/cms/content/view/375",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 무역안보관리원 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -30994,8 +31002,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -31226,15 +31234,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 기타공공기관.",
+      "summary": "세 주체를 가리키는 세 장의 책장",
       "source_ids": [
         "kr-q12599707-src"
       ],
-      "source_url": "https://www.tp.or.kr/tp-kr/index.do",
-      "guideline_url": "https://www.tp.or.kr/tp-kr/index.do",
+      "source_url": "https://www.tp.or.kr/tp-kr/cntnts/i-329/web.do",
+      "guideline_url": "https://www.tp.or.kr/tp-kr/cntnts/i-329/web.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 사립학교교직원연금공단 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -31246,8 +31254,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -31848,15 +31856,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "두 육각형과 미래 에너지의 색",
       "source_ids": [
         "kr-q12606659-src"
       ],
-      "source_url": "http://www.keei.re.kr/main.nsf/index_en.html",
-      "guideline_url": null,
+      "source_url": "https://www.keei.re.kr/menu.es?mid=a10308030000",
+      "guideline_url": "https://www.keei.re.kr/menu.es?mid=a10308030000",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 에너지경제연구원 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -31868,8 +31876,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -32388,12 +32396,13 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 기타공공기관.",
+      "summary": "M과 포스트타워",
       "source_ids": [
+        "kr-q12608990-symbol",
         "kr-q12608990-src"
       ],
-      "source_url": "https://www.poma.or.kr/poma/logo.do",
-      "guideline_url": "https://www.poma.or.kr/poma/logo.do",
+      "source_url": "https://www.poma.or.kr/poma/ci.do",
+      "guideline_url": "https://www.poma.or.kr/poma/ci.do",
       "assets": [
         {
           "id": "kr-q12608990-asset-1",
@@ -32413,7 +32422,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 우체국시설관리단 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -32425,8 +32434,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -32505,7 +32514,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 기타공공기관.",
+      "summary": "희망의 날개와 금색",
       "source_ids": [
         "kr-q16726591-src"
       ],
@@ -32529,7 +32538,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 의료기관평가인증원 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -32541,8 +32550,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -33290,12 +33299,13 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 기타공공기관.",
+      "summary": "파란 문을 가로지르는 TIPA",
       "source_ids": [
+        "kr-q16189718-symbol",
         "kr-q16189718-src"
       ],
-      "source_url": "https://www.tipa.or.kr/s060602",
-      "guideline_url": "https://www.tipa.or.kr/s060602",
+      "source_url": "https://www.tipa.or.kr/s060601",
+      "guideline_url": "https://www.tipa.or.kr/s060601",
       "assets": [
         {
           "id": "kr-q16189718-asset-1",
@@ -33314,7 +33324,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 중소기업기술정보진흥원 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -33326,8 +33336,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -35259,15 +35269,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 시장형 공기업.",
+      "summary": "스위치에서 가져온 변화의 통로",
       "source_ids": [
         "kr-q12622947-src"
       ],
-      "source_url": "https://www.koenergy.kr/kosep/fr/main.do",
-      "guideline_url": null,
+      "source_url": "https://www.koenergy.kr/kosep/hw/fr/ov/ovhw21/main.do?menuCd=FN030304",
+      "guideline_url": "https://www.koenergy.kr/kosep/hw/fr/ov/ovhw21/main.do?menuCd=FN030304",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한국남동발전 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -35279,8 +35289,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -36462,15 +36472,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "태극을 본뜬 횃불",
       "source_ids": [
         "kr-q18734051-src"
       ],
-      "source_url": "https://www.kcisa.kr",
-      "guideline_url": null,
+      "source_url": "https://www.kcisa.kr/kr/contents/center_cIinfo/view.do",
+      "guideline_url": "https://www.kcisa.kr/kr/contents/center_cIinfo/view.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한국문화정보원 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -36482,8 +36492,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -36732,15 +36742,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "법령집과 일곱 기둥",
       "source_ids": [
         "kr-q12623175-src"
       ],
-      "source_url": "https://www.klri.re.kr",
-      "guideline_url": null,
+      "source_url": "https://www.klri.re.kr/kor/sub06_04_03.do",
+      "guideline_url": "https://www.klri.re.kr/kor/sub06_04_03.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한국법제연구원 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -36752,8 +36762,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -37215,15 +37225,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "사람과 사학을 뜻하는 두 글자",
       "source_ids": [
         "kr-q16192452-src"
       ],
-      "source_url": "https://www.kasfo.or.kr/sites/kasfo/index.do",
-      "guideline_url": null,
+      "source_url": "https://www.kasfo.or.kr/kasfo/1053/subview.do",
+      "guideline_url": "https://www.kasfo.or.kr/kasfo/1053/subview.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한국사학진흥재단 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -37235,8 +37245,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -37893,12 +37903,13 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 시장형 공기업.",
+      "summary": "태양의 움직임과 이중 타원",
       "source_ids": [
+        "kr-q12623270-symbol",
         "kr-q12623270-src"
       ],
-      "source_url": "https://www.iwest.co.kr/iwest/index.do",
-      "guideline_url": "https://www.iwest.co.kr/iwest/index.do",
+      "source_url": "https://www.iwest.co.kr/iwest/546/subview.do",
+      "guideline_url": "https://www.iwest.co.kr/iwest/546/subview.do",
       "assets": [
         {
           "id": "kr-q12623270-asset-1",
@@ -37918,7 +37929,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한국서부발전 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -37930,8 +37941,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -38182,15 +38193,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 위탁집행형 준정부기관.",
+      "summary": "계절의 변화와 자연의 연속성",
       "source_ids": [
         "kr-q55735729-src"
       ],
-      "source_url": "https://www.koagi.or.kr/www/index.do",
-      "guideline_url": null,
+      "source_url": "https://www.koagi.or.kr/www/intrd/ci.jsp",
+      "guideline_url": "https://www.koagi.or.kr/www/intrd/ci.jsp",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한국수목원정원관리원 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -38202,8 +38213,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -38715,12 +38726,13 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 위탁집행형 준정부기관.",
+      "summary": "에너지의 첫 글자와 불꽃",
       "source_ids": [
+        "kr-q12606661-symbol",
         "kr-q12606661-src"
       ],
-      "source_url": "https://www.energy.or.kr/front/conts/102013002000000.do",
-      "guideline_url": "https://www.energy.or.kr/front/conts/102013002000000.do",
+      "source_url": "https://www.energy.or.kr/front/conts/102013001000000.do",
+      "guideline_url": "https://www.energy.or.kr/front/conts/102013001000000.do",
       "assets": [
         {
           "id": "kr-q12606661-asset-1",
@@ -38739,7 +38751,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한국에너지공단 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -38751,8 +38763,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -39526,7 +39538,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 기타공공기관.",
+      "summary": "악수하는 손과 하트",
       "source_ids": [
         "kr-q12623568-src"
       ],
@@ -39534,7 +39546,7 @@
       "guideline_url": "https://www.k-medi.or.kr/web/lay1/S1T98C173/contents.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한국의료분쟁조정중재원 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -39546,8 +39558,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -39751,15 +39763,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "두 팔을 벌린 사람 인(人)",
       "source_ids": [
         "kr-w8a3de5971a-src"
       ],
-      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EC%9E%90%ED%99%9C%EB%B3%B5%EC%A7%80%EA%B0%9C%EB%B0%9C%EC%9B%90",
-      "guideline_url": null,
+      "source_url": "https://www.kdissw.or.kr/menu.es?mid=a10101040000",
+      "guideline_url": "https://www.kdissw.or.kr/menu.es?mid=a10101040000",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한국자활복지개발원 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -39771,8 +39783,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -40267,7 +40279,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 기타공공기관.",
+      "summary": "한국전력 심벌을 채택한 배경",
       "source_ids": [
         "kr-q12585892-src"
       ],
@@ -40294,7 +40306,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한국전력국제원자력대학원대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -40306,8 +40318,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -40431,12 +40443,13 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 기타공공기관.",
+      "summary": "영문 이니셜과 인쇄물의 표준색",
       "source_ids": [
+        "kr-q18815834-symbol",
         "kr-q18815834-src"
       ],
-      "source_url": "https://www.kipf.re.kr/kor/About_CI.do;jsessionid=4873CAC83F90DEFD5E674AD222640732",
-      "guideline_url": "https://www.kipf.re.kr/kor/About_CI.do;jsessionid=4873CAC83F90DEFD5E674AD222640732",
+      "source_url": "https://www.kipf.re.kr/kor/About_CI.do",
+      "guideline_url": "https://www.kipf.re.kr/kor/About_CI.do",
       "assets": [
         {
           "id": "kr-q18815834-asset-1",
@@ -40458,7 +40471,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한국조세재정연구원 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -40470,8 +40483,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -40763,7 +40776,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 기타공공기관.",
+      "summary": "어깨동무한 두 글자 I",
       "source_ids": [
         "kr-q12623707-src"
       ],
@@ -40787,7 +40800,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한국지식재산연구원 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -40799,8 +40812,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -40879,15 +40892,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "기울어진 타원과 수평으로 놓인 KRIVET",
       "source_ids": [
         "kr-q12623717-src"
       ],
-      "source_url": "http://eng.krivet.re.kr/",
-      "guideline_url": null,
+      "source_url": "https://www.krivet.re.kr/kor/sub.do?menuSn=36",
+      "guideline_url": "https://www.krivet.re.kr/kor/sub.do?menuSn=36",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한국직업능력연구원 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -40899,8 +40912,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -41830,15 +41843,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 기타공공기관.",
+      "summary": "항해의 길잡이와 심벌 제정 배경",
       "source_ids": [
         "kr-q12624539-src"
       ],
-      "source_url": "http://katon.or.kr/page/31",
-      "guideline_url": "http://katon.or.kr/page/31",
+      "source_url": "https://katon.or.kr/page/31",
+      "guideline_url": "https://katon.or.kr/page/31",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한국항로표지기술원 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -41850,8 +41863,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -41992,15 +42005,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "KMI의 공식 심벌과 글자 사용 기준",
       "source_ids": [
         "kr-q6431664-src"
       ],
-      "source_url": "https://www.kmi.re.kr/web/main/main.do?rbsIdx=1",
-      "guideline_url": null,
+      "source_url": "https://www.kmi.re.kr/web/contents/contentsView.do?rbsIdx=283",
+      "guideline_url": "https://www.kmi.re.kr/web/contents/contentsView.do?rbsIdx=283",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한국해양수산개발원 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -42012,8 +42025,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
         "source_scope": "page"
       },
       "related_fonts": []
