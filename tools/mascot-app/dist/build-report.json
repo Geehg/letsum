@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-21T23:23:43.814Z",
+  "built_at": "2026-12-22T23:24:41.205Z",
   "catalog_version": "0.1.0",
-  "catalog_sha256": "6dbaaaa8e2dd87acafc41cc164528160abc7670c724aaa1d66dfdf0d696ecf08",
+  "catalog_sha256": "3979c8ce6a88eb0bcf138e7939de924017e02f7e741b1b8ad5eb913db51a0f18",
   "canonical_base_url": "https://letsum.app/mascots/",
   "html_pages": [
     {
@@ -621,6 +621,10 @@
       "route": "/brand/mc-cncf-linky"
     },
     {
+      "file": "brands/mc-sanrio-marroncream/index.html",
+      "route": "/brand/mc-sanrio-marroncream"
+    },
+    {
       "file": "brands/mc-sanrio-marumofubiyori/index.html",
       "route": "/brand/mc-sanrio-marumofubiyori"
     },
@@ -707,6 +711,10 @@
     {
       "file": "brands/mc-q42095/index.html",
       "route": "/brand/mc-q42095"
+    },
+    {
+      "file": "brands/mc-sanrio-mewkledreamy/index.html",
+      "route": "/brand/mc-sanrio-mewkledreamy"
     },
     {
       "file": "brands/mw-ebb6e39576/index.html",
@@ -1069,6 +1077,10 @@
       "route": "/brand/mc-q42112"
     },
     {
+      "file": "brands/mc-sanrio-sugarbunnies/index.html",
+      "route": "/brand/mc-sanrio-sugarbunnies"
+    },
+    {
       "file": "brands/mw-b77fa5473d/index.html",
       "route": "/brand/mw-b77fa5473d"
     },
@@ -1147,6 +1159,10 @@
     {
       "file": "brands/mw-7adf7d3e87/index.html",
       "route": "/brand/mw-7adf7d3e87"
+    },
+    {
+      "file": "brands/mc-sanrio-pekkle/index.html",
+      "route": "/brand/mc-sanrio-pekkle"
     },
     {
       "file": "brands/mc-q482648/index.html",
@@ -1279,6 +1295,10 @@
     {
       "file": "brands/mc-q50339/index.html",
       "route": "/brand/mc-q50339"
+    },
+    {
+      "file": "brands/mc-sanrio-usahana/index.html",
+      "route": "/brand/mc-sanrio-usahana"
     },
     {
       "file": "brands/mw-1b45ab5125/index.html",
@@ -1725,6 +1745,10 @@
       "route": "/brand/mc-q50260"
     },
     {
+      "file": "brands/mc-sanrio-kirimi/index.html",
+      "route": "/brand/mc-sanrio-kirimi"
+    },
+    {
       "file": "brands/mw-39a33fbb12/index.html",
       "route": "/brand/mw-39a33fbb12"
     },
@@ -1883,6 +1907,10 @@
     {
       "file": "brands/mw-40d09b410a/index.html",
       "route": "/brand/mw-40d09b410a"
+    },
+    {
+      "file": "brands/mc-kr-geoje-piny/index.html",
+      "route": "/brand/mc-kr-geoje-piny"
     },
     {
       "file": "brands/mc-q50314/index.html",
@@ -2329,7 +2357,7 @@
       "route": "/brand/mw-689b1c2153"
     }
   ],
-  "public_records": 579,
+  "public_records": 586,
   "warnings": [
     "record mc-q104099625: needs review; research metadata does not authorize publication",
     "record mc-q11232850: needs review; research metadata does not authorize publication",

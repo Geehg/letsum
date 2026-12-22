@@ -1470,5 +1470,13 @@
   "로고와 상표에 대한 별도 규정은 한컴에 확인하세요.": "Check logo and trademark use with Hancom.",
   "출판물과 인쇄물은 허용됩니다. 판매용 상품의 포장에 쓸 때는 한컴에 확인하세요.": "Publishing and print are allowed. Ask Hancom about packaging for retail products.",
   "원본만 비영리 배포": "Noncommercial sharing only",
-  "수정하지 않은 원본을 비영리 목적으로만 배포하세요. 파일의 임의 수정과 영리 목적 재배포는 금지됩니다.": "Share only the original files for noncommercial purposes. Do not modify them or redistribute them for profit."
+  "수정하지 않은 원본을 비영리 목적으로만 배포하세요. 파일의 임의 수정과 영리 목적 재배포는 금지됩니다.": "Share only the original files for noncommercial purposes. Do not modify them or redistribute them for profit.",
+  "온라인 광고 이미지를 만들 수 있습니다. 웹폰트 파일을 변환하거나 직접 제공하기 전에 부크크에 허용 방식을 확인하세요.": "Online ad images are allowed. Check with Bookk before converting or serving font files on the web.",
+  "앱이나 전자책에 글꼴 파일을 넣어 배포할 수 있는지는 부크크에 확인하세요.": "Ask Bookk before distributing font files in apps or e-books.",
+  "서체 수정 금지": "No font modifications",
+  "배포된 서체 형태를 유지하세요. 글자 모양을 바꾸거나 상표로 등록하려면 먼저 부크크에 문의하세요.": "Keep the original letterforms. Contact Bookk before changing the shapes or registering a trademark.",
+  "부크크체 이용조건": "Bookk font terms",
+  "상업용 무료 · 서체 수정 금지": "Free for commercial use · No font modifications",
+  "부크크는 서체 수정과 편집을 금지합니다. 웹폰트 제공 범위를 확인할 수 없어 원본으로 만든 견본을 보여 드립니다. 부크크 공식 페이지에서 ‘무료 다운로드’를 누르면 고딕과 명조 두 굵기를 한 번에 받을 수 있습니다.": "Bookk prohibits editing the typeface. Because web font hosting rights are unclear, this sample uses the original typeface. The free download on the official site includes both weights of Gothic and Myungjo.",
+  "부크크 서체 소개": "Bookk typefaces"
 }

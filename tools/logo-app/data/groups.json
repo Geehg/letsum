@@ -1192,6 +1192,17 @@
   "oss-drupal": "global/nonprofit",
   "oss-postgresql-slonik": "global/nonprofit",
   "oss-openstreetmap": "global/nonprofit",
-  "kr-ulsan-rising-city": "local/metro"
+  "kr-ulsan-rising-city": "local/metro",
+  "oss-cncf-kubernetes": "global/nonprofit",
+  "oss-cncf-helm": "global/nonprofit",
+  "oss-cncf-prometheus": "global/nonprofit",
+  "oss-cncf-argo": "global/nonprofit",
+  "oss-cncf-cilium": "global/nonprofit",
+  "oss-cncf-envoy": "global/nonprofit",
+  "oss-cncf-jaeger": "global/nonprofit",
+  "oss-cncf-fluentd": "global/nonprofit",
+  "oss-cncf-containerd": "global/nonprofit",
+  "kr-edu-koje-ui": "education/private",
+  "kr-edu-gtec-ui": "education/private"
  }
 }

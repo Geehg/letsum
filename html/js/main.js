@@ -558,6 +558,10 @@
   }
 
   const latinSearchLinks = new Map([
+    ["arvo", "Arvo"], ["arizonia", "Arizonia"], ["kantumruypro", "Kantumruy Pro"],
+    ["labelleaurore", "La Belle Aurore"], ["parisienne", "Parisienne"],
+    ["mountainsofchristmas", "Mountains of Christmas"], ["크리스마스", "Mountains of Christmas"],
+    ["크리스마스폰트", "Mountains of Christmas"],
     ["courgette", "Courgette"], ["courgettefont", "Courgette"],
     ["pacifico", "Pacifico"], ["pacificoregular", "Pacifico"], ["pacificoregular*", "Pacifico"],
     ["architectsdaughter", "Architects Daughter"], ["architectsdauhter", "Architects Daughter"],
@@ -604,7 +608,7 @@
     .replace(/레귤러|볼드|라이트|미디엄|상업용|무료/g, " ").replace(/(폰트|글꼴|서체|fonts?)\s*$/i, "").replace(/\s+/g, " ").trim().replace(/체$/, "").trim();
   // 같은 뜻 다른 말 → 사이트 분류·태그 이름
   const SYN = [[/^(노토산스|노토산스kr|노토산스한글)$/, "본고딕"], [/^(노토세리프|노토세리프kr)$/, "본명조"],
-    [/^핟교안심$/, "학교안심"], [/^architectsdauhter$/, "Architects Daughter"],
+    [/^핟교안심$/, "학교안심"], [/^겨울(폰트)?$/, "눈꽃"], [/^architectsdauhter$/, "Architects Daughter"],
     [/^동햐독도체?$/, "동해독도"], [/^picxel$/, "픽셀"], [/^(필기체|필기|손글씨체|손글씨폰트|손편지체|handwriting|script)$/, "손글씨"], [/^(바탕|바탕체|명조체|세리프|serif)$/, "명조"], [/^(돋움|돋움체|고딕체|산세리프|sans|sansserif)$/, "고딕"],
     [/^(고어|옛글|옛글자|옛한글체|아래아|중세국어)$/, "옛한글"], [/^(날카로운|샤프|sharp|각진체|각진글씨|각진고딕)$/, "각진"], [/^(둥근체|라운드|round|rounded|동글|동글체)$/, "둥근"],
     [/^(도트|도트체|8비트|비트맵|pixel)$/, "픽셀"], [/^(코딩|코딩용|mono|monospace|모노)$/, "고정폭"], [/^(궁서체)$/, "궁서"], [/^(귀여운체|귀염|큐트|cute)$/, "귀여운"], [/^(굵은체|두꺼운|헤비)$/, "굵은"], [/^(얇은|가는체)$/, "가는"]];

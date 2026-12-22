@@ -47006,6 +47006,518 @@
         "source_scope": "page"
       },
       "related_fonts": []
+    },
+    {
+      "id": "oss-cncf-kubernetes",
+      "kind": "product",
+      "organization_id": "cncf",
+      "organization_name": "Cloud Native Computing Foundation",
+      "name": "쿠버네티스 로고",
+      "name_en": "Kubernetes Logo",
+      "aliases": [
+        "쿠버네티스 심벌",
+        "Kubernetes 로고",
+        "K8s 로고",
+        "케이팔에스 로고"
+      ],
+      "category": "nonprofit",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "푸른 칠각형 안에 흰색 조타륜을 그렸습니다. 바퀴 바깥으로 뻗은 손잡이가 일곱 개인 점이 특징입니다. 좁은 공간의 아이콘과 이름이 오른쪽에 오는 가로형을 비교해 보세요.",
+      "source_ids": [
+        "oss-cncf-kubernetes-src0",
+        "oss-cncf-kubernetes-src1",
+        "oss-cncf-kubernetes-src2"
+      ],
+      "source_url": "https://github.com/cncf/artwork/tree/main/projects/kubernetes",
+      "guideline_url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "assets": [],
+      "usage": {
+        "summary": "Kubernetes 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.linuxfoundation.org/legal/trademark-usage"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-cncf-helm",
+      "kind": "product",
+      "organization_id": "cncf",
+      "organization_name": "Cloud Native Computing Foundation",
+      "name": "헬름 로고",
+      "name_en": "Helm Logo",
+      "aliases": [
+        "헬름 심벌",
+        "Helm 로고",
+        "헬름 차트 로고"
+      ],
+      "category": "nonprofit",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "파란 조타륜 한가운데를 가로질러 대문자 HELM을 배치했습니다. 바퀴의 위아래가 글자의 테두리처럼 이어져 작은 크기에서도 이름을 읽을 수 있습니다.",
+      "source_ids": [
+        "oss-cncf-helm-src0",
+        "oss-cncf-helm-src1",
+        "oss-cncf-helm-src2"
+      ],
+      "source_url": "https://github.com/cncf/artwork/tree/main/projects/helm",
+      "guideline_url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "assets": [],
+      "usage": {
+        "summary": "Helm 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.linuxfoundation.org/legal/trademark-usage"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-cncf-prometheus",
+      "kind": "product",
+      "organization_id": "cncf",
+      "organization_name": "Cloud Native Computing Foundation",
+      "name": "프로메테우스 로고",
+      "name_en": "Prometheus Logo",
+      "aliases": [
+        "Prometheus",
+        "프로메테우스",
+        "프로메테우스 모니터링"
+      ],
+      "category": "nonprofit",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "주황빛을 띤 붉은 원 안에 횃불을 흰색으로 표현했습니다. 위에서 흔들리는 불꽃과 아래 받침을 가로로 나누어 횃불의 윤곽을 살렸습니다.",
+      "source_ids": [
+        "oss-cncf-prometheus-src0",
+        "oss-cncf-prometheus-src1",
+        "oss-cncf-prometheus-src2"
+      ],
+      "source_url": "https://github.com/cncf/artwork/tree/main/projects/prometheus",
+      "guideline_url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "assets": [],
+      "usage": {
+        "summary": "Prometheus 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.linuxfoundation.org/legal/trademark-usage"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-cncf-argo",
+      "kind": "product",
+      "organization_id": "cncf",
+      "organization_name": "Cloud Native Computing Foundation",
+      "name": "아르고 로고",
+      "name_en": "Argo Logo",
+      "aliases": [
+        "Argo",
+        "아르고",
+        "Argo Project",
+        "아르고 프로젝트"
+      ],
+      "category": "nonprofit",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "투명한 헬멧을 쓴 주황색 문어가 상징입니다. 헬멧 안의 커다란 두 눈과 아래로 뻗은 다리가 눈에 띕니다. 글자 없이 쓰는 아이콘과 프로젝트 이름을 붙인 형식을 제공합니다.",
+      "source_ids": [
+        "oss-cncf-argo-src0",
+        "oss-cncf-argo-src1",
+        "oss-cncf-argo-src2"
+      ],
+      "source_url": "https://github.com/cncf/artwork/tree/main/projects/argo",
+      "guideline_url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "assets": [],
+      "usage": {
+        "summary": "Argo 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.linuxfoundation.org/legal/trademark-usage"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-cncf-cilium",
+      "kind": "product",
+      "organization_id": "cncf",
+      "organization_name": "Cloud Native Computing Foundation",
+      "name": "실리움 로고",
+      "name_en": "Cilium Logo",
+      "aliases": [
+        "실리움 심벌",
+        "Cilium 로고",
+        "실리엄 로고",
+        "실리움 네트워크 로고"
+      ],
+      "category": "nonprofit",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "서로 다른 색의 육각형 일곱 개를 벌집처럼 맞물려 배치했습니다. 중심과 바깥 조각 사이를 검은 선과 흰 여백으로 구분했습니다. 작은 아이콘을 쓸 때도 이 간격을 유지하세요.",
+      "source_ids": [
+        "oss-cncf-cilium-src0",
+        "oss-cncf-cilium-src1",
+        "oss-cncf-cilium-src2"
+      ],
+      "source_url": "https://github.com/cncf/artwork/tree/main/projects/cilium",
+      "guideline_url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "assets": [],
+      "usage": {
+        "summary": "Cilium 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.linuxfoundation.org/legal/trademark-usage"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-cncf-envoy",
+      "kind": "product",
+      "organization_id": "cncf",
+      "organization_name": "Cloud Native Computing Foundation",
+      "name": "엔보이 로고",
+      "name_en": "Envoy Logo",
+      "aliases": [
+        "Envoy",
+        "엔보이",
+        "Envoy Proxy",
+        "엔보이 프록시"
+      ],
+      "category": "nonprofit",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "자홍색에서 보라색으로 이어지는 육각형 윤곽선이 포개진 모양입니다. 선이 교차하면서 안쪽에 작은 면이 생깁니다. 공식 자료실에서는 이름을 붙인 조합과 기호만 있는 버전을 구분해 제공합니다.",
+      "source_ids": [
+        "oss-cncf-envoy-src0",
+        "oss-cncf-envoy-src1",
+        "oss-cncf-envoy-src2"
+      ],
+      "source_url": "https://github.com/cncf/artwork/tree/main/projects/envoy",
+      "guideline_url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "assets": [],
+      "usage": {
+        "summary": "Envoy 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.linuxfoundation.org/legal/trademark-usage"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-cncf-jaeger",
+      "kind": "product",
+      "organization_id": "cncf",
+      "organization_name": "Cloud Native Computing Foundation",
+      "name": "예거 로고",
+      "name_en": "Jaeger Logo",
+      "aliases": [
+        "Jaeger",
+        "예거",
+        "Jaeger Tracing",
+        "예거 트레이싱"
+      ],
+      "category": "nonprofit",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "초록색 깃털 모자를 쓴 파란 고퍼와 작은 발자국을 그렸습니다. 동물의 자세와 뒤를 잇는 자국이 한 장면처럼 보입니다. 가로형에서는 이 그림과 영문 이름을 나란히 볼 수 있습니다.",
+      "source_ids": [
+        "oss-cncf-jaeger-src0",
+        "oss-cncf-jaeger-src1",
+        "oss-cncf-jaeger-src2"
+      ],
+      "source_url": "https://github.com/cncf/artwork/tree/main/projects/jaeger",
+      "guideline_url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "assets": [],
+      "usage": {
+        "summary": "Jaeger 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.linuxfoundation.org/legal/trademark-usage"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-cncf-fluentd",
+      "kind": "product",
+      "organization_id": "cncf",
+      "organization_name": "Cloud Native Computing Foundation",
+      "name": "플루언트디 로고",
+      "name_en": "Fluentd Logo",
+      "aliases": [
+        "Fluentd",
+        "플루언트디",
+        "Fluent D",
+        "플루언트 디"
+      ],
+      "category": "nonprofit",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "오른쪽으로 날아가는 새를 여러 농도의 파란색 면으로 그렸습니다. 머리에서 날개로 이어지는 윤곽과 펼친 날개의 방향이 특징입니다. 배경에 맞는 단색본도 공식 자료실에서 확인하세요.",
+      "source_ids": [
+        "oss-cncf-fluentd-src0",
+        "oss-cncf-fluentd-src1",
+        "oss-cncf-fluentd-src2"
+      ],
+      "source_url": "https://github.com/cncf/artwork/tree/main/projects/fluentd",
+      "guideline_url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "assets": [],
+      "usage": {
+        "summary": "Fluentd 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.linuxfoundation.org/legal/trademark-usage"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-cncf-containerd",
+      "kind": "product",
+      "organization_id": "cncf",
+      "organization_name": "Cloud Native Computing Foundation",
+      "name": "컨테이너디 로고",
+      "name_en": "containerd Logo",
+      "aliases": [
+        "containerd",
+        "컨테이너디",
+        "Container D",
+        "컨테이너 디"
+      ],
+      "category": "nonprofit",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "세로로 긴 검은 직사각형 안에 흰색 여백으로 소문자 d를 그렸습니다. 곡선 대신 직각으로 꺾어 만든 글자가 특징입니다. 가로형에서는 아이콘 옆에 소문자로 쓴 프로젝트 이름이 이어집니다.",
+      "source_ids": [
+        "oss-cncf-containerd-src0",
+        "oss-cncf-containerd-src1",
+        "oss-cncf-containerd-src2"
+      ],
+      "source_url": "https://github.com/cncf/artwork/tree/main/projects/containerd",
+      "guideline_url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "assets": [],
+      "usage": {
+        "summary": "containerd 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.linuxfoundation.org/legal/trademark-usage"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "kr-edu-koje-ui",
+      "kind": "organization",
+      "organization_id": "kr-edu-koje",
+      "organization_name": "거제대학교",
+      "name": "거제대학교 휘장",
+      "name_en": "Geoje University Emblem",
+      "aliases": [
+        "거제대",
+        "거제대학교",
+        "거제대 UI",
+        "Geoje University",
+        "Koje College"
+      ],
+      "category": "education",
+      "sectors": [
+        "education"
+      ],
+      "country": "KR",
+      "region": null,
+      "summary": "방패 모양 안에 날개를 펼친 흰 새를 놓고 그 둘레를 금색 월계수로 감쌌습니다. 별과 지구본, 영문 교명이 새겨진 기본형을 확인한 뒤 학교 이름과 함께 배치할 때는 대학에서 제시한 조합을 참고하세요.",
+      "source_ids": [
+        "kr-edu-koje-ui-src0"
+      ],
+      "source_url": "https://www.koje.ac.kr/www/content/14",
+      "guideline_url": null,
+      "assets": [],
+      "usage": {
+        "summary": "거제대학교 공식 안내에서 심벌의 비율과 교명 배치를 확인하세요. 외부 홍보물이나 상품에 쓸 때는 대학에 사용 가능 범위를 문의하세요. 원본 파일을 다른 곳에 올리거나 도안을 바꿔도 된다는 허가는 확인되지 않았습니다.",
+        "approval": "not-stated",
+        "redistribution": "unknown",
+        "preview": "unknown",
+        "policy_url": null
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "kr-edu-gtec-ui",
+      "kind": "organization",
+      "organization_id": "kr-edu-gtec",
+      "organization_name": "경기과학기술대학교",
+      "name": "경기과학기술대학교 로고",
+      "name_en": "GTEC University Identity",
+      "aliases": [
+        "경기과기대",
+        "경기과학기술대학교",
+        "GTEC",
+        "Gyeonggi University of Science and Technology"
+      ],
+      "category": "education",
+      "sectors": [
+        "education"
+      ],
+      "country": "KR",
+      "region": null,
+      "summary": "입체로 보이는 기하학적 문양 주위로 녹색 글자가 원을 그립니다. 대학은 작도 기준과 함께 국문·영문 가로 조합, 국문 세로 조합을 구분해 제공합니다. 공식 페이지에서 인쇄용 AI와 화면용 JPG를 확인할 수 있습니다.",
+      "source_ids": [
+        "kr-edu-gtec-ui-src0"
+      ],
+      "source_url": "https://www.gtec.ac.kr/cms/FrCon/index.do?MENU_ID=520",
+      "guideline_url": null,
+      "assets": [],
+      "usage": {
+        "summary": "경기과학기술대학교 공식 안내에서 심벌의 비율과 교명 배치를 확인하세요. 외부 홍보물이나 상품에 쓸 때는 대학에 사용 가능 범위를 문의하세요. 원본 파일을 다른 곳에 올리거나 도안을 바꿔도 된다는 허가는 확인되지 않았습니다.",
+        "approval": "not-stated",
+        "redistribution": "unknown",
+        "preview": "unknown",
+        "policy_url": null
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-23",
+        "source_scope": "page"
+      },
+      "related_fonts": []
     }
   ]
 }

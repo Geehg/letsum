@@ -63,6 +63,16 @@
    "note_en": "Yoon Design typefaces such as Yoon Gothic and Yoon Myungjo are paid."
   },
   {
+   "id": "rix-seoul-station",
+   "label": "Rix서울역",
+   "re": "^(?:rix|릭스|폰트릭스|fontrix)(?:서울역체?|seoulstation)(?:pro|p)?(?:heavy|bold|medium|light|thin|[hbmlt])?$",
+   "vendor": "RixFont클라우드(폰트릭스)",
+   "url": "https://www.rixfontcloud.com/",
+   "note": "Rix서울역은 5가지 굵기의 유료 서체입니다. Rix마스터는 인쇄·웹 이미지·영상·로고·상품 제작에 쓸 수 있습니다. 글꼴 파일을 앱 등에 넣으려면 별도 계약이 필요합니다. 학생용은 가입·갱신 시점에 따른 비상업용 제한을 확인하세요.",
+   "label_en": "Rix Seoul Station",
+   "note_en": "Paid family with five weights. Rix Master covers print, web images, video, logos and merchandise. Embedding font files requires a separate agreement. Check noncommercial restrictions for your student plan."
+  },
+  {
    "id": "rix",
    "label": "폰트릭스 서체",
    "re": "^(rix|릭스|폰트릭스|fontrix)",

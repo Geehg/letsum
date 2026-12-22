@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "sources": [
     {
       "id": "mc-q20714-src",
@@ -7546,6 +7546,149 @@
       "scope": "page",
       "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
       "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
+    },
+    {
+      "id": "mc-sanrio-pekkle-src",
+      "title": "산리오 아히루노페클 공식 소개",
+      "url": "https://www.sanrio.co.jp/characters/pekkle/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-23",
+      "scope": "page",
+      "observation": "1989년에 데뷔한 마음씨 고운 오리입니다. 수영은 서툴지만 노래하고 춤추는 걸 좋아합니다. 친구 피치가 박수를 치면 그 박자에 맞춰 탭댄스를 춥니다.",
+      "note": "이미지는 산리오 공식 소개에서 확인하세요."
+    },
+    {
+      "id": "mc-sanrio-pekkle-rules",
+      "title": "산리오 공식 사이트 이용 조건",
+      "url": "https://www.sanrio.co.jp/legal_notices/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-23",
+      "scope": "page",
+      "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+      "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
+    },
+    {
+      "id": "mc-sanrio-sugarbunnies-src",
+      "title": "산리오 슈가바니즈 공식 소개",
+      "url": "https://www.sanrio.co.jp/characters/sugarbunnies/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-23",
+      "scope": "page",
+      "observation": "2004년에 데뷔한 쌍둥이 토끼 제과사입니다. 토끼들이 사는 바니즈필드에서 둘이 함께 과자를 만듭니다. 이들의 과자에는 먹는 사람을 행복하게 해 주는 힘이 있습니다.",
+      "note": "이미지는 산리오 공식 소개에서 확인하세요."
+    },
+    {
+      "id": "mc-sanrio-sugarbunnies-rules",
+      "title": "산리오 공식 사이트 이용 조건",
+      "url": "https://www.sanrio.co.jp/legal_notices/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-23",
+      "scope": "page",
+      "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+      "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
+    },
+    {
+      "id": "mc-sanrio-usahana-src",
+      "title": "산리오 우사하나 공식 소개",
+      "url": "https://www.sanrio.co.jp/characters/usahana/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-23",
+      "scope": "page",
+      "observation": "2000년에 데뷔한 파란 눈의 토끼 하나입니다. 여름을 좋아하고 발레리나가 꿈입니다. 공식 소개에서는 키를 튤립 세 송이를 포갠 높이로 표현합니다.",
+      "note": "이미지는 산리오 공식 소개에서 확인하세요."
+    },
+    {
+      "id": "mc-sanrio-usahana-rules",
+      "title": "산리오 공식 사이트 이용 조건",
+      "url": "https://www.sanrio.co.jp/legal_notices/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-23",
+      "scope": "page",
+      "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+      "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
+    },
+    {
+      "id": "mc-sanrio-marroncream-src",
+      "title": "산리오 마론크림 공식 소개",
+      "url": "https://www.sanrio.co.jp/characters/marroncream/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-23",
+      "scope": "page",
+      "observation": "1985년에 데뷔한 파리 근교 출신 토끼입니다. 옷을 멋지게 입고 손으로 소품을 만들거나 과자를 굽는 일을 즐깁니다. 생쥐 시나몬과 가장 친합니다.",
+      "note": "이미지는 산리오 공식 소개에서 확인하세요."
+    },
+    {
+      "id": "mc-sanrio-marroncream-rules",
+      "title": "산리오 공식 사이트 이용 조건",
+      "url": "https://www.sanrio.co.jp/legal_notices/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-23",
+      "scope": "page",
+      "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+      "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
+    },
+    {
+      "id": "mc-sanrio-mewkledreamy-src",
+      "title": "산리오 뮤클드리미 공식 소개",
+      "url": "https://www.sanrio.co.jp/characters/mewkledreamy/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-23",
+      "scope": "page",
+      "observation": "2017년에 데뷔한 연보라색 아기 고양이 인형 뮤입니다. 어느 날 밤 달빛이 귀에 달린 별에 닿으면서 말을 할 수 있게 되었습니다.",
+      "note": "이미지는 산리오 공식 소개에서 확인하세요."
+    },
+    {
+      "id": "mc-sanrio-mewkledreamy-rules",
+      "title": "산리오 공식 사이트 이용 조건",
+      "url": "https://www.sanrio.co.jp/legal_notices/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-23",
+      "scope": "page",
+      "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+      "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
+    },
+    {
+      "id": "mc-sanrio-kirimi-src",
+      "title": "산리오 키리미짱 공식 소개",
+      "url": "https://www.sanrio.co.jp/characters/kirimichan/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-23",
+      "scope": "page",
+      "observation": "2013년에 데뷔한 연어 토막 캐릭터입니다. 사람들이 맛있게 먹어 주기를 기대하며 식탁에 오를 날을 기다립니다. 어묵 친구 가마보코와 단짝입니다.",
+      "note": "이미지는 산리오 공식 소개에서 확인하세요."
+    },
+    {
+      "id": "mc-sanrio-kirimi-rules",
+      "title": "산리오 공식 사이트 이용 조건",
+      "url": "https://www.sanrio.co.jp/legal_notices/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-23",
+      "scope": "page",
+      "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+      "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
+    },
+    {
+      "id": "mc-kr-geoje-piny-src0",
+      "title": "거제대학교 캐릭터 피니",
+      "url": "https://www.koje.ac.kr/www/content/62",
+      "publisher": "거제대학교",
+      "language": "ko",
+      "checked_at": "2026-12-23",
+      "scope": "page",
+      "observation": "거제대학교의 불사조 캐릭터 피니는 불꽃처럼 솟은 머리와 푸른색 옷이 특징입니다. 용기와 책임감을 갖고 성장하는 학생을 표현했습니다. 대학 안내에서 기본 자세와 여러 감정 표현을 함께 볼 수 있습니다.",
+      "note": "피니의 기본형과 응용 동작은 거제대학교 공식 소개에서 확인하세요. 이미지의 외부 게시나 상품 제작, 변형, 파일 재배포가 가능한지는 사용 전에 대학에 문의하세요."
     }
   ]
 }
