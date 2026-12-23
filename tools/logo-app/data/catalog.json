@@ -18463,15 +18463,15 @@
       ],
       "country": "KR",
       "region": "충청남도",
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 기초자치단체.",
+      "summary": "서산시 문장의 일곱 조각과 여덟 가지 색",
       "source_ids": [
         "kr-q42105-src"
       ],
-      "source_url": "https://www.cnssed.go.kr/editor/editor.action?q=ad47c8f1403f71194d85c2a72f66e32005c5819dd4e50dd048825f87f7bf937d",
-      "guideline_url": "https://www.cnssed.go.kr/editor/editor.action?q=ad47c8f1403f71194d85c2a72f66e32005c5819dd4e50dd048825f87f7bf937d",
+      "source_url": "https://www.seosan.go.kr/www/contents.do?key=1373",
+      "guideline_url": "https://www.seosan.go.kr/www/contents.do?key=1373",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "서산시 문장 안내는 공공누리 제2유형(출처 표시, 상업적 이용 금지)을 명시합니다. 문장 사용 전 시청의 안내를 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -18483,8 +18483,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -28087,15 +28087,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "건설근로자공제회가 CW로 그린 맞잡은 손",
       "source_ids": [
         "kr-q16180044-src"
       ],
-      "source_url": "https://www.cw.or.kr/index.do",
-      "guideline_url": null,
+      "source_url": "https://eiec.kdi.re.kr/policy/materialView.do?num=209233&topic=",
+      "guideline_url": "https://eiec.kdi.re.kr/policy/materialView.do?num=209233&topic=",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "2021년 1월 4일 건설근로자공제회의 CI 발표 자료를 바탕으로 작성했습니다. 최신 도안과 사용 조건은 공제회에 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -28107,8 +28107,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -31509,15 +31509,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "세종학당재단 상징에서 찾아보는 시옷과 히읗",
       "source_ids": [
         "kr-q16097918-src"
       ],
-      "source_url": "https://www.ksif.or.kr/intro.do",
-      "guideline_url": null,
+      "source_url": "https://www.ksif.or.kr/com/cmm/EgovContentView.do?menuNo=10101061",
+      "guideline_url": "https://www.ksif.or.kr/com/cmm/EgovContentView.do?menuNo=10101061",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "세종학당재단 CI와 세종학당 BI는 공공누리 제4유형(출처 표시, 상업적 이용 금지, 변경 금지)입니다. 공식 조합의 비례와 간격을 유지해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -31529,8 +31529,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -35090,15 +35090,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 위탁집행형 준정부기관.",
+      "summary": "한국국제협력단의 협약식용 상징과 대외 소통용 상징",
       "source_ids": [
         "kr-q625679-src"
       ],
-      "source_url": "http://www.koica.go.kr/error.html",
-      "guideline_url": null,
+      "source_url": "https://koica.go.kr/koica_kr/865/subview.do",
+      "guideline_url": "https://koica.go.kr/koica_kr/865/subview.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한국국제협력단 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -35110,8 +35110,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -35745,15 +35745,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 시장형 공기업.",
+      "summary": "한국도로공사 이름을 한글과 한자로 표기한 로고타입",
       "source_ids": [
         "kr-q489325-src"
       ],
-      "source_url": "https://www.ex.co.kr/jsp/eng/index.jsp",
-      "guideline_url": null,
+      "source_url": "https://www.ex.co.kr/site/com/pageProcess.do?oneDpMnNo=100501066&selDpPgNm=menuno%3D100501061&selDpMnNo=100501061&dirNm=portal",
+      "guideline_url": "https://www.ex.co.kr/site/com/pageProcess.do?oneDpMnNo=100501066&selDpPgNm=menuno%3D100501061&selDpMnNo=100501061&dirNm=portal",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "한국도로공사는 로고타입의 임의 변형을 금지합니다. 파일을 사용하기 전 공사 안내에서 적용 범위를 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -35765,8 +35765,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []

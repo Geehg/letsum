@@ -2324,14 +2324,14 @@
     },
     {
       "id": "kr-q42105-src",
-      "title": "서산시 CI·상징 안내",
-      "url": "https://www.cnssed.go.kr/editor/editor.action?q=ad47c8f1403f71194d85c2a72f66e32005c5819dd4e50dd048825f87f7bf937d",
+      "title": "서산시 상징·CI 공식 안내",
+      "url": "https://www.seosan.go.kr/www/contents.do?key=1373",
       "publisher": "서산시",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'CI'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q42105 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "서산시 문장은 일곱 조각에 여덟 가지 색을 이어 놓은 도안입니다. 서산의 첫 자음인 ㅅ을 사람 인(人)으로도 읽을 수 있고, 가운데에는 영문 이름 Seosan의 S가 보입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50249-src",
@@ -3941,14 +3941,14 @@
     },
     {
       "id": "kr-q489325-src",
-      "title": "한국도로공사 공식 홈페이지",
-      "url": "https://www.ex.co.kr/jsp/eng/index.jsp",
+      "title": "한국도로공사 CI 공식 안내",
+      "url": "https://www.ex.co.kr/site/com/pageProcess.do?oneDpMnNo=100501066&selDpPgNm=menuno%3D100501061&selDpMnNo=100501061&dirNm=portal",
       "publisher": "한국도로공사",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 시장형 공기업 · 위키데이터 Q489325"
+      "observation": "한국도로공사 로고타입은 공사의 정식 이름을 한글과 한자로 각각 표기한 도안입니다. 공식 안내에는 한국도로공사와 韓國道路公社를 세로로 배열한 예도 실려 있습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q11285042-src",
@@ -4370,14 +4370,14 @@
     },
     {
       "id": "kr-q625679-src",
-      "title": "한국국제협력단 공식 홈페이지",
-      "url": "http://www.koica.go.kr/error.html",
+      "title": "한국국제협력단 CI 공식 안내",
+      "url": "https://koica.go.kr/koica_kr/865/subview.do",
       "publisher": "한국국제협력단",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 위탁집행형 준정부기관 · 위키데이터 Q625679"
+      "observation": "한국국제협력단은 로고를 쓰이는 자리에 따라 두 종류로 구분합니다. 협약식이나 건물 머릿돌, 외부에 보내는 공문에는 기관의 역사와 권위를 담은 Authority Mark를 씁니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q6431623-src",
@@ -5866,14 +5866,14 @@
     },
     {
       "id": "kr-q16097918-src",
-      "title": "세종학당재단 공식 홈페이지",
-      "url": "https://www.ksif.or.kr/intro.do",
+      "title": "세종학당재단 CI 공식 안내",
+      "url": "https://www.ksif.or.kr/com/cmm/EgovContentView.do?menuNo=10101061",
       "publisher": "세종학당재단",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q16097918"
+      "observation": "세종학당재단의 상징은 세종의 첫 자음 ㅅ과 학당의 첫 자음 ㅎ에서 출발했습니다. 히읗은 한국어와 한글의 첫소리이기도 합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-w686ce46db0-src",
@@ -6669,14 +6669,14 @@
     },
     {
       "id": "kr-q16180044-src",
-      "title": "건설근로자공제회 공식 홈페이지",
-      "url": "https://www.cw.or.kr/index.do",
-      "publisher": "건설근로자공제회",
+      "title": "건설근로자공제회 CI 발표 자료(2021년 1월 4일)",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=209233&topic=",
+      "publisher": "건설근로자공제회 · KDI 경제교육·정보센터 수록",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q16180044"
+      "observation": "건설근로자공제회는 2021년 1월에 발표한 로고에 건설근로자를 뜻하는 영어 표현 Construction Workers의 머리글자 C와 W를 썼습니다. 글자가 맞물리는 모습은 서로 손을 잡는 장면을 나타냅니다.",
+      "note": "공제회가 발표한 CI의 의미를 확인했습니다. 현재 파일과 이용 조건은 공제회에 문의해 주세요."
     },
     {
       "id": "kr-q12590381-src",
