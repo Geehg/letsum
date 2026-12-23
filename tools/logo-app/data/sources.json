@@ -4304,14 +4304,14 @@
     },
     {
       "id": "kr-q14850774-src",
-      "title": "우체국물류지원단 공식 홈페이지",
-      "url": "https://www.pola.or.kr/uat/uia/actionMain.do;jsessionid=016EC88B452F4F27A335C5EDDFE23C2E",
-      "publisher": "우체국물류지원단",
+      "title": "우체국물류지원단 기관정보와 등록 도안",
+      "url": "https://www.alioplus.go.kr/organization/organHeadDetail.do?apbaId=C0331&typ=region",
+      "publisher": "공공기관 알리오플러스",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 위탁집행형 준정부기관 · 위키데이터 Q14850774"
+      "observation": "우체국물류지원단의 등록 로고는 붉은 원 안에 흰색 영문 약칭 POLA를 넣은 형태입니다. 왼쪽 아래에서 갈라진 세 개의 흰 곡선이 오른쪽 위의 한 지점으로 모입니다.",
+      "note": "알리오플러스의 해당 기관 정보에 등록된 이미지와 기관명을 대조했습니다. 사용 조건은 해당 기관에 확인해 주세요."
     },
     {
       "id": "kr-q12623167-src",
@@ -4502,14 +4502,14 @@
     },
     {
       "id": "kr-q12623276-src",
-      "title": "한국석유관리원 공식 홈페이지",
-      "url": "https://www.kpetro.or.kr/eng/index.do",
-      "publisher": "한국석유관리원",
+      "title": "한국석유관리원 기관정보와 등록 도안",
+      "url": "https://www.alioplus.go.kr/organization/organHeadDetail.do?apbaId=C0215&typ=region",
+      "publisher": "공공기관 알리오플러스",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 위탁집행형 준정부기관 · 위키데이터 Q12623276 · 수집 오류: home: ConnectionResetError: [Errno 54] Connection reset by peer"
+      "observation": "한국석유관리원의 가로형 로고에서 맨 앞의 K는 한 글자 안에서도 색이 나뉩니다. 위쪽으로 뻗는 짧은 삼각형은 연두색이고 나머지 두 획은 짙은 회색입니다.",
+      "note": "알리오플러스의 해당 기관 정보에 등록된 이미지와 기관명을 대조했습니다. 사용 조건은 해당 기관에 확인해 주세요."
     },
     {
       "id": "kr-q16179935-src",
@@ -4634,14 +4634,14 @@
     },
     {
       "id": "kr-q12623244-src",
-      "title": "한국산업안전보건공단 공식 홈페이지",
-      "url": "http://english.kosha.or.kr/english/main.do",
-      "publisher": "한국산업안전보건공단",
+      "title": "한국산업안전보건공단 기관정보와 등록 도안",
+      "url": "https://www.alioplus.go.kr/organization/organHeadDetail.do?apbaId=C0209&typ=region",
+      "publisher": "공공기관 알리오플러스",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 위탁집행형 준정부기관 · 위키데이터 Q12623244 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "한국산업안전보건공단의 알리오플러스 등록 이미지에는 ‘산업재해예방’이 작은 글씨로, ‘안전보건공단’이 그 아래 큰 글씨로 들어갑니다.",
+      "note": "알리오플러스의 해당 기관 정보에 등록된 이미지와 기관명을 대조했습니다. 사용 조건은 해당 기관에 확인해 주세요."
     },
     {
       "id": "kr-q16262625-src",
@@ -4876,14 +4876,14 @@
     },
     {
       "id": "kr-q11284963-src",
-      "title": "한국교육과정평가원 공식 홈페이지",
-      "url": "https://suneung.re.kr/index.jsp",
-      "publisher": "한국교육과정평가원",
+      "title": "한국교육과정평가원 기관정보와 등록 도안",
+      "url": "https://www.alioplus.go.kr/organization/organHeadDetail.do?apbaId=C0168",
+      "publisher": "공공기관 알리오플러스",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q11284963"
+      "observation": "한국교육과정평가원의 등록 로고 왼쪽에는 파란 고리와 연두색 고리가 서로 다른 방향으로 기울어져 있습니다. 두 선이 교차하는 곳에서는 앞뒤로 번갈아 드러납니다.",
+      "note": "알리오플러스의 해당 기관 정보에 등록된 이미지와 기관명을 대조했습니다. 사용 조건은 해당 기관에 확인해 주세요."
     },
     {
       "id": "kr-q16192315-src",
@@ -5041,14 +5041,14 @@
     },
     {
       "id": "kr-q31176245-src",
-      "title": "서민금융진흥원 공식 홈페이지",
-      "url": "https://www.kinfa.or.kr",
-      "publisher": "서민금융진흥원",
+      "title": "서민금융진흥원 기관정보와 등록 도안",
+      "url": "https://www.alioplus.go.kr/organization/organHeadDetail.do?apbaId=C1046&typ=region",
+      "publisher": "공공기관 알리오플러스",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q31176245"
+      "observation": "서민금융진흥원 로고의 왼쪽에는 연두색과 분홍색, 남색과 하늘색 도형이 맞물려 있습니다. 색이 만나는 가운데에 작고 흰 사각형이 남습니다.",
+      "note": "알리오플러스의 해당 기관 정보에 등록된 이미지와 기관명을 대조했습니다. 사용 조건은 해당 기관에 확인해 주세요."
     },
     {
       "id": "kr-q483855-src",
@@ -5283,14 +5283,14 @@
     },
     {
       "id": "kr-q16219765-src",
-      "title": "국립광주과학관 공식 홈페이지",
-      "url": "http://www.sciencecenter.or.kr/index.do",
-      "publisher": "국립광주과학관",
+      "title": "국립광주과학관 기관정보와 등록 도안",
+      "url": "https://www.alioplus.go.kr/organization/organHeadDetail.do?apbaId=C0923&typ=region",
+      "publisher": "공공기관 알리오플러스",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q16219765 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "국립광주과학관이 알리오플러스에 등록한 도안에는 Lucerium이라는 이름이 보입니다. 첫 글자는 대문자 L이고 나머지는 소문자입니다.",
+      "note": "알리오플러스의 해당 기관 정보에 등록된 이미지와 기관명을 대조했습니다. 사용 조건은 해당 기관에 확인해 주세요."
     },
     {
       "id": "kr-q13762021-src",
@@ -5734,25 +5734,25 @@
     },
     {
       "id": "kr-q18998554-src",
-      "title": "국방전직교육원 공식 홈페이지",
-      "url": "https://www.moti.or.kr",
-      "publisher": "국방전직교육원",
+      "title": "국방전직교육원 기관정보와 등록 도안",
+      "url": "https://www.alioplus.go.kr/organization/organHeadDetail.do?apbaId=C1027&typ=region",
+      "publisher": "공공기관 알리오플러스",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q18998554"
+      "observation": "국방전직교육원의 원형 표장을 둘러싼 남색 띠에는 위쪽에 한글 기관명, 아래쪽에 DREAM과 DESIGN이 보입니다. 좌우의 노란 별이 두 표기를 구분합니다.",
+      "note": "알리오플러스의 해당 기관 정보에 등록된 이미지와 기관명을 대조했습니다. 사용 조건은 해당 기관에 확인해 주세요."
     },
     {
       "id": "kr-q12615274-src",
-      "title": "전쟁기념사업회 공식 홈페이지",
-      "url": "https://www.warmemo.or.kr:8443/",
-      "publisher": "전쟁기념사업회",
+      "title": "전쟁기념사업회 기관정보에 실린 전쟁기념관 표장",
+      "url": "https://www.alioplus.go.kr/organization/organHeadDetail.do?apbaId=C0115&typ=region",
+      "publisher": "공공기관 알리오플러스",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q12615274"
+      "observation": "전쟁기념사업회의 알리오플러스 등록 이미지에는 운영 시설인 전쟁기념관의 이름이 적혀 있습니다. 한글 아래에 들어간 영문은 THE WAR MEMORIAL OF KOREA입니다.",
+      "note": "알리오플러스의 해당 기관 정보에 등록된 이미지와 기관명을 대조했습니다. 사용 조건은 해당 기관에 확인해 주세요."
     },
     {
       "id": "kr-q16192317-src",
@@ -5789,14 +5789,14 @@
     },
     {
       "id": "kr-q12580675-src",
-      "title": "88관광개발 공식 홈페이지",
-      "url": "http://www.88countryclub.co.kr",
-      "publisher": "88관광개발",
+      "title": "88관광개발 기관정보에 실린 88컨트리클럽 표장",
+      "url": "https://www.alioplus.go.kr/organization/organHeadDetail.do?apbaId=C0001&typ=region",
+      "publisher": "공공기관 알리오플러스",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q12580675"
+      "observation": "88관광개발의 알리오플러스 기관정보에는 회사가 운영하는 88컨트리클럽의 원형 표장이 실려 있습니다. 연두색 원 안에서 나란히 놓인 두 개의 8 사이로 붉은 깃발이 올라옵니다.",
+      "note": "알리오플러스의 해당 기관 정보에 등록된 이미지와 기관명을 대조했습니다. 사용 조건은 해당 기관에 확인해 주세요."
     },
     {
       "id": "kr-q626811-src",
@@ -6449,14 +6449,14 @@
     },
     {
       "id": "kr-q12623180-src",
-      "title": "한국보건의료연구원 공식 홈페이지",
-      "url": "http://www.neca.re.kr",
-      "publisher": "한국보건의료연구원",
+      "title": "한국보건의료연구원 기관정보와 등록 도안",
+      "url": "https://www.alioplus.go.kr/organization/organHeadDetail.do?apbaId=C0662&typ=region",
+      "publisher": "공공기관 알리오플러스",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q12623180 · 수집 오류: home: HTTPError: HTTP Error 400: Bad Request"
+      "observation": "한국보건의료연구원의 등록 로고에서는 영문 약칭 NECA가 한글 이름보다 크게 보입니다. 앞의 세 글자는 파란색이고 마지막 A만 밝은 연두색입니다.",
+      "note": "알리오플러스의 해당 기관 정보에 등록된 이미지와 기관명을 대조했습니다. 사용 조건은 해당 기관에 확인해 주세요."
     },
     {
       "id": "kr-q12623181-src",
@@ -6603,14 +6603,14 @@
     },
     {
       "id": "kr-q55735736-src",
-      "title": "한국에너지재단 공식 홈페이지",
-      "url": "https://www.koref.or.kr/web/user/main.do;jsessionid=A9DC8326485425B0B97BB387488BFAAF",
-      "publisher": "한국에너지재단",
+      "title": "한국에너지재단 기관정보와 등록 도안",
+      "url": "https://www.alioplus.go.kr/organization/organHeadDetail.do?apbaId=C1109&typ=region",
+      "publisher": "공공기관 알리오플러스",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q55735736"
+      "observation": "한국에너지재단의 등록 로고에는 가운데가 비어 있는 주황색 불꽃 모양이 보입니다. 왼쪽 글자 무리의 오른쪽 위를 차지하며 불꽃 끝은 비스듬히 위로 뻗습니다.",
+      "note": "알리오플러스의 해당 기관 정보에 등록된 이미지와 기관명을 대조했습니다. 사용 조건은 해당 기관에 확인해 주세요."
     },
     {
       "id": "kr-q12623489-src",
@@ -6955,14 +6955,14 @@
     },
     {
       "id": "kr-q130628-src",
-      "title": "국립해양박물관 공식 홈페이지",
-      "url": "http://www.nmm.go.kr/english/",
-      "publisher": "국립해양박물관",
+      "title": "국립해양박물관 기관정보와 등록 도안",
+      "url": "https://www.alioplus.go.kr/organization/organHeadDetail.do?apbaId=C1016&typ=region",
+      "publisher": "공공기관 알리오플러스",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q130628 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "부산 영도구에 있는 국립해양박물관의 등록 로고에는 여러 겹의 푸른 곡선이 보입니다. 가운데가 낮고 오른쪽 끝이 높게 올라간 모양 위로 노란 원 하나가 떠 있습니다.",
+      "note": "알리오플러스의 해당 기관 정보에 등록된 이미지와 기관명을 대조했습니다. 사용 조건은 해당 기관에 확인해 주세요."
     },
     {
       "id": "kr-q24867026-src",
@@ -7065,14 +7065,14 @@
     },
     {
       "id": "kr-q6431649-src",
-      "title": "한국해양수산연수원 공식 홈페이지",
-      "url": "https://www.seaman.or.kr/intro.jsp",
-      "publisher": "한국해양수산연수원",
+      "title": "한국해양수산연수원 기관정보와 등록 도안",
+      "url": "https://www.alioplus.go.kr/organization/organHeadDetail.do?apbaId=C0296&typ=region",
+      "publisher": "공공기관 알리오플러스",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q6431649"
+      "observation": "한국해양수산연수원의 등록 로고 왼쪽에는 하늘색 테두리를 두른 원이 있습니다. 원의 바깥 띠는 일정한 간격으로 끊어져 있고 가운데는 파랑과 보라색으로 나뉩니다.",
+      "note": "알리오플러스의 해당 기관 정보에 등록된 이미지와 기관명을 대조했습니다. 사용 조건은 해당 기관에 확인해 주세요."
     },
     {
       "id": "kr-q12623862-src",
@@ -7186,14 +7186,14 @@
     },
     {
       "id": "kr-q16189722-src",
-      "title": "한국중소벤처기업유통원 공식 홈페이지",
-      "url": "http://www.sbdc.co.kr",
-      "publisher": "한국중소벤처기업유통원",
+      "title": "한국중소벤처기업유통원 기관정보와 등록 도안",
+      "url": "https://www.alioplus.go.kr/organization/organHeadDetail.do?apbaId=C0126&typ=region",
+      "publisher": "공공기관 알리오플러스",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q16189722 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "한국중소벤처기업유통원의 심벌은 짙은 파란 띠와 청록색 띠가 각을 이루며 맞물린 형태입니다. 바깥을 따라가면 여섯 변이 보이고 가운데에는 작은 입체 도형이 남습니다.",
+      "note": "알리오플러스의 해당 기관 정보에 등록된 이미지와 기관명을 대조했습니다. 사용 조건은 해당 기관에 확인해 주세요."
     },
     {
       "id": "kr-q16094775-src",
@@ -7208,14 +7208,14 @@
     },
     {
       "id": "kr-w76f21f5f67-src",
-      "title": "위키백과 — 재외동포협력센터",
-      "url": "https://ko.wikipedia.org/wiki/%EC%9E%AC%EC%99%B8%EB%8F%99%ED%8F%AC%ED%98%91%EB%A0%A5%EC%84%BC%ED%84%B0",
-      "publisher": "위키백과",
+      "title": "재외동포협력센터 기관정보와 등록 도안",
+      "url": "https://www.alioplus.go.kr/organization/organHeadDetail.do?apbaId=C1383&typ=region",
+      "publisher": "공공기관 알리오플러스",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "공식 홈페이지 주소를 확인하지 못해 명단 출처 문서를 근거로 둠.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관"
+      "observation": "재외동포협력센터의 등록 로고는 한글 이름 안에 둥근 모양이 두 번 나타납니다. ‘외’의 윗부분과 ‘동’의 받침 자리에 휘어진 남색 도형이 들어갑니다.",
+      "note": "알리오플러스의 해당 기관 정보에 등록된 이미지와 기관명을 대조했습니다. 사용 조건은 해당 기관에 확인해 주세요."
     },
     {
       "id": "kr-q626610-src",
@@ -7241,14 +7241,14 @@
     },
     {
       "id": "kr-q12623296-src",
-      "title": "한국소방산업기술원 공식 홈페이지",
-      "url": "http://www.kfi.or.kr/",
-      "publisher": "한국소방산업기술원",
+      "title": "한국소방산업기술원 기관정보와 등록 도안",
+      "url": "https://www.alioplus.go.kr/organization/organHeadDetail.do?apbaId=C0217&typ=region",
+      "publisher": "공공기관 알리오플러스",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q12623296 · 수집 오류: home: HTTPError: HTTP Error 302: Moved Temporarily"
+      "observation": "한국소방산업기술원의 등록 로고는 주황색 대문자 KFI와 초록색 외곽선이 눈에 띕니다. 네 변을 바깥으로 살짝 휘게 그려 마름모 모양을 만들었습니다.",
+      "note": "알리오플러스의 해당 기관 정보에 등록된 이미지와 기관명을 대조했습니다. 사용 조건은 해당 기관에 확인해 주세요."
     },
     {
       "id": "kr-q12623100-src",
@@ -7296,14 +7296,14 @@
     },
     {
       "id": "kr-q12599736-src",
-      "title": "한국치산기술협회 공식 홈페이지",
-      "url": "https://www.kafet.or.kr",
-      "publisher": "한국치산기술협회",
+      "title": "한국치산기술협회 기관정보와 등록 도안",
+      "url": "https://www.alioplus.go.kr/organization/organHeadDetail.do?apbaId=C1386&typ=region",
+      "publisher": "공공기관 알리오플러스",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q12599736 · 수집 오류: home: URLError: <urlopen error [Errno 61] Connection refused>"
+      "observation": "한국치산기술협회의 로고에는 높이가 다른 두 봉우리가 보입니다. 왼쪽의 짙은 녹색 선이 더 높이 올라가고 오른쪽의 황토색 선은 아래의 넓은 받침까지 이어집니다.",
+      "note": "알리오플러스의 해당 기관 정보에 등록된 이미지와 기관명을 대조했습니다. 사용 조건은 해당 기관에 확인해 주세요."
     },
     {
       "id": "kr-q16164791-src",
