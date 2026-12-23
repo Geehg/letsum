@@ -1026,14 +1026,14 @@
     },
     {
       "id": "kr-q138870299-src",
-      "title": "전남광주통합특별시 CI·상징 안내",
-      "url": "https://www.jeonnam-gwangju.go.kr/contentsView.do?pageId=jngj17",
+      "title": "전남광주통합특별시 옛 전라남도청 누리집의 명칭 병기",
+      "url": "https://www.jeonnam.go.kr/contentsView.do?menuId=jeonnam0101140100",
       "publisher": "전남광주통합특별시",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '상징물'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록(광역 열) + 단층제 광역 · 위키데이터 Q138870299"
+      "observation": "전남광주통합특별시의 옛 전라남도청 누리집은 새 시 이름과 이전 도 이름을 한 묶음으로 표시합니다. 첫째 줄은 파란색 전남광주통합특별시, 둘째 줄은 검은색 ‘(구)전라남도’입니다.",
+      "note": "옛 전라남도청 누리집에서 두 기관명을 함께 쓴 현장 사례입니다. 통합시의 공식 휘장 여부는 별도 확인이 필요합니다."
     },
     {
       "id": "kr-q20934-src",
@@ -5118,14 +5118,14 @@
     },
     {
       "id": "kr-q12623054-src",
-      "title": "한국마약퇴치운동본부 공식 홈페이지",
+      "title": "마약예방교육포털의 본부 로고",
       "url": "https://drugfree.or.kr/portal/kor/main.do",
       "publisher": "한국마약퇴치운동본부",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q12623054"
+      "observation": "한국마약퇴치운동본부의 마약예방교육포털에는 작은 원 여러 개를 짧은 선으로 이은 표식이 있습니다. 선은 서로 다른 각도로 갈라지고 가운데에는 빈 공간이 생깁니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q19162236-src",
@@ -5437,14 +5437,14 @@
     },
     {
       "id": "kr-q12582831-src",
-      "title": "강원대학교치과병원 공식 홈페이지",
-      "url": "https://www.gwnudh.or.kr/",
+      "title": "강원대학교치과병원 공식 누리집의 로고 표기",
+      "url": "https://www.knudh.or.kr/",
       "publisher": "강원대학교치과병원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q12582831 · 수집 오류: home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn"
+      "observation": "강원대학교치과병원 홈페이지 상단에서 영문 약칭 KNUDH는 오른쪽으로 기운 굵은 대문자로 보입니다. KNU는 짙은 파랑, DH는 초록으로 구분했습니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q10855215-src",
@@ -5547,14 +5547,14 @@
     },
     {
       "id": "kr-q12601207-src",
-      "title": "서울대학교치과병원 공식 홈페이지",
-      "url": "http://www.snudh.or.kr",
+      "title": "서울대학교치과병원 공식 누리집의 로고 표기",
+      "url": "https://www.snudh.org/",
       "publisher": "서울대학교치과병원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q12601207 · 수집 오류: home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn"
+      "observation": "서울대학교치과병원 홈페이지의 로고는 푸른 선으로 그린 교표와 영문 약칭 SNUDH를 좌우에 놓았습니다. 다섯 글자의 너비를 넓게 잡아 약칭이 오른쪽 윗줄을 채웁니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q12615057-src",
@@ -7626,14 +7626,14 @@
     },
     {
       "id": "kr-q16093043-src",
-      "title": "광신대학교 공식 홈페이지",
-      "url": "http://www.kwangshin.ac.kr/",
-      "publisher": "광신대학교",
+      "title": "광신대학교 대학정보에 등록된 학교 로고",
+      "url": "https://www.adiga.kr/ucp/uvt/uni/univDetailSelection.do?menuId=PCUVTINF2000&searchSyr=2026&unvCd=0000073",
+      "publisher": "한국대학교육협의회 · 대입정보포털 어디가",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q16093043"
+      "observation": "대입정보포털 어디가에 등록된 광신대학교 교표는 보라색 선으로 둘러싼 원 안에 펼친 책을 놓은 모습입니다. 책의 왼쪽과 오른쪽 위에는 각각 한자 光과 信이 보입니다.",
+      "note": "대입정보포털 어디가의 해당 대학 정보에 실린 학교 로고를 대조했습니다. 사용 조건은 대학에 확인해 주세요."
     },
     {
       "id": "kr-q212297-src",
@@ -7659,14 +7659,14 @@
     },
     {
       "id": "kr-q5623305-src",
-      "title": "광주가톨릭대학교 공식 홈페이지",
-      "url": "http://www.gjcatholic.ac.kr/",
+      "title": "광주가톨릭대학교 공식 누리집의 로고 표기",
+      "url": "https://www.gjc.ac.kr/",
       "publisher": "광주가톨릭대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q5623305 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "광주가톨릭대학교가 홈페이지에 쓰는 가로형 로고는 왼쪽에 붉은 방패, 오른쪽에 검은색 한글 교명과 영문 교명을 배치한 형태입니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q484900-src",
@@ -7703,14 +7703,14 @@
     },
     {
       "id": "kr-q625159-src",
-      "title": "국군간호사관학교 공식 홈페이지",
-      "url": "http://www.afna.ac.kr/",
+      "title": "국군간호사관학교 첫 화면의 로고",
+      "url": "https://www.kafna.ac.kr/afna/index.do",
       "publisher": "국군간호사관학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q625159 · 수집 오류: home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn"
+      "observation": "국군간호사관학교 홈페이지 첫 화면에는 자주색 사각형 안에 영문 약칭 KAFNA를 흰색으로 겹쳐 쓴 로고가 보입니다. 오른쪽 교명은 가는 가로선을 사이에 두고 한글과 영문으로 나뉩니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q494638-src",
@@ -7923,14 +7923,14 @@
     },
     {
       "id": "kr-q10856070-src",
-      "title": "남서울대학교 공식 홈페이지",
-      "url": "https://www.namseoul.net/mainIntro/intro.do",
-      "publisher": "남서울대학교",
+      "title": "남서울대학교 대학정보에 등록된 학교 로고",
+      "url": "https://www.adiga.kr/ucp/uvt/uni/univDetailSelection.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000245",
+      "publisher": "한국대학교육협의회 · 대입정보포털 어디가",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q10856070"
+      "observation": "대입정보포털에 실린 남서울대학교 로고는 곧은 선을 직각으로 꺾어 N과 S, U를 조합한 모습입니다. 남색으로 그린 N 아래에 청록색 S와 밝은 물빛 U가 놓입니다.",
+      "note": "대입정보포털 어디가의 해당 대학 정보에 실린 학교 로고를 대조했습니다. 사용 조건은 대학에 확인해 주세요."
     },
     {
       "id": "kr-q491127-src",
@@ -8187,14 +8187,14 @@
     },
     {
       "id": "kr-q6705649-src",
-      "title": "루터대학교 공식 홈페이지",
-      "url": "http://www.ltu.ac.kr/main_pop.php",
-      "publisher": "루터대학교",
+      "title": "루터대학교 대학정보에 등록된 학교 로고",
+      "url": "https://www.adiga.kr/ucp/uvt/uni/univDetailRecruit.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000108",
+      "publisher": "한국대학교육협의회 · 대입정보포털 어디가",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q6705649"
+      "observation": "루터대학교의 대입정보포털 등록 교표는 파란 원 가운데에 하얀 꽃을 놓은 모습입니다. 꽃 중심의 진분홍 하트 위에는 검은 테두리를 두른 금색 십자가가 보입니다.",
+      "note": "대입정보포털 어디가의 해당 대학 정보에 실린 학교 로고를 대조했습니다. 사용 조건은 대학에 확인해 주세요."
     },
     {
       "id": "kr-q483032-src",
@@ -8275,14 +8275,14 @@
     },
     {
       "id": "kr-q487170-src",
-      "title": "부산외국어대학교 공식 홈페이지",
-      "url": "https://landing.bufs.ac.kr/",
+      "title": "부산외국어대학교 대학소개와 대학상징",
+      "url": "https://www.bufs.ac.kr/bbs/board.php?bo_table=aboutbufs",
       "publisher": "부산외국어대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q487170"
+      "observation": "부산외국어대학교 대학소개 페이지의 로고는 색이 다른 두 칸으로 나뉩니다. 왼쪽 짙은 회색 칸에는 영문 약칭 BUFS를 두 글자씩 나누어 썼습니다.",
+      "note": "공개된 공식 자료에서 해당 기관의 표기를 대조했습니다. 이용 허가나 재배포 권한을 뜻하지 않습니다."
     },
     {
       "id": "kr-q5001270-src",
@@ -8440,25 +8440,25 @@
     },
     {
       "id": "kr-q3242069-src",
-      "title": "서원대학교 공식 홈페이지",
-      "url": "https://www.seowon.ac.kr/web/kor/home",
-      "publisher": "서원대학교",
+      "title": "서원대학교 대학정보에 등록된 학교 로고",
+      "url": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000128",
+      "publisher": "한국대학교육협의회 · 대입정보포털 어디가",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q3242069"
+      "observation": "서원대학교의 대입정보포털 등록 심벌은 세로로 긴 파란 사각형의 양옆이 안쪽으로 완만하게 들어갑니다. 가운데의 흰색 S는 오른쪽 가장자리까지 열려 있습니다.",
+      "note": "대입정보포털 어디가의 해당 대학 정보에 실린 학교 로고를 대조했습니다. 사용 조건은 대학에 확인해 주세요."
     },
     {
       "id": "kr-q488620-src",
-      "title": "선문대학교 공식 홈페이지",
-      "url": "http://tulip.sunmoon.ac.kr/english/main.do",
-      "publisher": "선문대학교",
+      "title": "선문대학교 대학정보에 등록된 학교 로고",
+      "url": "https://www.adiga.kr/ucp/uvt/uni/univDetailSelection.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000129",
+      "publisher": "한국대학교육협의회 · 대입정보포털 어디가",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q488620 · 수집 오류: home: URLError: <urlopen error [Errno 61] Connection refused>"
+      "observation": "선문대학교가 대입정보포털에 등록한 교표는 회색 원형 띠 안에 아래로 뾰족해지는 청록색 방패가 들어갑니다. 그 안에는 붉은색과 푸른색이 감겨 도는 원이 보입니다.",
+      "note": "대입정보포털 어디가의 해당 대학 정보에 실린 학교 로고를 대조했습니다. 사용 조건은 대학에 확인해 주세요."
     },
     {
       "id": "kr-q3181302-src",
@@ -8693,14 +8693,14 @@
     },
     {
       "id": "kr-q8058617-src",
-      "title": "영남신학대학교 공식 홈페이지",
-      "url": "http://www.yntcs.ac.kr/",
+      "title": "영남신학대학교 공식 누리집의 로고 표기",
+      "url": "https://www.ytus.ac.kr/",
       "publisher": "영남신학대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q8058617 · 수집 오류: home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+      "observation": "영남신학대학교 홈페이지의 가로형 로고는 푸른색 교표와 한영 교명으로 이루어져 있습니다. 교표 가장자리는 작은 봉우리가 둥글게 반복되며 안쪽의 원을 감쌉니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q8058632-src",
@@ -8913,14 +8913,14 @@
     },
     {
       "id": "kr-q6674241-src",
-      "title": "장로회신학대학교 공식 홈페이지",
-      "url": "https://www.pcts.ac.kr/www/main/eng/_main/",
+      "title": "상징과 대표 시그니처, 심볼마크",
+      "url": "https://www.puts.ac.kr/www/main/kor/_Sub/sub-01-02-03-01.asp",
       "publisher": "장로회신학대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q6674241 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "장로회신학대학교 대표 심벌에는 한글 교명이 적힌 둥근 띠 안에 불을 밝힌 등잔이 있습니다. 학교는 두 개의 원을 한국과 세계로, 등잔을 진리의 빛으로 풀이합니다.",
+      "note": "공개된 공식 자료에서 해당 기관의 표기를 대조했습니다. 이용 허가나 재배포 권한을 뜻하지 않습니다."
     },
     {
       "id": "kr-q494681-src",
@@ -9045,14 +9045,14 @@
     },
     {
       "id": "kr-q12617713-src",
-      "title": "중원대학교 공식 홈페이지",
-      "url": "https://www.jwu.ac.kr/intro",
-      "publisher": "중원대학교",
+      "title": "2025학년도 2차 편입학 모집요강 표지",
+      "url": "https://ipsi.jwu.ac.kr/boards/notice/posts/536/attachments/677#page=1",
+      "publisher": "중원대학교 입학처",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q12617713"
+      "observation": "중원대학교의 2025학년도 2차 편입학 모집요강 표지 맨 아래에는 남색 띠가 있습니다. 띠 위에 원형 교표를 흰색으로 놓고 그 옆에 한글과 영문 교명을 두 줄로 썼습니다.",
+      "note": "발행 기관이 공개한 자료에 나타난 표기 사례입니다. 현재 원본과 이용 범위는 해당 기관에 확인해 주세요."
     },
     {
       "id": "kr-q482692-src",
@@ -9188,14 +9188,14 @@
     },
     {
       "id": "kr-q482731-src",
-      "title": "칼빈대학교 공식 홈페이지",
-      "url": "http://www.calvin.ac.kr/main/index.do",
-      "publisher": "칼빈대학교",
+      "title": "칼빈대학교 국제교육원 교명 조합",
+      "url": "https://international.calvin.ac.kr/Introduction",
+      "publisher": "칼빈대학교 국제교육원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q482731"
+      "observation": "칼빈대학교 국제교육원 홈페이지의 가로형 로고에는 남색 원형 교표가 왼쪽에 들어갑니다. 원 안의 방패에 흰색 십자가가 있고 위쪽 테두리를 따라 CALVIN UNIVERSITY가 적혀 있습니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q12621827-src",
@@ -12804,6 +12804,39 @@
       "checked_at": "2026-12-24",
       "observation": "한국데이터산업진흥원의 심벌은 영문 K의 형태로 열린 공간을 표현합니다. 진흥원은 이를 데이터산업을 중심으로 새로운 서비스와 가치를 만들어 내는 비전과 연결합니다.",
       "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
+    },
+    {
+      "id": "kr-q3242069-support-1",
+      "title": "서원대학교 2027학년도 정시 신입생 모집요강 표지",
+      "publisher": "서원대학교",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://www.seowon.ac.kr/viewer/iphak/191/fileDown.do#page=1",
+      "checked_at": "2026-12-24",
+      "observation": "2027학년도 정시 신입생 모집요강 표지에서는 이 심벌이 오른쪽 아래에 작게 들어갑니다. 옆에는 한글 교명을, 그 아래에는 SEOWON UNIVERSITY를 적었습니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q625159-support-1",
+      "title": "국군간호사관학교 그 궁금한 이야기 표지",
+      "publisher": "국군간호사관학교 · 충청북도교육청 공개 자료",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://www.cbe.go.kr/upload/na_old/bb942d1a-cda3-43ec-a456-7c94b8a6d3cf/2020/15911677871.pdf#page=1",
+      "checked_at": "2026-12-24",
+      "observation": "충청북도교육청이 공개한 학교 소개 자료의 표지 왼쪽 위에서도 자주색 사각형과 검은 한글 교명을 조합한 모습을 확인할 수 있습니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q12617713-support-1",
+      "title": "중원대학교 2020학년도 신입생 정시 모집요강 표지",
+      "publisher": "중원대학교 입학처",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://ipsi.jwu.ac.kr/boards/admission-guidelines/posts/55/attachments/67#page=1",
+      "checked_at": "2026-12-24",
+      "observation": "2020학년도 신입생 정시 모집요강 표지에서는 흰 바탕 한가운데에 파란 교표를 크게 실었습니다. 바깥 고리 위에는 한글 교명, 아래에는 JUNGWON UNIVERSITY가 보입니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
     }
   ]
 }
