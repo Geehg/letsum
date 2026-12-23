@@ -5912,15 +5912,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "나주대학교 교장 속 일곱 잎과 U",
       "source_ids": [
         "kr-q6425829-src"
       ],
-      "source_url": "https://www.kgrc.ac.kr/",
-      "guideline_url": null,
+      "source_url": "https://www.naju.ac.kr/sub.jsp?sID=0107",
+      "guideline_url": "https://www.naju.ac.kr/sub.jsp?sID=0107",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 나주대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -5932,8 +5932,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -11169,15 +11169,16 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "청주교육대학교 심벌과 한글·영문 교명",
       "source_ids": [
-        "kr-q482677-src"
+        "kr-q482677-src",
+        "kr-q482677-support-1"
       ],
-      "source_url": "http://www.chongju-e.ac.kr/",
-      "guideline_url": null,
+      "source_url": "https://www.cje.ac.kr/web/content.do?menu_cd=000104",
+      "guideline_url": "https://www.cje.ac.kr/web/content.do?menu_cd=000104",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 청주교육대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -11189,8 +11190,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -19915,15 +19916,16 @@
       ],
       "country": "KR",
       "region": "서울특별시",
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기초자치단체.",
+      "summary": "양천의 두 글자를 그린 해와 냇물",
       "source_ids": [
-        "kr-q50420-src"
+        "kr-q50420-src",
+        "kr-q50420-support-1"
       ],
-      "source_url": "http://www.yangchon.seoul.kr/newEnglish/index.asp",
-      "guideline_url": null,
+      "source_url": "https://www.yangcheon.go.kr/site/yangcheon/04/10402040100002016111903.jsp",
+      "guideline_url": "https://www.yangcheon.go.kr/site/yangcheon/04/10402040100002016111903.jsp",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 양천구 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -19935,8 +19937,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -23280,15 +23282,15 @@
       ],
       "country": "KR",
       "region": "서울특별시",
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기초자치단체.",
+      "summary": "중랑구 휘장의 배꽃과 중랑천",
       "source_ids": [
         "kr-q50444-src"
       ],
-      "source_url": "http://www.jungnang.seoul.kr/",
-      "guideline_url": null,
+      "source_url": "https://www.jungnang.go.kr/portal/main/contents.do?menuNo=200455",
+      "guideline_url": "https://www.jungnang.go.kr/portal/main/contents.do?menuNo=200455",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "중랑구는 휘장과 엠블럼 표준화 규정집에 정한 규격을 따르고 모양을 변형하지 않도록 안내합니다. 사용 전 구청의 규정집을 확인하세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -23300,8 +23302,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -28485,15 +28487,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "공간정보품질관리원의 두 원과 한글 ‘공간’",
       "source_ids": [
         "kr-w932472a167-src"
       ],
-      "source_url": "https://ko.wikipedia.org/wiki/%EA%B3%B5%EA%B0%84%EC%A0%95%EB%B3%B4%ED%92%88%EC%A7%88%EA%B4%80%EB%A6%AC%EC%9B%90",
-      "guideline_url": null,
+      "source_url": "https://www.siqms.or.kr/M4002040/asset.do",
+      "guideline_url": "https://www.siqms.or.kr/M4002040/asset.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 공간정보품질관리원 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -28505,8 +28507,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -33063,15 +33065,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "정부법무공단의 열린 리본과 KGLS",
       "source_ids": [
         "kr-q12615669-src"
       ],
-      "source_url": "https://www.kgls.or.kr",
-      "guideline_url": null,
+      "source_url": "https://www.kgls.or.kr/intro/ci.html",
+      "guideline_url": "https://www.kgls.or.kr/intro/ci.html",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 정부법무공단 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -33083,8 +33085,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -33414,15 +33416,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "중소벤처기업연구원의 태극 문양과 KOSI",
       "source_ids": [
         "kr-q19162080-src"
       ],
-      "source_url": "https://www.kosbi.re.kr/",
-      "guideline_url": null,
+      "source_url": "https://www.kosi.re.kr/front/contentDisplay?menuFrontNo=1396076229586768264721974615749146733&documentId=21492",
+      "guideline_url": "https://www.kosi.re.kr/front/contentDisplay?menuFrontNo=1396076229586768264721974615749146733&documentId=21492",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 중소벤처기업연구원 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -33434,8 +33436,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -34719,15 +34721,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 준시장형 공기업.",
+      "summary": "한국광해광업공단 심벌에 겹친 광산과 상승",
       "source_ids": [
         "kr-q12622879-src"
       ],
-      "source_url": "http://www.kores.or.kr",
-      "guideline_url": null,
+      "source_url": "https://www.komir.or.kr/kor/contents/29",
+      "guideline_url": "https://www.komir.or.kr/kor/contents/29",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한국광해광업공단 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -34739,8 +34741,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -39338,15 +39340,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "한국원자력안전재단의 방호 반원과 전자 궤도",
       "source_ids": [
         "kr-q19162234-src"
       ],
-      "source_url": "http://www.korsafe.or.kr/",
-      "guideline_url": null,
+      "source_url": "https://www.kofons.or.kr/web/content.do?proFn=9150000",
+      "guideline_url": "https://www.kofons.or.kr/web/content.do?proFn=9150000",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한국원자력안전재단 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -39358,8 +39360,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []

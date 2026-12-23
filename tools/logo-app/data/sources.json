@@ -2599,14 +2599,14 @@
     },
     {
       "id": "kr-q50420-src",
-      "title": "양천구 공식 홈페이지",
-      "url": "http://www.yangchon.seoul.kr/newEnglish/index.asp",
+      "title": "양천구 상징·CI 공식 안내",
+      "url": "https://www.yangcheon.go.kr/site/yangcheon/04/10402040100002016111903.jsp",
       "publisher": "양천구",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50420 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "양천구 휘장 가운데의 동그라미는 양천의 ‘양(陽)’에 해당하는 해입니다. 아래쪽 물결은 ‘천(川)’에 해당하는 냇물로, 지명의 두 글자를 한 그림에서 읽을 수 있습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50255-src",
@@ -3215,14 +3215,14 @@
     },
     {
       "id": "kr-q50444-src",
-      "title": "중랑구 공식 홈페이지",
-      "url": "http://www.jungnang.seoul.kr/",
+      "title": "중랑구 상징·CI 공식 안내",
+      "url": "https://www.jungnang.go.kr/portal/main/contents.do?menuNo=200455",
       "publisher": "중랑구",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50444 · 수집 오류: home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn"
+      "observation": "중랑구 휘장은 배꽃의 꽃잎과 꽃술을 한자 ‘川’과 함께 그렸습니다. 꽃은 주민들의 꿈이 피어나는 모습을, 글자는 중랑천을 맑고 푸르게 가꾸려는 뜻을 담았습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50324-src",
@@ -4007,14 +4007,14 @@
     },
     {
       "id": "kr-q12622879-src",
-      "title": "한국광해광업공단 공식 홈페이지",
-      "url": "http://www.kores.or.kr",
+      "title": "한국광해광업공단 CI 공식 안내",
+      "url": "https://www.komir.or.kr/kor/contents/29",
       "publisher": "한국광해광업공단",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 준시장형 공기업 · 위키데이터 Q12622879 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "한국광해광업공단은 광산의 모습과 위로 솟아오르는 움직임을 하나의 심벌에 담았습니다. 광산 지역의 발전과 자원 안보를 함께 맡는 공단의 역할을 표현한 도안입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q6322893-src",
@@ -5085,14 +5085,14 @@
     },
     {
       "id": "kr-q19162234-src",
-      "title": "한국원자력안전재단 공식 홈페이지",
-      "url": "http://www.korsafe.or.kr/",
+      "title": "한국원자력안전재단 CI 공식 안내",
+      "url": "https://www.kofons.or.kr/web/content.do?proFn=9150000",
       "publisher": "한국원자력안전재단",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q19162234 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "한국원자력안전재단 심벌에서 가는 반원은 방사선으로부터 몸을 보호하는 방호품을 나타냅니다. 점과 그 주위를 지나는 곡선은 각각 원자와 전자 궤도를 본뜬 요소입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q12623491-src",
@@ -5712,14 +5712,14 @@
     },
     {
       "id": "kr-q12615669-src",
-      "title": "정부법무공단 공식 홈페이지",
-      "url": "https://www.kgls.or.kr",
+      "title": "정부법무공단 CI 소개와 엠블럼",
+      "url": "https://www.kgls.or.kr/intro/ci.html",
       "publisher": "정부법무공단",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q12615669"
+      "observation": "정부법무공단의 엠블럼은 윗부분이 열린 둥근 리본 안에 KGLS 네 글자를 겹쳐 놓은 형태입니다. 글자 아래에는 영문명 Korean Government Legal Service가 두 줄로 들어갑니다.",
+      "note": "공개된 공식 자료에서 해당 기관의 표기를 대조했습니다. 이용 허가나 재배포 권한을 뜻하지 않습니다."
     },
     {
       "id": "kr-q16192428-src",
@@ -6801,14 +6801,14 @@
     },
     {
       "id": "kr-w932472a167-src",
-      "title": "위키백과 — 공간정보품질관리원",
-      "url": "https://ko.wikipedia.org/wiki/%EA%B3%B5%EA%B0%84%EC%A0%95%EB%B3%B4%ED%92%88%EC%A7%88%EA%B4%80%EB%A6%AC%EC%9B%90",
-      "publisher": "위키백과",
+      "title": "공간정보품질관리원 CI 공식 안내",
+      "url": "https://www.siqms.or.kr/M4002040/asset.do",
+      "publisher": "공간정보품질관리원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "공식 홈페이지 주소를 확인하지 못해 명단 출처 문서를 근거로 둠.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관"
+      "observation": "공간정보품질관리원 심벌에서 큰 파란 원의 흰 선을 따라가면 각진 한글 ‘공간’이 보입니다. 관리원은 지구를 뜻하는 원 안에 길과 지도를 연상시키는 글자를 넣었습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q109459690-src",
@@ -7153,14 +7153,14 @@
     },
     {
       "id": "kr-q19162080-src",
-      "title": "중소벤처기업연구원 공식 홈페이지",
-      "url": "https://www.kosbi.re.kr/",
+      "title": "중소벤처기업연구원 CI 공식 안내",
+      "url": "https://www.kosi.re.kr/front/contentDisplay?menuFrontNo=1396076229586768264721974615749146733&documentId=21492",
       "publisher": "중소벤처기업연구원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q19162080"
+      "observation": "중소벤처기업연구원은 태극무늬를 담은 원형 심벌과 영문 약칭 KOSI를 함께 씁니다. 원 안에서 두 부분이 맞물리는 모습은 중소벤처기업과 연구원이 함께 성장하는 관계를 표현합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-wac61ef32fd-src",
@@ -7901,14 +7901,14 @@
     },
     {
       "id": "kr-q6425829-src",
-      "title": "나주대학교 공식 홈페이지",
-      "url": "https://www.kgrc.ac.kr/",
+      "title": "나주대학교 UI 공식 안내",
+      "url": "https://www.naju.ac.kr/sub.jsp?sID=0107",
       "publisher": "나주대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q6425829 · 수집 오류: home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn"
+      "observation": "나주대학교 교장 맨 위에는 영문 지명 NAJU를 새긴 둥근 해가 있습니다. 그 아래로 잎 일곱 장이 비스듬히 이어지고, 밑부분은 University의 첫 글자인 U를 이룹니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q16093712-src",
@@ -9100,14 +9100,14 @@
     },
     {
       "id": "kr-q482677-src",
-      "title": "청주교육대학교 공식 홈페이지",
-      "url": "http://www.chongju-e.ac.kr/",
+      "title": "청주교육대학교 UI 공식 안내",
+      "url": "https://www.cje.ac.kr/web/content.do?menu_cd=000104",
       "publisher": "청주교육대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q482677 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "청주교육대학교는 대학을 대표하는 도형인 심벌마크와 교명을 쓴 로고타입을 구분합니다. 심벌마크 안내에서는 도형만 담은 JPG와 AI 자료를 찾을 수 있습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q625945-src",
@@ -12561,6 +12561,28 @@
       "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=1408751",
       "checked_at": "2026-12-24",
       "observation": "맑은 물을 표현한 연한 파란색에는 두 팔을 벌려 서로를 감싸는 화합의 뜻도 담겨 있습니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q482677-support-1",
+      "title": "청주교육대학교 한글·영문 로고타입",
+      "publisher": "청주교육대학교",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://www.cje.ac.kr/web/content.do?menu_cd=000105",
+      "checked_at": "2026-12-24",
+      "observation": "교명은 심벌 옆에서 글자가 또렷하게 읽히도록 대학이 별도의 글자꼴로 개발했습니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q50420-support-1",
+      "title": "서울특별시 양천구 상징물에 관한 조례 별표 2",
+      "publisher": "양천구 · 법제처 국가법령정보센터",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=1941255",
+      "checked_at": "2026-12-24",
+      "observation": "해를 둘러싼 세 선은 앞으로 발전하는 양천을 표현합니다. 주황색은 희망을, 청색은 깨끗함을 담았습니다.",
       "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
     }
   ]
