@@ -460,10 +460,13 @@ Disallow: /api/
 
 Sitemap: ${SITE}/sitemap.xml
 Sitemap: ${SITE}/sitemap-fonts.xml
+Sitemap: ${SITE}/sitemap-logos.xml
 Sitemap: ${SITE}/sitemap-recent.xml
 `);
 // type.letsum.app 도 같은 규칙, 사이트맵만 자기 것
-fs.writeFileSync(path.join(ROOT, "type", "robots.txt"), fs.readFileSync(path.join(ROOT, "robots.txt"), "utf8").replace(`Sitemap: ${SITE}/sitemap-fonts.xml\nSitemap: ${SITE}/sitemap-recent.xml\n`, "").replace("# LETSUM(렛섬)", "# LETSUM 필사독서(type.letsum.app)").replace(`Sitemap: ${SITE}/sitemap.xml`, "Sitemap: https://type.letsum.app/sitemap.xml"));
+fs.writeFileSync(path.join(ROOT, "type", "robots.txt"), fs.readFileSync(path.join(ROOT, "robots.txt"), "utf8")
+  .replace(/^Sitemap: .*\n/gm, "").replace("# LETSUM(렛섬)", "# LETSUM 필사독서(type.letsum.app)")
+  + "Sitemap: https://type.letsum.app/sitemap.xml\n");
 console.log(`font pages ${FONTS.length} + 영문 ${FONTS_EN.length} + 딩벳 ${FONTS_DB.length} + 주제 ${TOPIC_LISTS.length}(${TOPIC_LISTS.map(([t, l]) => t.short + " " + l.length).join(", ")}), sitemap ${urls.length} urls`);
 
 require("./build_typing_site.js").build();
@@ -519,9 +522,17 @@ require('./build_adsense.js').build(ROOT,fs.readdirSync(path.join(ROOT,'collecti
   const next = {}; let changed = 0, kept = 0, fresh = 0;
   for (const u of locs) {
     const rel = fileOf(u), fp = path.join(repo, rel); if (!fs.existsSync(fp)) continue;
-    const h = crypto.createHash("sha1").update(norm(fs.readFileSync(fp, "utf8"))).digest("hex").slice(0, 16);
+    const normalized = norm(fs.readFileSync(fp, "utf8"));
+    // 한 로고의 변경으로 모든 상세 페이지가 참조하는 공통 번들 이름이 바뀐다.
+    const content = rel.startsWith("html/logos/brands/")
+      ? normalized.replace(/(\/logos\/shared-)[0-9a-f]{12}(\.(?:js|css)")/g, "$1$2")
+      : normalized;
+    const digest = text => crypto.createHash("sha1").update(text).digest("hex").slice(0, 16);
+    const h = digest(content);
     const p = prev[u];
-    if (p && p[0] === h) { next[u] = p; kept++; } else if (p) { next[u] = [h, today]; changed++; } else { next[u] = [h, seedDate(rel)]; fresh++; }
+    if (p && (p[0] === h || (normalized !== content && p[0] === digest(normalized)))) {
+      next[u] = [h, p[1]]; kept++;
+    } else if (p) { next[u] = [h, today]; changed++; } else { next[u] = [h, seedDate(rel)]; fresh++; }
   }
   xml = xml.replace(/<url><loc>([^<]+)<\/loc>(?:<lastmod>[^<]*<\/lastmod>)?<\/url>/g, (m, u) => next[u] ? `<url><loc>${u}</loc><lastmod>${next[u][1]}</lastmod></url>` : `<url><loc>${u}</loc></url>`);
   fs.writeFileSync(mp, xml);
@@ -530,11 +541,16 @@ require('./build_adsense.js').build(ROOT,fs.readdirSync(path.join(ROOT,'collecti
 }
 
 recent.writeMap(ROOT,recentURLs);
-// Font-only sitemap reuses the exact content-based lastmod from the main sitemap.
+// Keep the canonical URLs and content dates of the main sitemap, including its review exclusions.
 {
   const xml = fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8");
-  const entries = [...xml.matchAll(/<url><loc>https:\/\/letsum\.app\/fonts?\/[^<]*<\/loc>[\s\S]*?<\/url>/g)].map(m => m[0]);
-  fs.writeFileSync(path.join(ROOT, "sitemap-fonts.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries.join("\n")}\n</urlset>\n`);
+  const rows = [...xml.matchAll(/<url><loc>([^<]+)<\/loc>[\s\S]*?<\/url>/g)];
+  for (const [group, pattern] of [["fonts", /^\/fonts?\//], ["logos", /^\/logos\/brands\/[^/]+\/$/]]) {
+    const entries = rows.filter(([, url]) => url.startsWith(SITE + "/") && pattern.test(url.slice(SITE.length)));
+    if (!entries.length || new Set(entries.map(m => m[1])).size !== entries.length)
+      throw new Error("Missing or duplicate sitemap URLs: " + group);
+    fs.writeFileSync(path.join(ROOT, "sitemap-" + group + ".xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries.map(m => m[0]).join("\n")}\n</urlset>\n`);
+  }
 }
 
 // A legacy bookmark should resolve even with JS disabled, without introducing a second indexable page.

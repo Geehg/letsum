@@ -105,6 +105,17 @@ ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
 def sitemap_entries(name):
  return {u.find('s:loc',ns).text:u.find('s:lastmod',ns).text for u in ET.parse(r/name).findall('s:url',ns)}
 main=sitemap_entries('sitemap.xml'); focused=sitemap_entries('sitemap-fonts.xml')
+logos=sitemap_entries('sitemap-logos.xml')
+logo_urls=set()
+for file in (r/'logos/brands').glob('*/index.html'):
+ url='https://letsum.app/logos/brands/'+file.parent.name+'/'
+ page=Page(file.read_text().partition('</head>')[0])
+ if any('noindex' in tag.lower() for tag in page.robots) or page.canonical!=[url]:continue
+ logo_urls.add(url)
+if not logo_urls or set(logos)!=logo_urls or {u for u in main if '/logos/brands/' in u}!=logo_urls:
+ errors.append(['logo sitemap coverage mismatch'])
+if len(logos)!=len(ET.parse(r/'sitemap-logos.xml').findall('s:url',ns)) or any(main.get(u)!=date for u,date in logos.items()):
+ errors.append(['logo sitemap duplicate or lastmod mismatch'])
 recent=sitemap_entries('sitemap-recent.xml')
 first_listed=json.loads((r.parent/'tools/state/detail_first_listed.json').read_text())
 for u,modified in main.items():
@@ -138,5 +149,7 @@ for bot in ['Googlebot','Google-InspectionTool','bingbot','Yeti']:
   if not robots.can_fetch(bot,url):errors.append([bot,url,'robots denied'])
 if 'https://letsum.app/sitemap-recent.xml' not in (robots.site_maps() or []):errors.append(['missing recent sitemap in robots'])
 if 'https://letsum.app/sitemap-fonts.xml' not in (robots.site_maps() or []):errors.append(['missing font sitemap in robots'])
+if 'https://letsum.app/sitemap-logos.xml' not in (robots.site_maps() or []):errors.append(['missing logo sitemap in robots'])
+if 'sitemap-logos.xml' in (r/'type/robots.txt').read_text():errors.append(['logo sitemap on typing subdomain'])
 d={'fontPages' :len(fonturls),'directoryPages':len(docs)-len(fonturls),'sitemapUrls':len(urls),'maxDirectoryLinkDepth':max(seen.get(u,999) for u in fonturls),'errors':errors}
 print(json.dumps(d,ensure_ascii=False));assert not errors

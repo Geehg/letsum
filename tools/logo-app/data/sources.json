@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "sources": [
     {
       "id": "gok-symbol",
@@ -399,14 +399,14 @@
     },
     {
       "id": "kr-q624507-src",
-      "title": "국가인권위원회 공식 홈페이지",
-      "url": "http://www.humanrights.go.kr/english/main/index.jsp",
+      "title": "국가인권위원회 CI 공식 안내",
+      "url": "https://humanrights.go.kr/base/contents/view?contentsNo=6&menuLevel=3&menuNo=101",
       "publisher": "국가인권위원회",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q624507 · 수집 오류: home: HTTPError: HTTP Error 404: Not Found"
+      "observation": "국가인권위원회 심벌은 가장 단순한 도형인 원에 비둘기와 손의 모습을 담아 평화와 포용을 표현했습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q27951951-src",
@@ -443,14 +443,14 @@
     },
     {
       "id": "kr-q485566-src",
-      "title": "국가정보원 공식 홈페이지",
-      "url": "https://www.nis.go.kr:4016/main.do",
+      "title": "국가정보원 CI 공식 안내",
+      "url": "https://www.nis.go.kr/ID/1_8_1.do",
       "publisher": "국가정보원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q485566"
+      "observation": "국가정보원의 심벌은 대한민국을 상징하는 태극을 별 모양 나침반의 한가운데에 배치한 도안입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q484160-src",
@@ -652,14 +652,14 @@
     },
     {
       "id": "kr-q488542-src",
-      "title": "국방부 CI·상징 안내",
+      "title": "국방부 CI 공식 안내",
       "url": "https://www.mnd.go.kr/mnd/322/subview.do",
       "publisher": "국방부",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '상징물'에서 이 페이지를 찾음. 공식 색상 표기 4건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q488542"
+      "observation": "국방부가 기관 상징으로 소개하는 MI에는 육군과 해군, 공군을 가리키는 요소가 한 도안에 모여 있습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q488954-src",
@@ -1048,14 +1048,14 @@
     },
     {
       "id": "kr-q41151-src",
-      "title": "경상남도 공식 홈페이지",
-      "url": "https://www.gyeongnam.go.kr/",
+      "title": "경상남도 상징·CI 공식 안내",
+      "url": "https://www.gyeongnam.go.kr/index.gyeong?menuCd=DOM_000000137005001000",
       "publisher": "경상남도",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록(광역 열) + 단층제 광역 · 위키데이터 Q41151"
+      "observation": "경상남도는 태양과 산, 바다와 대지를 한 원 안에 담아 도의 자연과 도민의 역량이 어우러지는 모습을 그렸습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q41154-src",
@@ -1114,14 +1114,14 @@
     },
     {
       "id": "kr-q41278-src",
-      "title": "울산광역시 CI·상징 안내",
+      "title": "울산광역시 상징·CI 공식 안내",
       "url": "https://www.ulsan.go.kr/u/rep/contents.ulsan?mId=001005005001000000",
       "publisher": "울산광역시",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '시의상징'에서 이 페이지를 찾음. 공식 색상 표기 2건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록(광역 열) + 단층제 광역 · 위키데이터 Q41278"
+      "observation": "울산광역시 심벌마크는 용이 여의주를 물고 하늘로 솟는 모습을 간결한 도형과 선명한 두 색으로 표현했습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q20921-src",
@@ -1213,14 +1213,14 @@
     },
     {
       "id": "kr-q50191-src",
-      "title": "부산광역시 강서구 CI·상징 안내",
+      "title": "부산광역시 강서구 상징·CI 공식 안내",
       "url": "https://www.bsgangseo.go.kr/portal/contents.do?mid=0601020000",
       "publisher": "부산광역시 강서구",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '구상징물'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50191"
+      "observation": "부산광역시 강서구의 구기 가운데에는 물결이 흐르고 그 위로 새 세 마리와 반원 모양의 해가 놓여 있습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50192-src",
@@ -1257,14 +1257,14 @@
     },
     {
       "id": "kr-q42057-src",
-      "title": "거제시 공식 홈페이지",
-      "url": "http://english.geoje.go.kr/",
+      "title": "거제시 상징·CI 공식 안내",
+      "url": "https://www.geoje.go.kr/index.geoje?menuCd=DOM_000008905001015001",
       "publisher": "거제시",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q42057 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "거제시 심벌마크에는 바다 위에 해가 뜨고 갈매기 세 마리가 섬을 지나는 풍경이 담겨 있습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50206-src",
@@ -1279,14 +1279,14 @@
     },
     {
       "id": "kr-q18444594-src",
-      "title": "위키백과 — 검단구",
-      "url": "https://ko.wikipedia.org/wiki/%EA%B2%80%EB%8B%A8%EA%B5%AC",
-      "publisher": "위키백과",
+      "title": "검단구 상징·CI 공식 안내",
+      "url": "https://www.geomdan.go.kr/main/geomdan/info/symbol.jsp",
+      "publisher": "검단구",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "공식 홈페이지 주소를 확인하지 못해 명단 출처 문서를 근거로 둠.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q18444594"
+      "observation": "검단구는 지명의 첫소리인 ‘ㄱ’과 ‘ㄷ’을 한 줄로 이어 사람과 공간, 미래를 연결하는 도시를 그렸습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q42059-src",
@@ -1301,14 +1301,14 @@
     },
     {
       "id": "kr-q42097-src",
-      "title": "경주시 공식 홈페이지",
-      "url": "http://www.gyeongju.go.kr/eng/main/index.asp",
+      "title": "경주시 상징·CI 공식 안내",
+      "url": "https://www.gyeongju.go.kr/open_content/ko/page.do?mnu_uid=1095",
       "publisher": "경주시",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q42097 · 수집 오류: home: HTTPError: HTTP Error 404: Not Found"
+      "observation": "경주시 심벌마크의 사각형은 신라 왕경의 반듯한 도시 구조와 사찰 건물의 배치에서 따왔습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q42060-src",
@@ -1510,14 +1510,14 @@
     },
     {
       "id": "kr-q50356-src",
-      "title": "구로구 공식 홈페이지",
-      "url": "http://english.guro.go.kr/",
+      "title": "구로구 상징·CI 공식 안내",
+      "url": "https://www.guro.go.kr/www/contents.do?key=2092",
       "publisher": "구로구",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50356 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "구로구 휘장은 영문 이름을 리듬감 있게 배열하고 빨강과 주황을 나란히 쓴 글자 중심의 상징입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q42071-src",
@@ -1543,14 +1543,14 @@
     },
     {
       "id": "kr-q42074-src",
-      "title": "군산시 공식 홈페이지",
-      "url": "https://www.gunsan.go.kr/",
+      "title": "군산시 상징·CI 공식 안내",
+      "url": "https://arts.gunsan.go.kr/main/m361",
       "publisher": "군산시",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q42074"
+      "observation": "군산시 심벌마크는 시화인 동백꽃의 윤곽 안에 금강하구둑과 서해 항구의 풍경을 담은 문장입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50215-src",
@@ -1653,14 +1653,14 @@
     },
     {
       "id": "kr-q42082-src",
-      "title": "김해시 CI·상징 안내",
+      "title": "김해시 상징·CI 공식 안내",
       "url": "https://www.gimhae.go.kr/00954/01017/01029.web",
       "publisher": "김해시",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '심벌마크'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q42082"
+      "observation": "김해시 심벌마크는 멀리서 보면 지명의 첫 글자인 ‘金’이 보이고 획을 하나씩 따라가면 김해의 들과 물길이 드러나는 도안입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q42083-src",
@@ -1675,14 +1675,14 @@
     },
     {
       "id": "kr-q50361-src",
-      "title": "전남광주통합특별시 남구 공식 홈페이지",
-      "url": "https://www.namgu.gwangju.kr/",
+      "title": "전남광주통합특별시 남구 상징·CI 공식 안내",
+      "url": "https://www.namgu.gwangju.kr/menu.es?mid=a10603030300",
       "publisher": "전남광주통합특별시 남구",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50361"
+      "observation": "남구 심벌마크는 ‘남’의 ㄴ과 ‘구’의 ㄱ을 맞물려 하나의 사각형으로 완성한 한글 자음 도안입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50362-src",
@@ -1840,14 +1840,14 @@
     },
     {
       "id": "kr-q50371-src",
-      "title": "대덕구 CI·상징 안내",
+      "title": "대덕구 상징·CI 공식 안내",
       "url": "https://www.daedeok.go.kr/dpt/goContents.do?link=/dpt/dpt05/DPT050201&menuId=DPT050201",
       "publisher": "대덕구",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '대덕의 상징'에서 이 페이지를 찾음. 공식 색상 표기 3건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50371"
+      "observation": "대덕구 심벌마크는 하늘과 땅, 사람을 파랑과 녹색, 주황으로 나누고 대덕의 자연 풍경에 연결했습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50374-src",
@@ -1917,14 +1917,14 @@
     },
     {
       "id": "kr-q50379-src",
-      "title": "울산광역시 동구 CI·상징 안내",
-      "url": "https://www.donggu.ulsan.kr:443/donggu/contents/contents.do?mId=5020103",
+      "title": "울산광역시 동구 상징·CI 공식 안내",
+      "url": "https://www.donggu.ulsan.kr/donggu/contents/contents.do?mId=5020103",
       "publisher": "울산광역시 동구",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '상징물'에서 이 페이지를 찾음. 공식 색상 표기 3건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50379"
+      "observation": "울산광역시 동구 심벌마크에서 바깥 타원은 구민이 살아가는 터전이자 서로 힘을 합치는 공동체를 나타냅니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q42092-src",
@@ -1939,14 +1939,14 @@
     },
     {
       "id": "kr-q50383-src",
-      "title": "동래구 CI·상징 안내",
+      "title": "동래구 상징·CI 공식 안내",
       "url": "https://www.dongnae.go.kr/index.dongnae?menuCd=DOM_000000107001007000",
       "publisher": "동래구",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '심볼 및 로고(이미지매뉴얼)'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50383"
+      "observation": "동래구 이미지 디자인 매뉴얼에서는 심벌마크에 한글과 한문, 영문으로 쓴 구 이름을 어떻게 조합하는지 볼 수 있습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50385-src",
@@ -2137,14 +2137,14 @@
     },
     {
       "id": "kr-q50391-src",
-      "title": "부평구 CI·상징 안내",
+      "title": "부평구 상징·CI 공식 안내",
       "url": "https://www.icbp.go.kr/main/introduction/symbol/symbol_iconic.jsp",
       "publisher": "부평구",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '상징물'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50391"
+      "observation": "부평구 마크는 평화를 상징하는 비둘기와 자연과의 조화를 뜻하는 은행나무를 하나의 둥근 형태로 엮었습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50392-src",
@@ -2192,14 +2192,14 @@
     },
     {
       "id": "kr-q50398-src",
-      "title": "사상구 CI·상징 안내",
+      "title": "사상구 상징·CI 공식 안내",
       "url": "https://www.sasang.go.kr/index.sasang?menuCd=DOM_000000104001007000",
       "publisher": "사상구",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '구 상징물'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50398"
+      "observation": "사상구 문장의 반원은 지평선 위로 떠오르는 아침 해입니다. 그 안에는 백양산과 사상구를 대표하는 나무인 소나무가 들어 있습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q42100-src",
@@ -2621,25 +2621,25 @@
     },
     {
       "id": "kr-q42125-src",
-      "title": "여수시 CI·상징 안내",
+      "title": "여수시 상징·CI 공식 안내",
       "url": "https://yeosu.go.kr/www/yeosu/symbol/mark",
       "publisher": "여수시",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '여수심벌마크'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q42125"
+      "observation": "여수시 심벌마크에는 세 개의 타원과 그 가운데 자리한 섬이 보입니다. 섬의 윤곽은 여수 앞바다의 오동도를 간추린 모양입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50257-src",
-      "title": "여주시 CI·상징 안내",
+      "title": "여주시 상징·CI 공식 안내",
       "url": "https://www.yeoju.go.kr/english/contents.do?key=1814",
       "publisher": "여주시",
-      "language": "ko",
-      "checked_at": "2026-11-09",
+      "language": "en",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'Symbols'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50257"
+      "observation": "여주시는 도시 이름의 글자 모양 자체로 오랜 전통과 품격을 전하는 워드마크를 도시의 상징으로 소개합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50421-src",
@@ -2654,14 +2654,14 @@
     },
     {
       "id": "kr-q50422-src",
-      "title": "연제구 CI·상징 안내",
-      "url": "http://www.yeonje.go.kr/portal/contents.do?mId=0201020000",
+      "title": "연제구 상징·CI 공식 안내",
+      "url": "https://www.yeonje.go.kr/portal/contents.do?mId=0201020000",
       "publisher": "연제구",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '상징물'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50422"
+      "observation": "연제구 문장은 구민이 한데 어울려 부산의 중심에서 미래로 도약하는 모습을 전체 도형에 담았습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50258-src",
@@ -2742,14 +2742,14 @@
     },
     {
       "id": "kr-q50306-src",
-      "title": "영월군 CI·상징 안내",
+      "title": "영월군 상징·CI 공식 안내",
       "url": "https://www.yw.go.kr/eng/contents.do?key=725",
       "publisher": "영월군",
-      "language": "ko",
-      "checked_at": "2026-11-09",
+      "language": "en",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'Symbols'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50306"
+      "observation": "영월군 깃발의 문양은 단종의 왕관과 맑은 물, 소나무를 한자리에 담아 지역의 역사와 자연을 함께 보여 줍니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50262-src",
@@ -2819,14 +2819,14 @@
     },
     {
       "id": "kr-q42129-src",
-      "title": "오산시 CI·상징 안내",
+      "title": "오산시 상징·CI 공식 안내",
       "url": "https://www.osan.go.kr/portal/contents.do?mId=0501010000",
       "publisher": "오산시",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'CI'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q42129 · 수집 오류: home: HTTPError: HTTP Error 404: Not Found"
+      "observation": "오산시는 시기에 쓰인 청색과 녹색, 주황색으로 도시가 추구하는 미래와 자연환경, 전진하는 힘을 나타냅니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50309-src",
@@ -2973,14 +2973,14 @@
     },
     {
       "id": "kr-q50315-src",
-      "title": "음성군 CI·상징 안내",
+      "title": "음성군 상징·CI 공식 안내",
       "url": "https://www.eumseong.go.kr/www/contents.do?key=410",
       "publisher": "음성군",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'CI'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50315 · 수집 오류: home: HTTPError: HTTP Error 400: Bad Request"
+      "observation": "음성군 상장은 우주와 지구를 나타내는 원 안에 지역의 두 과제인 개발과 보전을 서로 맞물리는 고리로 그렸습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50316-src",
@@ -3193,14 +3193,14 @@
     },
     {
       "id": "kr-q50441-src",
-      "title": "위키백과 — 중구 (서울특별시)",
-      "url": "https://ko.wikipedia.org/wiki/%EC%A4%91%EA%B5%AC_%28%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%29",
-      "publisher": "위키백과",
+      "title": "서울특별시 중구 상징·CI 공식 안내",
+      "url": "https://junggu.seoul.kr/content.do?cmsid=16048",
+      "publisher": "서울특별시 중구",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "공식 홈페이지 주소를 확인하지 못해 명단 출처 문서를 근거로 둠.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50441"
+      "observation": "서울특별시 중구 휘장은 둥근 원과 영문 지명 Junggu의 첫 글자 J를 결합해 서울 한가운데 자리한 중구를 나타냅니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50442-src",
@@ -3457,14 +3457,14 @@
     },
     {
       "id": "kr-q42154-src",
-      "title": "평택시 CI·상징 안내",
+      "title": "평택시 상징·CI 공식 안내",
       "url": "https://www.pyeongtaek.go.kr/en/contents.do?mid=0102010000",
       "publisher": "평택시",
-      "language": "ko",
-      "checked_at": "2026-11-09",
+      "language": "en",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'Symbol'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q42154"
+      "observation": "평택시 심벌마크의 태극은 물방울이 위로 튀어 오르는 순간과 새싹이 막 움트는 모습을 함께 그린 형태입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q42155-src",
@@ -3732,14 +3732,14 @@
     },
     {
       "id": "kr-q12583541-src",
-      "title": "경기도교육청 CI·상징 안내",
+      "title": "경기도교육청 CI 공식 안내",
       "url": "https://www.goe.go.kr/goe/cm/cntnts/cntntsView.do?mi=10285&cntntsId=1419",
       "publisher": "경기도교육청",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '시각상징물/서명시각상징물/서명'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 교육청 · 위키데이터 Q12583541"
+      "observation": "경기도교육청은 경기교육 브랜드 자료를 상징표시와 상징유형, 두 요소를 함께 쓴 서명으로 나누어 제공합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q16219723-src",
@@ -3809,14 +3809,14 @@
     },
     {
       "id": "kr-q12616499-src",
-      "title": "제주특별자치도교육청 CI·상징 안내",
+      "title": "제주특별자치도교육청 CI 공식 안내",
       "url": "https://www.jje.go.kr/index.jje?menuCd=DOM_000000106008000000",
       "publisher": "제주특별자치도교육청",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '교육청상징'에서 이 페이지를 찾음. 공식 색상 표기 4건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 틀:대한민국의 교육청 · 위키데이터 Q12616499"
+      "observation": "제주특별자치도교육청 상징은 제주를 뜻하는 Jeju의 j와 교육을 뜻하는 education의 e를 이어 아이들이 소통하며 함께 자라는 모습을 표현합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q12583025-src",
@@ -3831,14 +3831,14 @@
     },
     {
       "id": "kr-q491489-src",
-      "title": "한국가스공사 공식 홈페이지",
-      "url": "https://www.kogas.or.kr/site/koGas/main",
+      "title": "한국가스공사 CI 공식 안내",
+      "url": "https://www.kogas.or.kr/site/koGas/1040703000000",
       "publisher": "한국가스공사",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 시장형 공기업 · 위키데이터 Q491489"
+      "observation": "한국가스공사 심벌마크는 둥근 외곽으로 온 세상을, 중심을 가르는 흰색 형태로 에너지의 핵을 표현했습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q489004-src",
@@ -3919,14 +3919,14 @@
     },
     {
       "id": "kr-q6442235-src",
-      "title": "인천국제공항공사 공식 홈페이지",
-      "url": "http://www.airport.kr/co/en/index.jsp",
+      "title": "인천국제공항공사 CI 공식 안내",
+      "url": "https://airinfo.airport.kr/co_ko/573/subview.do",
       "publisher": "인천국제공항공사",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 시장형 공기업 · 위키데이터 Q6442235 · 수집 오류: home: URLError: <urlopen error timed out>"
+      "observation": "인천국제공항공사 심벌마크의 곡선에는 비상하는 새와 한국 전통 구름 문양, 태극의 모습이 함께 들어 있습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q5770181-src",
@@ -4216,14 +4216,14 @@
     },
     {
       "id": "kr-q6974864-src",
-      "title": "국민연금공단 공식 홈페이지",
-      "url": "https://www.nps.or.kr/gate.do",
+      "title": "국민연금공단 CI 공식 안내",
+      "url": "https://www.nps.or.kr/pbcpgdnc/ci/getOHAG0010M0.do",
       "publisher": "국민연금공단",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기금관리형 준정부기관 · 위키데이터 Q6974864"
+      "observation": "국민연금공단 심벌마크는 부드러운 글자에 주황색과 녹색의 곡선을 더해 세대가 함께 웃는 표정을 연상시킵니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q12586333-src",
@@ -4271,14 +4271,14 @@
     },
     {
       "id": "kr-q16100494-src",
-      "title": "한국소비자원 공식 홈페이지",
-      "url": "https://www.kca.go.kr:443/home/main.do",
+      "title": "한국소비자원 CI 공식 안내",
+      "url": "https://www.kca.go.kr/kca/sub.do?menukey=5038",
       "publisher": "한국소비자원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 위탁집행형 준정부기관 · 위키데이터 Q16100494"
+      "observation": "한국소비자원은 소비자를 가리키는 영어 단어 Consumer의 첫 글자 C를 고리로 그려 소비자와 기관 사이의 신뢰를 나타냅니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q31180818-src",
@@ -4359,14 +4359,14 @@
     },
     {
       "id": "kr-q12623625-src",
-      "title": "한국장학재단 CI·상징 안내",
+      "title": "한국장학재단 CI 공식 안내",
       "url": "https://www.kosaf.go.kr/ko/info.do?pg=ci01_01&naviParam=DN,00,04,00",
       "publisher": "한국장학재단",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'CI/캐릭터 소개'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 위탁집행형 준정부기관 · 위키데이터 Q12623625"
+      "observation": "한국장학재단은 공부를 마치는 순간에 쓰는 학사모를 심벌의 출발점으로 삼아 학생이 꿈을 이루기까지 함께하는 재단의 역할을 표현했습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q625679-src",
@@ -4425,14 +4425,14 @@
     },
     {
       "id": "kr-q7332190-src",
-      "title": "한국농수산식품유통공사 공식 홈페이지",
-      "url": "https://www.at.or.kr/home/apko000000/index.action",
+      "title": "한국농수산식품유통공사 CI 공식 안내",
+      "url": "https://www.at.or.kr/contents/apko311300/view.action",
       "publisher": "한국농수산식품유통공사",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 위탁집행형 준정부기관 · 위키데이터 Q7332190"
+      "observation": "한국농수산식품유통공사의 aT 로고에서 소문자 a는 막 싹트는 식물과 음식을 떠먹는 숟가락으로 동시에 읽힙니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q12622975-src",
@@ -4469,14 +4469,14 @@
     },
     {
       "id": "kr-q12623242-src",
-      "title": "한국산업기술기획평가원 공식 홈페이지",
-      "url": "http://www.keit.re.kr/eng/index.do",
+      "title": "한국산업기술기획평가원 CI 공식 안내",
+      "url": "https://www.keit.re.kr/menu.es?mid=a10106010000",
       "publisher": "한국산업기술기획평가원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 위탁집행형 준정부기관 · 위키데이터 Q12623242 · 수집 오류: home: HTTPError: HTTP Error 404: Not Found"
+      "observation": "한국산업기술기획평가원의 심벌에서 영문자 KEIT를 벗어나 뻗어 나가는 선은 새로운 연구개발을 지원하는 기관의 역할을 나타냅니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q17062696-src",
@@ -4513,14 +4513,14 @@
     },
     {
       "id": "kr-q16179935-src",
-      "title": "건강보험심사평가원 CI·상징 안내",
-      "url": "https://www.hira.or.kr/dummy.do?pgmid=HIRAA040003000100&WT.gnb=%EC%A0%84%EB%9E%B5%EC%B2%B4%EA%B3%84+%EB%B0%8F+CI",
+      "title": "건강보험심사평가원 CI 공식 안내",
+      "url": "https://www.hira.or.kr/dummy.do?pgmid=HIRAA040003000200",
       "publisher": "건강보험심사평가원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '전략체계 및 CI'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 위탁집행형 준정부기관 · 위키데이터 Q16179935 · 수집 오류: home: HTTPError: HTTP Error 308: Permanent Redirect"
+      "observation": "건강보험심사평가원은 영문 약칭 HIRA의 첫 글자 H처럼 보이는 염색체 모양에 DNA의 이중 나선을 결합했습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q16192434-src",
@@ -4821,14 +4821,14 @@
     },
     {
       "id": "kr-q16219554-src",
-      "title": "산업연구원 공식 홈페이지",
-      "url": "http://eng.kiet.re.kr/kiet_eng/main/",
+      "title": "산업연구원 CI 공식 안내",
+      "url": "https://www.kiet.re.kr/introduce/ci",
       "publisher": "산업연구원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q16219554 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "산업연구원이 창립 50주년을 맞아 소개한 CI에는 영문자 I와 E 사이에 문이 열린 듯한 공간이 있습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q12606659-src",
@@ -4931,14 +4931,14 @@
     },
     {
       "id": "kr-q16192435-src",
-      "title": "한국보건사회연구원 CI·상징 안내",
+      "title": "한국보건사회연구원 CI 공식 안내",
       "url": "https://www.kihasa.re.kr/institute/promote/ci/logo",
       "publisher": "한국보건사회연구원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'CI'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q16192435"
+      "observation": "한국보건사회연구원은 사람의 머리 안에 또 한 사람의 머리가 보이도록 하나의 선을 이어 사회정책을 연구하는 사람과 그 대상인 국민을 그렸습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q12623419-src",
@@ -5107,14 +5107,14 @@
     },
     {
       "id": "kr-q16192503-src",
-      "title": "식품안전정보원 공식 홈페이지",
-      "url": "https://m.foodinfo.or.kr/main.do",
+      "title": "식품안전정보원 CI 공식 안내",
+      "url": "https://m.foodinfo.or.kr/portal/bbs/selectBoardList.do?bbsId=10000000000000000470&catId=104&bbsView=HTML&goMenuNo=9000001195&topMenuNo=9000001117&upperMenuNo=9000001193",
       "publisher": "식품안전정보원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q16192503"
+      "observation": "식품안전정보원의 로고에서 꽃은 정보를 모아 분석하고 제공하는 일을, 나비는 필요한 정보를 제때 찾아 나누는 일을 나타냅니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q12623054-src",
@@ -5536,14 +5536,14 @@
     },
     {
       "id": "kr-q4403855-src",
-      "title": "서울대학교병원 공식 홈페이지",
-      "url": "https://www.snuh.org/global/en/main.do",
+      "title": "서울대학교병원 CI 공식 안내",
+      "url": "https://www.snuh.org/content/M005005001.do",
       "publisher": "서울대학교병원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q4403855"
+      "observation": "서울대학교병원은 방패형 심벌에 두 종류의 파랑을 써 의료기관이 쌓은 신뢰와 환자에게 제공하는 첨단 의료를 구분해 담았습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q12601207-src",
@@ -5833,14 +5833,14 @@
     },
     {
       "id": "kr-q115648978-src",
-      "title": "국악방송 CI·상징 안내",
+      "title": "국악방송 CI 공식 안내",
       "url": "https://www.igbf.kr/gugak_web/?sub_num=756",
       "publisher": "국악방송",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'CI'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q115648978"
+      "observation": "국악방송은 방송국 로고 옆에 청취 주파수가 함께 들어가는 경우를 위해 ‘주파수 조합형’을 별도로 안내합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q483066-src",
@@ -5877,14 +5877,14 @@
     },
     {
       "id": "kr-w686ce46db0-src",
-      "title": "위키백과 — 스포츠윤리센터",
-      "url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%8F%AC%EC%B8%A0%EC%9C%A4%EB%A6%AC%EC%84%BC%ED%84%B0",
-      "publisher": "위키백과",
+      "title": "스포츠윤리센터 CI 공식 안내",
+      "url": "https://www.k-sec.or.kr/ste/page.do?cntntsId=6&type=H",
+      "publisher": "스포츠윤리센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "공식 홈페이지 주소를 확인하지 못해 명단 출처 문서를 근거로 둠.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관"
+      "observation": "스포츠윤리센터는 기관명에서 ‘윤’과 ‘리’의 자음을 꺼내 조합하고 보라색에서 군청색으로 이어지는 색을 입혔습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q626710-src",
@@ -5943,14 +5943,14 @@
     },
     {
       "id": "kr-q16192274-src",
-      "title": "한국공예디자인문화진흥원 CI·상징 안내",
+      "title": "한국공예디자인문화진흥원 CI 공식 안내",
       "url": "https://www.kcdf.or.kr/cms/content/view/207",
       "publisher": "한국공예디자인문화진흥원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'CI'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q16192274"
+      "observation": "한국공예·디자인문화진흥원의 CI는 공예와 디자인, 전통생활문화를 다루는 각 본부가 서로 연결되는 모습을 도형으로 표현했습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q19162233-src",
@@ -6064,25 +6064,25 @@
     },
     {
       "id": "kr-q31180844-src",
-      "title": "한국저작권보호원 CI·상징 안내",
+      "title": "한국저작권보호원 CI 공식 안내",
       "url": "https://www.kcopa.or.kr/lay1/S1T9C197/contents.do",
       "publisher": "한국저작권보호원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'CI 소개'에서 이 페이지를 찾음. 공식 색상 표기 2건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q31180844"
+      "observation": "한국저작권보호원은 저작권을 뜻하는 Copyright의 첫 글자 C를 마름모로 바꾸고 그 안에 십자선을 모았습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q12623629-src",
-      "title": "한국저작권위원회 CI·상징 안내",
+      "title": "한국저작권위원회 CI 공식 안내",
       "url": "https://www.copyright.or.kr/committee-introduction/ci/index.do",
       "publisher": "한국저작권위원회",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'CI'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q12623629"
+      "observation": "한국저작권위원회는 Copyright Commission의 머리글자인 C 두 개가 마름모 위에서 서로 교차하도록 상징을 만들었습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q16170345-src",
@@ -6108,14 +6108,14 @@
     },
     {
       "id": "kr-q11664005-src",
-      "title": "한국콘텐츠진흥원 CI·상징 안내",
+      "title": "한국콘텐츠진흥원 CI 공식 안내",
       "url": "https://www.kocca.kr/kocca/subPage.do?menuNo=204762",
       "publisher": "한국콘텐츠진흥원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'CI·소개자료'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q11664005"
+      "observation": "한국콘텐츠진흥원은 국문과 영문, 중문, 일문으로 기관 이름을 표시한 네 가지 CI 기본형을 공개하고 있습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q12582495-src",
@@ -6317,14 +6317,14 @@
     },
     {
       "id": "kr-q7314493-src",
-      "title": "대한적십자사 공식 홈페이지",
-      "url": "https://www.redcross.or.kr/main/main.do",
+      "title": "대한적십자사 CI 공식 안내",
+      "url": "https://www.redcross.or.kr/pub/basicSystem/index.jsp",
       "publisher": "대한적십자사",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q7314493"
+      "observation": "대한적십자사의 브랜드 체계는 적십자 표장을 중심으로 후원과 봉사, 교육, RCY, 혈액, 병원 등 여섯 활동 분야를 연결합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q85981820-src",
@@ -6515,14 +6515,14 @@
     },
     {
       "id": "kr-q12623621-src",
-      "title": "한국장애인개발원 CI·상징 안내",
+      "title": "한국장애인개발원 CI 공식 안내",
       "url": "https://www.koddi.or.kr/eng/ci.jhtml",
       "publisher": "한국장애인개발원",
-      "language": "ko",
-      "checked_at": "2026-11-09",
+      "language": "en",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'CI'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q12623621"
+      "observation": "한국장애인개발원의 상징은 하늘로 날아오르는 새와 날개 끝에서 흩어지는 작은 점들로 이루어져 있습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q85988270-src",
@@ -6592,14 +6592,14 @@
     },
     {
       "id": "kr-q12623411-src",
-      "title": "한국에너지기술평가원 공식 홈페이지",
-      "url": "http://www.ketep.re.kr/english/index.jsp",
+      "title": "한국에너지기술평가원 CI 공식 안내",
+      "url": "https://www.ketep.re.kr/board?menuId=MENU002010104000000&boardId=BOARD00087",
       "publisher": "한국에너지기술평가원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q12623411 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "한국에너지기술평가원 CI의 중심에는 한쪽으로 기운 마름모가 있습니다. 연구개발 과제를 공정하게 판단할 때 쓰는 잣대를 도형으로 옮긴 것입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q55735736-src",
@@ -6658,14 +6658,14 @@
     },
     {
       "id": "kr-q6431684-src",
-      "title": "한전원자력연료 CI·상징 안내",
+      "title": "한전원자력연료 CI 공식 안내",
       "url": "https://www.knfc.co.kr/board?menuId=MENU00500&siteId=null",
       "publisher": "한전원자력연료",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'CI 라이브러리'에서 이 페이지를 찾음. 공식 색상 표기 2건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q6431684"
+      "observation": "한전원자력연료의 CI 라이브러리에서는 한글 기관명과 영문 약칭 KEPCO NF가 들어간 시그니처를 배치에 따라 나누어 볼 수 있습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q16180044-src",
@@ -6735,14 +6735,14 @@
     },
     {
       "id": "kr-q16192218-src",
-      "title": "한국건강가정진흥원 CI·상징 안내",
+      "title": "한국건강가정진흥원 CI 공식 안내",
       "url": "https://www.kihf.or.kr/web/lay1/S1T842C822/contents.do",
       "publisher": "한국건강가정진흥원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'CI 소개'에서 이 페이지를 찾음. 공식 색상 표기 3건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q16192218"
+      "observation": "한국건강가정진흥원은 서로 대비되는 녹색과 주황색이 한 도안 안에서 어울리는 모습에 가정과 사회의 관계를 담았습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q12623391-src",
@@ -6933,14 +6933,14 @@
     },
     {
       "id": "kr-q18815839-src",
-      "title": "항공안전기술원 공식 홈페이지",
-      "url": "https://www.kiast.or.kr/kr/index.do",
+      "title": "항공안전기술원 CI 공식 안내",
+      "url": "https://www.kiast.or.kr/kr/sub01_05.do",
       "publisher": "항공안전기술원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q18815839"
+      "observation": "항공안전기술원은 항공안전 기술을 앞장서 이끌겠다는 뜻을 담은 KIAST 심벌마크와 기관명을 쓴 로고타입을 구분해 소개합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-we01f7f3f25-src",
@@ -7252,25 +7252,25 @@
     },
     {
       "id": "kr-q12623100-src",
-      "title": "국가유산진흥원 CI·상징 안내",
-      "url": "https://www.kh.or.kr/kha",
+      "title": "국가유산진흥원 CI 공식 안내",
+      "url": "https://www.kh.or.kr/cms/content/view/409",
       "publisher": "국가유산진흥원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '국가유산진흥원 로고'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q12623100"
+      "observation": "국가유산진흥원 심벌마크는 이전 기관의 상징을 이어받으면서 태극의 곡선을 현대적인 리듬으로 다시 그린 도안입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q12590582-src",
-      "title": "한국농업기술진흥원 CI·상징 안내",
+      "title": "한국농업기술진흥원 CI 공식 안내",
       "url": "https://www.koat.or.kr/koat/ci.do",
       "publisher": "한국농업기술진흥원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '로고(CI)'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q12590582"
+      "observation": "한국농업기술진흥원은 로고를 농업과 지속 가능성, 환경, 연결이라는 네 단어로 설명합니다. 출발점은 현장의 기술이고 마지막은 소비자입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q12623037-src",
@@ -7439,14 +7439,14 @@
     },
     {
       "id": "kr-q41765-src",
-      "title": "건국대학교 CI·상징 안내",
-      "url": "https://www.konkuk.ac.kr/konkuk/19196/subview.do",
+      "title": "건국대학교 UI 공식 안내",
+      "url": "https://www.konkuk.ac.kr/konkuk/2109/subview.do",
       "publisher": "건국대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'CI'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q41765 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "건국대학교의 공식 행사와 문서에 쓰이는 표장인 Authority Mark 한가운데에는 학교의 기원을 보여 주는 상허기념관이 있습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q139779-src",
@@ -8583,14 +8583,14 @@
     },
     {
       "id": "kr-q484622-src",
-      "title": "순천향대학교 공식 홈페이지",
-      "url": "https://www.sch.ac.kr/",
+      "title": "순천향대학교 UI 공식 안내",
+      "url": "https://home.sch.ac.kr/sch/01/020308.jsp",
       "publisher": "순천향대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q484622"
+      "observation": "순천향대학교 심벌마크는 영문 약칭 SCH와 바깥 직사각형이 맞닿는 곳을 열어 글자와 배경이 이어지게 만든 도안입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q489331-src",
@@ -8759,14 +8759,14 @@
     },
     {
       "id": "kr-q8034064-src",
-      "title": "우석대학교 공식 홈페이지",
-      "url": "https://english.woosuk.ac.kr/en/",
+      "title": "우석대학교 UI 공식 안내",
+      "url": "https://www.woosuk.ac.kr/main/?menu=228",
       "publisher": "우석대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q8034064"
+      "observation": "우석대학교는 영문 이름의 첫 글자 W를 파랑새의 날갯짓과 결합해 새로운 지식사회를 향해 날아가는 모습을 그렸습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q625421-src",
@@ -9111,14 +9111,14 @@
     },
     {
       "id": "kr-q625945-src",
-      "title": "청주대학교 CI·상징 안내",
-      "url": "https://www.cju.ac.kr/www/contents.do?key=4417&",
+      "title": "청주대학교 UI 공식 안내",
+      "url": "https://www.cju.ac.kr/www/2758/subview.do",
       "publisher": "청주대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '학교상징'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q625945"
+      "observation": "청주대학교 심벌마크는 학교의 영문 이니셜 CU를 마주 보고 대화하는 두 사람의 모습으로 풀어냈습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q1075658-src",
@@ -9210,14 +9210,14 @@
     },
     {
       "id": "kr-q482713-src",
-      "title": "한경국립대학교 공식 홈페이지",
-      "url": "https://www.hknu.ac.kr/kor/index.do",
+      "title": "한경국립대학교 UI 공식 안내",
+      "url": "https://global.hknu.ac.kr/kor/601/subview.do",
       "publisher": "한경국립대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q482713"
+      "observation": "한경국립대학교는 가운데 H와 양쪽을 향해 뻗는 도형을 조합해 통합 대학이 앞으로 나아갈 방향을 표현했습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q12623236-src",
@@ -9309,14 +9309,14 @@
     },
     {
       "id": "kr-q6431586-src",
-      "title": "한국항공대학교 공식 홈페이지",
-      "url": "http://www.kau.ac.kr/english",
+      "title": "한국항공대학교 UI 공식 안내",
+      "url": "https://www.kau.ac.kr/intro/ui.php",
       "publisher": "한국항공대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q6431586 · 수집 오류: home: HTTPError: HTTP Error 404: Not Found"
+      "observation": "한국항공대학교 워드마크는 영문 약자 KAU를 필기체로 이어 쓰고 선 끝을 비행하듯 위로 올린 짙은 남색 도안입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q626053-src",
@@ -9331,14 +9331,14 @@
     },
     {
       "id": "kr-q623604-src",
-      "title": "한동대학교 공식 홈페이지",
-      "url": "https://www.handong.edu",
+      "title": "한동대학교 UI 공식 안내",
+      "url": "https://www.handong.edu/kor/about/symbol/UI/logo/",
       "publisher": "한동대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q623604"
+      "observation": "한동대학교의 HGU는 영문 교명 Handong Global University에서 따온 세 글자를 삼각형과 함께 배치한 워드마크입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q5642741-src",
@@ -9353,14 +9353,14 @@
     },
     {
       "id": "kr-q482724-src",
-      "title": "한림대학교 공식 홈페이지",
-      "url": "https://www.hallym.ac.kr/message/message.do;jsessionid=50D24B8B0128E2CBFB3C8B961B6C3DA9?message=%ED%97%88%EC%9A%A9%EB%90%9C+IP%EC%A3%BC%EC%86%8C%EA%B0%80+%EC%95%84%EB%8B%99%EB%8B%88%EB%8B%A4.%3Cbr%3E-+%EB%AC%B8%EC%9D%98%3A+%EC%BB%A4%EB%AE%A4%EB%8B%88%EC%BC%80%EC%9D%B4%EC%85%98%ED%8C%80%28033-248-1333%29+-",
+      "title": "한림대학교 UI 공식 안내",
+      "url": "https://pr.hallym.ac.kr/hallym/965/subview.do",
       "publisher": "한림대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q482724"
+      "observation": "한림대학교의 심벌은 영문 이니셜 H와 L을 이어 높은 곳을 날며 세상을 넓게 보는 상상의 새 ‘한(翰)’을 표현합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q624295-src",
@@ -12419,6 +12419,28 @@
       "scope": "page",
       "observation": "입체로 보이는 기하학적 문양 주위로 녹색 글자가 원을 그립니다. 대학은 작도 기준과 함께 국문·영문 가로 조합, 국문 세로 조합을 구분해 제공합니다. 공식 페이지에서 인쇄용 AI와 화면용 JPG를 확인할 수 있습니다.",
       "note": "경기과학기술대학교 공식 안내에서 심벌의 비율과 교명 배치를 확인하세요. 외부 홍보물이나 상품에 쓸 때는 대학에 사용 가능 범위를 문의하세요. 원본 파일을 다른 곳에 올리거나 도안을 바꿔도 된다는 허가는 확인되지 않았습니다."
+    },
+    {
+      "id": "kr-q42140-symbol",
+      "title": "전주시 상징·CI 공식 안내",
+      "publisher": "전주시",
+      "language": "ko",
+      "scope": "page",
+      "url": "https://www.jeonju.go.kr/index.9is?contentUid=ff8080818990c349018b041a9e5a3a6a",
+      "checked_at": "2026-12-24",
+      "observation": "전주시는 접힌 합죽선이 활짝 펼쳐지는 순간을 심벌마크에 담아 전통문화에서 출발해 미래로 향하는 도시를 그렸습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
+    },
+    {
+      "id": "kr-q16164343-symbol",
+      "title": "한국식품산업클러스터진흥원 CI 공식 안내",
+      "publisher": "한국식품산업클러스터진흥원",
+      "language": "ko",
+      "scope": "page",
+      "url": "https://www.foodpolis.kr/web/center/sub04.do",
+      "checked_at": "2026-12-24",
+      "observation": "한국식품산업클러스터진흥원의 CI는 펼친 부채를 현대적으로 그려 국가식품클러스터를 구성하는 여러 분야를 담았습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     }
   ]
 }
