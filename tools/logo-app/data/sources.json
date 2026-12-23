@@ -1136,14 +1136,14 @@
     },
     {
       "id": "kr-q20929-src",
-      "title": "세종특별자치시 공식 홈페이지",
-      "url": "https://sso.sejong.go.kr/svc/tk/Auth.do?id=www.sejong.go.kr&ac=N&RelayState=%2Findex.jsp&ifa=N&",
-      "publisher": "세종특별자치시",
+      "title": "세종특별자치시 상징물 제정 및 관리 조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=2186499",
+      "publisher": "세종특별자치시 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록(광역 열) + 단층제 광역 · 위키데이터 Q20929"
+      "observation": "세종특별자치시의 심벌은 ‘세종’의 첫 자음 ㅅ을 하늘로 들려 올라가는 처마선처럼 그렸습니다. 양쪽으로 펼쳐진 파란 조각 사이로 흰 여백이 지나갑니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q41164-src",
@@ -1268,14 +1268,14 @@
     },
     {
       "id": "kr-q50206-src",
-      "title": "거창군 공식 홈페이지",
-      "url": "http://www.geochang.go.kr/eng/open_content/index.asp",
-      "publisher": "거창군",
+      "title": "거창군 상징물 관리조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=1688179",
+      "publisher": "거창군 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50206 · 수집 오류: home: HTTPError: HTTP Error 404: 404"
+      "observation": "거창군 심벌의 바깥 윤곽은 지역 특산물인 사과를 본떴습니다. 안쪽에 펼쳐진 초록색은 넓은 들을, 파란색은 거창을 흐르는 맑은 물을 나타냅니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q18444594-src",
@@ -1290,14 +1290,14 @@
     },
     {
       "id": "kr-q42059-src",
-      "title": "경산시 공식 홈페이지",
-      "url": "http://www.gyeongsan.go.kr",
-      "publisher": "경산시",
+      "title": "경산시 상징물에 관한 조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=2006555",
+      "publisher": "경산시 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q42059 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "경산시 심벌은 한글 지명 세 글자를 그대로 도안으로 삼았습니다. 짙은 남색으로 적힌 ‘경산시’에서 ‘산’과 ‘시’의 첫 자음에 왼쪽으로 기울어진 색 선이 하나씩 들어갑니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q42097-src",
@@ -1400,14 +1400,14 @@
     },
     {
       "id": "kr-q42062-src",
-      "title": "공주시 공식 홈페이지",
-      "url": "http://www.gongju.go.kr/english/index.html",
-      "publisher": "공주시",
+      "title": "공주시 상징물 관리 조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=660120",
+      "publisher": "공주시 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q42062 · 수집 오류: home: HTTPError: HTTP Error 400: Bad Request"
+      "observation": "공주시 심벌의 아치 모양은 백제 무령왕릉을 본뜬 것입니다. 따뜻한 색의 조각 사이에 파란색 조각을 끼워 넣고, 가운데를 비워 문을 통과할 수 있는 모습으로 그렸습니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q42064-src",
@@ -1565,14 +1565,14 @@
     },
     {
       "id": "kr-q42075-src",
-      "title": "군포시 공식 홈페이지",
-      "url": "http://www.gunpo21.net",
-      "publisher": "군포시",
+      "title": "군포시 상징물 조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=2179729",
+      "publisher": "군포시 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q42075 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "군포시의 통합도시브랜드는 즉석사진의 테두리를 본뜬 사각형입니다. 가로로 읽는 GUNPO의 마지막 O가 오른쪽에 세로로 쓴 YOU의 가운데 글자를 겸합니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q50216-src",
@@ -1697,14 +1697,14 @@
     },
     {
       "id": "kr-q50363-src",
-      "title": "부산광역시 남구 공식 홈페이지",
-      "url": "http://www.nam.busan.kr/",
-      "publisher": "부산광역시 남구",
+      "title": "부산광역시 남구 상징물 조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=1199899",
+      "publisher": "부산광역시 남구 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50363 · 수집 오류: home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn"
+      "observation": "부산광역시 남구의 상징마크는 오륙도의 섬들을 둥근 원이 서로 이어진 모습으로 그렸습니다. 하늘과 바다에는 각각 하늘색과 짙은 청색을 쓰고 땅은 녹색으로 표현했습니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q50364-src",
@@ -2236,14 +2236,14 @@
     },
     {
       "id": "kr-q42102-src",
-      "title": "삼척시 공식 홈페이지",
-      "url": "http://www.samcheok.go.kr/eng/",
-      "publisher": "삼척시",
+      "title": "삼척시 상징물 관리 조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=2094539",
+      "publisher": "삼척시 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q42102 · 수집 오류: home: HTTPError: HTTP Error 404: Not Found"
+      "observation": "삼척시 심벌 위쪽의 원은 노랑에서 붉은색으로 짙어지는 해입니다. 삼척시는 떠오르는 해를 풍요로운 미래를 향해 나아가는 도시의 기상에 빗댑니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q42163-src",
@@ -2379,14 +2379,14 @@
     },
     {
       "id": "kr-q50412-src",
-      "title": "성북구 공식 홈페이지",
-      "url": "http://www.seongbuk.go.kr",
-      "publisher": "성북구",
+      "title": "서울특별시 성북구 상징물 조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=2184707",
+      "publisher": "성북구 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50412 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "성북구 휘장에 모인 점은 모두 백 개로, 성북의 여러 풍경을 아우르는 ‘성북100경’을 나타냅니다. 점들이 이루는 오른편 곡선의 모티브는 성북천입니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q50250-src",
@@ -2665,25 +2665,25 @@
     },
     {
       "id": "kr-q50258-src",
-      "title": "연천군 공식 홈페이지",
-      "url": "https://www.iyc21.net/",
-      "publisher": "연천군",
+      "title": "연천군 상징물 관리 조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=1741893",
+      "publisher": "연천군 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50258"
+      "observation": "연천군 심벌의 노란 타원은 ‘연’의 첫 자음 ㅇ입니다. 그 위에 빨강과 초록, 파랑으로 나눠 그린 세 부분을 이어 읽으면 ‘천’의 첫 자음 ㅊ이 됩니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q50259-src",
-      "title": "영광군 공식 홈페이지",
-      "url": "http://www.yeonggwang.go.kr/yg_eng/main.php",
-      "publisher": "영광군",
+      "title": "영광군 상징물 관리 조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=1927863",
+      "publisher": "영광군 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50259 · 수집 오류: home: HTTPError: HTTP Error 404: Not Found"
+      "observation": "영광군 심벌 아래의 푸른 파도는 칠산바다의 물결입니다. 그 위에 떠오르는 원에는 영광의 성장 가능성을, 하늘을 배경으로 한 붉은 원에는 밝은 미래를 담았습니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q50260-src",
@@ -2731,14 +2731,14 @@
     },
     {
       "id": "kr-q50263-src",
-      "title": "영양군 공식 홈페이지",
-      "url": "http://eng.yyg.go.kr/",
-      "publisher": "영양군",
+      "title": "영양군 상징물에 관한 조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=1662045",
+      "publisher": "영양군 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50263 · 수집 오류: home: RemoteDisconnected: Remote end closed connection without response"
+      "observation": "영양군 문장의 원은 ‘영양’의 첫 자음 ㅇ입니다. 그 안에서 크고 작은 태극을 이루는 곡선은 영양의 특산물인 고추를 본떠 그린 것입니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q50306-src",
@@ -2753,25 +2753,25 @@
     },
     {
       "id": "kr-q50262-src",
-      "title": "영암군 공식 홈페이지",
-      "url": "http://eng.yeongam.go.kr/home/eng/",
-      "publisher": "영암군",
+      "title": "영암군 상징물 관리 조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=2050665",
+      "publisher": "영암군 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50262 · 수집 오류: home: URLError: <urlopen error [Errno 61] Connection refused>"
+      "observation": "영암군 문장은 월출산 능선 위로 떠오른 보름달과 군 이름을 가로로 배치했습니다. 노란 달은 군민의 화합을, 부드럽게 그린 초록색 산은 월출산과 주변 자연을 뜻합니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q97339644-src",
-      "title": "위키백과 — 영종구",
-      "url": "https://ko.wikipedia.org/wiki/%EC%98%81%EC%A2%85%EA%B5%AC",
-      "publisher": "위키백과",
+      "title": "인천광역시 영종구기 조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=2142419",
+      "publisher": "영종구 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "공식 홈페이지 주소를 확인하지 못해 명단 출처 문서를 근거로 둠.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q97339644"
+      "observation": "영종구 문장에서는 분홍빛 고리로 시작한 선이 한글 이름 아래를 지나 오른쪽 위로 솟습니다. 파란 끝부분은 여러 갈래로 나뉘어 날개처럼 펼쳐집니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q42126-src",
@@ -2995,14 +2995,14 @@
     },
     {
       "id": "kr-q50317-src",
-      "title": "의성군 공식 홈페이지",
-      "url": "http://uiseong.go.kr/ehome/",
-      "publisher": "의성군",
+      "title": "의성군 상징물 관리에 관한 조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=2103541",
+      "publisher": "의성군 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50317 · 수집 오류: home: URLError: <urlopen error timed out>"
+      "observation": "의성군 심벌의 타원은 ‘의성’의 첫 자음 ㅇ입니다. 낙동강이 감돌아 흐르는 넓은 지역을 타원으로 그리고, 가운데에는 ㅅ을 산처럼 솟아오르게 배치했습니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q42134-src",
@@ -3149,25 +3149,25 @@
     },
     {
       "id": "kr-q36929-src",
-      "title": "종로구 CI·상징 안내",
-      "url": "https://www.jongno.go.kr/Main.do?menuId=1895&menuNo=1895",
-      "publisher": "종로구",
+      "title": "서울특별시 종로구 상징물 조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=2050923",
+      "publisher": "종로구 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '구상징'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q36929"
+      "observation": "종로구 통합브랜드 심벌은 가운데가 아치처럼 열린 형태입니다. 작은 입구를 중심으로 둥근 띠가 겹겹이 커지면서 종소리가 멀리 퍼져 나가는 모습을 그립니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q50438-src",
-      "title": "대구광역시 중구 공식 홈페이지",
-      "url": "http://gu.jung.daegu.kr/",
-      "publisher": "대구광역시 중구",
+      "title": "대구광역시 중구 구기 등에 관한 조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=946168",
+      "publisher": "대구광역시 중구 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50438"
+      "observation": "대구광역시 중구 심벌의 윤곽은 대구의 지형에서 출발했습니다. 가운데에 놓인 흰 원은 대구의 문화적 중심축으로서 중구가 자리한 모습을 나타냅니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q50439-src",
@@ -3314,14 +3314,14 @@
     },
     {
       "id": "kr-q50329-src",
-      "title": "철원군 공식 홈페이지",
-      "url": "https://www.cwg.go.kr/common/error/404.html",
-      "publisher": "철원군",
+      "title": "철원군 상징물 관리에 관한 조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=1624655",
+      "publisher": "철원군 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50329"
+      "observation": "철원군 심벌은 검은 테두리 안을 네 칸으로 나눈 그림입니다. 왼쪽 위에는 해와 산이, 오른쪽 위에는 붉은 하늘을 가로질러 나는 흰 철새가 보입니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q50330-src",
@@ -3358,14 +3358,14 @@
     },
     {
       "id": "kr-q42147-src",
-      "title": "청주시 공식 홈페이지",
-      "url": "https://intro.cheongju.go.kr/",
-      "publisher": "청주시",
+      "title": "청주시 상징물 등 관리 조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=2110951",
+      "publisher": "청주시 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q42147"
+      "observation": "청주시 문장은 갈색 한글과 영문 지명 오른쪽에 연두색 마크를 놓았습니다. 마크 안에서는 서로 마주 보는 두 조각 사이의 흰 여백이 잎처럼 휘어집니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q42148-src",
@@ -3380,14 +3380,14 @@
     },
     {
       "id": "kr-q31094-src",
-      "title": "충주시 공식 홈페이지",
-      "url": "https://www.chungju.go.kr/",
-      "publisher": "충주시",
+      "title": "충주시 상징물 관리 조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=1593375",
+      "publisher": "충주시 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q31094"
+      "observation": "충주시 깃발 속 큰 원은 시민의 화합을, 그 안쪽 작은 구는 한반도 중심에 자리한 충주를 나타냅니다. 두 크기의 원을 따라가면 중심과 바깥쪽에 담긴 서로 다른 뜻을 읽을 수 있습니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q50334-src",
@@ -3512,25 +3512,25 @@
     },
     {
       "id": "kr-q50338-src",
-      "title": "함안군 공식 홈페이지",
-      "url": "http://www.haman.go.kr/other/english/",
-      "publisher": "함안군",
+      "title": "함안군 상징물 조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=2110453",
+      "publisher": "함안군 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50338 · 수집 오류: home: HTTPError: HTTP Error 404: "
+      "observation": "함안군 심벌의 아래쪽에는 흰 점과 웃는 입을 닮은 곡선이 보입니다. 길게 뻗은 초록색 형태 위로는 굵은 검은 선과 여러 색의 둥근 선이 포개집니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q50339-src",
-      "title": "함양군 공식 홈페이지",
-      "url": "http://www.hamyang.go.kr/eng/",
-      "publisher": "함양군",
+      "title": "함양군 상징물 조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=1567763",
+      "publisher": "함양군 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50339 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "함양군의 상징 자료를 찾을 때는 군청을 표시하는 깃발·휘장과 지역 홍보용 통합브랜드를 구분해 보세요. 군 상징물 조례 제3조는 군기와 휘장을 별표 1로, 통합브랜드를 별표 2로 나눕니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q50340-src",
