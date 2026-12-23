@@ -498,14 +498,14 @@
     },
     {
       "id": "kr-q482905-src",
-      "title": "식품의약품안전처 공식 홈페이지",
+      "title": "식품의약품안전처 공식 누리집의 로고 표기",
       "url": "https://www.mfds.go.kr/index.do",
       "publisher": "식품의약품안전처",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q482905"
+      "observation": "공식 누리집의 로고는 왼쪽 태극 옆에 ‘식품의약품안전처’ 여덟 글자를 한 줄로 씁니다. 안내 메뉴와 보도자료에 자주 등장하는 ‘식약처’를 풀어 쓴 이름입니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q11233101-src",
@@ -575,14 +575,14 @@
     },
     {
       "id": "kr-q15621831-src",
-      "title": "원자력안전위원회 공식 홈페이지",
+      "title": "원자력안전위원회 공식 누리집의 로고 표기",
       "url": "https://www.nssc.go.kr/",
       "publisher": "원자력안전위원회",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q15621831"
+      "observation": "원자력안전위원회가 누리집에서 사용하는 어두운 배경용 로고에는 ‘원안위’의 정식 기관명 여덟 글자가 흰색으로 들어갑니다. 태극 문양은 왼쪽에 놓입니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q488486-src",
@@ -740,14 +740,14 @@
     },
     {
       "id": "kr-q119041656-src",
-      "title": "위키백과 — 대한민국 재외동포청",
-      "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%9E%AC%EC%99%B8%EB%8F%99%ED%8F%AC%EC%B2%AD",
-      "publisher": "위키백과",
+      "title": "재외동포청 공식 누리집의 로고 표기",
+      "url": "https://www.oka.go.kr/web/main.do?editorType=synapeditor&screenTp=USER",
+      "publisher": "재외동포청",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "공식 홈페이지 주소를 확인하지 못해 명단 출처 문서를 근거로 둠.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q119041656"
+      "observation": "재외동포청 공식 누리집에서 볼 수 있는 가로형 로고에는 청색과 적색이 맞물린 태극 오른쪽에 한글 ‘재외동포청’이 붙습니다. 글자는 짙은 회색이고 다섯 글자의 높이가 일정합니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q140800179-src",
@@ -817,14 +817,14 @@
     },
     {
       "id": "kr-q488764-src",
-      "title": "국가유산청 공식 홈페이지",
-      "url": "https://m.khs.go.kr:8443/main/index.do",
+      "title": "국가유산청 공식 누리집의 로고 표기",
+      "url": "https://www.khs.go.kr/main.html",
       "publisher": "국가유산청",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q488764"
+      "observation": "국가유산청의 가로형 로고는 왼쪽에 청색과 적색의 태극 문양을 두고, 그 오른쪽에 ‘국가유산청’ 다섯 글자를 한 줄로 적습니다. 기관명의 높이는 태극 지름보다 작습니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q624460-src",
@@ -927,14 +927,14 @@
     },
     {
       "id": "kr-q483273-src",
-      "title": "산림청 공식 홈페이지",
+      "title": "산림청 공식 누리집의 로고 표기",
       "url": "https://www.forest.go.kr/kfsweb/kfs/idx/Index.do",
       "publisher": "산림청",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q483273"
+      "observation": "산림청 누리집의 가로형 표기는 정부상징인 태극과 산림청 세 글자로 이뤄집니다. 넓은 청색 면과 가는 적색 곡선이 맞물리는 태극 오른쪽으로 짧은 기관명이 이어집니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q12618419-src",
@@ -2005,14 +2005,14 @@
     },
     {
       "id": "kr-q50242-src",
-      "title": "무주군 공식 홈페이지",
-      "url": "http://eng.muju.org/index.sko",
+      "title": "무주군 상징·CI 공식 안내",
+      "url": "https://www.muju.go.kr/index.9is?contentUid=ff8080816c5f9d47016cbd6357b90179",
       "publisher": "무주군",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50242 · 수집 오류: home: URLError: <urlopen error timed out>"
+      "observation": "무주군은 군을 나타내는 기호의 주제를 ‘자연과 인간’으로 정했습니다. 무주의 자연을 아끼며 더 넓은 세계로 나아가는 군민의 모습을 함께 담은 상징입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q42095-src",
@@ -3039,14 +3039,14 @@
     },
     {
       "id": "kr-q42137-src",
-      "title": "익산시 공식 홈페이지",
-      "url": "https://www.iksan.go.kr/",
+      "title": "익산시 상징·CI 공식 안내",
+      "url": "https://www.iksan.go.kr/index.do?menuUid=ff80808199041533019907f5193a0b40",
       "publisher": "익산시",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q42137"
+      "observation": "익산시의 기관문양은 미륵사지 석탑과 익산의 첫 글자인 ‘더할 익(益)’을 포갠 모양입니다. 글자 아래쪽 가로획과 세로획은 철도 교통의 중심지인 익산의 선로를 나타냅니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50318-src",
@@ -5316,14 +5316,14 @@
     },
     {
       "id": "kr-q12586769-src",
-      "title": "기초과학연구원 CI·상징 안내",
-      "url": "https://www.ibs.re.kr/prog/jci_apply/eng/sub04_04_08/info.do",
+      "title": "기초과학연구원 CI 공식 안내",
+      "url": "https://www.ibs.re.kr/kor/sub01_01_05.do",
       "publisher": "기초과학연구원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'Junior CI Apply'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q12586769"
+      "observation": "기초과학연구원의 영문 약칭 IBS에서 첫 글자 I는 사람과 숫자 1을 함께 떠올리도록 그렸습니다. 연구원은 이 글자에 뛰어난 연구자들이 모인다는 의미를 담았습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q14850773-src",
@@ -5899,14 +5899,14 @@
     },
     {
       "id": "kr-q16180220-src",
-      "title": "영화진흥위원회 공식 홈페이지",
-      "url": "https://www.kobiz.or.kr/new/kor/main/intro.jsp",
+      "title": "영화진흥위원회 CI 공식 안내",
+      "url": "https://www.kofic.or.kr/kofic/business/intr/introCI.do",
       "publisher": "영화진흥위원회",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q16180220"
+      "observation": "영화진흥위원회의 영문 약칭 kofic에서 f와 i는 마치 어깨동무를 한 모습입니다. 위원회는 f에 영화(film)를, i에 사람을 대응시켜 영화와 관객이 어울리는 관계를 표현했습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q12607644-src",
@@ -8429,14 +8429,14 @@
     },
     {
       "id": "kr-q12624192-src",
-      "title": "서울한영대학교 공식 홈페이지",
-      "url": "http://www.hytu.ac.kr/eng/",
+      "title": "서울한영대학교 UI 공식 안내",
+      "url": "https://www.shyu.ac.kr/fro_end/html/dep_01/1341.php",
       "publisher": "서울한영대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q12624192 · 수집 오류: home: URLError: <urlopen error [Errno 51] Network is unreachable>"
+      "observation": "서울한영대학교 교표 안에는 펼친 책과 횃불, 월계수 잎과 별이 있습니다. 대학은 원 안에 모인 이 요소들을 삼위일체에 대한 학교의 신앙과 연결해 설명합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q3242069-src",
@@ -9089,14 +9089,14 @@
     },
     {
       "id": "kr-q166202-src",
-      "title": "청운대학교 공식 홈페이지",
-      "url": "http://www.cwunet.ac.kr",
+      "title": "청운대학교 UI 공식 안내",
+      "url": "https://home.chungwoon.ac.kr/home/contents.do?key=4617",
       "publisher": "청운대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q166202 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "청운대학교 심벌은 동서남북으로 펼쳐지는 마름모 형태입니다. 학교는 네 방향으로 뻗어 가는 모양에 첨단 분야를 향한 도전과 계속 성장하겠다는 뜻을 담았습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q482677-src",
@@ -9474,14 +9474,14 @@
     },
     {
       "id": "kr-q5922476-src",
-      "title": "호원대학교 공식 홈페이지",
-      "url": "https://www.howon.ac.kr/english/main.html",
+      "title": "호원대학교 UI 공식 안내",
+      "url": "https://www.howon.ac.kr/web/_univ/index.html?sm=ci",
       "publisher": "호원대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q5922476"
+      "observation": "호원대학교의 심벌은 영문 교명의 머리글자 H와 U를 조형화한 것입니다. 학교는 이 조합을 떠오르는 태양에 빗대어 세계로 나아가는 구성원들의 기상을 표현했습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q491511-src",
@@ -12583,6 +12583,61 @@
       "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=1941255",
       "checked_at": "2026-12-24",
       "observation": "해를 둘러싼 세 선은 앞으로 발전하는 양천을 표현합니다. 주황색은 희망을, 청색은 깨끗함을 담았습니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q488764-support-1",
+      "title": "문화재청의 국가유산청 출범 발표",
+      "publisher": "문화재청 · 대한민국 정책브리핑",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148929230",
+      "checked_at": "2026-12-24",
+      "observation": "기존 문화재청은 국가유산기본법 시행일인 2024년 5월 17일에 국가유산청으로 출범했습니다. 이전 자료와 비교할 때는 태극 옆의 이름을 먼저 살펴보세요.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q483273-support-1",
+      "title": "산림청 조직과 명칭의 변천",
+      "publisher": "산림청",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://www.forest.go.kr/kfsweb/kfi/kfs/cms/cmsView.do?mn=NKFS_01_01_01&cmsId=FC_000072",
+      "checked_at": "2026-12-24",
+      "observation": "밝은 배경에서는 산림청을 짙은 회색으로 쓰고, 어두운 바탕에 쓰는 도안에서는 한글을 흰색으로 바꿉니다. 두 경우 모두 태극의 두 색은 유지됩니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q482905-support-1",
+      "title": "2013년 식약처 출범과 업무보고",
+      "publisher": "대한민국 정책브리핑",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://www.korea.kr/news/policyFocusView.do?newsId=148758511&pkgId=49500566",
+      "checked_at": "2026-12-24",
+      "observation": "문양과 한글 사이에는 간격을 두고, 한글은 띄어쓰기 없이 이어집니다. 문양의 중심을 지나는 가로선에 기관명 가운데가 놓입니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q15621831-support-1",
+      "title": "원자력안전위원회의 출범과 기관 연혁",
+      "publisher": "원자력안전위원회",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://www.nssc.go.kr/ko/cms/FR_CON/index.do?MENU_ID=2640",
+      "checked_at": "2026-12-24",
+      "observation": "문양 가장자리의 흰 테두리와 안쪽의 흰 곡선을 따라가면 짙은 바탕과 청색 부분이 맞닿는 지점을 구분할 수 있습니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q119041656-support-1",
+      "title": "재외동포청 출범 현장과 본청 안내",
+      "publisher": "대한민국 정책브리핑",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148916504",
+      "checked_at": "2026-12-24",
+      "observation": "태극만 있는 작은 도안은 여러 중앙행정기관이 공유하는 정부상징입니다. 재외동포청을 식별할 때는 문양에 붙은 기관명을 함께 보세요.",
       "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
     }
   ]
