@@ -2047,15 +2047,16 @@
       ],
       "country": "IL",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: AI 기업.",
+      "summary": "AI21 Labs 로고를 읽는 순서",
       "source_ids": [
-        "kr-q113030551-src"
+        "kr-q113030551-src",
+        "kr-q113030551-support-1"
       ],
       "source_url": "https://www.ai21.com/",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 AI21 Labs에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -2067,8 +2068,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-10",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -2546,7 +2547,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: AI 기업.",
+      "summary": "붉은 LG 심벌 옆의 AI Research",
       "source_ids": [
         "kr-wbe648c77b3-src"
       ],
@@ -2554,7 +2555,7 @@
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 LG AI연구원에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -2566,8 +2567,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-10",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -2924,15 +2925,15 @@
       ],
       "country": "GB",
       "region": null,
-      "summary": "공식 홈페이지의 브랜드·로고 안내 페이지입니다. 분류: AI 기업.",
+      "summary": "stability.ai의 마침표와 두 개의 i",
       "source_ids": [
         "kr-q123592234-src"
       ],
-      "source_url": "https://stability.ai/press",
-      "guideline_url": "https://stability.ai/press",
+      "source_url": "https://stability.ai/",
+      "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 Stability AI에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -2944,8 +2945,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-10",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -3174,7 +3175,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: AI 기업.",
+      "summary": "뤼튼의 영문 이름 끝에 붙은 점",
       "source_ids": [
         "kr-w5a1baa7c62-src"
       ],
@@ -3182,7 +3183,7 @@
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 뤼튼테크놀로지스에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -3194,8 +3195,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-10",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -3214,15 +3215,16 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: AI 기업.",
+      "summary": "리벨리온 로고의 입체 도형과 밑줄",
       "source_ids": [
-        "kr-q117419137-src"
+        "kr-q117419137-src",
+        "kr-q117419137-support-1"
       ],
       "source_url": "https://kr.rebellions.ai/",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 리벨리온에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -3234,8 +3236,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-10",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -10716,15 +10718,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "제주한라대학교의 타원형 교표와 한라용마",
       "source_ids": [
         "kr-q5089726-src"
       ],
-      "source_url": "https://chu.ac.kr/m/",
+      "source_url": "https://chu.ac.kr/main/sub01/sub.php?major=10101011",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 제주한라대학교에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -10736,8 +10738,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -21021,15 +21023,15 @@
       ],
       "country": "KR",
       "region": "전북특별자치도",
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기초자치단체.",
+      "summary": "완주군 로고 안에서 두 면이 맞물리는 자리",
       "source_ids": [
         "kr-q50312-src"
       ],
-      "source_url": "http://www.wanju.go.kr/english/index.html",
-      "guideline_url": null,
+      "source_url": "https://www.wanju.go.kr/index.9is?contentUid=ff8080818b024d8e018b274f7ebe2d05",
+      "guideline_url": "https://www.wanju.go.kr/index.9is?contentUid=ff8080818b024d8e018b274f7ebe2d05",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "완주군의 상징물 안내 하단에는 공공누리 제4유형이 표시돼 있습니다. 로고 파일별 적용 조건과 별도 사용 허가는 군청에 확인하세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -21041,8 +21043,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -28147,15 +28149,16 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "건설기술교육원의 푸른 타원과 KICTE",
       "source_ids": [
-        "kr-w532419bf0c-src"
+        "kr-w532419bf0c-src",
+        "kr-w532419bf0c-support-1"
       ],
-      "source_url": "https://ko.wikipedia.org/wiki/%EA%B1%B4%EC%84%A4%EA%B8%B0%EC%88%A0%EA%B5%90%EC%9C%A1%EC%9B%90",
+      "source_url": "https://www.kicte.or.kr/portal/index/mainInitAction.do",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 건설기술교육원에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -28167,8 +28170,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -28291,15 +28294,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "경북대학교병원 영문명의 첫 글자 K",
       "source_ids": [
         "kr-q10855215-src"
       ],
-      "source_url": "http://knuh.knu.ac.kr/html/eng/about/about01.html",
+      "source_url": "https://www.knuh.kr/",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 경북대학교병원에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -28311,8 +28314,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -28375,15 +28378,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "경상국립대학교병원과 창원 병원을 구분하는 글자",
       "source_ids": [
         "kr-q12583723-src"
       ],
-      "source_url": "https://www.gnuh.co.kr/gnuh/main/main.do?rbsIdx=1",
+      "source_url": "https://www.gnuh.co.kr/",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 경상국립대학교병원에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -28395,8 +28398,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -30194,7 +30197,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 준시장형 공기업.",
+      "summary": "GKL 아래에 놓인 그랜드코리아레저",
       "source_ids": [
         "kr-q12586274-src"
       ],
@@ -30202,7 +30205,7 @@
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 그랜드코리아레저에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -30214,8 +30217,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -30839,15 +30842,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "대한장애인체육회 로고를 가로와 세로로 읽기",
       "source_ids": [
         "kr-q6431898-src"
       ],
-      "source_url": "https://www.koreanpc.kr",
+      "source_url": "https://www.koreanpc.kr/ibuilder.do?menu_idx=30&per_menu_idx=28&tabCnt=3",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 대한장애인체육회에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -30859,8 +30862,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -31092,7 +31095,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "부산대학교병원의 PNUH와 영문 병원명",
       "source_ids": [
         "kr-q12598795-src"
       ],
@@ -31100,7 +31103,7 @@
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 부산대학교병원에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -31112,8 +31115,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -31134,15 +31137,16 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "부산대학교치과병원 이름에 들어간 Dental",
       "source_ids": [
-        "kr-q16184585-src"
+        "kr-q16184585-src",
+        "kr-q16184585-support-1"
       ],
       "source_url": "https://www.pnudh.co.kr/pnudh/main/main.do?cmnx=1",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 부산대학교치과병원에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -31154,8 +31158,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -32211,15 +32215,16 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "예술경영지원센터의 두 가지 색과 겹친 꺾쇠",
       "source_ids": [
-        "kr-q12607644-src"
+        "kr-q12607644-src",
+        "kr-q12607644-support-1"
       ],
       "source_url": "https://www.gokams.or.kr:443/main/main.aspx",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 예술경영지원센터에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -32231,8 +32236,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -33721,15 +33726,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "코레일네트웍스를 구별하는 두 번째 줄",
       "source_ids": [
         "kr-q15623329-src"
       ],
-      "source_url": "http://www.korailnetworks.com",
+      "source_url": "https://www.korailnetworks.com/kn/2021/intro.html",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 코레일네트웍스에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -33741,8 +33746,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -34232,15 +34237,16 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "한국건강증진개발원 로고 양 끝의 두 점",
       "source_ids": [
-        "kr-q16192220-src"
+        "kr-q16192220-src",
+        "kr-q16192220-support-1"
       ],
-      "source_url": "http://eng.khealth.or.kr/Index.do",
+      "source_url": "https://www.khepi.or.kr/kps",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 한국건강증진개발원에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -34252,8 +34258,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -35845,15 +35851,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 위탁집행형 준정부기관.",
+      "summary": "한국도로교통공단 이름 안쪽의 작은 KOROAD",
       "source_ids": [
         "kr-w438bf76fff-src"
       ],
-      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%8F%84%EB%A1%9C%EA%B5%90%ED%86%B5%EA%B3%B5%EB%8B%A8",
+      "source_url": "https://www.koroad.or.kr/",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 한국도로교통공단에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -35865,8 +35871,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -36727,7 +36733,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "한국법무보호복지공단 원형 문양의 주황색 점",
       "source_ids": [
         "kr-q16192428-src"
       ],
@@ -36735,7 +36741,7 @@
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 한국법무보호복지공단에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -36747,8 +36753,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -37413,15 +37419,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "한국사회적기업진흥원 로고에 모인 다섯 색",
       "source_ids": [
         "kr-q16192455-src"
       ],
-      "source_url": "https://www.socialenterprise.or.kr",
+      "source_url": "https://www.socialenterprise.or.kr/",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 한국사회적기업진흥원에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -37433,8 +37439,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -38712,15 +38718,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "한국언론진흥재단 이름 오른쪽의 푸른 도형",
       "source_ids": [
         "kr-q11285146-src"
       ],
-      "source_url": "http://www.kpf.or.kr/front/user/main.do",
+      "source_url": "https://www.kpf.or.kr/front/user/main.do",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 한국언론진흥재단에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -38732,8 +38738,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -38982,7 +38988,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "한국여성인권진흥원 심벌의 두 곡선과 잎",
       "source_ids": [
         "kr-q16167978-src"
       ],
@@ -38990,7 +38996,7 @@
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 한국여성인권진흥원에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -39002,8 +39008,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -39066,15 +39072,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 위탁집행형 준정부기관.",
+      "summary": "한국연구재단 NRF를 감싸는 기울어진 타원",
       "source_ids": [
         "kr-q6431703-src"
       ],
-      "source_url": "https://www.nrf.re.kr",
+      "source_url": "https://www.nrf.re.kr/",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 한국연구재단에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -39086,8 +39092,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -39167,15 +39173,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "한국예술인복지재단 로고의 세 줄 구성",
       "source_ids": [
         "kr-q16168232-src"
       ],
-      "source_url": "https://www.kawf.kr:443/",
+      "source_url": "https://www.kawf.kr/",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 한국예술인복지재단에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -39187,8 +39193,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -39209,15 +39215,16 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "한국우편사업진흥원의 붉은 POSA 문양",
       "source_ids": [
-        "kr-q14850777-src"
+        "kr-q14850777-src",
+        "kr-q14850777-support-1"
       ],
       "source_url": "https://www.posa.or.kr/portal/main/main.do",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 한국우편사업진흥원에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -39229,8 +39236,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -39395,15 +39402,16 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "한국원자력의학원과 원자력병원의 표기 차이",
       "source_ids": [
-        "kr-q12623488-src"
+        "kr-q12623488-src",
+        "kr-q12623488-support-1"
       ],
-      "source_url": "http://www.kirams.re.kr/eng/",
+      "source_url": "https://www.kirams.re.kr/",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 한국원자력의학원에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -39415,8 +39423,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -39438,7 +39446,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "한국원자력통제기술원 영문 약자 KINAC",
       "source_ids": [
         "kr-q12623491-src"
       ],
@@ -39446,7 +39454,7 @@
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 한국원자력통제기술원에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -39458,8 +39466,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -39524,15 +39532,16 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "한국의료기기안전정보원의 파란 NIDS",
       "source_ids": [
-        "kr-q12610722-src"
+        "kr-q12610722-src",
+        "kr-q12610722-support-1"
       ],
-      "source_url": "https://mditac.or.kr/",
+      "source_url": "https://www.nids.or.kr/",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 한국의료기기안전정보원에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -39544,8 +39553,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -41509,15 +41518,16 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "한국투자공사 KIC의 나뉜 첫 획",
       "source_ids": [
-        "kr-q486332-src"
+        "kr-q486332-src",
+        "kr-q486332-support-1"
       ],
-      "source_url": "http://www.kic.go.kr",
+      "source_url": "https://www.kic.kr/",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 한국투자공사에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -41529,8 +41539,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -42401,15 +42411,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "한국환경보전원 KECI 안에 보이는 연두색",
       "source_ids": [
         "kr-q12625722-src"
       ],
-      "source_url": "http://www.keci.or.kr",
+      "source_url": "https://www.keci.or.kr/web/main.do",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 한국환경보전원에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -42421,8 +42431,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
