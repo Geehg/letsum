@@ -2586,15 +2586,15 @@
       ],
       "country": "US",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: AI 기업.",
+      "summary": "Midjourney 표기와 공식 상표 예시",
       "source_ids": [
         "kr-q113070628-src"
       ],
-      "source_url": "https://www.midjourney.com/",
-      "guideline_url": null,
+      "source_url": "https://docs.midjourney.com/hc/en-us/articles/32084281102349-Midjourney-Trademark-Policy",
+      "guideline_url": "https://docs.midjourney.com/hc/en-us/articles/32084281102349-Midjourney-Trademark-Policy",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "Midjourney 상표 정책의 브랜드 사용과 혼동 방지 기준을 확인하세요. 정책에 실린 이미지는 다운로드용 로고 세트와 구별됩니다.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -2606,8 +2606,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-10",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -3541,7 +3541,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "가야대학교 교표 안팎의 두 가지 글자",
       "source_ids": [
         "kr-q4307051-src"
       ],
@@ -3549,7 +3549,7 @@
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 가야대학교에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -3561,8 +3561,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -4551,12 +4551,12 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "계명대학교 방패형 교표와 창립 기념 엠블럼",
       "source_ids": [
         "kr-q483402-src"
       ],
-      "source_url": "https://www.kmu.ac.kr/uni/main/page.jsp?mnu_uid=371&",
-      "guideline_url": "https://www.kmu.ac.kr/uni/main/page.jsp?mnu_uid=371&",
+      "source_url": "https://www.kmu.ac.kr/uni/main/page.jsp?mnu_uid=371",
+      "guideline_url": "https://www.kmu.ac.kr/uni/main/page.jsp?mnu_uid=371",
       "assets": [
         {
           "id": "kr-q483402-asset-1",
@@ -4575,7 +4575,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "계명대학교 공식 로고마크 자료실의 공개 목록을 확인했습니다. 파일 접근 여부와 사용 조건은 학교에 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -4587,8 +4587,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -4710,15 +4710,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "공주교육대학교의 한글 교명과 GONGJU 표기",
       "source_ids": [
         "kr-q484154-src"
       ],
-      "source_url": "https://www.gjue.ac.kr/gjue/kor.do",
+      "source_url": "https://www.gjue.ac.kr/html/kor/index.html",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 공주교육대학교에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -4730,8 +4730,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -5598,15 +5598,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "국립한국해양대학교 로고의 세로 두 글자",
       "source_ids": [
         "kr-q490746-src"
       ],
-      "source_url": "http://www.kmou.ac.kr",
+      "source_url": "https://www.kmou.ac.kr/kmou/main.do",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 국립한국해양대학교에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -5618,8 +5618,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -5870,15 +5870,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "나사렛대학교 교표 안의 책과 새",
       "source_ids": [
         "kr-q6431679-src"
       ],
-      "source_url": "https://ipsi.kornu.ac.kr/mbs/kornuipsi/intro.html",
+      "source_url": "https://ipsi.kornu.ac.kr/ipsi/index.do",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 나사렛대학교에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -5890,8 +5890,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -6466,7 +6466,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "대전가톨릭대학교의 보라색과 회색 교표",
       "source_ids": [
         "kr-q12591707-src"
       ],
@@ -6474,7 +6474,7 @@
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 대전가톨릭대학교에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -6486,8 +6486,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -6567,15 +6567,16 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "대전신학대학교 교표의 붉은 사각형",
       "source_ids": [
-        "kr-q12591780-src"
+        "kr-q12591780-src",
+        "kr-q12591780-support-1"
       ],
       "source_url": "https://www.daejeon.ac.kr/",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 대전신학대학교에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -6587,8 +6588,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -8252,15 +8253,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "서울장신대학교의 한 줄 자주색 교명",
       "source_ids": [
         "kr-q12601315-src"
       ],
-      "source_url": "https://www.sjs.ac.kr/ht_ml_eng/main/index.php",
+      "source_url": "https://www.sjs.ac.kr/ht_ml/main/",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 서울장신대학교에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -8272,8 +8273,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -8849,15 +8850,16 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "수원가톨릭대학교의 원형 교표와 두 줄 교명",
       "source_ids": [
-        "kr-q16096165-src"
+        "kr-q16096165-src",
+        "kr-q16096165-support-1"
       ],
-      "source_url": "http://www.suwoncatholic.ac.kr/",
+      "source_url": "https://www.suwoncatholic.ac.kr/",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 수원가톨릭대학교에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -8869,8 +8871,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -9524,15 +9526,16 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "영산선학대학교 이름 위로 이어지는 한 줄",
       "source_ids": [
-        "kr-q498532-src"
+        "kr-q498532-src",
+        "kr-q498532-support-1"
       ],
-      "source_url": "http://www.youngsan.ac.kr/",
+      "source_url": "https://www.youngsan.ac.kr/",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 영산선학대학교에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -9544,8 +9547,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -9996,7 +9999,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "위덕대학교 심벌 위로 휘어 오르는 선",
       "source_ids": [
         "kr-q7878055-src"
       ],
@@ -10004,7 +10007,7 @@
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 위덕대학교에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -10016,8 +10019,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -10545,15 +10548,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "전주교육대학교의 마름모와 J",
       "source_ids": [
         "kr-q482699-src"
       ],
-      "source_url": "http://www.jnue.ac.kr/tindex.do",
+      "source_url": "https://www.jnue.kr/portal/jnue/contents/contents_view.do?menuId=M0023000300010001",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 전주교육대학교에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -10565,8 +10568,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -12012,15 +12015,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "한국침례신학대학교의 푸른 원과 세로획",
       "source_ids": [
         "kr-q6431599-src"
       ],
-      "source_url": "http://www.kbtus.ac.kr",
+      "source_url": "https://www.kbtus.ac.kr/kor/intro.do",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 한국침례신학대학교에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -12032,8 +12035,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -12507,15 +12510,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "한일장신대학교 영문명과 한글명의 위아래 배치",
       "source_ids": [
         "kr-q5648215-src"
       ],
-      "source_url": "http://www.hanil.ac.kr/eng/",
+      "source_url": "https://www.hanil.ac.kr/portal/default/main/main.do",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 한일장신대학교에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -12527,8 +12530,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -12651,15 +12654,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "호남신학대학교 약칭 HTUS 위의 십자가",
       "source_ids": [
         "kr-q16098986-src"
       ],
       "source_url": "https://en.htus.ac.kr/new_intro.html",
-      "guideline_url": "https://en.htus.ac.kr/new_intro.html",
+      "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 호남신학대학교에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -12671,8 +12674,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -14647,15 +14650,15 @@
       ],
       "country": "KR",
       "region": "전남광주통합특별시",
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기초자치단체.",
+      "summary": "구례군 영문 로고에 흐르는 섬진강",
       "source_ids": [
         "kr-q50214-src"
       ],
-      "source_url": "http://english.gurye.go.kr/english/main_page/main_page.html",
-      "guideline_url": null,
+      "source_url": "https://www.gurye.go.kr/kr/subPage.do?menuNo=116007001001",
+      "guideline_url": "https://www.gurye.go.kr/kr/subPage.do?menuNo=116007001001",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 구례군 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -14667,8 +14670,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -20309,15 +20312,15 @@
       ],
       "country": "KR",
       "region": "경상북도",
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기초자치단체.",
+      "summary": "영덕군 CI의 흰색 Y와 대게 집게발",
       "source_ids": [
         "kr-q50260-src"
       ],
-      "source_url": "http://eng.yd.go.kr/",
-      "guideline_url": null,
+      "source_url": "https://www.yd.go.kr/?p=832",
+      "guideline_url": "https://www.yd.go.kr/?p=832",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 영덕군 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -20329,8 +20332,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -20663,15 +20666,15 @@
       ],
       "country": "KR",
       "region": "경상북도",
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기초자치단체.",
+      "summary": "영주시 은행잎 사이에 보이는 Y",
       "source_ids": [
         "kr-q42126-src"
       ],
-      "source_url": "http://english.yeongju.go.kr/",
-      "guideline_url": null,
+      "source_url": "https://www.yeongju.go.kr/open_content/main/page.do?mnu_uid=3742&",
+      "guideline_url": "https://www.yeongju.go.kr/open_content/main/page.do?mnu_uid=3742&",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 영주시 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -20683,8 +20686,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -24779,15 +24782,15 @@
       ],
       "country": "KR",
       "region": "경상남도",
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기초자치단체.",
+      "summary": "합천의 태극을 이룬 해와 황강과 산",
       "source_ids": [
         "kr-q50341-src"
       ],
-      "source_url": "http://www.hc.go.kr/english/",
-      "guideline_url": null,
+      "source_url": "https://www.hc.go.kr/04961/05657/05672.web",
+      "guideline_url": "https://www.hc.go.kr/04961/05657/05672.web",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 합천군 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -24799,8 +24802,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -33468,15 +33471,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기금관리형 준정부기관.",
+      "summary": "중소벤처기업진흥공단의 태극 속 날개와 S",
       "source_ids": [
         "kr-q12617631-src"
       ],
-      "source_url": "http://www.sbc.or.kr/",
-      "guideline_url": null,
+      "source_url": "https://www.kosmes.or.kr/nsh/SH/SIT/SHSIT003M0.do",
+      "guideline_url": "https://www.kosmes.or.kr/nsh/SH/SIT/SHSIT003M0.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 중소벤처기업진흥공단 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -33488,8 +33491,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -33634,15 +33637,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "충남대학교병원 가로형과 세로형 시그니처",
       "source_ids": [
         "kr-q12620109-src"
       ],
-      "source_url": "https://www.cnuh.co.kr/intro/",
-      "guideline_url": null,
+      "source_url": "https://www.cnuh.co.kr/home/sub04_010701.do",
+      "guideline_url": "https://www.cnuh.co.kr/home/sub04_010701.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "충남대학교병원은 가로세로 비율을 유지하도록 안내합니다. 사용 전 병원의 승인이 필요한지 확인하세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -33654,8 +33657,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []

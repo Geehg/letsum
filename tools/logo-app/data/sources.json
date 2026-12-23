@@ -1499,14 +1499,14 @@
     },
     {
       "id": "kr-q50214-src",
-      "title": "구례군 공식 홈페이지",
-      "url": "http://english.gurye.go.kr/english/main_page/main_page.html",
+      "title": "구례군 상징·CI 공식 안내",
+      "url": "https://www.gurye.go.kr/kr/subPage.do?menuNo=116007001001",
       "publisher": "구례군",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50214 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "구례군의 영문 이름 GURYE를 보면 곡선이 물결처럼 이어집니다. 구례군은 이 선을 섬진강의 흐름에서 가져왔다고 설명합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50356-src",
@@ -2687,14 +2687,14 @@
     },
     {
       "id": "kr-q50260-src",
-      "title": "영덕군 공식 홈페이지",
-      "url": "http://eng.yd.go.kr/",
+      "title": "영덕군 상징·CI 공식 안내",
+      "url": "https://www.yd.go.kr/?p=832",
       "publisher": "영덕군",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50260 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "영덕군의 둥근 CI를 가로지르는 흰 부분은 지명의 첫 영문자 Y와 대게의 집게발을 함께 떠올리게 합니다. 영덕군은 이 안에 지역의 하천과 광역 교통망도 표현했습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50423-src",
@@ -2775,14 +2775,14 @@
     },
     {
       "id": "kr-q42126-src",
-      "title": "영주시 공식 홈페이지",
-      "url": "http://english.yeongju.go.kr/",
+      "title": "영주시 상징·CI 공식 안내",
+      "url": "https://www.yeongju.go.kr/open_content/main/page.do?mnu_uid=3742&",
       "publisher": "영주시",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q42126 · 수집 오류: home: URLError: <urlopen error timed out>"
+      "observation": "영주시 심벌의 은행잎은 아래에서 위로 힘차게 펼쳐집니다. 영주시는 이 형태에 도시의 영문 이름 첫 글자인 Y와 세계로 나아가려는 기상을 담았습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q42128-src",
@@ -3545,14 +3545,14 @@
     },
     {
       "id": "kr-q50341-src",
-      "title": "합천군 공식 홈페이지",
-      "url": "http://www.hc.go.kr/english/",
+      "title": "합천군 상징·CI 공식 안내",
+      "url": "https://www.hc.go.kr/04961/05657/05672.web",
       "publisher": "합천군",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50341 · 수집 오류: home: HTTPError: HTTP Error 404: Not Found"
+      "observation": "합천군 심벌은 위에서 아래로 해와 물과 땅을 담았습니다. 붉은 부분은 떠오르는 해를, 한가운데 휘어지는 파란 선은 황강과 합천호의 맑은 물을 나타냅니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50342-src",
@@ -4260,14 +4260,14 @@
     },
     {
       "id": "kr-q12617631-src",
-      "title": "중소벤처기업진흥공단 공식 홈페이지",
-      "url": "http://www.sbc.or.kr/",
+      "title": "중소벤처기업진흥공단 CI 공식 안내",
+      "url": "https://www.kosmes.or.kr/nsh/SH/SIT/SHSIT003M0.do",
       "publisher": "중소벤처기업진흥공단",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기금관리형 준정부기관 · 위키데이터 Q12617631 · 수집 오류: home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn"
+      "observation": "중소벤처기업진흥공단의 심벌은 태극을 바탕으로 날개를 펼친 모습입니다. 공단은 이 날개를 한국에서 세계로 나아가는 중소벤처기업의 지속적인 성장에 빗댑니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q16100494-src",
@@ -5591,14 +5591,14 @@
     },
     {
       "id": "kr-q12620109-src",
-      "title": "충남대학교병원 공식 홈페이지",
-      "url": "https://www.cnuh.co.kr/intro/",
+      "title": "충남대학교병원 CI 공식 안내",
+      "url": "https://www.cnuh.co.kr/home/sub04_010701.do",
       "publisher": "충남대학교병원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q12620109"
+      "observation": "충남대학교병원은 한글 이름만 놓는 시그니처와 영어 이름을 함께 적는 시그니처를 구분합니다. 국영문을 함께 넣은 도안은 좌우 조합 세 종류와 상하 조합 두 종류가 있습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q16095048-src",
@@ -7340,14 +7340,14 @@
     },
     {
       "id": "kr-q4307051-src",
-      "title": "가야대학교 공식 홈페이지",
+      "title": "가야대학교 공식 누리집의 로고 표기",
       "url": "https://www.kaya.ac.kr/main.jsp",
       "publisher": "가야대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q4307051"
+      "observation": "가야대학교 공식 홈페이지의 가로형 표기에는 둥근 교표와 한글·영문 이름이 함께 들어갑니다. 교표 안쪽에는 각진 획이 위아래로 포개져 있고 그 주위를 두 겹의 둥근 테두리가 감쌉니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q56147-src",
@@ -7582,14 +7582,14 @@
     },
     {
       "id": "kr-q483402-src",
-      "title": "계명대학교 CI·상징 안내",
-      "url": "https://www.kmu.ac.kr/uni/main/page.jsp?mnu_uid=371&",
+      "title": "계명대학교 계명상징 로고마크 자료실",
+      "url": "https://www.kmu.ac.kr/uni/main/page.jsp?mnu_uid=371",
       "publisher": "계명대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '로고마크 자료실'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q483402"
+      "observation": "계명대학교 로고마크 자료실은 학교를 나타내는 방패형 교표와 창립 기념 엠블럼을 항목별로 구분합니다. 한글 교명과 방패를 나란히 놓은 예시는 ‘좌우조합’으로 찾을 수 있습니다.",
+      "note": "공개된 공식 자료에서 해당 기관의 표기를 대조했습니다. 이용 허가나 재배포 권한을 뜻하지 않습니다."
     },
     {
       "id": "kr-q39997-src",
@@ -7615,14 +7615,14 @@
     },
     {
       "id": "kr-q484154-src",
-      "title": "공주교육대학교 공식 홈페이지",
-      "url": "https://www.gjue.ac.kr/gjue/kor.do",
+      "title": "공주교육대학교 공식 누리집의 로고 표기",
+      "url": "https://www.gjue.ac.kr/html/kor/index.html",
       "publisher": "공주교육대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q484154 · 수집 오류: home: HTTPError: HTTP Error 404: Not Found"
+      "observation": "공주교육대학교 홈페이지에 실린 가로형 로고의 왼쪽에는 원형 교표가 있습니다. 안쪽에는 좌우로 갈라지는 흰 곡선이 마주 보고 바깥 테두리를 따라 작은 글자가 이어집니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q16093043-src",
@@ -7824,14 +7824,14 @@
     },
     {
       "id": "kr-q490746-src",
-      "title": "국립한국해양대학교 공식 홈페이지",
-      "url": "http://www.kmou.ac.kr",
+      "title": "국립한국해양대학교 공식 누리집의 로고 표기",
+      "url": "https://www.kmou.ac.kr/kmou/main.do",
       "publisher": "국립한국해양대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q490746"
+      "observation": "국립한국해양대학교의 가로형 로고에서 ‘국립’은 나머지 교명과 방향이 다릅니다. 두 글자를 위아래로 쌓아 왼쪽 원형 교표와 굵게 쓴 ‘한국해양대학교’ 사이에 놓았습니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q482669-src",
@@ -7890,14 +7890,14 @@
     },
     {
       "id": "kr-q6431679-src",
-      "title": "나사렛대학교 공식 홈페이지",
-      "url": "https://ipsi.kornu.ac.kr/mbs/kornuipsi/intro.html",
+      "title": "나사렛대학교 공식 누리집의 로고 표기",
+      "url": "https://ipsi.kornu.ac.kr/ipsi/index.do",
       "publisher": "나사렛대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q6431679"
+      "observation": "나사렛대학교 입학 안내 화면에서 사용하는 흰색 로고는 왼쪽 원형 교표와 오른쪽 두 줄 교명으로 구성됩니다. 교표 안을 자세히 보면 펼쳐진 책 위로 새가 날아오르는 모습이 보입니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q6425829-src",
@@ -8033,25 +8033,25 @@
     },
     {
       "id": "kr-q12591707-src",
-      "title": "대전가톨릭대학교 공식 홈페이지",
+      "title": "대전가톨릭대학교 공식 누리집의 로고 표기",
       "url": "https://www.dcatholic.ac.kr/",
       "publisher": "대전가톨릭대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q12591707"
+      "observation": "대전가톨릭대학교 공식 홈페이지에 쓰인 교표 가운데에는 세 방향으로 갈라지는 선과 세로획을 가로지르는 짧은 선이 있습니다. 한글과 영문 학교 이름이 둥근 띠 안에 들어갑니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q12591780-src",
-      "title": "대전신학대학교 공식 홈페이지",
+      "title": "대전신학대학교 공식 누리집의 로고 표기",
       "url": "https://www.daejeon.ac.kr/",
       "publisher": "대전신학대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q12591780"
+      "observation": "대전신학대학교 로고에는 원 안에 붉은 사각형을 한 번 더 넣은 교표가 있습니다. 사각형 위를 흰색 선이 사선으로 가로지르고 원 둘레에는 한글과 영문 학교 이름이 들어갑니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q5208233-src",
@@ -8418,14 +8418,14 @@
     },
     {
       "id": "kr-q12601315-src",
-      "title": "서울장신대학교 공식 홈페이지",
-      "url": "https://www.sjs.ac.kr/ht_ml_eng/main/index.php",
+      "title": "서울장신대학교 공식 누리집의 로고 표기",
+      "url": "https://www.sjs.ac.kr/ht_ml/main/",
       "publisher": "서울장신대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q12601315"
+      "observation": "서울장신대학교가 홈페이지 상단에서 사용하는 로고는 둥근 교표와 일곱 글자의 한글 이름을 자주색 한 가지로 표현합니다. 교표와 한글이 같은 중심선에 놓여 가로로 긴 형태입니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q12624192-src",
@@ -8561,14 +8561,14 @@
     },
     {
       "id": "kr-q16096165-src",
-      "title": "수원가톨릭대학교 공식 홈페이지",
-      "url": "http://www.suwoncatholic.ac.kr/",
+      "title": "수원가톨릭대학교 공식 누리집의 로고 표기",
+      "url": "https://www.suwoncatholic.ac.kr/",
       "publisher": "수원가톨릭대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q16096165 · 수집 오류: home: HTTPError: HTTP Error 308: Permanent Redirect"
+      "observation": "수원가톨릭대학교 누리집의 흰색 로고는 둥근 교표와 두 줄로 쓴 이름을 한 덩어리로 배치합니다. 교표 중심에는 위쪽을 향해 뾰족하게 올라간 선이 있고 아래로 세로획이 이어집니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q482735-src",
@@ -8715,14 +8715,14 @@
     },
     {
       "id": "kr-q498532-src",
-      "title": "영산선학대학교 공식 홈페이지",
-      "url": "http://www.youngsan.ac.kr/",
+      "title": "영산선학대학교 공식 누리집의 로고 표기",
+      "url": "https://www.youngsan.ac.kr/",
       "publisher": "영산선학대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q498532"
+      "observation": "영산선학대학교 공식 홈페이지의 교명 위에는 ‘정신개벽의 요람’이라는 작은 문구가 들어갑니다. 문구의 끝에서 가는 가로선을 오른쪽으로 이어 아랫줄 교명의 폭을 채웁니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q12607638-src",
@@ -8825,14 +8825,14 @@
     },
     {
       "id": "kr-q7878055-src",
-      "title": "위덕대학교 공식 홈페이지",
+      "title": "위덕대학교 공식 누리집의 로고 표기",
       "url": "https://www.uu.ac.kr/home/",
       "publisher": "위덕대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q7878055"
+      "observation": "위덕대학교 공식 홈페이지에는 글자와 그림이 하나로 이어지는 흰색 심벌이 있습니다. 아래에서 둥글게 휜 굵은 획 두 개가 가운데서 맞물리며 영문자 W처럼 보입니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q8058582-src",
@@ -8957,14 +8957,14 @@
     },
     {
       "id": "kr-q482699-src",
-      "title": "전주교육대학교 공식 홈페이지",
-      "url": "http://www.jnue.ac.kr/tindex.do",
+      "title": "전주교육대학교 공식 누리집의 로고 표기",
+      "url": "https://www.jnue.kr/portal/jnue/contents/contents_view.do?menuId=M0023000300010001",
       "publisher": "전주교육대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q482699 · 수집 오류: home: HTTPError: HTTP Error 404: Not Found"
+      "observation": "전주교육대학교 대학 UI 화면의 표기에서 아래쪽은 짙은 파랑의 영문자 J처럼 왼쪽으로 휘어 있습니다. 위쪽에는 연두색 마름모가 좌우로 퍼지며 더 넓은 모양을 만듭니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q487855-src",
@@ -9298,14 +9298,14 @@
     },
     {
       "id": "kr-q6431599-src",
-      "title": "한국침례신학대학교 공식 홈페이지",
-      "url": "http://www.kbtus.ac.kr",
+      "title": "한국침례신학대학교 공식 누리집의 로고 표기",
+      "url": "https://www.kbtus.ac.kr/kor/intro.do",
       "publisher": "한국침례신학대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q6431599 · 수집 오류: home: URLError: <urlopen error timed out>"
+      "observation": "한국침례신학대학교 입학 안내 화면에서는 왼쪽 교표 중앙에 파란 원이 있고, 그 위에 흰색 세로획이 여러 개 나란히 서 있습니다. 짙은 바깥 고리에는 학교 이름이 원을 따라 이어집니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q6431586-src",
@@ -9419,14 +9419,14 @@
     },
     {
       "id": "kr-q5648215-src",
-      "title": "한일장신대학교 공식 홈페이지",
-      "url": "http://www.hanil.ac.kr/eng/",
+      "title": "한일장신대학교 공식 누리집의 로고 표기",
+      "url": "https://www.hanil.ac.kr/portal/default/main/main.do",
       "publisher": "한일장신대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q5648215 · 수집 오류: home: HTTPError: HTTP Error 404: Not Found"
+      "observation": "한일장신대학교 홈페이지의 가로형 로고는 작은 영문 이름을 위에, 큰 한글 교명을 아래에 놓았습니다. 긴 영문 이름은 한글의 첫 글자에서 마지막 글자까지 한 줄로 이어집니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q12625125-src",
@@ -9452,14 +9452,14 @@
     },
     {
       "id": "kr-q16098986-src",
-      "title": "호남신학대학교 CI·상징 안내",
+      "title": "호남신학대학교 공식 누리집의 로고 표기",
       "url": "https://en.htus.ac.kr/new_intro.html",
       "publisher": "호남신학대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '호남신학대학교 로고'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q16098986"
+      "observation": "호남신학대학교의 공식 안내 화면에서는 영문 약칭 HTUS가 한글 교명 왼쪽에 놓입니다. 가운데 두 글자 위쪽으로 십자가가 솟고 아래로 이어지는 세로획이 글자와 만납니다.",
+      "note": "공식 누리집에 게재된 로고의 실제 표기를 확인했습니다. 이미지 재사용 및 변경 조건은 기관에 확인하세요."
     },
     {
       "id": "kr-q490117-src",
@@ -9595,14 +9595,14 @@
     },
     {
       "id": "kr-q113070628-src",
-      "title": "Midjourney 공식 홈페이지",
-      "url": "https://www.midjourney.com/",
-      "publisher": "Midjourney",
-      "language": "ko",
-      "checked_at": "2026-11-10",
+      "title": "Midjourney 공식 상표 정책과 표기 예시",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32084281102349-Midjourney-Trademark-Policy",
+      "publisher": "Midjourney, Inc.",
+      "language": "en",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-10): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: LETSUM AI 기업 목록(수작업 선정) · 위키데이터 Q113070628 · 수집 오류: home: URLError: <urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version "
+      "observation": "Midjourney는 영문 이름과 그림 표장을 한 문서에서 안내합니다. 공식 상표 정책의 첫 항목에는 대문자로 쓴 MIDJOURNEY와 함께 두 장의 그림 예시가 실려 있습니다.",
+      "note": "공개된 공식 자료에서 해당 기관의 표기를 대조했습니다. 이용 허가나 재배포 권한을 뜻하지 않습니다."
     },
     {
       "id": "kr-q131577453-src",
@@ -12638,6 +12638,39 @@
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148916504",
       "checked_at": "2026-12-24",
       "observation": "태극만 있는 작은 도안은 여러 중앙행정기관이 공유하는 정부상징입니다. 재외동포청을 식별할 때는 문양에 붙은 기관명을 함께 보세요.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q12591780-support-1",
+      "title": "대전신학대학교 교명과 연혁",
+      "publisher": "대전신학대학교",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://www.daejeon.ac.kr/contents_new/contents_140.php",
+      "checked_at": "2026-12-24",
+      "observation": "공식 홈페이지의 가로형 표기에서는 교표 옆에 한글 교명을 크게, 아래에는 DAEJEON THEOLOGICAL UNIVERSITY를 작게 배치합니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q16096165-support-1",
+      "title": "수원가톨릭대학교 교명과 연혁",
+      "publisher": "수원가톨릭대학교",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://www.suwoncatholic.ac.kr/page/02_history/history_03",
+      "checked_at": "2026-12-24",
+      "observation": "영문 SUWON CATHOLIC UNIVERSITY는 글자 사이를 넓혀 위에 적힌 한글 이름과 폭을 맞췄습니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q498532-support-1",
+      "title": "영산선학대학교 교명과 연혁",
+      "publisher": "영산선학대학교",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://youngsan.ac.kr/bbs/content.php?co_id=1_3",
+      "checked_at": "2026-12-24",
+      "observation": "왼쪽 원형 교표 안에는 다시 작은 원이 있고 그 아래로 책을 펼친 듯한 선이 보입니다. 교표와 글자는 같은 청록 계열입니다.",
       "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
     }
   ]
