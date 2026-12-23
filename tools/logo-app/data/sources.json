@@ -784,14 +784,14 @@
     },
     {
       "id": "kr-q482878-src",
-      "title": "경찰청 공식 홈페이지",
-      "url": "https://www.police.go.kr",
+      "title": "경찰청 CI 공식 안내",
+      "url": "https://www.police.go.kr/www/agency/intro/intro02.jsp",
       "publisher": "경찰청",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q482878 · 수집 오류: home: HTTPError: HTTP Error 307: The HTTP server returned a redirect error that would lead to an "
+      "observation": "경찰청의 기관문양에는 참수리가 무궁화를 붙들고 날아오르는 모습이 그려져 있습니다. 참수리는 경찰을, 무궁화는 국가와 국민을 나타냅니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q33625595-src",
@@ -1191,14 +1191,14 @@
     },
     {
       "id": "kr-q42056-src",
-      "title": "강릉시 공식 홈페이지",
-      "url": "http://www.gangneung.go.kr/english/",
-      "publisher": "강릉시",
+      "title": "강릉시기조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=928404",
+      "publisher": "강릉시 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q42056 · 수집 오류: home: HTTPError: HTTP Error 404: Not Found"
+      "observation": "강릉시를 대표하는 마크에는 붉은 해와 파란 물결이 보입니다. 강원 교육 자료에서는 이 두 요소를 미래를 향한 기상과 자연·전통을 지키는 마음으로 풀이합니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q50349-src",
@@ -1367,25 +1367,25 @@
     },
     {
       "id": "kr-q50210-src",
-      "title": "고창군 공식 홈페이지",
-      "url": "http://www.gochang.go.kr/english/index.jsp",
-      "publisher": "고창군",
+      "title": "고창군 상징물운영관리 조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=2049431",
+      "publisher": "고창군 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50210 · 수집 오류: home: HTTPError: HTTP Error 404: Not Found"
+      "observation": "고창군 심벌은 파란 원 안에 흰 고인돌을 세우고 그 아래에 초록색 나뭇잎을 겹쳤습니다. 군이 배포한 상징 해설은 이 요소들을 합치면 지명의 첫 글자인 ‘고’로 읽히도록 했다고 설명합니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q50211-src",
-      "title": "고흥군 공식 홈페이지",
-      "url": "http://eng.goheung.go.kr/gh_eng/",
+      "title": "고흥군 상징·CI 공식 안내",
+      "url": "https://www.goheung.go.kr/contentsView.do?pageId=www109",
       "publisher": "고흥군",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50211 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "고흥군기에서 길게 꼬리를 끌며 위로 뻗는 글자는 지명의 영문 첫 글자 G입니다. 군은 우주센터에서 우주선이 발사되는 순간의 힘을 이 선에 담았습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50212-src",
@@ -1763,14 +1763,14 @@
     },
     {
       "id": "kr-q50368-src",
-      "title": "노원구 공식 홈페이지",
-      "url": "http://www.nowon.seoul.kr/",
+      "title": "노원구 상징·CI 공식 안내",
+      "url": "https://www.nowon.kr/www/intrcn/intrcn2/intrcn2_02.jsp",
       "publisher": "노원구",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50368 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "노원구 휘장의 바탕에는 구를 대표하는 새인 산비둘기와 구를 대표하는 꽃인 산철쭉이 있습니다. 노원구는 두 소재를 통해 주거와 교육, 문화 등 여러 분야에서 발전하는 모습을 그렸습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q42088-src",
@@ -1961,14 +1961,14 @@
     },
     {
       "id": "kr-q42093-src",
-      "title": "동해시 공식 홈페이지",
-      "url": "http://donghae.gangwon.kr/",
-      "publisher": "동해시",
+      "title": "동해시 공고 제2025-874호 참고자료 1 (PDF 9쪽)",
+      "url": "https://opt.shinhan.ac.kr/bbs/kr/197/93583/download.do",
+      "publisher": "동해시 · 신한대학교 게시",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q42093 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "동해시 심벌에서 붉은 해와 푸른 수평선 사이를 보면 하얀 산이 이어집니다. 해의 아랫부분이 둥근 원을 이루지 않고 물결처럼 굽어 보이는 이유입니다.",
+      "note": "공개된 공식 자료에서 해당 기관의 표기를 대조했습니다. 이용 허가나 재배포 권한을 뜻하지 않습니다."
     },
     {
       "id": "kr-q50388-src",
@@ -2423,14 +2423,14 @@
     },
     {
       "id": "kr-q50416-src",
-      "title": "수성구 공식 홈페이지",
-      "url": "http://www.suseong.daegu.kr/",
-      "publisher": "수성구",
+      "title": "대구광역시 수성구 상징물 관리 조례 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=1916489",
+      "publisher": "수성구 · 법제처 국가법령정보센터",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50416 · 수집 오류: home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn"
+      "observation": "수성구의 심벌에는 노랑과 파랑으로 지붕처럼 휜 선이 그려져 있습니다. 수성구가 구의회에 제출한 설명 자료는 이 형태를 지명의 첫 자음 ㅅ과 기와집에 빗댑니다.",
+      "note": "조례의 상징물 분류와 해당 도안·서식의 위치를 확인했습니다. 적용 전 개정 내역과 별표를 함께 확인해 주세요."
     },
     {
       "id": "kr-q50417-src",
@@ -2808,14 +2808,14 @@
     },
     {
       "id": "kr-q50308-src",
-      "title": "예천군 공식 홈페이지",
-      "url": "http://en.ycg.kr/",
+      "title": "예천군 상징·CI 공식 안내",
+      "url": "https://www.ycg.kr/open.content/ko/organization/symbol/flag.ci/",
       "publisher": "예천군",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50308 · 수집 오류: home: RemoteDisconnected: Remote end closed connection without response"
+      "observation": "예천군은 군을 대표하는 로고에 세 가지 색을 썼습니다. 연두색은 푸른 산을, 주황색은 활을 쏘는 과녁과 기름진 땅을 가리킵니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q42129-src",
@@ -2962,14 +2962,14 @@
     },
     {
       "id": "kr-q50432-src",
-      "title": "은평구 공식 홈페이지",
-      "url": "http://www.eunpyeong.seoul.kr/404.html",
-      "publisher": "은평구",
+      "title": "2024 은평통계연보의 은평구 상징물 (PDF 5쪽)",
+      "url": "https://www.ep.go.kr/stat/wt/wt20/wt203020.do?articleNo=220&attachNo=218&mode=download",
+      "publisher": "서울특별시 은평구",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50432"
+      "observation": "은평구 휘장은 기울어진 푸른 타원 안에 흰 선으로 비둘기를 그린 도안입니다. 타원은 은평구의 나무인 대추나무를, 새는 구를 대표하는 비둘기를 가리킵니다.",
+      "note": "공개된 공식 자료에서 해당 기관의 표기를 대조했습니다. 이용 허가나 재배포 권한을 뜻하지 않습니다."
     },
     {
       "id": "kr-q50315-src",
@@ -5360,14 +5360,14 @@
     },
     {
       "id": "kr-q12622856-src",
-      "title": "한국과학창의재단 공식 홈페이지",
-      "url": "https://www.kofac.re.kr/",
+      "title": "한국과학창의재단 CI 공식 안내",
+      "url": "https://www.kosac.re.kr/menus/215/contents/215",
       "publisher": "한국과학창의재단",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q12622856 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "한국과학창의재단 심벌은 태극의 두 색으로 창을 그렸습니다. 왼편의 붉은 창은 역동적인 문화를, 오른편의 푸른 창은 차분한 과학을 나타냅니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q24867013-src",
@@ -6339,14 +6339,14 @@
     },
     {
       "id": "kr-q12607921-src",
-      "title": "오송첨단의료산업진흥재단 공식 홈페이지",
-      "url": "https://www.kbio.kr/",
+      "title": "오송첨단의료산업진흥재단 CI 공식 안내",
+      "url": "https://www.kbiohealth.kr/menu.es?mid=a10105000000",
       "publisher": "오송첨단의료산업진흥재단",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q12607921 · 수집 오류: home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn"
+      "observation": "오송첨단의료산업진흥재단은 기존 명칭 KBIO에 Health를 더했습니다. 생명공학에서 헬스케어 기술까지 넓어진 지원 범위를 이름과 도안에서 함께 보여 주기 위해서입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q16726591-src",
@@ -8099,14 +8099,14 @@
     },
     {
       "id": "kr-q12593324-src",
-      "title": "동명대학교 공식 홈페이지",
-      "url": "http://english.tu.ac.kr/default/new/main.jsp",
+      "title": "동명대학교 UI 공식 안내",
+      "url": "https://www.tu.ac.kr/tuhome/sub01_02_06_01.do",
       "publisher": "동명대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q12593324 · 수집 오류: home: HTTPError: HTTP Error 404: "
+      "observation": "동명대학교는 심볼과 엠블럼을 먼저 소개한 다음 학교 이름을 조합한 가로형과 세로형을 나란히 보여 줍니다. 가로형에는 국문, 국문과 영문을 함께 쓴 판, 영문만 쓴 판이 있습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q493506-src",
@@ -9793,14 +9793,14 @@
     },
     {
       "id": "kr-wee0090c147-src",
-      "title": "네이버클라우드 공식 홈페이지",
-      "url": "https://www.ncloud.com/",
+      "title": "네이버클라우드 로고 공식 안내",
+      "url": "https://www.navercloudcorp.com/ko/info/",
       "publisher": "네이버클라우드",
       "language": "ko",
-      "checked_at": "2026-11-10",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-10): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: LETSUM AI 기업 목록(수작업 선정) · 수집 오류: home: URLError: <urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version "
+      "observation": "네이버클라우드의 기본 로고는 대문자 NAVER와 CLOUD를 한 줄로 쓴 형태입니다. 가로 폭이 좁은 매체에서는 두 단어를 위아래로 쌓은 보조형과 비교해 보세요.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q12593799-src",
@@ -12507,6 +12507,61 @@
       "checked_at": "2026-12-24",
       "observation": "국가평생교육진흥원은 세 개의 곡선을 이어 정사각형을 만들었습니다. 평생학습사회를 튼튼하게 받치는 주춧돌이 되겠다는 뜻입니다.",
       "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
+    },
+    {
+      "id": "kr-wee0090c147-support-1",
+      "title": "네이버클라우드 로고 가이드라인 (PDF)",
+      "publisher": "네이버클라우드",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://static-homepage.pstatic.net/cdn-static/naver-cloud/download/NAVER_CLOUD_CI_Guidelines_20261118.pdf",
+      "checked_at": "2026-12-24",
+      "observation": "CI 가이드라인에는 글자 안의 세로 모듈을 단위로 삼아 주변을 얼마나 비워 두는지 보여 주는 도해가 있습니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q42056-support-1",
+      "title": "위키강원 강릉시의 상징",
+      "publisher": "강원특별자치도교육청 위키강원",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://wikigw.gwe.go.kr/wikiw/4",
+      "checked_at": "2026-12-24",
+      "observation": "행사장에 거는 시기와 임명장이나 표창장 등에 쓰는 문장은 규격을 확인할 곳이 다릅니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q50210-support-1",
+      "title": "고창군 체육청소년시설사업소 공고 제2025-1호 7쪽 (PDF)",
+      "publisher": "고창군 · 신라대학교 게시",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://silla.ac.kr/ko/index.php?idx=25555&mode=fdn&num=1&pCode=evtboard",
+      "checked_at": "2026-12-24",
+      "observation": "뒤편의 고창읍성과 고인돌은 지역의 역사와 문화를, 잎은 깨끗한 자연을 나타냅니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q50416-support-1",
+      "title": "수성구 상징물 조례 전부개정조례안 별표 1 (PDF 6쪽)",
+      "publisher": "대구광역시 수성구의회",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://suseongcouncil.suseong.kr/mnts/Files/FileAppendix/a9/A007532.pdf",
+      "checked_at": "2026-12-24",
+      "observation": "가운데 파란 타원은 수성못을, 노란 타원이 위로 살짝 튀어나온 부분은 수성못의 섬을 가리킵니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q50308-support-1",
+      "title": "예천군 상징물 등에 관한 조례",
+      "publisher": "예천군 · 법제처 국가법령정보센터",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=1408751",
+      "checked_at": "2026-12-24",
+      "observation": "맑은 물을 표현한 연한 파란색에는 두 팔을 벌려 서로를 감싸는 화합의 뜻도 담겨 있습니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
     }
   ]
 }
