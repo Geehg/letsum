@@ -2174,15 +2174,15 @@
       ],
       "country": "US",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: AI 기업.",
+      "summary": "Character.AI 이름을 감싼 한 쌍의 괄호",
       "source_ids": [
         "kr-q115517493-src"
       ],
-      "source_url": "https://character.ai/",
+      "source_url": "https://character.ai/about",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 Character.AI에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -2194,8 +2194,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-10",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -2341,15 +2341,15 @@
       ],
       "country": "CN",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: AI 기업.",
+      "summary": "딥시크 고래의 꼬리와 소문자 deepseek",
       "source_ids": [
         "kr-q131577453-src"
       ],
-      "source_url": "https://deepseek.com",
+      "source_url": "https://deepseek.com/",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 DeepSeek에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -2361,8 +2361,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-10",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -2423,15 +2423,15 @@
       ],
       "country": "GB",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: AI 기업.",
+      "summary": "구글 딥마인드의 파란 원형 아이콘",
       "source_ids": [
         "kr-q15733006-src"
       ],
-      "source_url": "https://deepmind.google/",
+      "source_url": "https://deepmind.google/about/",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 Google DeepMind에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -2443,8 +2443,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-10",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -2671,15 +2671,15 @@
       ],
       "country": "CN",
       "region": null,
-      "summary": "공식 홈페이지의 브랜드·로고 안내 페이지입니다. 분류: AI 기업.",
+      "summary": "Moonshot AI의 원을 가로지르는 띠",
       "source_ids": [
         "kr-q130270266-src"
       ],
-      "source_url": "https://www.kimi.ai/resources/kimi-brand",
-      "guideline_url": "https://www.kimi.ai/resources/kimi-brand",
+      "source_url": "https://www.moonshot.cn/",
+      "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 Moonshot AI에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -2691,8 +2691,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-10",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -2968,7 +2968,7 @@
       ],
       "country": "CN",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: AI 기업.",
+      "summary": "Z.ai 채팅 아이콘 속 세 조각의 Z",
       "source_ids": [
         "kr-q129572031-src"
       ],
@@ -2976,7 +2976,7 @@
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 Z.ai (Zhipu AI)에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -2988,8 +2988,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-10",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -3297,15 +3297,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 브랜드·로고 안내 페이지입니다. 분류: AI 기업.",
+      "summary": "뷰노의 영문 글자 사이에 남겨 둔 틈",
       "source_ids": [
         "kr-w0f53d9a6fa-src"
       ],
-      "source_url": "https://www.vuno.co/about/brand",
-      "guideline_url": "https://www.vuno.co/about/brand",
+      "source_url": "https://vuno.co:443/about",
+      "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 뷰노에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -3317,8 +3317,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-10",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -3417,7 +3417,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: AI 기업.",
+      "summary": "스캐터랩의 노란 문양과 SCATTER LAB",
       "source_ids": [
         "kr-wb6f0aca4ae-src"
       ],
@@ -3425,7 +3425,7 @@
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 스캐터랩에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -3437,8 +3437,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-10",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -8087,7 +8087,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "서울기독대학교 원형 교표의 십자가와 방패",
       "source_ids": [
         "kr-q11250368-src"
       ],
@@ -8095,7 +8095,7 @@
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 서울기독대학교에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -8107,8 +8107,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -41476,15 +41476,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 기타공공기관.",
+      "summary": "한국통계정보원의 KOSII와 둥근 점",
       "source_ids": [
         "kr-q19162245-src"
       ],
       "source_url": "https://kosii.or.kr/kosii/index.do",
-      "guideline_url": "https://kosii.or.kr/kosii/index.do",
+      "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 누리집의 표기 사례를 설명합니다. 로고 원본과 사용·변형 가능 범위는 한국통계정보원에 직접 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -41496,8 +41496,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
