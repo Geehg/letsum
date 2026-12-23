@@ -2089,7 +2089,7 @@
       ],
       "country": "US",
       "region": null,
-      "summary": "공식 홈페이지의 브랜드·로고 안내 페이지입니다. 분류: AI 기업.",
+      "summary": "Anthropic 회사 로고와 제품 표지",
       "source_ids": [
         "kr-q116758847-src"
       ],
@@ -2097,7 +2097,7 @@
       "guideline_url": "https://www.anthropic.com/news",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "공식 보도 자료에 포함된 로고입니다. 사용 및 재배포 범위는 Anthropic에 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -2109,8 +2109,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-10",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -2213,7 +2213,7 @@
       ],
       "country": "CA",
       "region": null,
-      "summary": "공식 홈페이지의 브랜드·로고 안내 페이지입니다. 분류: AI 기업.",
+      "summary": "Cohere 로고의 화면용과 인쇄용 원고",
       "source_ids": [
         "kr-q110363143-src"
       ],
@@ -2221,7 +2221,7 @@
       "guideline_url": "https://cohere.com/newsroom",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "Cohere의 보도용 원본입니다. 사용 및 재배포 범위는 공식 뉴스룸에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -2233,8 +2233,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-10",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -3133,15 +3133,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: AI 기업.",
+      "summary": "루닛의 통합 로고와 히트맵 패턴",
       "source_ids": [
         "kr-q131188279-src"
       ],
-      "source_url": "https://www.lunit.io/en/",
-      "guideline_url": null,
+      "source_url": "https://www.lunit.io/ko/media-hub/%EB%A3%A8%EB%8B%9B-%EB%B3%BC%ED%8C%8C%EB%9D%BC%EC%99%80-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%8C%80%ED%86%B5%ED%95%A9-%EC%95%94-%EC%A0%95%EB%B3%B5%ED%95%98%EB%8A%94-ai-%ED%98%81/",
+      "guideline_url": "https://www.lunit.io/ko/media-hub/%EB%A3%A8%EB%8B%9B-%EB%B3%BC%ED%8C%8C%EB%9D%BC%EC%99%80-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%8C%80%ED%86%B5%ED%95%A9-%EC%95%94-%EC%A0%95%EB%B3%B5%ED%95%98%EB%8A%94-ai-%ED%98%81/",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 루닛 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -3153,8 +3153,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-10",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -3456,7 +3456,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 브랜드·로고 안내 페이지입니다. 분류: AI 기업.",
+      "summary": "업스테이지 기업 표지와 제품 표지",
       "source_ids": [
         "kr-q127983087-src"
       ],
@@ -3464,7 +3464,7 @@
       "guideline_url": "https://www.upstage.ai/resources/brand-resource-center",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "업스테이지가 브랜드 자산의 권리를 보유합니다. 사용과 재배포 가능 여부는 회사에 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -3476,8 +3476,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-10",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -3624,15 +3624,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "거북과 책 속의 타우 십자가",
       "source_ids": [
         "kr-q626458-src"
       ],
-      "source_url": "https://www.cku.ac.kr/sites/cku_kr/intro/intro.html",
-      "guideline_url": "https://www.cku.ac.kr/sites/cku_kr/intro/intro.html",
+      "source_url": "https://fund.cku.ac.kr/cku_kr/5597/subview.do",
+      "guideline_url": "https://fund.cku.ac.kr/cku_kr/5597/subview.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 가톨릭관동대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -3644,8 +3644,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -3809,15 +3809,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "강남블루와 강남그린의 배열",
       "source_ids": [
         "kr-q486676-src"
       ],
-      "source_url": "http://www.kangnam.ac.kr",
-      "guideline_url": null,
+      "source_url": "https://web.kangnam.ac.kr/menu/0a4747b9674cfaf5d070b3786db9c51a.do?encMenuSeq=cba6d5d18e5a8b9bd03409329ea2da5c",
+      "guideline_url": "https://web.kangnam.ac.kr/menu/0a4747b9674cfaf5d070b3786db9c51a.do?encMenuSeq=cba6d5d18e5a8b9bd03409329ea2da5c",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 강남대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -3829,8 +3829,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -4340,15 +4340,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "펜촉과 책 사이에 숨은 용광로",
       "source_ids": [
         "kr-q6583844-src"
       ],
-      "source_url": "http://www.ikw.ac.kr/eng/main/main.html",
-      "guideline_url": null,
+      "source_url": "https://www.ikw.ac.kr/page/2454/1616.tc",
+      "guideline_url": "https://www.ikw.ac.kr/page/2454/1616.tc",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 경운대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -4360,8 +4360,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -4424,15 +4424,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "경일대학교의 교표와 U자 불꽃",
       "source_ids": [
         "kr-q10855238-src"
       ],
-      "source_url": "http://www.kiu.ac.kr/",
-      "guideline_url": null,
+      "source_url": "https://nursing.kiu.ac.kr/pages/sub.htm?nav_code=kiu1540189508",
+      "guideline_url": "https://nursing.kiu.ac.kr/pages/sub.htm?nav_code=kiu1540189508",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "경일대학교는 공식 문장을 대외 공문서와 학교 행정에 활용하도록 정합니다. 다른 용도는 학교에 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -4444,8 +4444,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -4667,15 +4667,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "책과 십자가, 비둘기와 교훈",
       "source_ids": [
         "kr-q482737-src"
       ],
-      "source_url": "https://www.kosin.ac.kr/kr/",
-      "guideline_url": null,
+      "source_url": "https://www.kosin.ac.kr/kr/index.php?pCode=univui",
+      "guideline_url": "https://www.kosin.ac.kr/kr/index.php?pCode=univui",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 고신대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -4687,8 +4687,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -5037,15 +5037,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "광주여대 책 속의 잎과 일곱 꽃잎",
       "source_ids": [
         "kr-q12585152-src"
       ],
-      "source_url": "https://www.kwu.ac.kr/intro.do",
-      "guideline_url": null,
+      "source_url": "https://www.kwu.ac.kr/mod/page/view.do?MID=KWU_C01050201",
+      "guideline_url": "https://www.kwu.ac.kr/mod/page/view.do?MID=KWU_C01050201",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "광주여자대학교는 로고타입 형태나 글자 간격을 바꾸지 않도록 안내합니다.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -5057,8 +5057,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -5429,15 +5429,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "나침반을 닮은 심볼과 두 파랑",
       "source_ids": [
         "kr-q482730-src"
       ],
-      "source_url": "https://www.pknu.ac.kr/intro.html",
-      "guideline_url": null,
+      "source_url": "https://www.pknu.ac.kr/main/46",
+      "guideline_url": "https://www.pknu.ac.kr/main/46",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 국립부경대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -5449,8 +5449,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -5513,15 +5513,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "국립창원대 방패 속 배와 우주선",
       "source_ids": [
         "kr-q483680-src"
       ],
-      "source_url": "https://www.changwon.ac.kr/kor/index.html",
-      "guideline_url": null,
+      "source_url": "https://www.changwon.ac.kr/portal/na/ntt/selectNttInfo.do?mi=13606&nttSn=1372469",
+      "guideline_url": "https://www.changwon.ac.kr/portal/na/ntt/selectNttInfo.do?mi=13606&nttSn=1372469",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 국립창원대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -5533,8 +5533,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -5555,15 +5555,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "국립한국교통대학교 UI의 구성",
       "source_ids": [
         "kr-q486999-src"
       ],
-      "source_url": "https://identity.ut.ac.kr",
-      "guideline_url": "https://identity.ut.ac.kr",
+      "source_url": "https://identity.ut.ac.kr/",
+      "guideline_url": "https://identity.ut.ac.kr/",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "국립한국교통대학교는 홍보팀 또는 브랜드 관리 부서의 사전 승인을 요구합니다. 임의 수정과 왜곡을 피하세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -5575,8 +5575,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -5639,15 +5639,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "한밭대 심볼의 인쇄 방식별 차이",
       "source_ids": [
         "kr-q482669-src"
       ],
-      "source_url": "https://www.hanbat.ac.kr/html/en/",
-      "guideline_url": null,
+      "source_url": "https://hanbat.ac.kr/kor/sub01_010301.do",
+      "guideline_url": "https://hanbat.ac.kr/kor/sub01_010301.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 국립한밭대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -5659,8 +5659,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -5681,7 +5681,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "국민대 기본 상징과 개교 기념 표장",
       "source_ids": [
         "kr-q487177-src"
       ],
@@ -5709,7 +5709,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "국민대학교 기본 UI 사용 규정은 홍보환경디자인센터에 문의해 주세요. 기념 서체는 별도 조건을 확인하세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -5721,8 +5721,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -5743,15 +5743,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "극동대학교 원형 교표와 방패 속 大",
       "source_ids": [
         "kr-q5434550-src"
       ],
-      "source_url": "https://www.kdu.ac.kr/",
-      "guideline_url": null,
+      "source_url": "https://www.kdu.ac.kr/home/sub.do?mncd=127",
+      "guideline_url": "https://www.kdu.ac.kr/home/sub.do?mncd=127",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 극동대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -5763,8 +5763,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -5785,15 +5785,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "금강대학교 중앙의 노란 금강저",
       "source_ids": [
         "kr-q5554847-src"
       ],
-      "source_url": "https://www.ggu.ac.kr/",
-      "guideline_url": null,
+      "source_url": "https://ggu.ac.kr/sub010402",
+      "guideline_url": "https://ggu.ac.kr/sub010402",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 금강대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -5805,8 +5805,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -5953,15 +5953,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "남부대학교 방패 안의 두 이니셜",
       "source_ids": [
         "kr-q16093712-src"
       ],
-      "source_url": "https://ko.wikipedia.org/wiki/%EB%82%A8%EB%B6%80%EB%8C%80%ED%95%99%EA%B5%90",
-      "guideline_url": null,
+      "source_url": "https://welfare.nambu.ac.kr/content/view.do?menuCd=KR002005001",
+      "guideline_url": "https://welfare.nambu.ac.kr/content/view.do?menuCd=KR002005001",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 남부대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -5973,8 +5973,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -6141,7 +6141,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "뫼비우스의 띠와 DGIST 청록색",
       "source_ids": [
         "kr-q12591209-src"
       ],
@@ -6166,7 +6166,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 대구경북과학기술원 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -6178,8 +6178,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -6200,12 +6200,12 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "대구교대 교명과 엠블럼의 크기별 자료",
       "source_ids": [
         "kr-q482711-src"
       ],
-      "source_url": "http://www.dnue.ac.kr/kor/CMS/Contents/Contents.do?mCode=MN050",
-      "guideline_url": "http://www.dnue.ac.kr/kor/CMS/Contents/Contents.do?mCode=MN050",
+      "source_url": "https://www.dnue.ac.kr/kor/CMS/Contents/Contents.do?mCode=MN050",
+      "guideline_url": "https://www.dnue.ac.kr/kor/CMS/Contents/Contents.do?mCode=MN050",
       "assets": [
         {
           "id": "kr-q482711-asset-1",
@@ -6227,7 +6227,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 대구교육대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -6239,8 +6239,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -6381,15 +6381,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "한학촌의 처마와 방패 위 다섯 별",
       "source_ids": [
         "kr-q5208190-src"
       ],
-      "source_url": "http://www.dhu.ac.kr/pages/sub.htm?nav_code=dhu1571814869",
-      "guideline_url": "http://www.dhu.ac.kr/pages/sub.htm?nav_code=dhu1571814869",
+      "source_url": "https://www.dhu.ac.kr/pages/sub.htm?nav_code=dhu1574230277",
+      "guideline_url": "https://www.dhu.ac.kr/pages/sub.htm?nav_code=dhu1574230277",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 대구한의대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -6401,8 +6401,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -6750,15 +6750,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "동덕여대 심볼마크와 인쇄 별색",
       "source_ids": [
         "kr-q488100-src"
       ],
-      "source_url": "https://www.dongduk.ac.kr/www/contents/kor-ui01.do",
-      "guideline_url": "https://www.dongduk.ac.kr/www/contents/kor-ui01.do",
+      "source_url": "https://www.dongduk.ac.kr/www/contents/kor-ui02.do?gotoMenuNo=kor-ui02",
+      "guideline_url": "https://www.dongduk.ac.kr/www/contents/kor-ui02.do?gotoMenuNo=kor-ui02",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 동덕여자대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -6770,8 +6770,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -6993,15 +6993,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "동아방송예술대 dima 속 두 글자",
       "source_ids": [
         "kr-q5295691-src"
       ],
-      "source_url": "https://www.dima.ac.kr/",
-      "guideline_url": null,
+      "source_url": "https://www.dima.ac.kr/?p=28",
+      "guideline_url": "https://www.dima.ac.kr/?p=28",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 동아방송예술대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -7013,8 +7013,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -7256,15 +7256,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "명지대 십자가와 무성한 나뭇잎",
       "source_ids": [
         "kr-q483032-src"
       ],
-      "source_url": "https://www.mju.ac.kr/sites/mjukr/intro/intro.html",
-      "guideline_url": null,
+      "source_url": "https://mjpa.mju.ac.kr/mjukr/328/subview.do",
+      "guideline_url": "https://mjpa.mju.ac.kr/mjukr/328/subview.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 명지대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -7276,8 +7276,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -7298,15 +7298,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "목원대 문장의 영문자와 일곱 선",
       "source_ids": [
         "kr-q12595373-src"
       ],
-      "source_url": "https://www.mokwon.ac.kr/kr/intro_susi_2027_55.html",
-      "guideline_url": null,
+      "source_url": "https://www.mokwon.ac.kr/kr/html/sub05/05010701.html",
+      "guideline_url": "https://www.mokwon.ac.kr/kr/html/sub05/05010701.html",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 목원대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -7318,8 +7318,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -7460,12 +7460,12 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "백석대학교 교명의 세 가지 문자 표기",
       "source_ids": [
         "kr-q625952-src"
       ],
-      "source_url": "http://www.bu.ac.kr/web/3414/subview.do",
-      "guideline_url": "http://www.bu.ac.kr/web/3414/subview.do",
+      "source_url": "https://www.bu.ac.kr/web/3414/subview.do",
+      "guideline_url": "https://www.bu.ac.kr/web/3414/subview.do",
       "assets": [
         {
           "id": "kr-q625952-asset-1",
@@ -7486,7 +7486,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 백석대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -7498,8 +7498,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -7839,15 +7839,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "상지대 시그니처와 엠블럼의 용도",
       "source_ids": [
         "kr-q625111-src"
       ],
-      "source_url": "https://www.sangji.ac.kr/html/kor/intro.html",
-      "guideline_url": "https://www.sangji.ac.kr/html/kor/intro.html",
+      "source_url": "https://www.sangji.ac.kr/kor/sub09_05_01_03.do",
+      "guideline_url": "https://www.sangji.ac.kr/kor/sub09_05_01_03.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 상지대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -7859,8 +7859,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -8041,15 +8041,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "1962년 서울교대 교표의 탄생",
       "source_ids": [
         "kr-q487613-src"
       ],
-      "source_url": "https://www.snue.ac.kr/index.do",
-      "guideline_url": null,
+      "source_url": "https://gard.snue.ac.kr/snue/mm/menu/schoolSymbol.do?mi=1318",
+      "guideline_url": "https://gard.snue.ac.kr/snue/mm/menu/schoolSymbol.do?mi=1318",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 서울교육대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -8061,8 +8061,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -8125,15 +8125,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "서울시립대 심볼의 비례와 응용 그래픽",
       "source_ids": [
         "kr-q488334-src"
       ],
-      "source_url": "https://www.uos.ac.kr/exsignon/sso/sso_index.jsp?RelayState=/common/error.jsp&ReturnUrl=https%3A%2F%2Fwww.uos.ac.kr%2Fkor%2Fhtml%2Fauos%2Fsymbol%2Fui%2Fui.do%3Fmenuid%3D2000001004003000000",
-      "guideline_url": "https://www.uos.ac.kr/exsignon/sso/sso_index.jsp?RelayState=/common/error.jsp&ReturnUrl=https%3A%2F%2Fwww.uos.ac.kr%2Fkor%2Fhtml%2Fauos%2Fsymbol%2Fui%2Fui.do%3Fmenuid%3D2000001004003000000",
+      "source_url": "https://www.uos.ac.kr/kor/html/auos/symbol/ui/ui.do?identified=anonymous&menuid=2000001004003000000",
+      "guideline_url": "https://www.uos.ac.kr/kor/html/auos/symbol/ui/ui.do?identified=anonymous&menuid=2000001004003000000",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "서울시립대학교는 원본의 가로세로 비율을 유지하도록 안내합니다.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -8145,8 +8145,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -8167,15 +8167,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "서울신학대 두 원과 청색 바탕",
       "source_ids": [
         "kr-q11250404-src"
       ],
-      "source_url": "https://www.stu.ac.kr/CmsHome/stu01_06_01.eznic",
-      "guideline_url": "https://www.stu.ac.kr/CmsHome/stu01_06_01.eznic",
+      "source_url": "https://www.stu.ac.kr/CmsHome/stu01_06_03.eznic",
+      "guideline_url": "https://www.stu.ac.kr/CmsHome/stu01_06_03.eznic",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 서울신학대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -8187,8 +8187,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -8209,15 +8209,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "서울여대 공문서용 심볼과 행사용 심볼",
       "source_ids": [
         "kr-q484230-src"
       ],
-      "source_url": "https://www.swu.ac.kr/sites/swu/intro/class.html",
-      "guideline_url": null,
+      "source_url": "https://www.swu.ac.kr/swu/794/subview.do",
+      "guideline_url": "https://www.swu.ac.kr/swu/794/subview.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 서울여자대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -8229,8 +8229,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -8377,15 +8377,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "서일대학교 교표와 교명 글자의 관계",
       "source_ids": [
         "kr-q12601429-src"
       ],
-      "source_url": "https://www.seoil.ac.kr/topLogin/view.do",
-      "guideline_url": null,
+      "source_url": "https://www.seoil.ac.kr/seoil/631/subview.do",
+      "guideline_url": "https://www.seoil.ac.kr/seoil/631/subview.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 서일대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -8397,8 +8397,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -8461,15 +8461,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "성결대의 횃불과 비둘기 모양 大",
       "source_ids": [
         "kr-q3181302-src"
       ],
-      "source_url": "https://ko.wikipedia.org/wiki/%EC%84%B1%EA%B2%B0%EB%8C%80%ED%95%99%EA%B5%90",
-      "guideline_url": null,
+      "source_url": "https://www.sungkyul.ac.kr/skukr/247/subview.do",
+      "guideline_url": "https://www.sungkyul.ac.kr/skukr/247/subview.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "성결대학교는 규정된 원고를 쓰고 심볼마크를 임의로 변경하지 않도록 안내합니다.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -8481,8 +8481,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -8503,15 +8503,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "성공회대의 빛과 성미카엘의 저울",
       "source_ids": [
         "kr-q482716-src"
       ],
-      "source_url": "https://www.skhu.ac.kr/introMain/index.html",
-      "guideline_url": null,
+      "source_url": "https://culture.skhu.ac.kr/skhu/840/subview.do",
+      "guideline_url": "https://culture.skhu.ac.kr/skhu/840/subview.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 성공회대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -8523,8 +8523,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -8706,15 +8706,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "세종대학교 교표 속 해시계와 책",
       "source_ids": [
         "kr-q491711-src"
       ],
-      "source_url": "http://www.sejong.ac.kr/",
-      "guideline_url": null,
+      "source_url": "https://en.sejong.ac.kr/news/promotion/basic-element.do",
+      "guideline_url": "https://en.sejong.ac.kr/news/promotion/basic-element.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 세종대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -8726,8 +8726,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -8806,15 +8806,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "송원대학교 UI 매뉴얼의 구성",
       "source_ids": [
         "kr-q12602960-src"
       ],
-      "source_url": "https://www.songwon.ac.kr/english/",
-      "guideline_url": null,
+      "source_url": "https://www.songwon.ac.kr/sb/SE_Board.asp?SEQ=28&action=view&boardID=K01050205&movePage=2&pgKey=20",
+      "guideline_url": "https://www.songwon.ac.kr/sb/SE_Board.asp?SEQ=28&action=view&boardID=K01050205&movePage=2&pgKey=20",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 송원대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -8826,8 +8826,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -8890,15 +8890,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "수원대학교의 바탕 글자 U",
       "source_ids": [
         "kr-q482756-src"
       ],
-      "source_url": "https://www.suwon.ac.kr/",
-      "guideline_url": null,
+      "source_url": "https://www.suwon.ac.kr/index.html?menuno=619",
+      "guideline_url": "https://www.suwon.ac.kr/index.html?menuno=619",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 수원대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -8910,8 +8910,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -9235,15 +9235,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "아신대학교 ACTS 워드마크의 격자",
       "source_ids": [
         "kr-q493608-src"
       ],
-      "source_url": "https://www.acts.ac.kr/english/design/index.asp",
-      "guideline_url": null,
+      "source_url": "https://acts.ac.kr/design/contents10.asp?code=151410",
+      "guideline_url": "https://acts.ac.kr/design/contents10.asp?code=151410",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "아신대학교는 매뉴얼에 수록한 원본의 비율을 그대로 유지하도록 안내합니다.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -9255,8 +9255,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -9319,7 +9319,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "안양대의 민들레와 햇빛",
       "source_ids": [
         "kr-q624189-src"
       ],
@@ -9345,7 +9345,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 안양대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -9357,8 +9357,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -9565,15 +9565,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "예수대학교 십자가가 퍼지는 방향",
       "source_ids": [
         "kr-q12607638-src"
       ],
-      "source_url": "https://ko.wikipedia.org/wiki/%EC%98%88%EC%88%98%EB%8C%80%ED%95%99%EA%B5%90",
-      "guideline_url": null,
+      "source_url": "https://www.jesus.ac.kr/main/index.php?menu=164",
+      "guideline_url": "https://www.jesus.ac.kr/main/index.php?menu=164",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 예수대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -9585,8 +9585,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -9607,15 +9607,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "예원예술대의 방패 속 Y와 월계수",
       "source_ids": [
         "kr-q497766-src"
       ],
-      "source_url": "https://www.yewon.ac.kr/",
-      "guideline_url": null,
+      "source_url": "https://www.yewon.ac.kr/main//?menu=363",
+      "guideline_url": "https://www.yewon.ac.kr/main//?menu=363",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 예원예술대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -9627,8 +9627,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -9892,15 +9892,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "웅지세무대 W·A·T의 선 개수",
       "source_ids": [
         "kr-q16096864-src"
       ],
-      "source_url": "http://wat.ac.kr/intro/",
-      "guideline_url": null,
+      "source_url": "https://wat.ac.kr/ko/school/symbol/ui/symbol/",
+      "guideline_url": "https://wat.ac.kr/ko/school/symbol/ui/symbol/",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 웅지세무대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -9912,8 +9912,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -10037,12 +10037,13 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "유원대학교 심볼을 그리는 격자 기준",
       "source_ids": [
+        "kr-q8058582-symbol",
         "kr-q8058582-src"
       ],
-      "source_url": "https://www.u1.ac.kr/ipsi/index.do",
-      "guideline_url": "https://www.u1.ac.kr/ipsi/index.do",
+      "source_url": "https://u1.ac.kr/u1/introduction/symbol01.do",
+      "guideline_url": "https://u1.ac.kr/u1/introduction/symbol01.do",
       "assets": [
         {
           "id": "kr-q8058582-asset-1",
@@ -10061,7 +10062,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "유원대학교의 공식 원고와 표시물 제작용 격자 기준을 확인하세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -10073,8 +10074,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -10239,12 +10240,13 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "인천가톨릭대학교 교명 조합과 보라색",
       "source_ids": [
+        "kr-q12613460-symbol",
         "kr-q12613460-src"
       ],
-      "source_url": "https://www.iccu.ac.kr/hq/php/iccu_d.php",
-      "guideline_url": "https://www.iccu.ac.kr/hq/php/iccu_d.php",
+      "source_url": "https://shin.iccu.ac.kr/menu_01/menu01_03.php",
+      "guideline_url": "https://shin.iccu.ac.kr/menu_01/menu01_03.php",
       "assets": [
         {
           "id": "kr-q12613460-asset-1",
@@ -10263,7 +10265,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "인천가톨릭대학교는 조합의 비례와 간격, 크기를 임의로 변경하지 않도록 안내합니다.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -10275,8 +10277,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -10297,15 +10299,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "인천대 교명의 국문·한문·영문 조합",
       "source_ids": [
         "kr-q497488-src"
       ],
-      "source_url": "https://admission.inu.ac.kr/",
-      "guideline_url": null,
+      "source_url": "https://service.inu.ac.kr/inu/727/subview.do",
+      "guideline_url": "https://service.inu.ac.kr/inu/727/subview.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 인천대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -10317,8 +10319,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -10339,12 +10341,13 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "인하대 방패의 흰 글자와 개교 연도",
       "source_ids": [
+        "kr-q488851-symbol",
         "kr-q488851-src"
       ],
-      "source_url": "https://www.inha.ac.kr/kr/1832/subview.do",
-      "guideline_url": "https://www.inha.ac.kr/kr/1832/subview.do",
+      "source_url": "https://www.inha.ac.kr/kr/1828/subview.do",
+      "guideline_url": "https://www.inha.ac.kr/kr/1828/subview.do",
       "assets": [
         {
           "id": "kr-q488851-asset-1",
@@ -10365,7 +10368,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "인하대학교는 임의 변경과 허가 없는 상업적 사용을 금지합니다.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -10377,8 +10380,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -10441,15 +10444,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "전남대 교표의 U와 한글 자음",
       "source_ids": [
         "kr-q494681-src"
       ],
-      "source_url": "https://www.jnu.ac.kr/MainIntro/Symbol/JnuIdea",
-      "guideline_url": "https://www.jnu.ac.kr/MainIntro/Symbol/JnuIdea",
+      "source_url": "https://www.jnu.ac.kr/MainIntro/Symbol/jnuUI",
+      "guideline_url": "https://www.jnu.ac.kr/MainIntro/Symbol/jnuUI",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "전남대학교는 승인 없는 전체·부분 복제와 변조, 홍보 외 목적의 이용에 주의를 당부합니다. 사용 전에 대학에 확인하세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -10461,8 +10464,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -10583,15 +10586,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "전주대학교의 사각형과 별",
       "source_ids": [
         "kr-q482759-src"
       ],
-      "source_url": "https://www.jj.ac.kr/jj/index.do",
-      "guideline_url": null,
+      "source_url": "https://smart.jj.ac.kr/jj/introduction/ui-logo.do",
+      "guideline_url": "https://smart.jj.ac.kr/jj/introduction/ui-logo.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 전주대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -10603,8 +10606,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -10625,15 +10628,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "제주국제대학교 JIU를 두른 타원",
       "source_ids": [
         "kr-q16097938-src"
       ],
-      "source_url": "http://www.jeju.ac.kr/",
-      "guideline_url": null,
+      "source_url": "https://jeju.ac.kr/introduction/introduction/symbol.htm",
+      "guideline_url": "https://jeju.ac.kr/introduction/introduction/symbol.htm",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 제주국제대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -10645,8 +10648,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -10751,15 +10754,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "조선대의 學과 교표 변천사",
       "source_ids": [
         "kr-q56143-src"
       ],
-      "source_url": "http://www.chosun.ac.kr/chosun/645/subview.do",
-      "guideline_url": "http://www.chosun.ac.kr/chosun/645/subview.do",
+      "source_url": "https://chnews.chosun.ac.kr/chosun/285/subview.do",
+      "guideline_url": "https://chnews.chosun.ac.kr/chosun/285/subview.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 조선대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -10771,8 +10774,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -10793,15 +10796,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "중부대 심벌을 감싸는 두 언어",
       "source_ids": [
         "kr-q11272217-src"
       ],
-      "source_url": "https://www.joongbu.ac.kr/ipsi/intro_2026/intro1029/index.html",
-      "guideline_url": null,
+      "source_url": "https://joongbu.ac.kr/menu.es?mid=a10105030100",
+      "guideline_url": "https://joongbu.ac.kr/menu.es?mid=a10105030100",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 중부대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -10813,8 +10816,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -11333,7 +11336,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 대학.",
+      "summary": "추계예술대와 대학원 로고의 구분",
       "source_ids": [
         "kr-q5115985-src"
       ],
@@ -11357,7 +11360,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 추계예술대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -11369,8 +11372,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -11595,15 +11598,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "평택대 문양 속 삼위일체와 방패",
       "source_ids": [
         "kr-q12621827-src"
       ],
-      "source_url": "http://www.ptu.ac.kr/",
-      "guideline_url": null,
+      "source_url": "https://english.ptu.ac.kr/english/3797/subview.do",
+      "guideline_url": "https://english.ptu.ac.kr/english/3797/subview.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 평택대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -11615,8 +11618,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -11679,15 +11682,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "한국공학대 자이로스코프의 세 축",
       "source_ids": [
         "kr-q12623236-src"
       ],
-      "source_url": "https://www.tukorea.ac.kr/intro/index.html",
-      "guideline_url": null,
+      "source_url": "https://uisp.tukorea.ac.kr/tukorea/8199/subview.do",
+      "guideline_url": "https://uisp.tukorea.ac.kr/tukorea/8199/subview.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한국공학대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -11699,8 +11702,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -11721,15 +11724,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "한국교원대 ㄱ이 영문 T가 되는 방식",
       "source_ids": [
         "kr-q484090-src"
       ],
-      "source_url": "https://www.knue.ac.kr/knue_exam/index_h.html",
-      "guideline_url": null,
+      "source_url": "https://www.knue.ac.kr/www/contents.do?key=389",
+      "guideline_url": "https://www.knue.ac.kr/www/contents.do?key=389",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한국교원대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -11741,8 +11744,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -12192,15 +12195,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "한라대학교 H와 세 가지 파랑",
       "source_ids": [
         "kr-q5642741-src"
       ],
-      "source_url": "https://www.halla.ac.kr/",
-      "guideline_url": null,
+      "source_url": "https://general.halla.ac.kr/kr/132/subview.do",
+      "guideline_url": "https://general.halla.ac.kr/kr/132/subview.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한라대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -12212,8 +12215,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -12276,15 +12279,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "한서대 펜과 책을 감싸는 기둥",
       "source_ids": [
         "kr-q624295-src"
       ],
-      "source_url": "https://www.hanseo.ac.kr/intro2/index.html",
-      "guideline_url": null,
+      "source_url": "https://m.hanseo.ac.kr/sub/info.do?m=010801&page=010801&s=hs",
+      "guideline_url": "https://m.hanseo.ac.kr/sub/info.do?m=010801&page=010801&s=hs",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한서대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -12296,8 +12299,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -12544,15 +12547,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "협성대학교 격자와 세 십자가",
       "source_ids": [
         "kr-q12625125-src"
       ],
-      "source_url": "http://www.uhs.ac.kr/nwww/main.html",
-      "guideline_url": null,
+      "source_url": "https://www.uhs.ac.kr/uhs/83/subview.do",
+      "guideline_url": "https://www.uhs.ac.kr/uhs/83/subview.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "협성대학교는 지정된 조합과 색상, 공간 기준을 따르도록 안내합니다.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -12564,8 +12567,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
