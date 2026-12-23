@@ -432,14 +432,14 @@
     },
     {
       "id": "kr-q624438-src",
-      "title": "감사원 CI·상징 안내",
-      "url": "https://www.bai.go.kr/bai/intro/instructionSymbol/",
+      "title": "감사원 CI 공식 안내",
+      "url": "https://www.bai.go.kr/bai/intro/instructionSymbol",
       "publisher": "감사원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '원훈/상징'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q624438"
+      "observation": "감사원 상징에는 국민의 눈으로 보고 귀로 듣겠다는 다짐이 들어 있습니다. 귀와 눈썹, 눈동자를 따라가면 감사원의 첫 자음인 ㄱ과 ㅅ, ㅇ을 읽을 수 있습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q485566-src",
@@ -718,14 +718,14 @@
     },
     {
       "id": "kr-q11233063-src",
-      "title": "조달청 공식 홈페이지",
-      "url": "http://www.pps.go.kr",
+      "title": "조달청 CI 공식 안내",
+      "url": "https://www.pps.go.kr/kor/content.do?key=00131",
       "publisher": "조달청",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q11233063 · 수집 오류: home: URLError: <urlopen error timed out>"
+      "observation": "조달청의 기관 상징은 청색과 적색이 한 흐름으로 이어지는 정부 태극을 바탕으로 합니다. 국가와 국민, 대한민국과 세계가 함께 미래를 만든다는 뜻을 담았습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q124215730-src",
@@ -2368,14 +2368,14 @@
     },
     {
       "id": "kr-q50411-src",
-      "title": "성동구 공식 홈페이지",
-      "url": "http://www.seongdong.seoul.kr/",
+      "title": "성동구 상징·CI 공식 안내",
+      "url": "https://www.sd.go.kr/main/contents.do?key=1382",
       "publisher": "성동구",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50411 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "성동구 휘장은 물에서 무지개가 생겨나는 현상을 소재로 삼았습니다. 서울에서 물가를 따라 길게 이어져 있는 성동구의 지리적 특징에 주목한 선택입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50412-src",
@@ -2511,14 +2511,14 @@
     },
     {
       "id": "kr-q42116-src",
-      "title": "안동시 공식 홈페이지",
-      "url": "https://www.andong.go.kr",
+      "title": "안동시 상징·CI 공식 안내",
+      "url": "https://www.andong.go.kr/portal/contents.do?mId=0301030200",
       "publisher": "안동시",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q42116"
+      "observation": "안동시 마크의 가운데 빨강과 오른쪽 파랑을 이어 보면 안동의 ㅇ이 나타납니다. 왼쪽 초록은 두 번째 글자 동의 첫 자음 ㄷ을 가리킵니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q42117-src",
@@ -3017,14 +3017,14 @@
     },
     {
       "id": "kr-q42135-src",
-      "title": "의정부시 공식 홈페이지",
-      "url": "http://www.ui4u.net/site/english/",
+      "title": "의정부시 상징·CI 공식 안내",
+      "url": "https://ui4u.go.kr/portal/contents.do?mId=0501020000",
       "publisher": "의정부시",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q42135 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "의정부시는 2000년 7월 29일부터 산과 강, 나뭇잎을 바탕으로 만든 휘장을 사용했습니다. 두 가지 색으로 나뉜 면이 서로 맞물리는 도안입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q42136-src",
@@ -3248,14 +3248,14 @@
     },
     {
       "id": "kr-q50326-src",
-      "title": "위키백과 — 진안군",
-      "url": "https://ko.wikipedia.org/wiki/%EC%A7%84%EC%95%88%EA%B5%B0",
-      "publisher": "위키백과",
+      "title": "진안군 상징·CI 공식 안내",
+      "url": "https://www.jinan.go.kr/index.jinan?menuCd=DOM_000000104002002004",
+      "publisher": "진안군",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "공식 홈페이지 주소를 확인하지 못해 명단 출처 문서를 근거로 둠.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50326"
+      "observation": "진안군의 기관 상징에서는 용담댐의 물줄기와 마이산을 한 장면에서 찾을 수 있습니다. 물의 움직임을 그린 획 사이에 산의 형태가 남도록 만든 도안입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q42144-src",
@@ -3402,14 +3402,14 @@
     },
     {
       "id": "kr-q42150-src",
-      "title": "태백시 공식 홈페이지",
-      "url": "https://tour.taebaek.go.kr/english/index.asp",
+      "title": "태백시 상징·CI 공식 안내",
+      "url": "https://tour.taebaek.go.kr/en/introduction/symbols",
       "publisher": "태백시",
-      "language": "ko",
-      "checked_at": "2026-11-09",
+      "language": "en",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q42150 · 수집 오류: home: HTTPError: HTTP Error 404: Not Found"
+      "observation": "태백시의 영문 상징 안내에 따르면 시 깃발과 로고의 산은 태백산과 함백산, 연화산입니다. 그 사이 한가운데 서 있는 나무는 시를 대표하는 주목입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q50335-src",
@@ -3677,14 +3677,14 @@
     },
     {
       "id": "kr-q16094425-src",
-      "title": "대구광역시교육청 공식 홈페이지",
-      "url": "https://www.dge.go.kr/sso/login_stand.jsp",
+      "title": "대구광역시교육청 CI 공식 안내",
+      "url": "https://www.dge.go.kr/main/cm/cntnts/cntntsView.do?cntntsId=3899&mi=6726",
       "publisher": "대구광역시교육청",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 교육청 · 위키데이터 Q16094425"
+      "observation": "대구광역시교육청은 사람을 닮은 형상에 대구의 첫 글자인 큰 대(大)를 겹쳤습니다. 학부모와 교사, 학생이 어울려 교육을 만들어 간다는 의미입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q12613478-src",
@@ -3864,14 +3864,14 @@
     },
     {
       "id": "kr-q12622949-src",
-      "title": "한국남부발전 공식 홈페이지",
-      "url": "https://www.kospo.co.kr/sites/kospo/index.do",
+      "title": "한국남부발전 CI 공식 안내",
+      "url": "https://www.kospo.co.kr/kospo/192/subview.do",
       "publisher": "한국남부발전",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 시장형 공기업 · 위키데이터 Q12622949"
+      "observation": "한국남부발전은 한글 시그니처에서 회사 이름을 한국남부발전주식회사, 한국남부발전(주), 남부발전으로 달리 적은 예시를 보여 줍니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q12623033-src",
@@ -4447,14 +4447,14 @@
     },
     {
       "id": "kr-q496116-src",
-      "title": "대한무역투자진흥공사 공식 홈페이지",
-      "url": "https://www.kotra.or.kr/index.do",
+      "title": "대한무역투자진흥공사 CI 공식 안내",
+      "url": "https://www.kotra.or.kr/english/subList/41000047001",
       "publisher": "대한무역투자진흥공사",
-      "language": "ko",
-      "checked_at": "2026-11-09",
+      "language": "en",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 위탁집행형 준정부기관 · 위키데이터 Q496116"
+      "observation": "대한무역투자진흥공사는 영문 홈페이지의 CI 안내에서 한국어와 영어 시그니처를 한 표에 나란히 제시합니다. KOTRA의 이름을 어느 언어로 표시하는지에 따라 두 항목이 나뉩니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q12622776-src",
@@ -4689,14 +4689,14 @@
     },
     {
       "id": "kr-q6431723-src",
-      "title": "한국교통안전공단 공식 홈페이지",
-      "url": "http://www.ts2020.kr",
+      "title": "한국교통안전공단 CI 공식 안내",
+      "url": "https://main.kotsa.or.kr/portal/contents.do?menuCode=06020500",
       "publisher": "한국교통안전공단",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 위탁집행형 준정부기관 · 위키데이터 Q6431723 · 수집 오류: home: HTTPError: HTTP Error 503: Service Unavailable"
+      "observation": "한국교통안전공단은 교통을 뜻하는 Transportation과 안전을 뜻하는 Safety에서 첫 글자를 가져왔습니다. TS의 곧게 뻗은 획은 사고 없는 미래로 이어지는 길을 그린 것입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q19162231-src",
@@ -4854,14 +4854,14 @@
     },
     {
       "id": "kr-q16976172-src",
-      "title": "통일연구원 공식 홈페이지",
-      "url": "https://www.kinu.or.kr/eng/index.do;jsessionid=3A01205D4744D76BCC48A36B1D5D7B8C",
+      "title": "통일연구원 CI 공식 안내",
+      "url": "https://www.kinu.or.kr/main/html.do?nav_code=mai1674795380",
       "publisher": "통일연구원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q16976172"
+      "observation": "통일연구원은 영문 약칭 KINU를 두 개의 큰 원으로 감쌌습니다. 두 원이 그리는 미소는 통일된 미래를 기대하며 웃는 사람들의 표정입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q626288-src",
@@ -4942,14 +4942,14 @@
     },
     {
       "id": "kr-q12623419-src",
-      "title": "한국여성정책연구원 공식 홈페이지",
-      "url": "https://eng.kwdi.re.kr/",
+      "title": "한국여성정책연구원 CI 공식 안내",
+      "url": "https://eng.kwdi.re.kr/about/logo.do",
       "publisher": "한국여성정책연구원",
-      "language": "ko",
-      "checked_at": "2026-11-09",
+      "language": "en",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q12623419"
+      "observation": "한국여성정책연구원의 심벌은 여성을 뜻하는 Woman의 첫 글자 W와 지구의 모습을 결합했습니다. 가운데 놓인 타원은 성평등이 이루어지는 조화로운 사회를 나타냅니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q18815834-src",
@@ -5239,14 +5239,14 @@
     },
     {
       "id": "kr-q4501812-src",
-      "title": "한국수출입은행 CI·상징 안내",
+      "title": "한국수출입은행 CI 공식 안내",
       "url": "https://www.koreaexim.go.kr/HPHKBI005M01",
       "publisher": "한국수출입은행",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'CI'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q4501812 · 수집 오류: home: HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an "
+      "observation": "한국수출입은행의 그래픽 모티브를 이루는 글자는 K와 R, E입니다. 은행의 영문 약칭 Korea Eximbank에서 Korea의 K와 R을 뽑고 EXIM의 E를 더했습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q486332-src",
@@ -5558,14 +5558,14 @@
     },
     {
       "id": "kr-q12615057-src",
-      "title": "전남대학교병원 공식 홈페이지",
-      "url": "https://www.cnuh.com/intro.cs",
+      "title": "전남대학교병원 CI 공식 안내",
+      "url": "https://www.cnuh.com/sub.cs?m=59",
       "publisher": "전남대학교병원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q12615057"
+      "observation": "전남대학교병원 엠블럼 윗부분에는 꽃이 피어 있고 그 안에 십자가가 놓여 있습니다. 아래에서 두 손을 모은 모습은 생명을 존중하고 봉사하는 마음을 뜻합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q12615161-src",
@@ -5767,14 +5767,14 @@
     },
     {
       "id": "kr-q14545096-src",
-      "title": "민주화운동기념사업회 공식 홈페이지",
-      "url": "http://www.kdemo.or.kr/eng",
+      "title": "민주화운동기념사업회 CI 공식 안내",
+      "url": "https://kdemo.or.kr/board/intro/symbol.do",
       "publisher": "민주화운동기념사업회",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q14545096 · 수집 오류: home: HTTPError: HTTP Error 404: 404"
+      "observation": "민주화운동기념사업회의 기관 심벌은 연대와 전진이라는 두 개념에서 출발했습니다. 움직임이 느껴지는 형태에 수묵화 기법을 더해 민주화운동의 역사를 담았습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q19161980-src",
@@ -5844,14 +5844,14 @@
     },
     {
       "id": "kr-q483066-src",
-      "title": "국제방송교류재단 공식 홈페이지",
-      "url": "https://www.arirang.com",
+      "title": "국제방송교류재단 CI 공식 안내",
+      "url": "https://company.arirang.com/intro/ci?lang=en",
       "publisher": "국제방송교류재단",
-      "language": "ko",
-      "checked_at": "2026-11-09",
+      "language": "en",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q483066"
+      "observation": "국제방송교류재단이 운영하는 아리랑국제방송은 노래 아리랑의 가락을 글자로 옮겼습니다. 음의 높낮이를 따라 굽이치는 곡선으로 영문 워드마크를 구성했습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q6431898-src",
@@ -6647,14 +6647,14 @@
     },
     {
       "id": "kr-wd2e0cda30c-src",
-      "title": "위키백과 — 한전MCS",
-      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A0%84MCS",
-      "publisher": "위키백과",
+      "title": "한전MCS CI 공식 안내",
+      "url": "https://www.kepcomcs.co.kr/mber/company/ci",
+      "publisher": "한전MCS",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "공식 홈페이지 주소를 확인하지 못해 명단 출처 문서를 근거로 둠.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관"
+      "observation": "한전MCS는 공식 로고 안내에서 MCS 심벌의 기본형과 반전형을 구분해 보여 줍니다. 회사 이름을 적는 로고타입은 한글과 영문으로 나뉩니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q6431684-src",
@@ -8055,14 +8055,14 @@
     },
     {
       "id": "kr-q5208233-src",
-      "title": "대진대학교 공식 홈페이지",
-      "url": "http://www.daejin.ac.kr/",
+      "title": "대진대학교 UI 공식 안내",
+      "url": "https://www.daejin.ac.kr/daejin/943/subview.do",
       "publisher": "대진대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q5208233 · 수집 오류: home: HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an "
+      "observation": "대진대학교 교표는 무궁화를 닮은 다섯 모서리와 둥근 원을 한데 담았습니다. 학교는 이 두 형태를 음양과 오행의 관점에서 풀이합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q624575-src",
@@ -9078,14 +9078,14 @@
     },
     {
       "id": "kr-q3271898-src",
-      "title": "창신대학교 CI·상징 안내",
+      "title": "창신대학교 UI 공식 안내",
       "url": "https://www.cs.ac.kr/document/intro6_2",
       "publisher": "창신대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '창신대학교 UI창신대학교 UI'에서 이 페이지를 찾음. 공식 색상 표기 3건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q3271898"
+      "observation": "창신대학교는 한글과 한문, 영문으로 쓴 세 종류의 교명 로고타입을 소개합니다. 학교 이름만 표시하는 경우와 심벌을 함께 넣는 경우를 모두 안내합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q166202-src",
@@ -9397,14 +9397,14 @@
     },
     {
       "id": "kr-q624561-src",
-      "title": "한신대학교 공식 홈페이지",
-      "url": "https://www.hs.ac.kr/intro.html",
+      "title": "한신대학교 UI 공식 안내",
+      "url": "https://hs.ac.kr/kor/4823/subview.do",
       "publisher": "한신대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q624561"
+      "observation": "한신대학교 심벌을 이루는 세 사람은 모두 팔을 벌리고 있습니다. 학교는 이 자세로 새로운 가능성을 기꺼이 받아들이는 구성원들의 열린 마음을 표현했습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q40006-src",
@@ -9771,14 +9771,14 @@
     },
     {
       "id": "kr-q18350420-src",
-      "title": "Databricks 공식 홈페이지",
-      "url": "https://www.databricks.com/",
+      "title": "Databricks 로고 공식 안내",
+      "url": "https://www.databricks.com/company/newsroom/press-kit",
       "publisher": "Databricks",
-      "language": "ko",
-      "checked_at": "2026-11-10",
+      "language": "en",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-10): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: LETSUM AI 기업 목록(수작업 선정) · 위키데이터 Q18350420"
+      "observation": "데이터브릭스는 공식 보도자료실에서 로고와 타이포그래피, 사용 지침을 한 항목에 모아 둡니다. 첫 화면의 Databricks logos가 해당 자료로 가는 입구입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q135683783-src",
@@ -9837,14 +9837,14 @@
     },
     {
       "id": "kr-q126050137-src",
-      "title": "Groq 공식 홈페이지",
-      "url": "https://groq.com/",
+      "title": "Groq 로고 공식 안내",
+      "url": "https://groq.com/trademark-policy",
       "publisher": "Groq",
-      "language": "ko",
-      "checked_at": "2026-11-10",
+      "language": "en",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-10): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: LETSUM AI 기업 목록(수작업 선정) · 위키데이터 Q126050137"
+      "observation": "Groq는 제품의 호환성을 설명할 때 회사 이름을 글자로 적는 일과 화면에 로고를 배치하는 일을 구분합니다. 상표 정책에서 두 경우의 기준을 각각 확인할 수 있습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q117419137-src",
@@ -9870,14 +9870,14 @@
     },
     {
       "id": "kr-q136091597-src",
-      "title": "딥엑스 공식 홈페이지",
-      "url": "https://deepx.ai/",
+      "title": "딥엑스 로고 공식 안내",
+      "url": "https://newsroom.deepx.ai/media-kit",
       "publisher": "딥엑스",
-      "language": "ko",
-      "checked_at": "2026-11-10",
+      "language": "en",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-10): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: LETSUM AI 기업 목록(수작업 선정) · 위키데이터 Q136091597"
+      "observation": "딥엑스는 뉴스룸의 미디어 키트에 로고와 제품 사진을 다루는 기준을 구분해 실었습니다. 로고를 지면에 옮길 때는 원래의 가로세로 비율과 색상을 유지하도록 안내합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q131188279-src",
@@ -12495,6 +12495,17 @@
       "url": "https://www.kohom.or.kr/web/mainComm/HM005005.do",
       "checked_at": "2026-12-24",
       "observation": "주택관리공단의 상징은 태극의 흐름에 바탕과 그림의 색이 서로 뒤바뀌는 두 채의 집을 담았습니다. 여러 형태의 주택과 그곳에서 함께 살아가는 모습을 나타냅니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
+    },
+    {
+      "id": "kr-q6973584-symbol",
+      "title": "국가평생교육진흥원 CI 공식 안내",
+      "publisher": "국가평생교육진흥원",
+      "language": "ko",
+      "scope": "page",
+      "url": "https://www.nile.or.kr/usr/wap/detail.do?app=13309&seq=11&lang=ko",
+      "checked_at": "2026-12-24",
+      "observation": "국가평생교육진흥원은 세 개의 곡선을 이어 정사각형을 만들었습니다. 평생학습사회를 튼튼하게 받치는 주춧돌이 되겠다는 뜻입니다.",
       "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     }
   ]
