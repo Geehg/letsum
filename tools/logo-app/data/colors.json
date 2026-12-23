@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-10",
+  "updated_at": "2026-12-24",
   "colors": {
     "gok-symbol": {
       "checked_at": "2026-11-09",
@@ -2023,27 +2023,6 @@
         }
       ],
       "extracted_from": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Gangneung_City_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-    },
-    "kr-q50349": {
-      "checked_at": "2026-11-09",
-      "extracted": [
-        {
-          "hex": "#00B0F0",
-          "rgb": "0 176 240",
-          "share": 0.36
-        },
-        {
-          "hex": "#47B754",
-          "rgb": "71 183 84",
-          "share": 0.32
-        },
-        {
-          "hex": "#2A57A5",
-          "rgb": "42 87 165",
-          "share": 0.18
-        }
-      ],
-      "extracted_from": "https://upload.wikimedia.org/wikipedia/commons/5/53/Logo_of_Gangbuk_District.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     "kr-q50192": {
       "checked_at": "2026-11-09",
@@ -7011,27 +6990,6 @@
       ],
       "extracted_from": "https://www.nps.or.kr/images/common/apple_touch_icon.png"
     },
-    "kr-q12586333": {
-      "checked_at": "2026-11-09",
-      "extracted": [
-        {
-          "hex": "#1AA5AD",
-          "rgb": "26 165 173",
-          "share": 0.08
-        },
-        {
-          "hex": "#7DBDBC",
-          "rgb": "125 189 188",
-          "share": 0.03
-        },
-        {
-          "hex": "#333334",
-          "rgb": "51 51 52",
-          "share": 0.14
-        }
-      ],
-      "extracted_from": "https://welfare.comwel.or.kr/resources/images/default/common/com_logo.gif"
-    },
     "kr-q16171854": {
       "checked_at": "2026-11-09",
       "extracted": [
@@ -8966,27 +8924,6 @@
       ],
       "extracted_from": "https://www.knuh.or.kr/eng/images/common/logo.png"
     },
-    "kr-q12582831": {
-      "checked_at": "2026-11-09",
-      "extracted": [
-        {
-          "hex": "#6FBA2F",
-          "rgb": "111 186 47",
-          "share": 0.23
-        },
-        {
-          "hex": "#CBD98A",
-          "rgb": "203 217 138",
-          "share": 0.12
-        },
-        {
-          "hex": "#7D8B60",
-          "rgb": "125 139 96",
-          "share": 0.04
-        }
-      ],
-      "extracted_from": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Gwnuhospital.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
-    },
     "kr-q12583723": {
       "checked_at": "2026-11-09",
       "extracted": [
@@ -9391,27 +9328,6 @@
       ],
       "extracted_from": "https://www.moti.or.kr/assets/images/CI-1.png"
     },
-    "kr-q12615274": {
-      "checked_at": "2026-11-09",
-      "extracted": [
-        {
-          "hex": "#77BBA8",
-          "rgb": "119 187 168",
-          "share": 0.15
-        },
-        {
-          "hex": "#6E7B9A",
-          "rgb": "110 123 154",
-          "share": 0.12
-        },
-        {
-          "hex": "#573149",
-          "rgb": "87 49 73",
-          "share": 0.11
-        }
-      ],
-      "extracted_from": "https://kr.object.gov-ncloudstorage.com/wmm-cdn/assets/kids/img/logo2.png"
-    },
     "kr-q19161980": {
       "checked_at": "2026-11-09",
       "official": [
@@ -9801,20 +9717,6 @@
         }
       ],
       "extracted_from": "https://www.kcisa.kr/_img/web/pc/logo.png"
-    },
-    "kr-q18685317": {
-      "checked_at": "2026-11-09",
-      "official": [
-        {
-          "label": null,
-          "hex": "#009A8E"
-        },
-        {
-          "label": null,
-          "hex": "#000000"
-        }
-      ],
-      "official_source": "http://www.kcpi.co.kr/html/company/kcpi-ci.asp"
     },
     "kr-q11285146": {
       "checked_at": "2026-11-09",
@@ -14874,6 +14776,20 @@
         }
       ],
       "extracted_from": "https://kr.rebellions.ai/wp-content/uploads/2025/08/logo-dark-bg.svg"
+    },
+    "kr-q50349": {
+      "checked_at": "2026-12-24",
+      "official": [
+        {
+          "label": "휘장 녹색",
+          "hex": "#00652E"
+        },
+        {
+          "label": "글자색",
+          "hex": "#231F20"
+        }
+      ],
+      "official_source": "https://gangbuk.go.kr/portal/bbs/B0000051/list.do?menuNo=200099"
     }
   }
 }

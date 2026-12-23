@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "updated_at": "2026-12-23",
+ "updated_at": "2026-12-24",
  "thumbnails": {
   "adobe-brand": {
    "mode": "image",
@@ -658,21 +658,6 @@
    "sha256": "99203d031376460942f69ca9059c15a671aebdd3c6f2c688480e5f5969ff46f2",
    "bytes": 1434
   },
-  "kr-q120599684": {
-   "mode": "image",
-   "bg": null,
-   "ink": null,
-   "source": "wikimedia-commons",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/SpaceXAI_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page_url": "https://commons.wikimedia.org/wiki/File:SpaceXAI_logo.svg",
-   "license": "Public domain",
-   "author": "Space Exploration Technologies Corp.",
-   "fetched_at": "2026-11-10",
-   "tone": "normal",
-   "file": "/logos/thumbs/survey-b29f91dab4.svg",
-   "sha256": "d558dfc917d6e69dbdf1a2dafd572f1fa523ec6a35c07368d15f1d1e22798084",
-   "bytes": 2139
-  },
   "kr-q123367593": {
    "mode": "image",
    "bg": null,
@@ -762,21 +747,6 @@
    "file": "/logos/thumbs/survey-b41702ac8c.png",
    "sha256": "122a5eb267568a4331fc25978953fd2d7d2fbc52e93840ad43afe0fd94f57ded",
    "bytes": 61455
-  },
-  "kr-q12582831": {
-   "mode": "image",
-   "bg": null,
-   "ink": null,
-   "source": "wikimedia-commons",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Gwnuhospital.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Gwnuhospital.png",
-   "license": "Public domain",
-   "author": "강릉원주대학교치과병원(Gangneung-Wonju National University Dental Hospital)",
-   "fetched_at": "2026-11-09",
-   "tone": "normal",
-   "file": "/logos/thumbs/survey-31fe1657be.png",
-   "sha256": "52a64773b2d6f4af903e6b5b18655e62b42549b68c0ceb5ea6b7b59ee45ba17e",
-   "bytes": 259228
   },
   "kr-q12583025": {
    "mode": "image",
@@ -1002,21 +972,6 @@
    "file": "/logos/thumbs/survey-a1b9981232.png",
    "sha256": "6f55b8870e1aa20a2e6aac766956e11b6d082a140f5861b40684763c4c1409c5",
    "bytes": 3482
-  },
-  "kr-q12586333": {
-   "mode": "image",
-   "bg": null,
-   "ink": null,
-   "source": "official-site-logo",
-   "source_url": "https://welfare.comwel.or.kr/resources/images/default/common/com_logo.gif",
-   "page_url": "https://welfare.comwel.or.kr/",
-   "license": "공식 사이트 게시 이미지(상표권은 권리자에게 있음)",
-   "author": null,
-   "fetched_at": "2026-11-09",
-   "tone": "normal",
-   "file": "/logos/thumbs/survey-3676cae98d.png",
-   "sha256": "beb0364ef7cf5605a880cb03b442b074d85b2e89e7607e4bf28fb16b1c80e68a",
-   "bytes": 2145
   },
   "kr-q12586769": {
    "mode": "image",
@@ -1572,21 +1527,6 @@
    "file": "/logos/thumbs/survey-3e7fd748d5.png",
    "sha256": "4cfcf7e64d556246a0a1126433e17c8c52fe1cfe400d3e44b136224a3766a73c",
    "bytes": 8054
-  },
-  "kr-q12615274": {
-   "mode": "image",
-   "bg": null,
-   "ink": null,
-   "source": "official-site-logo",
-   "source_url": "https://kr.object.gov-ncloudstorage.com/wmm-cdn/assets/kids/img/logo2.png",
-   "page_url": "https://www.warmemo.or.kr:8443/",
-   "license": "공식 사이트 게시 이미지(상표권은 권리자에게 있음)",
-   "author": null,
-   "fetched_at": "2026-11-09",
-   "tone": "normal",
-   "file": "/logos/thumbs/survey-2920887541.png",
-   "sha256": "25ed0a837d3780c108166668f89d443bb981b043a347a5ae04a5e261ba23e220",
-   "bytes": 13494
   },
   "kr-q12615656": {
    "mode": "image",
@@ -4362,21 +4302,6 @@
    "file": "/logos/thumbs/survey-3aee6fc60c.png",
    "sha256": "a05d9d99e486d757281dc51163acb53be5798f16728fe9d0d4c03a42de245923",
    "bytes": 24196
-  },
-  "kr-q18685317": {
-   "mode": "image",
-   "bg": null,
-   "ink": null,
-   "source": "official-site-logo",
-   "source_url": "http://www.kcpi.co.kr/assets/images/common/layer-menu-logo.jpg",
-   "page_url": "http://www.kcpi.co.kr",
-   "license": "공식 사이트 게시 이미지(상표권은 권리자에게 있음)",
-   "author": null,
-   "fetched_at": "2026-11-09",
-   "tone": "normal",
-   "file": "/logos/thumbs/survey-d4d07fc5c6.jpg",
-   "sha256": "d727e8349c1897a6fe94ec74e038793415f014129e52da1bc03743797b617019",
-   "bytes": 9857
   },
   "kr-q18734051": {
    "mode": "image",
@@ -9057,21 +8982,6 @@
    "file": "/logos/thumbs/survey-8228c71740.png",
    "sha256": "dfca6a9ad8b970f7677a2b822b136ade1d6b83079a64acec4a717b321ee85f76",
    "bytes": 7534
-  },
-  "kr-q50349": {
-   "mode": "image",
-   "bg": null,
-   "ink": null,
-   "source": "wikimedia-commons",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Logo_of_Gangbuk_District.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Logo_of_Gangbuk_District.svg",
-   "license": "KOGL Type 1",
-   "author": "Gangbuk District Office",
-   "fetched_at": "2026-11-09",
-   "tone": "normal",
-   "file": "/logos/thumbs/survey-d9a95150ed.svg",
-   "sha256": "bfd6ce3cddef90bf92011634ad21bae2c8bdd60bac9b517f0bfaa9bcd7c7920b",
-   "bytes": 1245750
   },
   "kr-q50352": {
    "mode": "image",

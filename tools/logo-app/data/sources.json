@@ -619,14 +619,14 @@
     },
     {
       "id": "kr-q9405654-src",
-      "title": "외교부 공식 홈페이지",
-      "url": "http://www.mofa.go.kr/",
+      "title": "2025년 주요업무 추진계획 표지",
+      "url": "https://dom.mofa.go.kr/upload/ebook/www_2025report/2025%EB%85%84_%EC%99%B8%EA%B5%90%EB%B6%80_%20%EC%A3%BC%EC%9A%94_%EC%B6%94%EC%A7%84%EA%B3%84%ED%9A%8D.pdf#page=1",
       "publisher": "외교부",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q9405654 · 수집 오류: home: HTTPError: HTTP Error 307: The HTTP server returned a redirect error that would lead to an "
+      "observation": "외교부의 2025년 주요업무 추진계획 표지에는 발표 날짜 아래로 둥근 정부상징과 한글 기관명이 놓여 있습니다. ‘외 교 부’ 세 글자의 간격을 넓힌 가로 조합입니다.",
+      "note": "외교부가 공식 발간물에 사용한 표기입니다. 정부상징의 이용 기준은 별도 확인이 필요합니다."
     },
     {
       "id": "kr-q276612-src",
@@ -1202,14 +1202,14 @@
     },
     {
       "id": "kr-q50349-src",
-      "title": "강북구 CI·상징 안내",
-      "url": "https://www.gangbuk.go.kr/portal/bbs/B0000051/list.do?menuNo=200099",
-      "publisher": "강북구",
+      "title": "강북구 휘장 디자인 매뉴얼 4–11쪽",
+      "url": "https://gangbuk.go.kr/static/files/portal/%ED%9C%98%EC%9E%A5%EB%94%94%EC%9E%90%EC%9D%B8%EB%A9%94%EB%89%B4%EC%96%BC(PDF).pdf",
+      "publisher": "서울특별시 강북구",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'CI'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50349"
+      "observation": "서울 강북구의 휘장은 높이가 다른 세 산봉우리 주위를 타원형 띠가 감싼 모습입니다. 산 아래에 남겨 둔 흰 공간을 따라가면 녹색 도형과 테두리 사이에 곡선이 보입니다.",
+      "note": "공개된 공식 자료에서 해당 기관의 표기를 대조했습니다. 이용 허가나 재배포 권한을 뜻하지 않습니다."
     },
     {
       "id": "kr-q50191-src",
@@ -5635,14 +5635,14 @@
     },
     {
       "id": "kr-q12623182-src",
-      "title": "한국보육진흥원 공식 홈페이지",
-      "url": "http://www.kcpi.or.kr",
+      "title": "한국보육진흥원 국문 브로슈어 5쪽 기관 CI",
+      "url": "https://www.kicece.or.kr/upload/board/747071742364291976_%ED%95%9C%EA%B5%AD%EB%B3%B4%EC%9C%A1%EC%A7%84%ED%9D%A5%EC%9B%90%20%EB%B8%8C%EB%A1%9C%EC%8A%88%EC%96%B4%28%EA%B5%AD%EB%AC%B8%29.pdf#page=7",
       "publisher": "한국보육진흥원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q12623182 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "한국보육진흥원 브로슈어의 ‘기관 CI’ 면에는 세 사람이 손을 맞잡고 영문 약칭 KCPI 주위를 감싼 도안이 있습니다. 녹색은 영유아, 주황색은 보육인, 보라색은 부모를 위한 지원을 나타냅니다.",
+      "note": "기관명 변경 전 발행한 브로슈어 인쇄 5쪽에서 KCPI의 도안을 확인했습니다."
     },
     {
       "id": "kr-q16192452-src",
@@ -6020,14 +6020,14 @@
     },
     {
       "id": "kr-q18685317-src",
-      "title": "한국문화진흥 CI·상징 안내",
-      "url": "http://www.kcpi.co.kr/html/company/kcpi-ci.asp",
-      "publisher": "한국문화진흥",
+      "title": "한국문화진흥주식회사 기관정보와 뉴서울컨트리클럽 표장",
+      "url": "https://www.alioplus.go.kr/organization/organHeadDetail.do?apbaId=C0192&typ=region",
+      "publisher": "공공기관 알리오플러스",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'CI/BI'에서 이 페이지를 찾음. 공식 색상 표기 2건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q18685317"
+      "observation": "한국문화진흥주식회사의 공공기관 등록 이미지에는 경기도 광주에서 운영하는 뉴서울컨트리클럽의 이름과 표장이 실려 있습니다. 푸른 원 위에 노란 곡선이 지나가고 작은 깃발이 서 있습니다.",
+      "note": "발행 기관이 공개한 자료에 나타난 표기 사례입니다. 현재 원본과 이용 범위는 해당 기관에 확인해 주세요."
     },
     {
       "id": "kr-q11285146-src",
@@ -9562,14 +9562,14 @@
     },
     {
       "id": "kr-q120599684-src",
-      "title": "xAI 공식 홈페이지",
-      "url": "https://x.ai/",
-      "publisher": "xAI",
-      "language": "ko",
-      "checked_at": "2026-11-10",
+      "title": "현재 브랜드 자료와 로고 사용 지침",
+      "url": "https://spacexsi.com/brand",
+      "publisher": "SpaceX Super Intelligence",
+      "language": "en",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-10): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: LETSUM AI 기업 목록(수작업 선정) · 위키데이터 Q120599684 · 수집 오류: home: HTTPError: HTTP Error 403: Forbidden"
+      "observation": "xAI 로고를 찾을 때는 자료에 표시된 이름과 시기를 먼저 확인하세요. 예전 xAI 브랜드 자료와 지금의 SpaceX Super Intelligence 브랜드 안내는 제공하는 로고가 다릅니다.",
+      "note": "현재 연결되는 브랜드 안내입니다. 과거 도안은 아래의 xAI와 Grok 자료에서 대조했습니다."
     },
     {
       "id": "kr-q124333951-src",
@@ -9738,14 +9738,14 @@
     },
     {
       "id": "kr-q131188296-src",
-      "title": "마음AI 공식 홈페이지",
-      "url": "https://maum.ai/",
+      "title": "마음AI 회사 소개의 영문 표기",
+      "url": "https://maum.ai/company",
       "publisher": "마음AI",
       "language": "ko",
-      "checked_at": "2026-11-10",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-10): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: LETSUM AI 기업 목록(수작업 선정) · 위키데이터 Q131188296"
+      "observation": "마음AI의 영문 로고는 maum.ai를 모두 소문자로 적습니다. 앞의 네 글자는 파랑, 빨강, 주황, 초록 순서로 색이 바뀌고 둥근 획이 같은 높이에서 이어집니다.",
+      "note": "발행 기관이 공개한 자료에 나타난 표기 사례입니다. 현재 원본과 이용 범위는 해당 기관에 확인해 주세요."
     },
     {
       "id": "kr-q108943604-src",
@@ -12836,6 +12836,94 @@
       "url": "https://ipsi.jwu.ac.kr/boards/admission-guidelines/posts/55/attachments/67#page=1",
       "checked_at": "2026-12-24",
       "observation": "2020학년도 신입생 정시 모집요강 표지에서는 흰 바탕 한가운데에 파란 교표를 크게 실었습니다. 바깥 고리 위에는 한글 교명, 아래에는 JUNGWON UNIVERSITY가 보입니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q120599684-support-1",
+      "title": "이전 xAI와 Grok 로고 자료 묶음 (ZIP 다운로드)",
+      "publisher": "xAI",
+      "scope": "page",
+      "language": "en",
+      "url": "https://data.x.ai/logos/xAI_Grok_Assets.zip",
+      "checked_at": "2026-12-24",
+      "observation": "xAI가 배포한 묶음에서 xAI 심벌은 엇갈리는 사선과 오른쪽의 긴 세로획이 특징입니다. Grok 심벌은 원을 가로질러 길고 뾰족한 선이 뻗어 있습니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q131188296-support-1",
+      "title": "기업설명회 자료 마음AI의 혁신과 성장 표지",
+      "publisher": "마음AI · IRGO 공개 자료",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/8ESJBGWG4RK94XJWQN8PC2AYFCN83PHE2023125135752.pdf#page=1",
+      "checked_at": "2026-12-24",
+      "observation": "기업설명회 자료 ‘마음AI의 혁신과 성장’ 첫 장 왼쪽 위에도 이 표기가 있습니다. 로고 오른쪽으로 Enterprise AI Platform이라는 문구가 이어집니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q50349-support-1",
+      "title": "강북구 상징물과 휘장 전용색상",
+      "publisher": "서울특별시 강북구",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://gangbuk.go.kr/portal/bbs/B0000051/list.do?menuNo=200099",
+      "checked_at": "2026-12-24",
+      "observation": "구청 상징물 페이지의 ‘휘장(CI)’ 항목에서 국문형, 영문형, 한영 혼용형, 한문형과 전용색을 확인할 수 있습니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q9405654-support-1",
+      "title": "2019년 외교부 주요업무 추진계획 표지",
+      "publisher": "외교부",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://www.mofa.go.kr/upload/ebook/www_2019report/upload/report.pdf#page=1",
+      "checked_at": "2026-12-24",
+      "observation": "2019년 3월에 발표한 외교부 업무계획서 표지에도 같은 순서로 상징과 이름이 들어갑니다. 이때는 세 글자가 조금 더 촘촘하게 모여 있습니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q18685317-support-1",
+      "title": "2025년 클럽챔피언십 보도자료 표지",
+      "publisher": "한국문화진흥 · 뉴서울컨트리클럽",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://www.newseoulgolf.co.kr/uploads/20250929/20250929154832.pdf#page=1",
+      "checked_at": "2026-12-24",
+      "observation": "2025년 9월 클럽챔피언십 보도자료에는 이 표식을 New와 Seoul 사이에 넣었습니다. 발행처에는 한국문화진흥과 뉴서울컨트리클럽 두 이름을 함께 적었습니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q18685317-support-2",
+      "title": "뉴서울컨트리클럽 운영과 회사 설립 목적을 소개한 2025년 채용 공고",
+      "publisher": "한국문화진흥 · 알리오 경영공시",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://www.alio.go.kr/download/download.json?fileNo=2973419#page=1",
+      "checked_at": "2026-12-24",
+      "observation": "공공기관 채용 공고에 따르면 한국문화진흥은 문화예술진흥기금 조성을 목적으로 클럽을 운영합니다. 이 페이지는 해당 공공기관과 운영 시설의 표기를 다룹니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q12623182-support-1",
+      "title": "설립 목적과 기관명 변경 연혁",
+      "publisher": "한국영유아보육·교육진흥원",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://www.kicece.or.kr/kcpi/intro/purhist.do",
+      "checked_at": "2026-12-24",
+      "observation": "진흥원 연혁에 따르면 2026년 5월 기관 이름이 한국영유아보육·교육진흥원으로 바뀌었습니다. KCPI 표기는 변경 전 자료를 찾을 때 참고할 수 있습니다.",
+      "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "kr-q12623182-support-2",
+      "title": "명칭 변경 후 진흥원 CI와 브랜드 색상",
+      "publisher": "한국영유아보육·교육진흥원",
+      "scope": "page",
+      "language": "ko",
+      "url": "https://www.kicece.or.kr/kcpi/intro/cibrand1.do",
+      "checked_at": "2026-12-24",
+      "observation": "현재 진흥원의 CI 안내에서는 녹색을 성장에, 청록색을 교육에, 노란색을 가능성에, 주황색을 돌봄에 연결해 설명합니다.",
       "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
     }
   ]

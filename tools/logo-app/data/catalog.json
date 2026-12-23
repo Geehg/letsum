@@ -3011,15 +3011,16 @@
       ],
       "country": "US",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: AI 기업.",
+      "summary": "xAI의 흑백 심벌과 Grok의 원형 로고 구분하기",
       "source_ids": [
-        "kr-q120599684-src"
+        "kr-q120599684-src",
+        "kr-q120599684-support-1"
       ],
-      "source_url": "https://x.ai/",
+      "source_url": "https://spacexsi.com/brand",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "이전 xAI 도안을 소개합니다. 현재 자료와 상표 사용 기준은 SpaceX Super Intelligence의 브랜드 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -3031,8 +3032,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-10",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -3256,15 +3257,16 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: AI 기업.",
+      "summary": "마음AI 영문 로고에서 색이 달라지는 maum과 ai",
       "source_ids": [
-        "kr-q131188296-src"
+        "kr-q131188296-src",
+        "kr-q131188296-support-1"
       ],
-      "source_url": "https://maum.ai/",
+      "source_url": "https://maum.ai/company",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "기업 소개와 발표 자료에 쓰인 표기입니다. 사용 기준은 마음AI에 문의해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -3276,8 +3278,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-10",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -13126,15 +13128,16 @@
       ],
       "country": "KR",
       "region": "서울특별시",
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 기초자치단체.",
+      "summary": "강북구 휘장의 세 봉우리와 한영 조합",
       "source_ids": [
-        "kr-q50349-src"
+        "kr-q50349-src",
+        "kr-q50349-support-1"
       ],
-      "source_url": "https://www.gangbuk.go.kr/portal/bbs/B0000051/list.do?menuNo=200099",
-      "guideline_url": "https://www.gangbuk.go.kr/portal/bbs/B0000051/list.do?menuNo=200099",
+      "source_url": "https://gangbuk.go.kr/static/files/portal/%ED%9C%98%EC%9E%A5%EB%94%94%EC%9E%90%EC%9D%B8%EB%A9%94%EB%89%B4%EC%96%BC(PDF).pdf",
+      "guideline_url": "https://gangbuk.go.kr/static/files/portal/%ED%9C%98%EC%9E%A5%EB%94%94%EC%9E%90%EC%9D%B8%EB%A9%94%EB%89%B4%EC%96%BC(PDF).pdf",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "강북구 상징물 안내에서 휘장과 비전브랜드를 구분해 확인하세요. 휘장 자체의 이용 조건은 구청 홍보담당관에 문의하세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -13146,8 +13149,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -27055,15 +27058,16 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 중앙행정기관.",
+      "summary": "외교부 업무계획서 표지 하단의 정부상징과 세 글자",
       "source_ids": [
-        "kr-q9405654-src"
+        "kr-q9405654-src",
+        "kr-q9405654-support-1"
       ],
-      "source_url": "http://www.mofa.go.kr/",
+      "source_url": "https://dom.mofa.go.kr/upload/ebook/www_2025report/2025%EB%85%84_%EC%99%B8%EA%B5%90%EB%B6%80_%20%EC%A3%BC%EC%9A%94_%EC%B6%94%EC%A7%84%EA%B3%84%ED%9A%8D.pdf#page=1",
       "guideline_url": null,
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "외교부 업무계획서의 표기 사례입니다. 정부상징 지침과 외교부의 사용 조건을 확인하세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -27075,8 +27079,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -36552,31 +36556,17 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 기타공공기관.",
+      "summary": "한국문화진흥이 운영하는 뉴서울컨트리클럽의 표장",
       "source_ids": [
-        "kr-q18685317-src"
+        "kr-q18685317-src",
+        "kr-q18685317-support-1",
+        "kr-q18685317-support-2"
       ],
-      "source_url": "http://www.kcpi.co.kr/html/company/kcpi-ci.asp",
-      "guideline_url": "http://www.kcpi.co.kr/html/company/kcpi-ci.asp",
-      "assets": [
-        {
-          "id": "kr-q18685317-asset-1",
-          "label": "한국문화진흥 CI 파일",
-          "form": "signature",
-          "listed_formats": [
-            "ZIP"
-          ],
-          "verified_format": null,
-          "size_bytes": null,
-          "sha256": null,
-          "download_url": "http://www.kcpi.co.kr/assets/images/ci_download.zip",
-          "access": "public",
-          "source_id": "kr-q18685317-src",
-          "file_verification": "page-listed"
-        }
-      ],
+      "source_url": "https://www.alioplus.go.kr/organization/organHeadDetail.do?apbaId=C0192&typ=region",
+      "guideline_url": null,
+      "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "한국문화진흥이 운영하는 시설의 표장입니다. 법인 CI와 클럽 표장의 사용 조건은 해당 공공기관에 문의하세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -36588,8 +36578,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -37136,15 +37126,17 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기타공공기관.",
+      "summary": "옛 한국보육진흥원 KCPI를 둘러싼 세 사람",
       "source_ids": [
-        "kr-q12623182-src"
+        "kr-q12623182-src",
+        "kr-q12623182-support-1",
+        "kr-q12623182-support-2"
       ],
-      "source_url": "http://www.kcpi.or.kr",
-      "guideline_url": null,
+      "source_url": "https://www.kicece.or.kr/upload/board/747071742364291976_%ED%95%9C%EA%B5%AD%EB%B3%B4%EC%9C%A1%EC%A7%84%ED%9D%A5%EC%9B%90%20%EB%B8%8C%EB%A1%9C%EC%8A%88%EC%96%B4%28%EA%B5%AD%EB%AC%B8%29.pdf#page=7",
+      "guideline_url": "https://www.kicece.or.kr/upload/board/747071742364291976_%ED%95%9C%EA%B5%AD%EB%B3%B4%EC%9C%A1%EC%A7%84%ED%9D%A5%EC%9B%90%20%EB%B8%8C%EB%A1%9C%EC%8A%88%EC%96%B4%28%EA%B5%AD%EB%AC%B8%29.pdf#page=7",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "명칭 변경 전 자료입니다. 현재 로고와 이용 조건은 한국영유아보육·교육진흥원의 CI 안내를 확인하세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -37156,8 +37148,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
