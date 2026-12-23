@@ -1455,14 +1455,14 @@
     },
     {
       "id": "kr-q42067-src",
-      "title": "광양시 공식 홈페이지",
-      "url": "https://gwangyang.go.kr/",
+      "title": "광양시 상징·CI 공식 안내",
+      "url": "https://gwangyang.go.kr/menu.es?mid=a11303040000",
       "publisher": "광양시",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q42067"
+      "observation": "광양시 휘장에는 광양만 컨테이너 부두 위로 해가 떠오르는 풍경이 담겨 있습니다. 시는 지명의 두 글자인 빛 광과 볕 양에서 태양을 떠올렸다고 설명합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q42069-src",
@@ -1609,14 +1609,14 @@
     },
     {
       "id": "kr-q50217-src",
-      "title": "기장군 공식 홈페이지",
-      "url": "https://www.gijang.go.kr/index.gijang",
+      "title": "기장군 상징·CI 공식 안내",
+      "url": "https://www.gijang.go.kr/index.gijang?menuCd=DOM_000000105003004000",
       "publisher": "기장군",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 기초자치단체 목록 · 위키데이터 Q50217"
+      "observation": "기장군 깃발에 담긴 사람의 움직임은 지명의 영문 표기 GIJANG에서 출발했습니다. 군은 기와 장 두 음절의 첫 글자인 G와 J를 골라 사람의 형상으로 엮었습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q42077-src",
@@ -6218,14 +6218,14 @@
     },
     {
       "id": "kr-q12623050-src",
-      "title": "한국로봇산업진흥원 CI·상징 안내",
-      "url": "http://www.kiria.org/portal/reference/portalRefCi.do;jsessionid=DC28BC7F638518B7D5C3B7BF6DF5BB51",
+      "title": "한국로봇산업진흥원 CI 공식 안내",
+      "url": "https://www.kiria.org/portal/reference/portalRefCi.do",
       "publisher": "한국로봇산업진흥원",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'CI 자료실'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국의 기타공공기관 · 위키데이터 Q12623050"
+      "observation": "한국로봇산업진흥원은 자료실에서 심벌과 기관 이름을 조합한 시그니처를 소개합니다. 한글 이름을 쓸 때와 영문 이름을 쓸 때의 배치를 한 페이지에서 비교할 수 있습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q12623238-src",
@@ -9034,14 +9034,14 @@
     },
     {
       "id": "kr-q12617695-src",
-      "title": "중앙승가대학교 공식 홈페이지",
-      "url": "https://www.sangha.ac.kr:8000/2006/eng.html",
+      "title": "중앙승가대학교 UI 공식 안내",
+      "url": "https://admission.sangha.ac.kr/SANGHA/?ACT=INTRO_MARK&FOR=",
       "publisher": "중앙승가대학교",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 대한민국의 대학 목록 · 위키데이터 Q12617695 · 수집 오류: home: URLError: <urlopen error [Errno 61] Connection refused>"
+      "observation": "중앙승가대학교의 교표는 부처님의 가르침을 바퀴에 빗댄 법륜입니다. 학교는 이 상징을 사람들이 깨달음에 이르도록 이끄는 가르침과 연결합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q12617713-src",
@@ -9727,14 +9727,14 @@
     },
     {
       "id": "kr-q12602801-src",
-      "title": "솔트룩스 공식 홈페이지",
-      "url": "http://www.saltlux.com",
+      "title": "솔트룩스 로고 공식 안내",
+      "url": "https://www.saltlux.com/kor/contents/view.do?mId=51",
       "publisher": "솔트룩스",
       "language": "ko",
-      "checked_at": "2026-11-10",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-10): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: LETSUM AI 기업 목록(수작업 선정) · 위키데이터 Q12602801 · 수집 오류: home: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      "observation": "솔트룩스는 소금을 뜻하는 SALT와 빛을 뜻하는 LUX를 합쳐 회사 이름을 지었습니다. 소금은 기업이 지키는 가치, 빛은 지식을 쉽게 나누도록 돕는 기술을 가리킵니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q131188296-src",
@@ -9826,14 +9826,14 @@
     },
     {
       "id": "kr-q66604886-src",
-      "title": "Cerebras 공식 홈페이지",
-      "url": "https://www.cerebras.ai/",
+      "title": "Cerebras 로고 공식 안내",
+      "url": "https://www.cerebras.ai/company/press-kit",
       "publisher": "Cerebras",
-      "language": "ko",
-      "checked_at": "2026-11-10",
+      "language": "en",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-10): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: LETSUM AI 기업 목록(수작업 선정) · 위키데이터 Q66604886"
+      "observation": "Cerebras의 보도자료실에서 회사 로고를 찾으려면 이미지 목록의 첫 항목인 Cerebras Logos를 열면 됩니다. CS-3와 CS-4 시스템 사진은 따로 분류돼 있습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q126050137-src",
@@ -9859,14 +9859,14 @@
     },
     {
       "id": "kr-q133254813-src",
-      "title": "퓨리오사AI 브랜드·로고 안내",
+      "title": "퓨리오사AI 로고 공식 안내",
       "url": "https://furiosa.ai/newsroom",
       "publisher": "퓨리오사AI",
-      "language": "ko",
-      "checked_at": "2026-11-10",
+      "language": "en",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-10): 공식 홈페이지 메뉴 'Brand'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: LETSUM AI 기업 목록(수작업 선정) · 위키데이터 Q133254813"
+      "observation": "퓨리오사AI는 뉴스룸의 미디어 키트에서 회사 이름이 보이는 워드마크와 기호만 쓰는 심벌을 구분합니다. 두 종류 모두 화면용 RGB 파일을 제공합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q136091597-src",

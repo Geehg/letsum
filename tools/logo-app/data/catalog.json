@@ -2131,15 +2131,15 @@
       ],
       "country": "US",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: AI 기업.",
+      "summary": "Cerebras 로고 파일에서 검정과 흰색을 구분하는 법",
       "source_ids": [
         "kr-q66604886-src"
       ],
-      "source_url": "https://www.cerebras.ai/",
-      "guideline_url": null,
+      "source_url": "https://www.cerebras.ai/company/press-kit",
+      "guideline_url": "https://www.cerebras.ai/company/press-kit",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "Cerebras 보도자료실에서 로고 파일을 제공합니다. 보도 외 사용과 재배포 조건은 Cerebras에 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -2151,8 +2151,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-10",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -3374,15 +3374,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: AI 기업.",
+      "summary": "솔트룩스 이름에 담긴 소금과 빛, 로고의 두 색",
       "source_ids": [
         "kr-q12602801-src"
       ],
-      "source_url": "http://www.saltlux.com",
-      "guideline_url": null,
+      "source_url": "https://www.saltlux.com/kor/contents/view.do?mId=51",
+      "guideline_url": "https://www.saltlux.com/kor/contents/view.do?mId=51",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 솔트룩스 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -3394,8 +3394,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-10",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -3498,7 +3498,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 브랜드·로고 안내 페이지입니다. 분류: AI 기업.",
+      "summary": "퓨리오사AI의 워드마크와 단독 심벌",
       "source_ids": [
         "kr-q133254813-src"
       ],
@@ -3506,7 +3506,7 @@
       "guideline_url": "https://furiosa.ai/newsroom",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "퓨리오사AI 뉴스룸에서 제공하는 로고입니다. 사용 매체와 재배포 가능 여부는 퓨리오사AI에 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -3518,8 +3518,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-10",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -10880,15 +10880,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 대학.",
+      "summary": "중앙승가대학교 교표의 법륜과 불교의 가르침",
       "source_ids": [
         "kr-q12617695-src"
       ],
-      "source_url": "https://www.sangha.ac.kr:8000/2006/eng.html",
-      "guideline_url": null,
+      "source_url": "https://admission.sangha.ac.kr/SANGHA/?ACT=INTRO_MARK&FOR=",
+      "guideline_url": "https://admission.sangha.ac.kr/SANGHA/?ACT=INTRO_MARK&FOR=",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 중앙승가대학교 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -10900,8 +10900,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -14455,15 +14455,15 @@
       ],
       "country": "KR",
       "region": "전남광주통합특별시",
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기초자치단체.",
+      "summary": "광양시 휘장에 포개진 백운산과 부두 크레인",
       "source_ids": [
         "kr-q42067-src"
       ],
-      "source_url": "https://gwangyang.go.kr/",
-      "guideline_url": null,
+      "source_url": "https://gwangyang.go.kr/menu.es?mid=a11303040000",
+      "guideline_url": "https://gwangyang.go.kr/menu.es?mid=a11303040000",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "광양시 휘장 안내에는 공공누리 제4유형(출처 표시, 상업적 이용 금지, 변경 금지)이 표시돼 있습니다. 도안의 구체적인 사용 범위는 시에 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -14475,8 +14475,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -15099,15 +15099,15 @@
       ],
       "country": "KR",
       "region": "부산광역시",
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 기초자치단체.",
+      "summary": "기장군 깃발 속 사람을 그린 영문자 G와 J",
       "source_ids": [
         "kr-q50217-src"
       ],
-      "source_url": "https://www.gijang.go.kr/index.gijang",
-      "guideline_url": null,
+      "source_url": "https://www.gijang.go.kr/index.gijang?menuCd=DOM_000000105003004000",
+      "guideline_url": "https://www.gijang.go.kr/index.gijang?menuCd=DOM_000000105003004000",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 기장군 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -15119,8 +15119,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -36090,12 +36090,12 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 기타공공기관.",
+      "summary": "한국로봇산업진흥원 CI 자료실의 한글·영문 시그니처",
       "source_ids": [
         "kr-q12623050-src"
       ],
-      "source_url": "http://www.kiria.org/portal/reference/portalRefCi.do;jsessionid=DC28BC7F638518B7D5C3B7BF6DF5BB51",
-      "guideline_url": "http://www.kiria.org/portal/reference/portalRefCi.do;jsessionid=DC28BC7F638518B7D5C3B7BF6DF5BB51",
+      "source_url": "https://www.kiria.org/portal/reference/portalRefCi.do",
+      "guideline_url": "https://www.kiria.org/portal/reference/portalRefCi.do",
       "assets": [
         {
           "id": "kr-q12623050-asset-1",
@@ -36115,7 +36115,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 한국로봇산업진흥원 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -36127,8 +36127,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
