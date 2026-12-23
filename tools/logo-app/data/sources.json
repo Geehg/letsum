@@ -454,36 +454,36 @@
     },
     {
       "id": "kr-q484160-src",
-      "title": "방송미디어통신위원회 CI·상징 안내",
+      "title": "방송미디어통신위원회 CI 공식 안내",
       "url": "https://www.kmcc.go.kr/user.do?page=A04010200&dc=K04010200",
       "publisher": "방송미디어통신위원회",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '기관상징(MI)소개'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q484160"
+      "observation": "방송미디어통신위원회는 긴 위원회 이름을 정부 태극 옆으로 잇거나 아래로 내려 배치한 두 형태를 공개합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q138836588-src",
-      "title": "위키백과 — 대한민국 기획예산처",
-      "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B8%B0%ED%9A%8D%EC%98%88%EC%82%B0%EC%B2%98",
-      "publisher": "위키백과",
+      "title": "기획예산처 CI 공식 안내",
+      "url": "https://www.mpb.go.kr/content.do?key=2607150113",
+      "publisher": "기획예산처",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "공식 홈페이지 주소를 확인하지 못해 명단 출처 문서를 근거로 둠.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q138836588"
+      "observation": "기획예산처는 국문과 영문 이름을 정부상징 문양과 조합하는 방법을 각각 두 가지로 안내합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q18444140-src",
-      "title": "인사혁신처 CI·상징 안내",
+      "title": "인사혁신처 CI 공식 안내",
       "url": "https://www.mpm.go.kr/mpm/about/abotMpm/aboutMi/",
       "publisher": "인사혁신처",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '기관 상징(MI) 소개기관 상징(MI) 소개'에서 이 페이지를 찾음. 공식 색상 표기 5건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q18444140"
+      "observation": "인사혁신처의 기관상징은 태극기의 청색과 홍색, 흰색을 이어받은 문양과 현대적으로 다듬은 정음체를 결합합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q624046-src",
@@ -509,69 +509,69 @@
     },
     {
       "id": "kr-q11233101-src",
-      "title": "국가데이터처 공식 홈페이지",
-      "url": "https://mods.go.kr/index.es?sid=a1",
+      "title": "국가데이터처 CI 공식 안내",
+      "url": "https://mods.go.kr/menu.es?mid=a10604030000",
       "publisher": "국가데이터처",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q11233101"
+      "observation": "국가데이터처는 태극의 열린 형태와 정음체에서 발전한 글자를 결합해 기관을 나타냅니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q483420-src",
-      "title": "지식재산처 CI·상징 안내",
-      "url": "https://www.kipo.go.kr/ipt/",
+      "title": "지식재산처 CI 공식 안내",
+      "url": "https://www.kipo.go.kr/ko/kpoContentView.do?menuCd=SCD0200447",
       "publisher": "지식재산처",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '바로가기 (새창) 정부상징 특허심판원'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q483420"
+      "observation": "지식재산처는 청색과 홍색 사이로 흰 여백이 뻗는 태극에 기관명을 결합하고 국문과 영문 시그니처를 나누어 안내합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q624479-src",
-      "title": "공정거래위원회 CI·상징 안내",
+      "title": "공정거래위원회 CI 공식 안내",
       "url": "https://www.ftc.go.kr/www/contents.do?key=407",
       "publisher": "공정거래위원회",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '기관상징'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q624479"
+      "observation": "공정거래위원회는 위원회 이름을 한글과 영어로 쓴 가로형과 세로형 기관상징을 공개합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q624134-src",
-      "title": "국민권익위원회 CI·상징 안내",
-      "url": "http://www.acrc.go.kr/menu.es?mid=a10606010000",
+      "title": "국민권익위원회 CI 공식 안내",
+      "url": "https://www.acrc.go.kr/menu.es?mid=a10606010000",
       "publisher": "국민권익위원회",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '위원회상징'에서 이 페이지를 찾음. 공식 색상 표기 4건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q624134"
+      "observation": "국민권익위원회 기관상징은 정부 태극 오른쪽이나 아래에 위원회의 한글 이름을 배치합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q624674-src",
-      "title": "금융위원회 공식 홈페이지",
-      "url": "https://www.fsc.go.kr/index",
+      "title": "금융위원회 CI 공식 안내",
+      "url": "https://www.fsc.go.kr/fsc010000",
       "publisher": "금융위원회",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q624674"
+      "observation": "금융위원회는 청색과 적색으로 그린 태극과 위원회 이름의 위치를 맞출 때 정부상징 마크의 반지름을 기준으로 삼습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q12583260-src",
-      "title": "개인정보보호위원회 CI·상징 안내",
+      "title": "개인정보보호위원회 CI 공식 안내",
       "url": "https://pipc.go.kr/np/default/page.do?mCode=F010010020",
       "publisher": "개인정보보호위원회",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '기관상징'에서 이 페이지를 찾음. 공식 색상 표기 4건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q12583260"
+      "observation": "개인정보보호위원회는 정부 태극과 한글·영문 이름을 조합한 기관문양을 네 가지로 나눠 소개합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q15621831-src",
@@ -586,36 +586,36 @@
     },
     {
       "id": "kr-q488486-src",
-      "title": "재정경제부 공식 홈페이지",
-      "url": "https://mofe.go.kr/",
+      "title": "재정경제부 CI 공식 안내",
+      "url": "https://mofe.go.kr/mi/gnrsts/sim.do?menuNo=9010300",
       "publisher": "재정경제부",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q488486"
+      "observation": "재정경제부는 둥근 정부상징 마크의 중심축을 기준으로 태극과 재정경제부 이름이 한 조합을 이루도록 정렬합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q33366149-src",
-      "title": "과학기술정보통신부 공식 홈페이지",
-      "url": "https://www.msit.go.kr/index.do",
+      "title": "과학기술정보통신부 CI 공식 안내",
+      "url": "https://www.msit.go.kr/eng/contents/cont.do?mId=24&mPid=19&sCode=eng",
       "publisher": "과학기술정보통신부",
-      "language": "ko",
-      "checked_at": "2026-11-09",
+      "language": "en",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q33366149"
+      "observation": "과학기술정보통신부는 청색과 적색이 함께 회전하는 정부 태극에 부처 이름을 더한 여섯 가지 조합을 소개합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q9404048-src",
-      "title": "교육부 CI·상징 안내",
+      "title": "교육부 CI 공식 안내",
       "url": "https://www.moe.go.kr/sub/infoRenew.do?m=060107&page=060107&s=moe",
       "publisher": "교육부",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '부처 상징(MI)'에서 이 페이지를 찾음. 공식 색상 표기 4건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q9404048"
+      "observation": "교육부는 태극의 두 색이 어우러지는 모습에 과거와 현재를 잇는 정부의 의미를 담고 국문과 영문 기관명을 조합합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q9405654-src",
@@ -630,25 +630,25 @@
     },
     {
       "id": "kr-q276612-src",
-      "title": "통일부 CI·상징 안내",
+      "title": "통일부 CI 공식 안내",
       "url": "https://www.unikorea.go.kr/web/unikorea/contents/about_aboutMi",
       "publisher": "통일부",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '통일부 상징(MI)'에서 이 페이지를 찾음. 공식 색상 표기 2건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q276612"
+      "observation": "통일부는 기관명을 표시하는 언어에 따라 국문과 영문, 중문, 여러 언어를 함께 적는 혼합형으로 기관상징을 구분합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q482789-src",
-      "title": "법무부 CI·상징 안내",
+      "title": "법무부 CI 공식 안내",
       "url": "https://www.moj.go.kr/moj/262/subview.do",
       "publisher": "법무부",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '상징'에서 이 페이지를 찾음. 공식 색상 표기 3건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q482789 · 수집 오류: home: HTTPError: HTTP Error 307: The HTTP server returned a redirect error that would lead to an "
+      "observation": "법무부는 정부의 역사와 미래를 한데 담는 소재로 태극을 쓰고 정음체에서 가져온 글자 형태를 문양에 맞춰 다듬었습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q488542-src",
@@ -663,25 +663,25 @@
     },
     {
       "id": "kr-q488954-src",
-      "title": "행정안전부 CI·상징 안내",
-      "url": "https://www.mois.go.kr:443/frt/sub/a06/b08/nationalIcon/screen.do",
+      "title": "행정안전부 CI 공식 안내",
+      "url": "https://www.mois.go.kr/frt/sub/a07/miBanner/screen.do",
       "publisher": "행정안전부",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '국가상징 페이지로 이동- 국가상징'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q488954"
+      "observation": "행정안전부의 기관문양은 정부상징 태극과 부처 이름을 결합합니다. 색상표에는 정부청색과 정부적색, 회색, 흰 바탕이 구분되어 있습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q488980-src",
-      "title": "국가보훈부 CI·상징 안내",
+      "title": "국가보훈부 CI 공식 안내",
       "url": "https://www.mpva.go.kr/mpva/contents.do?key=233",
       "publisher": "국가보훈부",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '상징(MI)및 보훈캐릭터'에서 이 페이지를 찾음. 공식 색상 표기 2건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q488980"
+      "observation": "국가보훈부는 청색과 적색이 한데 이어진 태극에 부처 명칭을 붙이고, 글자를 놓는 방향에 따라 기관문양 자료를 나눕니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q488744-src",
@@ -696,25 +696,25 @@
     },
     {
       "id": "kr-q624717-src",
-      "title": "국세청 CI·상징 안내",
+      "title": "국세청 CI 공식 안내",
       "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=6738&cntntsId=8139",
       "publisher": "국세청",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '국세청 상징국세청 상징'에서 이 페이지를 찾음. 공식 색상 표기 2건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q624717"
+      "observation": "국세청은 정부상징과 국세청 이름이 만나는 위치를 상하 조합과 좌우 조합으로 구분해 보여 줍니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q11232850-src",
-      "title": "관세청 CI·상징 안내",
-      "url": "http://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?mi=3131&cntntsId=896",
+      "title": "관세청 CI 공식 안내",
+      "url": "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?mi=3131&cntntsId=896",
       "publisher": "관세청",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '관세청 상징관세청 상징'에서 이 페이지를 찾음. 공식 색상 표기 2건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q11232850"
+      "observation": "관세청의 기관명에 쓰인 글자는 한글 창제기의 정음체를 오늘날에 맞게 다듬어 정부 태극과 조화를 이루도록 한 것입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q11233063-src",
@@ -762,25 +762,25 @@
     },
     {
       "id": "kr-q624457-src",
-      "title": "병무청 CI·상징 안내",
+      "title": "병무청 CI 공식 안내",
       "url": "https://www.mma.go.kr/contents.do?mc=usr0000248",
       "publisher": "병무청",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '상징'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q624457"
+      "observation": "병무청은 상징 안내에서 색을 살린 심볼마크와 흑백으로 표현한 형태를 보여 주고, 문양과 기관명을 함께 놓은 견본을 소개합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q11232933-src",
-      "title": "방위사업청 CI·상징 안내",
+      "title": "방위사업청 CI 공식 안내",
       "url": "https://www.dapa.go.kr/dapa/page/selectPage.do?menuSeq=3443&pageSeq=3504",
       "publisher": "방위사업청",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'MI&캐릭터'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q11232933"
+      "observation": "방위사업청은 방위사업청과 Defense Acquisition Program Administration 두 이름을 각각 정부상징과 결합한 견본을 소개합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q482878-src",
@@ -828,102 +828,102 @@
     },
     {
       "id": "kr-q624460-src",
-      "title": "농림축산식품부 CI·상징 안내",
+      "title": "농림축산식품부 CI 공식 안내",
       "url": "https://www.mafra.go.kr/home/5298/subview.do",
       "publisher": "농림축산식품부",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'MI 및 상징물'에서 이 페이지를 찾음. 공식 색상 표기 2건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q624460"
+      "observation": "농림축산식품부는 부처 이름을 태극 아래에 둔 세로 조합과 태극 옆으로 이은 가로 조합을 국문과 영문으로 보여 줍니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q491047-src",
-      "title": "산업통상부 CI·상징 안내",
-      "url": "http://www.motir.go.kr/kor/contents/69",
+      "title": "산업통상부 CI 공식 안내",
+      "url": "https://www.motir.go.kr/kor/contents/69",
       "publisher": "산업통상부",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '상징(MI소개)'에서 이 페이지를 찾음. 공식 색상 표기 4건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q491047"
+      "observation": "산업통상부의 기관상징 안내는 문양 각 부분의 색을 표준값으로 제시하고 영문명을 Ministry of Trade, Industry and Resources로 표시합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q482921-src",
-      "title": "보건복지부 CI·상징 안내",
-      "url": "https://www.mohw.go.kr:443/menu.es?mid=a10603010000",
+      "title": "보건복지부 CI 공식 안내",
+      "url": "https://www.mohw.go.kr/menu.es?mid=a10603010000",
       "publisher": "보건복지부",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '정부상징'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q482921"
+      "observation": "보건복지부는 푸른색과 붉은색이 한 흐름으로 이어지는 태극을 국가와 국민, 과거와 현재를 잇는 정부의 모습으로 설명합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q136541284-src",
-      "title": "기후에너지환경부 공식 홈페이지",
-      "url": "https://eng.mcee.go.kr/",
+      "title": "기후에너지환경부 CI 공식 안내",
+      "url": "https://www.mcee.go.kr/home/web/index.do?menuId=10211",
       "publisher": "기후에너지환경부",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q136541284"
+      "observation": "기후에너지환경부는 열린 태극에 한글 창제기의 정음체에서 발전한 글자를 결합해 부처 이름을 표시합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q488949-src",
-      "title": "고용노동부 공식 홈페이지",
-      "url": "http://www.moel.go.kr/",
+      "title": "고용노동부 CI 공식 안내",
+      "url": "https://moel.go.kr/agency/overview/mi/list.do",
       "publisher": "고용노동부",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q488949"
+      "observation": "고용노동부 기관문양은 흰 바탕 위에 청색과 적색의 태극을 두고 정음체를 현대적으로 다듬은 글자로 부처 이름을 표시합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q488977-src",
-      "title": "성평등가족부 CI·상징 안내",
-      "url": "https://www.mogef.go.kr:443/mi/amo/mi_amo_f004.do",
+      "title": "성평등가족부 CI 공식 안내",
+      "url": "https://www.mogef.go.kr/mi/amo/mi_amo_f004.do",
       "publisher": "성평등가족부",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'MI · 배너'에서 이 페이지를 찾음. 공식 색상 표기 4건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q488977"
+      "observation": "성평등가족부는 태극의 열린 곡선과 한글 창제기의 글꼴에서 발전한 기관명으로 부처의 상징을 구성합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q9398575-src",
-      "title": "국토교통부 공식 홈페이지",
-      "url": "http://www.molit.go.kr/",
+      "title": "국토교통부 CI 공식 안내",
+      "url": "https://www.molit.go.kr/USR/WPGE0201/m_91/DTL.jsp",
       "publisher": "국토교통부",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q9398575 · 수집 오류: home: HTTPError: HTTP Error 307: The HTTP server returned a redirect error that would lead to an "
+      "observation": "국토교통부는 태극과 부처 이름을 쌓아 올린 조합과 옆으로 늘어놓은 조합을 각각 여섯 가지 견본으로 소개합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q625097-src",
-      "title": "해양수산부 CI·상징 안내",
+      "title": "해양수산부 CI 공식 안내",
       "url": "https://www.mof.go.kr/page/ko/selectPage.do?menuSeq=413&pageSeq=481&listUpdtDt=2026-11-06++10%3A00",
       "publisher": "해양수산부",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 'MI · 배너'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q625097"
+      "observation": "해양수산부는 정부상징 문양과 한글 이름을 상하로 쌓은 형태와 좌우로 나란히 놓은 형태를 국문 견본으로 소개합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q11232895-src",
-      "title": "농촌진흥청 공식 홈페이지",
-      "url": "https://www.rda.go.kr/main/mainPage.do",
+      "title": "농촌진흥청 CI 공식 안내",
+      "url": "https://www.rda.go.kr/board/board.do?mode=html&prgId=ogi_ciintrQuery",
       "publisher": "농촌진흥청",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q11232895"
+      "observation": "농촌진흥청의 시그니처는 태극 모양의 공통 정부상징에 농촌진흥청 또는 Rural Development Administration이라는 이름을 결합한 표기입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q483273-src",
@@ -938,47 +938,47 @@
     },
     {
       "id": "kr-q12618419-src",
-      "title": "질병관리청 CI·상징 안내",
+      "title": "질병관리청 CI 공식 안내",
       "url": "https://www.kdca.go.kr/kdca/2799/subview.do",
       "publisher": "질병관리청",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '기관상징'에서 이 페이지를 찾음. 공식 색상 표기 4건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q12618419"
+      "observation": "질병관리청의 기관상징은 푸른색과 붉은색이 한데 어우러지는 태극을 사용하며 영문 표기는 Korea Disease Control and Prevention Agency입니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q482712-src",
-      "title": "기상청 공식 홈페이지",
-      "url": "https://www.kma.go.kr/kma/",
+      "title": "기상청 CI 공식 안내",
+      "url": "https://www.kma.go.kr/kma/org/intro_mi.jsp",
       "publisher": "기상청",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 홈페이지는 열렸으나 CI 안내 페이지 링크를 자동으로 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q482712"
+      "observation": "기상청 기관상징은 청색과 홍색 사이를 흰 여백으로 열어 두고, 태극에 맞춰 다듬은 정음체로 이름을 적습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q11626082-src",
-      "title": "행정중심복합도시건설청 CI·상징 안내",
+      "title": "행정중심복합도시건설청 CI 공식 안내",
       "url": "https://naacc.go.kr/WEB/contents/N6010300000.do",
       "publisher": "행정중심복합도시건설청",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '행복청 문양(MI)'에서 이 페이지를 찾음. 본문에서 색상 코드 표기는 찾지 못함.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q11626082"
+      "observation": "행정중심복합도시건설청은 긴 공식 기관명을 담은 정부상징을 누리집에서 약칭을 쓴 행복청 문양이라는 이름으로 소개합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q15619524-src",
-      "title": "새만금개발청 CI·상징 안내",
-      "url": "https://www.saemangeum.go.kr/sda/content.do?key=2009074405239",
+      "title": "새만금개발청 CI 공식 안내",
+      "url": "https://saemangeum.go.kr/sda/content.do?key=2009074405239",
       "publisher": "새만금개발청",
       "language": "ko",
-      "checked_at": "2026-11-09",
+      "checked_at": "2026-12-24",
       "scope": "page",
-      "observation": "자동 수집(2026-11-09): 공식 홈페이지 메뉴 '기관문양(MI)기관문양(MI)'에서 이 페이지를 찾음. 공식 색상 표기 2건을 원문 그대로 읽음.",
-      "note": "명단: 위키백과 틀:대한민국 행정부/조직도 · 위키데이터 Q15619524"
+      "observation": "새만금개발청은 한글과 영어로 표기한 기관명을 문양의 옆 또는 아래에 놓은 네 가지 조합을 제공합니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     },
     {
       "id": "kr-q488480-src",
@@ -12440,6 +12440,17 @@
       "url": "https://www.foodpolis.kr/web/center/sub04.do",
       "checked_at": "2026-12-24",
       "observation": "한국식품산업클러스터진흥원의 CI는 펼친 부채를 현대적으로 그려 국가식품클러스터를 구성하는 여러 분야를 담았습니다.",
+      "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
+    },
+    {
+      "id": "kr-q124215730-symbol",
+      "title": "우주항공청 CI 공식 안내",
+      "publisher": "우주항공청",
+      "language": "ko",
+      "scope": "page",
+      "url": "https://www.kasa.go.kr/kor/sub06_03.do",
+      "checked_at": "2026-12-24",
+      "observation": "우주항공청은 KASA 로고 옆에 한글 이름과 영문 이름을 배치하는 방법을 국문형, 혼합형, 영문형으로 구분합니다.",
       "note": "기관의 공식 상징 안내와 표기 자료를 확인했습니다. 원본 파일 이용 조건은 별도로 확인해 주세요."
     }
   ]

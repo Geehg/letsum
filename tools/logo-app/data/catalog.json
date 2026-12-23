@@ -25239,7 +25239,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "개인정보보호위원회 한영 병기 네 가지",
       "source_ids": [
         "kr-q12583260-src"
       ],
@@ -25247,7 +25247,7 @@
       "guideline_url": "https://pipc.go.kr/np/default/page.do?mCode=F010010020",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 개인정보보호위원회 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -25259,8 +25259,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -25324,15 +25324,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 중앙행정기관.",
+      "summary": "고용노동부 태극과 정부 전용색",
       "source_ids": [
         "kr-q488949-src"
       ],
-      "source_url": "http://www.moel.go.kr/",
-      "guideline_url": null,
+      "source_url": "https://moel.go.kr/agency/overview/mi/list.do",
+      "guideline_url": "https://moel.go.kr/agency/overview/mi/list.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 고용노동부 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -25344,8 +25344,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -25467,7 +25467,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "공정거래위원회 국문·영문 기관상징",
       "source_ids": [
         "kr-q624479-src"
       ],
@@ -25492,7 +25492,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 공정거래위원회 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -25504,8 +25504,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -25527,15 +25527,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 중앙행정기관.",
+      "summary": "과학기술정보통신부 여섯 가지 표기",
       "source_ids": [
         "kr-q33366149-src"
       ],
-      "source_url": "https://www.msit.go.kr/index.do",
-      "guideline_url": null,
+      "source_url": "https://www.msit.go.kr/eng/contents/cont.do?mId=24&mPid=19&sCode=eng",
+      "guideline_url": "https://www.msit.go.kr/eng/contents/cont.do?mId=24&mPid=19&sCode=eng",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 과학기술정보통신부 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -25547,8 +25547,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -25569,15 +25569,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "관세청 정부상징의 바탕과 글자",
       "source_ids": [
         "kr-q11232850-src"
       ],
-      "source_url": "http://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?mi=3131&cntntsId=896",
-      "guideline_url": "http://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?mi=3131&cntntsId=896",
+      "source_url": "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?mi=3131&cntntsId=896",
+      "guideline_url": "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?mi=3131&cntntsId=896",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 관세청 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -25589,8 +25589,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -25611,7 +25611,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "교육부 기관명 조합과 화면용 색상",
       "source_ids": [
         "kr-q9404048-src"
       ],
@@ -25619,7 +25619,7 @@
       "guideline_url": "https://www.moe.go.kr/sub/infoRenew.do?m=060107&page=060107&s=moe",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 교육부 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -25631,8 +25631,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -25654,15 +25654,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 중앙행정기관.",
+      "summary": "국가데이터처와 소속기관의 문양",
       "source_ids": [
         "kr-q11233101-src"
       ],
-      "source_url": "https://mods.go.kr/index.es?sid=a1",
-      "guideline_url": null,
+      "source_url": "https://mods.go.kr/menu.es?mid=a10604030000",
+      "guideline_url": "https://mods.go.kr/menu.es?mid=a10604030000",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 국가데이터처 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -25674,8 +25674,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -25697,7 +25697,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "국가보훈부 기관문양과 보훈 상징",
       "source_ids": [
         "kr-q488980-src"
       ],
@@ -25724,7 +25724,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 국가보훈부 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -25736,8 +25736,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -25886,15 +25886,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "국민권익위원회 기관상징과 청렴 BI",
       "source_ids": [
         "kr-q624134-src"
       ],
-      "source_url": "http://www.acrc.go.kr/menu.es?mid=a10606010000",
-      "guideline_url": "http://www.acrc.go.kr/menu.es?mid=a10606010000",
+      "source_url": "https://www.acrc.go.kr/menu.es?mid=a10606010000",
+      "guideline_url": "https://www.acrc.go.kr/menu.es?mid=a10606010000",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 국민권익위원회 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -25906,8 +25906,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -25989,7 +25989,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "국세청 문양의 정렬 기준",
       "source_ids": [
         "kr-q624717-src"
       ],
@@ -25997,7 +25997,7 @@
       "guideline_url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=6738&cntntsId=8139",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 국세청 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -26009,8 +26009,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -26032,15 +26032,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 중앙행정기관.",
+      "summary": "국토교통부 상하·좌우 조합 견본",
       "source_ids": [
         "kr-q9398575-src"
       ],
-      "source_url": "http://www.molit.go.kr/",
-      "guideline_url": null,
+      "source_url": "https://www.molit.go.kr/USR/WPGE0201/m_91/DTL.jsp",
+      "guideline_url": "https://www.molit.go.kr/USR/WPGE0201/m_91/DTL.jsp",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 국토교통부 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -26052,8 +26052,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -26075,15 +26075,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 중앙행정기관.",
+      "summary": "금융위원회 로고타입의 기준축",
       "source_ids": [
         "kr-q624674-src"
       ],
-      "source_url": "https://www.fsc.go.kr/index",
-      "guideline_url": null,
+      "source_url": "https://www.fsc.go.kr/fsc010000",
+      "guideline_url": "https://www.fsc.go.kr/fsc010000",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 금융위원회 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -26095,8 +26095,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -26117,15 +26117,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 중앙행정기관.",
+      "summary": "기상청 문양의 색과 표준색도",
       "source_ids": [
         "kr-q482712-src"
       ],
-      "source_url": "https://www.kma.go.kr/kma/",
-      "guideline_url": null,
+      "source_url": "https://www.kma.go.kr/kma/org/intro_mi.jsp",
+      "guideline_url": "https://www.kma.go.kr/kma/org/intro_mi.jsp",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 기상청 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -26137,8 +26137,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -26159,15 +26159,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 중앙행정기관.",
+      "summary": "기획예산처 국문·영문 정렬 방식",
       "source_ids": [
         "kr-q138836588-src"
       ],
-      "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B8%B0%ED%9A%8D%EC%98%88%EC%82%B0%EC%B2%98",
-      "guideline_url": null,
+      "source_url": "https://www.mpb.go.kr/content.do?key=2607150113",
+      "guideline_url": "https://www.mpb.go.kr/content.do?key=2607150113",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 기획예산처 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -26179,8 +26179,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -26202,15 +26202,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 중앙행정기관.",
+      "summary": "기후에너지환경부 문양과 표준색",
       "source_ids": [
         "kr-q136541284-src"
       ],
-      "source_url": "https://eng.mcee.go.kr/",
-      "guideline_url": null,
+      "source_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10211",
+      "guideline_url": "https://www.mcee.go.kr/home/web/index.do?menuId=10211",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 기후에너지환경부 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -26222,8 +26222,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -26245,7 +26245,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "농림축산식품부 한글과 긴 영문명",
       "source_ids": [
         "kr-q624460-src"
       ],
@@ -26269,7 +26269,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 농림축산식품부 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -26281,8 +26281,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -26304,15 +26304,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 중앙행정기관.",
+      "summary": "농촌진흥청 한글·영문 시그니처",
       "source_ids": [
         "kr-q11232895-src"
       ],
-      "source_url": "https://www.rda.go.kr/main/mainPage.do",
-      "guideline_url": null,
+      "source_url": "https://www.rda.go.kr/board/board.do?mode=html&prgId=ogi_ciintrQuery",
+      "guideline_url": "https://www.rda.go.kr/board/board.do?mode=html&prgId=ogi_ciintrQuery",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 농촌진흥청 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -26324,8 +26324,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -26448,7 +26448,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "방송미디어통신위원회 이름의 배치",
       "source_ids": [
         "kr-q484160-src"
       ],
@@ -26472,7 +26472,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 방송미디어통신위원회 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -26484,8 +26484,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -26507,7 +26507,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "방위사업청 네 가지 기관명 조합",
       "source_ids": [
         "kr-q11232933-src"
       ],
@@ -26533,7 +26533,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 방위사업청 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -26545,8 +26545,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -26567,7 +26567,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "법무부 기관문양과 연결용 배너",
       "source_ids": [
         "kr-q482789-src"
       ],
@@ -26592,7 +26592,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 법무부 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -26604,8 +26604,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -26687,7 +26687,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "병무청 심볼마크의 색과 배치",
       "source_ids": [
         "kr-q624457-src"
       ],
@@ -26695,7 +26695,7 @@
       "guideline_url": "https://www.mma.go.kr/contents.do?mc=usr0000248",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 병무청 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -26707,8 +26707,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -26730,15 +26730,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "보건복지부 국문마크의 두 방향",
       "source_ids": [
         "kr-q482921-src"
       ],
-      "source_url": "https://www.mohw.go.kr:443/menu.es?mid=a10603010000",
-      "guideline_url": "https://www.mohw.go.kr:443/menu.es?mid=a10603010000",
+      "source_url": "https://www.mohw.go.kr/menu.es?mid=a10603010000",
+      "guideline_url": "https://www.mohw.go.kr/menu.es?mid=a10603010000",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 보건복지부 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -26750,8 +26750,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -26816,15 +26816,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "산업통상부 표준색도와 기관명",
       "source_ids": [
         "kr-q491047-src"
       ],
-      "source_url": "http://www.motir.go.kr/kor/contents/69",
-      "guideline_url": "http://www.motir.go.kr/kor/contents/69",
+      "source_url": "https://www.motir.go.kr/kor/contents/69",
+      "guideline_url": "https://www.motir.go.kr/kor/contents/69",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 산업통상부 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -26836,8 +26836,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -26858,15 +26858,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "새만금개발청 네 가지 기관문양",
       "source_ids": [
         "kr-q15619524-src"
       ],
-      "source_url": "https://www.saemangeum.go.kr/sda/content.do?key=2009074405239",
-      "guideline_url": "https://www.saemangeum.go.kr/sda/content.do?key=2009074405239",
+      "source_url": "https://saemangeum.go.kr/sda/content.do?key=2009074405239",
+      "guideline_url": "https://saemangeum.go.kr/sda/content.do?key=2009074405239",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 새만금개발청 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -26878,8 +26878,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -26901,15 +26901,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "성평등가족부 기관문양과 영문 표기",
       "source_ids": [
         "kr-q488977-src"
       ],
-      "source_url": "https://www.mogef.go.kr:443/mi/amo/mi_amo_f004.do",
-      "guideline_url": "https://www.mogef.go.kr:443/mi/amo/mi_amo_f004.do",
+      "source_url": "https://www.mogef.go.kr/mi/amo/mi_amo_f004.do",
+      "guideline_url": "https://www.mogef.go.kr/mi/amo/mi_amo_f004.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 성평등가족부 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -26921,8 +26921,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -27072,12 +27072,13 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "우주항공청 KASA 전용색과 조합",
       "source_ids": [
+        "kr-q124215730-symbol",
         "kr-q124215730-src"
       ],
-      "source_url": "https://www.kasa.go.kr/kor/sub06_03.do;jsessionid=qrNN32IM-Ioh9_T084B1OHXTnn7n7f28GC4TWvQI.homepage10",
-      "guideline_url": "https://www.kasa.go.kr/kor/sub06_03.do;jsessionid=qrNN32IM-Ioh9_T084B1OHXTnn7n7f28GC4TWvQI.homepage10",
+      "source_url": "https://www.kasa.go.kr/kor/sub06_03.do",
+      "guideline_url": "https://www.kasa.go.kr/kor/sub06_03.do",
       "assets": [
         {
           "id": "kr-q124215730-asset-1",
@@ -27097,7 +27098,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "우주항공청은 로고의 형태와 색상을 그대로 유지하도록 안내합니다. 활용 범위는 공식 CI 매뉴얼과 기관에 확인하세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -27109,8 +27110,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -27174,7 +27175,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "인사혁신처 기관문양의 두 가지 파일",
       "source_ids": [
         "kr-q18444140-src"
       ],
@@ -27199,7 +27200,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 인사혁신처 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -27211,8 +27212,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -27277,15 +27278,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지 정보입니다. CI 안내 페이지는 자동 수집에서 찾지 못했습니다. 분류: 중앙행정기관.",
+      "summary": "재정경제부 기관명과 태극의 중심축",
       "source_ids": [
         "kr-q488486-src"
       ],
-      "source_url": "https://mofe.go.kr/",
-      "guideline_url": null,
+      "source_url": "https://mofe.go.kr/mi/gnrsts/sim.do?menuNo=9010300",
+      "guideline_url": "https://mofe.go.kr/mi/gnrsts/sim.do?menuNo=9010300",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 재정경제부 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -27297,8 +27298,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -27405,15 +27406,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "지식재산처 국문·영문 표기와 색",
       "source_ids": [
         "kr-q483420-src"
       ],
-      "source_url": "https://www.kipo.go.kr/ipt/",
-      "guideline_url": "https://www.kipo.go.kr/ipt/",
+      "source_url": "https://www.kipo.go.kr/ko/kpoContentView.do?menuCd=SCD0200447",
+      "guideline_url": "https://www.kipo.go.kr/ko/kpoContentView.do?menuCd=SCD0200447",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 지식재산처 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -27425,8 +27426,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -27448,7 +27449,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "질병관리청 전용색과 기관상징 자료",
       "source_ids": [
         "kr-q12618419-src"
       ],
@@ -27475,7 +27476,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 질병관리청 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -27487,8 +27488,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -27510,7 +27511,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "통일부 국문·영문·중문과 혼합형",
       "source_ids": [
         "kr-q276612-src"
       ],
@@ -27518,7 +27519,7 @@
       "guideline_url": "https://www.unikorea.go.kr/web/unikorea/contents/about_aboutMi",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 통일부 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -27530,8 +27531,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -27612,7 +27613,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "해양수산부 국문 문양의 두 조합",
       "source_ids": [
         "kr-q625097-src"
       ],
@@ -27636,7 +27637,7 @@
         }
       ],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 해양수산부 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -27648,8 +27649,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -27671,15 +27672,15 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "행정안전부 기관문양과 영문 배너",
       "source_ids": [
         "kr-q488954-src"
       ],
-      "source_url": "https://www.mois.go.kr:443/frt/sub/a06/b08/nationalIcon/screen.do",
-      "guideline_url": "https://www.mois.go.kr:443/frt/sub/a06/b08/nationalIcon/screen.do",
+      "source_url": "https://www.mois.go.kr/frt/sub/a07/miBanner/screen.do",
+      "guideline_url": "https://www.mois.go.kr/frt/sub/a07/miBanner/screen.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 행정안전부 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -27691,8 +27692,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
@@ -27714,7 +27715,7 @@
       ],
       "country": "KR",
       "region": null,
-      "summary": "공식 홈페이지의 CI·상징 안내 페이지를 자동 수집으로 찾았습니다. 분류: 중앙행정기관.",
+      "summary": "행정중심복합도시건설청의 행복청 문양",
       "source_ids": [
         "kr-q11626082-src"
       ],
@@ -27722,7 +27723,7 @@
       "guideline_url": "https://naacc.go.kr/WEB/contents/N6010300000.do",
       "assets": [],
       "usage": {
-        "summary": "자동 수집 자료입니다. 이용 조건은 공식 페이지 원문에서 확인해 주세요.",
+        "summary": "로고 사용과 재배포 조건은 행정중심복합도시건설청 공식 안내에서 확인해 주세요.",
         "approval": "unknown",
         "redistribution": "unknown",
         "preview": "unknown",
@@ -27734,8 +27735,8 @@
         "label": null
       },
       "review": {
-        "status": "needs-review",
-        "checked_at": "2026-11-09",
+        "status": "source-reviewed",
+        "checked_at": "2026-12-24",
         "source_scope": "page"
       },
       "related_fonts": []
