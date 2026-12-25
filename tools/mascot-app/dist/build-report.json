@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-22T23:24:41.205Z",
+  "built_at": "2026-12-25T23:17:34.814Z",
   "catalog_version": "0.1.0",
-  "catalog_sha256": "3979c8ce6a88eb0bcf138e7939de924017e02f7e741b1b8ad5eb913db51a0f18",
+  "catalog_sha256": "cc206f85ebf592f8c9a6e8757a35d5995e617f6ceca2a3694960e2480c5fec52",
   "canonical_base_url": "https://letsum.app/mascots/",
   "html_pages": [
     {
@@ -521,6 +521,10 @@
       "route": "/brand/mc-q42092"
     },
     {
+      "file": "brands/mc-sanrio-daniel/index.html",
+      "route": "/brand/mc-sanrio-daniel"
+    },
+    {
       "file": "brands/mc-kate-woodpecker/index.html",
       "route": "/brand/mc-kate-woodpecker"
     },
@@ -787,6 +791,10 @@
     {
       "file": "brands/mw-0dbade02ba/index.html",
       "route": "/brand/mw-0dbade02ba"
+    },
+    {
+      "file": "brands/mc-sanrio-buttonnose/index.html",
+      "route": "/brand/mc-sanrio-buttonnose"
     },
     {
       "file": "brands/mc-q50316/index.html",
@@ -1075,6 +1083,10 @@
     {
       "file": "brands/mc-q42112/index.html",
       "route": "/brand/mc-q42112"
+    },
+    {
+      "file": "brands/mc-sanrio-sugarminuet/index.html",
+      "route": "/brand/mc-sanrio-sugarminuet"
     },
     {
       "file": "brands/mc-sanrio-sugarbunnies/index.html",
@@ -1529,6 +1541,10 @@
       "route": "/brand/mc-q50439"
     },
     {
+      "file": "brands/mc-sanrio-jewelpet/index.html",
+      "route": "/brand/mc-sanrio-jewelpet"
+    },
+    {
       "file": "brands/mw-79021e9e2b/index.html",
       "route": "/brand/mw-79021e9e2b"
     },
@@ -1567,6 +1583,10 @@
     {
       "file": "brands/mc-q3271898/index.html",
       "route": "/brand/mc-q3271898"
+    },
+    {
+      "file": "brands/mc-sanrio-charmmy/index.html",
+      "route": "/brand/mc-sanrio-charmmy"
     },
     {
       "file": "brands/mc-q42146/index.html",
@@ -1701,6 +1721,10 @@
       "route": "/brand/mc-sanrio-cogimyun"
     },
     {
+      "file": "brands/mc-sanrio-kuririn/index.html",
+      "route": "/brand/mc-sanrio-kuririn"
+    },
+    {
       "file": "brands/mc-q6431749/index.html",
       "route": "/brand/mc-q6431749"
     },
@@ -1811,6 +1835,10 @@
     {
       "file": "brands/mc-q50432/index.html",
       "route": "/brand/mc-q50432"
+    },
+    {
+      "file": "brands/mc-sanrio-patapatapeppy/index.html",
+      "route": "/brand/mc-sanrio-patapatapeppy"
     },
     {
       "file": "brands/mw-2717c70cca/index.html",
@@ -2357,7 +2385,7 @@
       "route": "/brand/mw-689b1c2153"
     }
   ],
-  "public_records": 586,
+  "public_records": 593,
   "warnings": [
     "record mc-q104099625: needs review; research metadata does not authorize publication",
     "record mc-q11232850: needs review; research metadata does not authorize publication",

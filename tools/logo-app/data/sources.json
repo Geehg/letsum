@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-26",
   "sources": [
     {
       "id": "gok-symbol",
@@ -12925,6 +12925,281 @@
       "checked_at": "2026-12-24",
       "observation": "현재 진흥원의 CI 안내에서는 녹색을 성장에, 청록색을 교육에, 노란색을 가능성에, 주황색을 돌봄에 연결해 설명합니다.",
       "note": "기관의 원문 또는 도안과 대조한 보충 자료입니다. 사용 조건은 기관에 확인해 주세요."
+    },
+    {
+      "id": "oss-cncf-etcd-src0",
+      "title": "etcd 공식 로고 자료실",
+      "url": "https://github.com/cncf/artwork/tree/main/projects/etcd",
+      "publisher": "Cloud Native Computing Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "하늘색 윤곽 안에 동그란 눈 두 개를 나란히 배치했습니다. 양옆으로 짧게 뻗은 선과 아래로 좁아지는 실루엣에 주목하세요. 가로형에서는 영문 네 글자를 모두 소문자로 표기합니다.",
+      "note": "아이콘과 가로형 원본의 색상 및 구성을 확인했습니다."
+    },
+    {
+      "id": "oss-cncf-etcd-src1",
+      "title": "리눅스 재단 상표 목록",
+      "url": "https://www.linuxfoundation.org/legal/trademarks",
+      "publisher": "The Linux Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "etcd 명칭을 리눅스 재단 상표 목록에서 확인했습니다.",
+      "note": "이름과 로고 사용 지침을 함께 확인하세요."
+    },
+    {
+      "id": "oss-cncf-etcd-src2",
+      "title": "리눅스 재단 상표 사용 지침",
+      "url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "publisher": "The Linux Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "etcd 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+      "note": "프로젝트 소개와 상품 홍보의 이용 조건이 다릅니다."
+    },
+    {
+      "id": "oss-cncf-istio-src0",
+      "title": "Istio 공식 로고 자료실",
+      "url": "https://github.com/cncf/artwork/tree/main/projects/istio",
+      "publisher": "Cloud Native Computing Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "높이가 다른 두 삼각형이 푸른 돛을 이룹니다. 가느다란 여백이 두 돛 사이를 지나고 아래에는 짧은 선체가 비스듬히 놓입니다. 이름 없이 심벌만 쓸 때도 돛과 선체 사이의 틈을 유지하세요.",
+      "note": "아이콘과 가로형 원본의 색상 및 구성을 확인했습니다."
+    },
+    {
+      "id": "oss-cncf-istio-src1",
+      "title": "리눅스 재단 상표 목록",
+      "url": "https://www.linuxfoundation.org/legal/trademarks",
+      "publisher": "The Linux Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "Istio 명칭을 리눅스 재단 상표 목록에서 확인했습니다.",
+      "note": "이름과 로고 사용 지침을 함께 확인하세요."
+    },
+    {
+      "id": "oss-cncf-istio-src2",
+      "title": "리눅스 재단 상표 사용 지침",
+      "url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "publisher": "The Linux Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "Istio 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+      "note": "프로젝트 소개와 상품 홍보의 이용 조건이 다릅니다."
+    },
+    {
+      "id": "oss-cncf-linkerd-src0",
+      "title": "Linkerd 공식 로고 자료실",
+      "url": "https://github.com/cncf/artwork/tree/main/projects/linkerd",
+      "publisher": "Cloud Native Computing Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "청록색에서 파란색으로 바뀌는 띠가 겹쳐진 도형입니다. 위쪽에서는 사선이 교차하고 양옆에서는 세로선이 나란히 내려옵니다. 작은 아이콘에서는 띠 사이의 흰 공간이 잘 보이는지 살펴보세요.",
+      "note": "아이콘과 가로형 원본의 색상 및 구성을 확인했습니다."
+    },
+    {
+      "id": "oss-cncf-linkerd-src1",
+      "title": "리눅스 재단 상표 목록",
+      "url": "https://www.linuxfoundation.org/legal/trademarks",
+      "publisher": "The Linux Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "Linkerd 명칭을 리눅스 재단 상표 목록에서 확인했습니다.",
+      "note": "이름과 로고 사용 지침을 함께 확인하세요."
+    },
+    {
+      "id": "oss-cncf-linkerd-src2",
+      "title": "리눅스 재단 상표 사용 지침",
+      "url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "publisher": "The Linux Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "Linkerd 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+      "note": "프로젝트 소개와 상품 홍보의 이용 조건이 다릅니다."
+    },
+    {
+      "id": "oss-cncf-rook-src0",
+      "title": "Rook 공식 로고 자료실",
+      "url": "https://github.com/cncf/artwork/tree/main/projects/rook",
+      "publisher": "Cloud Native Computing Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "윗부분이 성벽처럼 파인 탑을 청록색 선으로 그렸습니다. 몸체에는 작은 자물쇠 모양이 들어 있습니다. 탑 오른쪽에 영문 이름을 붙인 가로형에서는 연달아 놓인 두 개의 O가 눈에 띕니다.",
+      "note": "아이콘과 가로형 원본의 색상 및 구성을 확인했습니다."
+    },
+    {
+      "id": "oss-cncf-rook-src1",
+      "title": "리눅스 재단 상표 목록",
+      "url": "https://www.linuxfoundation.org/legal/trademarks",
+      "publisher": "The Linux Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "Rook 명칭을 리눅스 재단 상표 목록에서 확인했습니다.",
+      "note": "이름과 로고 사용 지침을 함께 확인하세요."
+    },
+    {
+      "id": "oss-cncf-rook-src2",
+      "title": "리눅스 재단 상표 사용 지침",
+      "url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "publisher": "The Linux Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "Rook 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+      "note": "프로젝트 소개와 상품 홍보의 이용 조건이 다릅니다."
+    },
+    {
+      "id": "oss-cncf-harbor-src0",
+      "title": "Harbor 공식 로고 자료실",
+      "url": "https://github.com/cncf/artwork/tree/main/projects/harbor",
+      "publisher": "Cloud Native Computing Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "원형 테두리 안에 초록색 등대가 서 있고 오른쪽으로 파란 빛이 뻗습니다. 등대의 세로선과 빛이 퍼지는 각도를 눈여겨보세요. 영문 이름을 대문자로 적은 가로형도 함께 제공됩니다.",
+      "note": "아이콘과 가로형 원본의 색상 및 구성을 확인했습니다."
+    },
+    {
+      "id": "oss-cncf-harbor-src1",
+      "title": "리눅스 재단 상표 목록",
+      "url": "https://www.linuxfoundation.org/legal/trademarks",
+      "publisher": "The Linux Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "Harbor 명칭을 리눅스 재단 상표 목록에서 확인했습니다.",
+      "note": "이름과 로고 사용 지침을 함께 확인하세요."
+    },
+    {
+      "id": "oss-cncf-harbor-src2",
+      "title": "리눅스 재단 상표 사용 지침",
+      "url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "publisher": "The Linux Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "Harbor 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+      "note": "프로젝트 소개와 상품 홍보의 이용 조건이 다릅니다."
+    },
+    {
+      "id": "oss-cncf-coredns-src0",
+      "title": "CoreDNS 공식 로고 자료실",
+      "url": "https://github.com/cncf/artwork/tree/main/projects/coredns",
+      "publisher": "Cloud Native Computing Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "보라색 도형이 왼쪽 아래에서 오른쪽 위로 겹쳐집니다. 중심을 비워 둥근 모서리의 사각형이 보이는 것이 특징입니다. 가로형에서는 심벌 옆에 첫 글자 C와 뒤의 DNS를 대문자로 쓴 이름을 붙였습니다.",
+      "note": "아이콘과 가로형 원본의 색상 및 구성을 확인했습니다."
+    },
+    {
+      "id": "oss-cncf-coredns-src1",
+      "title": "리눅스 재단 상표 목록",
+      "url": "https://www.linuxfoundation.org/legal/trademarks",
+      "publisher": "The Linux Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "CoreDNS 명칭을 리눅스 재단 상표 목록에서 확인했습니다.",
+      "note": "이름과 로고 사용 지침을 함께 확인하세요."
+    },
+    {
+      "id": "oss-cncf-coredns-src2",
+      "title": "리눅스 재단 상표 사용 지침",
+      "url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "publisher": "The Linux Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "CoreDNS 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+      "note": "프로젝트 소개와 상품 홍보의 이용 조건이 다릅니다."
+    },
+    {
+      "id": "oss-cncf-keda-src0",
+      "title": "KEDA 공식 로고 자료실",
+      "url": "https://github.com/cncf/artwork/tree/main/projects/keda",
+      "publisher": "Cloud Native Computing Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "파란색 이름의 마지막 글자 A를 번개 모양으로 그렸습니다. E는 가로획 세 개를 분리해 표현했습니다. 글자 전체를 보여 주는 가로형과 다각형 안에 무늬를 담은 아이콘을 공식 자료실에서 비교해 보세요.",
+      "note": "아이콘과 가로형 원본의 색상 및 구성을 확인했습니다."
+    },
+    {
+      "id": "oss-cncf-keda-src1",
+      "title": "리눅스 재단 상표 목록",
+      "url": "https://www.linuxfoundation.org/legal/trademarks",
+      "publisher": "The Linux Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "KEDA 명칭을 리눅스 재단 상표 목록에서 확인했습니다.",
+      "note": "이름과 로고 사용 지침을 함께 확인하세요."
+    },
+    {
+      "id": "oss-cncf-keda-src2",
+      "title": "리눅스 재단 상표 사용 지침",
+      "url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "publisher": "The Linux Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "KEDA 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+      "note": "프로젝트 소개와 상품 홍보의 이용 조건이 다릅니다."
+    },
+    {
+      "id": "oss-cncf-falco-src0",
+      "title": "Falco 공식 로고 자료실",
+      "url": "https://github.com/cncf/artwork/tree/main/projects/falco",
+      "publisher": "Cloud Native Computing Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "길이가 다른 청록색 사선이 서로 엇갈리며 날개를 펼친 새의 윤곽을 만듭니다. 가로형에서는 이 선들이 영문 이름의 첫 글자 F와 나란히 놓입니다. 작은 크기에서도 사선 사이에 여백을 남겨 주세요.",
+      "note": "아이콘과 가로형 원본의 색상 및 구성을 확인했습니다."
+    },
+    {
+      "id": "oss-cncf-falco-src1",
+      "title": "리눅스 재단 상표 목록",
+      "url": "https://www.linuxfoundation.org/legal/trademarks",
+      "publisher": "The Linux Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "Falco 명칭을 리눅스 재단 상표 목록에서 확인했습니다.",
+      "note": "이름과 로고 사용 지침을 함께 확인하세요."
+    },
+    {
+      "id": "oss-cncf-falco-src2",
+      "title": "리눅스 재단 상표 사용 지침",
+      "url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "publisher": "The Linux Foundation",
+      "language": "en",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "Falco 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+      "note": "프로젝트 소개와 상품 홍보의 이용 조건이 다릅니다."
+    },
+    {
+      "id": "kr-edu-shingu-ui-src0",
+      "title": "신구대학교 심볼마크와 상징의 의미",
+      "url": "https://www.shingu.ac.kr/cms/FR_CON/index.do?MENU_ID=190",
+      "publisher": "신구대학교",
+      "language": "ko",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "둥근 하늘과 네모난 땅을 한 도안에 담았습니다. 네 개의 반달에는 학교가 내세우는 성실·근면·정직과 이를 실천하는 노력이 담겨 있습니다. 반달이 둘러싼 흰 여백에서는 사람의 형상이 드러납니다.",
+      "note": "학교 공식 안내에서 심볼마크와 도안 해설을 확인했습니다."
     }
   ]
 }

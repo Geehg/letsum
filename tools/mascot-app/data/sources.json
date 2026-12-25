@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-26",
   "sources": [
     {
       "id": "mc-q20714-src",
@@ -7689,6 +7689,160 @@
       "scope": "page",
       "observation": "거제대학교의 불사조 캐릭터 피니는 불꽃처럼 솟은 머리와 푸른색 옷이 특징입니다. 용기와 책임감을 갖고 성장하는 학생을 표현했습니다. 대학 안내에서 기본 자세와 여러 감정 표현을 함께 볼 수 있습니다.",
       "note": "피니의 기본형과 응용 동작은 거제대학교 공식 소개에서 확인하세요. 이미지의 외부 게시나 상품 제작, 변형, 파일 재배포가 가능한지는 사용 전에 대학에 문의하세요."
+    },
+    {
+      "id": "mc-sanrio-kuririn-src0",
+      "title": "산리오 코로코로쿠리링 공식 소개",
+      "url": "https://www.sanrio.co.jp/characters/kuririn/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "1997년에 데뷔한 골든햄스터입니다. 꽃으로 만든 모자를 쓰고 좁은 틈을 찾아다닙니다. 겁은 조금 많지만 새 물건을 만나면 호기심에 이로 갉아 봅니다.",
+      "note": "이미지는 산리오 공식 소개에서 확인하세요."
+    },
+    {
+      "id": "mc-sanrio-kuririn-src1",
+      "title": "산리오 공식 사이트 이용 조건",
+      "url": "https://www.sanrio.co.jp/legal_notices/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+      "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
+    },
+    {
+      "id": "mc-sanrio-jewelpet-src0",
+      "title": "산리오 쥬얼펫 공식 소개",
+      "url": "https://www.sanrio.co.jp/characters/jewelpet/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "2008년에 처음 등장한 쥬얼랜드의 동물 친구들입니다. 마법 학교에서 함께 공부하고 눈에 박힌 보석의 종류에 따라 서로 다른 마법을 씁니다.",
+      "note": "이미지는 산리오 공식 소개에서 확인하세요."
+    },
+    {
+      "id": "mc-sanrio-jewelpet-src1",
+      "title": "산리오 공식 사이트 이용 조건",
+      "url": "https://www.sanrio.co.jp/legal_notices/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+      "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
+    },
+    {
+      "id": "mc-sanrio-patapatapeppy-src0",
+      "title": "산리오 파타파타페피 공식 소개",
+      "url": "https://www.sanrio.co.jp/characters/patapatapeppy/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "1992년에 데뷔한 부엉이 페피는 북쪽 숲에서 태어났습니다. 탐험을 좋아하고 낮게 나는 데 능숙합니다. 산쥐와 놀다가 길을 잃고 사람들의 마을까지 왔습니다.",
+      "note": "이미지는 산리오 공식 소개에서 확인하세요."
+    },
+    {
+      "id": "mc-sanrio-patapatapeppy-src1",
+      "title": "산리오 공식 사이트 이용 조건",
+      "url": "https://www.sanrio.co.jp/legal_notices/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+      "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
+    },
+    {
+      "id": "mc-sanrio-daniel-src0",
+      "title": "산리오 디어다니엘 공식 소개",
+      "url": "https://www.sanrio.co.jp/characters/daniel/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "1999년에 등장한 헬로키티의 소꿉친구입니다. 위로 삐죽 솟은 앞머리가 눈에 띕니다. 작은 일에도 쉽게 감동하고 춤과 피아노 연주에 재능이 있습니다.",
+      "note": "이미지는 산리오 공식 소개에서 확인하세요."
+    },
+    {
+      "id": "mc-sanrio-daniel-src1",
+      "title": "산리오 공식 사이트 이용 조건",
+      "url": "https://www.sanrio.co.jp/legal_notices/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+      "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
+    },
+    {
+      "id": "mc-sanrio-sugarminuet-src0",
+      "title": "산리오 슈가메누에트 공식 소개",
+      "url": "https://www.sanrio.co.jp/characters/sugarminuet/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "2008년에 데뷔한 쌍둥이 발레리나 토끼입니다. 숲속 깊은 호수에 살며 언니는 우아한 백조를, 동생은 가벼운 요정을 춤으로 표현하는 데 능합니다.",
+      "note": "이미지는 산리오 공식 소개에서 확인하세요."
+    },
+    {
+      "id": "mc-sanrio-sugarminuet-src1",
+      "title": "산리오 공식 사이트 이용 조건",
+      "url": "https://www.sanrio.co.jp/legal_notices/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+      "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
+    },
+    {
+      "id": "mc-sanrio-buttonnose-src0",
+      "title": "산리오 버튼노즈 공식 소개",
+      "url": "https://www.sanrio.co.jp/characters/buttonnose/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "1978년에 데뷔한 트리시는 작고 둥근 코 때문에 버튼노즈라는 별명으로 불립니다. 딸기잼을 잘 만들고 딸기와 쿠키를 즐겨 먹습니다.",
+      "note": "이미지는 산리오 공식 소개에서 확인하세요."
+    },
+    {
+      "id": "mc-sanrio-buttonnose-src1",
+      "title": "산리오 공식 사이트 이용 조건",
+      "url": "https://www.sanrio.co.jp/legal_notices/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+      "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
+    },
+    {
+      "id": "mc-sanrio-charmmy-src0",
+      "title": "산리오 챠미키티 공식 소개",
+      "url": "https://www.sanrio.co.jp/characters/charmmy/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "2004년에 처음 등장한 페르시아고양이입니다. 헬로키티가 아빠에게 생일 선물로 받은 반려묘로 커다란 리본을 달고 있습니다. 조용하고 조금 새침한 성격입니다.",
+      "note": "이미지는 산리오 공식 소개에서 확인하세요."
+    },
+    {
+      "id": "mc-sanrio-charmmy-src1",
+      "title": "산리오 공식 사이트 이용 조건",
+      "url": "https://www.sanrio.co.jp/legal_notices/",
+      "publisher": "산리오",
+      "language": "ja",
+      "checked_at": "2026-12-26",
+      "scope": "page",
+      "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
+      "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
     }
   ]
 }

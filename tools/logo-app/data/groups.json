@@ -1203,6 +1203,15 @@
   "oss-cncf-fluentd": "global/nonprofit",
   "oss-cncf-containerd": "global/nonprofit",
   "kr-edu-koje-ui": "education/private",
-  "kr-edu-gtec-ui": "education/private"
+  "kr-edu-gtec-ui": "education/private",
+  "oss-cncf-etcd": "global/nonprofit",
+  "oss-cncf-istio": "global/nonprofit",
+  "oss-cncf-linkerd": "global/nonprofit",
+  "oss-cncf-rook": "global/nonprofit",
+  "oss-cncf-harbor": "global/nonprofit",
+  "oss-cncf-coredns": "global/nonprofit",
+  "oss-cncf-keda": "global/nonprofit",
+  "oss-cncf-falco": "global/nonprofit",
+  "kr-edu-shingu-ui": "education/private"
  }
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "version": "0.1.0",
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-26",
   "scope_note": "공식 페이지 본문을 확인한 초기 안내 데이터입니다. source-reviewed는 출처 검토 상태이며 최신 로고·이용허락·실제 파일 다운로드 검증을 뜻하지 않습니다. 제3자 로고 이미지는 포함하지 않았고 모든 파일 메타데이터 및 직접 다운로드 URL은 미검증으로 null입니다.",
   "records": [
     {
@@ -47550,6 +47550,421 @@
       "review": {
         "status": "source-reviewed",
         "checked_at": "2026-12-23",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-cncf-etcd",
+      "kind": "product",
+      "organization_id": "cncf",
+      "organization_name": "Cloud Native Computing Foundation",
+      "name": "엣시디 로고",
+      "name_en": "etcd Logo",
+      "aliases": [
+        "엣시디 심벌",
+        "etcd 로고",
+        "엣씨디",
+        "이티씨디"
+      ],
+      "category": "nonprofit",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "하늘색 윤곽 안에 동그란 눈 두 개를 나란히 배치했습니다. 양옆으로 짧게 뻗은 선과 아래로 좁아지는 실루엣에 주목하세요. 가로형에서는 영문 네 글자를 모두 소문자로 표기합니다.",
+      "source_ids": [
+        "oss-cncf-etcd-src0",
+        "oss-cncf-etcd-src1",
+        "oss-cncf-etcd-src2"
+      ],
+      "source_url": "https://github.com/cncf/artwork/tree/main/projects/etcd",
+      "guideline_url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "assets": [],
+      "usage": {
+        "summary": "etcd 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.linuxfoundation.org/legal/trademark-usage"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-26",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-cncf-istio",
+      "kind": "product",
+      "organization_id": "cncf",
+      "organization_name": "Cloud Native Computing Foundation",
+      "name": "이스티오 로고",
+      "name_en": "Istio Logo",
+      "aliases": [
+        "이스티오 심벌",
+        "Istio 로고"
+      ],
+      "category": "nonprofit",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "높이가 다른 두 삼각형이 푸른 돛을 이룹니다. 가느다란 여백이 두 돛 사이를 지나고 아래에는 짧은 선체가 비스듬히 놓입니다. 이름 없이 심벌만 쓸 때도 돛과 선체 사이의 틈을 유지하세요.",
+      "source_ids": [
+        "oss-cncf-istio-src0",
+        "oss-cncf-istio-src1",
+        "oss-cncf-istio-src2"
+      ],
+      "source_url": "https://github.com/cncf/artwork/tree/main/projects/istio",
+      "guideline_url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "assets": [],
+      "usage": {
+        "summary": "Istio 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.linuxfoundation.org/legal/trademark-usage"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-26",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-cncf-linkerd",
+      "kind": "product",
+      "organization_id": "cncf",
+      "organization_name": "Cloud Native Computing Foundation",
+      "name": "링커디 로고",
+      "name_en": "Linkerd Logo",
+      "aliases": [
+        "링커디 심벌",
+        "Linkerd 로고",
+        "링커드"
+      ],
+      "category": "nonprofit",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "청록색에서 파란색으로 바뀌는 띠가 겹쳐진 도형입니다. 위쪽에서는 사선이 교차하고 양옆에서는 세로선이 나란히 내려옵니다. 작은 아이콘에서는 띠 사이의 흰 공간이 잘 보이는지 살펴보세요.",
+      "source_ids": [
+        "oss-cncf-linkerd-src0",
+        "oss-cncf-linkerd-src1",
+        "oss-cncf-linkerd-src2"
+      ],
+      "source_url": "https://github.com/cncf/artwork/tree/main/projects/linkerd",
+      "guideline_url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "assets": [],
+      "usage": {
+        "summary": "Linkerd 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.linuxfoundation.org/legal/trademark-usage"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-26",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-cncf-rook",
+      "kind": "product",
+      "organization_id": "cncf",
+      "organization_name": "Cloud Native Computing Foundation",
+      "name": "룩 로고",
+      "name_en": "Rook Logo",
+      "aliases": [
+        "룩 심벌",
+        "Rook 로고",
+        "루크 로고",
+        "룩 스토리지"
+      ],
+      "category": "nonprofit",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "윗부분이 성벽처럼 파인 탑을 청록색 선으로 그렸습니다. 몸체에는 작은 자물쇠 모양이 들어 있습니다. 탑 오른쪽에 영문 이름을 붙인 가로형에서는 연달아 놓인 두 개의 O가 눈에 띕니다.",
+      "source_ids": [
+        "oss-cncf-rook-src0",
+        "oss-cncf-rook-src1",
+        "oss-cncf-rook-src2"
+      ],
+      "source_url": "https://github.com/cncf/artwork/tree/main/projects/rook",
+      "guideline_url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "assets": [],
+      "usage": {
+        "summary": "Rook 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.linuxfoundation.org/legal/trademark-usage"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-26",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-cncf-harbor",
+      "kind": "product",
+      "organization_id": "cncf",
+      "organization_name": "Cloud Native Computing Foundation",
+      "name": "하버 로고",
+      "name_en": "Harbor Logo",
+      "aliases": [
+        "하버 심벌",
+        "Harbor 로고",
+        "하버 레지스트리"
+      ],
+      "category": "nonprofit",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "원형 테두리 안에 초록색 등대가 서 있고 오른쪽으로 파란 빛이 뻗습니다. 등대의 세로선과 빛이 퍼지는 각도를 눈여겨보세요. 영문 이름을 대문자로 적은 가로형도 함께 제공됩니다.",
+      "source_ids": [
+        "oss-cncf-harbor-src0",
+        "oss-cncf-harbor-src1",
+        "oss-cncf-harbor-src2"
+      ],
+      "source_url": "https://github.com/cncf/artwork/tree/main/projects/harbor",
+      "guideline_url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "assets": [],
+      "usage": {
+        "summary": "Harbor 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.linuxfoundation.org/legal/trademark-usage"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-26",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-cncf-coredns",
+      "kind": "product",
+      "organization_id": "cncf",
+      "organization_name": "Cloud Native Computing Foundation",
+      "name": "코어디엔에스 로고",
+      "name_en": "CoreDNS Logo",
+      "aliases": [
+        "코어디엔에스 심벌",
+        "CoreDNS 로고",
+        "코어 DNS"
+      ],
+      "category": "nonprofit",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "보라색 도형이 왼쪽 아래에서 오른쪽 위로 겹쳐집니다. 중심을 비워 둥근 모서리의 사각형이 보이는 것이 특징입니다. 가로형에서는 심벌 옆에 첫 글자 C와 뒤의 DNS를 대문자로 쓴 이름을 붙였습니다.",
+      "source_ids": [
+        "oss-cncf-coredns-src0",
+        "oss-cncf-coredns-src1",
+        "oss-cncf-coredns-src2"
+      ],
+      "source_url": "https://github.com/cncf/artwork/tree/main/projects/coredns",
+      "guideline_url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "assets": [],
+      "usage": {
+        "summary": "CoreDNS 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.linuxfoundation.org/legal/trademark-usage"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-26",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-cncf-keda",
+      "kind": "product",
+      "organization_id": "cncf",
+      "organization_name": "Cloud Native Computing Foundation",
+      "name": "케다 로고",
+      "name_en": "KEDA Logo",
+      "aliases": [
+        "케다 심벌",
+        "KEDA 로고",
+        "케이이디에이"
+      ],
+      "category": "nonprofit",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "파란색 이름의 마지막 글자 A를 번개 모양으로 그렸습니다. E는 가로획 세 개를 분리해 표현했습니다. 글자 전체를 보여 주는 가로형과 다각형 안에 무늬를 담은 아이콘을 공식 자료실에서 비교해 보세요.",
+      "source_ids": [
+        "oss-cncf-keda-src0",
+        "oss-cncf-keda-src1",
+        "oss-cncf-keda-src2"
+      ],
+      "source_url": "https://github.com/cncf/artwork/tree/main/projects/keda",
+      "guideline_url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "assets": [],
+      "usage": {
+        "summary": "KEDA 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.linuxfoundation.org/legal/trademark-usage"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-26",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-cncf-falco",
+      "kind": "product",
+      "organization_id": "cncf",
+      "organization_name": "Cloud Native Computing Foundation",
+      "name": "팔코 로고",
+      "name_en": "Falco Logo",
+      "aliases": [
+        "팔코 심벌",
+        "Falco 로고",
+        "팔코 보안"
+      ],
+      "category": "nonprofit",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "길이가 다른 청록색 사선이 서로 엇갈리며 날개를 펼친 새의 윤곽을 만듭니다. 가로형에서는 이 선들이 영문 이름의 첫 글자 F와 나란히 놓입니다. 작은 크기에서도 사선 사이에 여백을 남겨 주세요.",
+      "source_ids": [
+        "oss-cncf-falco-src0",
+        "oss-cncf-falco-src1",
+        "oss-cncf-falco-src2"
+      ],
+      "source_url": "https://github.com/cncf/artwork/tree/main/projects/falco",
+      "guideline_url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "assets": [],
+      "usage": {
+        "summary": "Falco 프로젝트를 소개하고 공식 페이지로 연결할 때는 원형을 그대로 쓰고 후원이나 제휴로 오인할 표현을 피하세요. 제품 광고나 행사 홍보, 책 표지에 사용하려면 재단의 사전 서면 허가가 필요합니다. 소프트웨어 라이선스만으로 로고 파일의 재배포가 허용되지는 않습니다.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.linuxfoundation.org/legal/trademark-usage"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-26",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "kr-edu-shingu-ui",
+      "kind": "organization",
+      "organization_id": "kr-edu-shingu",
+      "organization_name": "신구대학교",
+      "name": "신구대학교 심볼마크",
+      "name_en": "Shingu College Symbol",
+      "aliases": [
+        "신구대학교",
+        "신구대",
+        "신구대 UI",
+        "신구대 로고",
+        "Shingu College"
+      ],
+      "category": "education",
+      "sectors": [
+        "education"
+      ],
+      "country": "KR",
+      "region": null,
+      "summary": "둥근 하늘과 네모난 땅을 한 도안에 담았습니다. 네 개의 반달에는 학교가 내세우는 성실·근면·정직과 이를 실천하는 노력이 담겨 있습니다. 반달이 둘러싼 흰 여백에서는 사람의 형상이 드러납니다.",
+      "source_ids": [
+        "kr-edu-shingu-ui-src0"
+      ],
+      "source_url": "https://www.shingu.ac.kr/cms/FR_CON/index.do?MENU_ID=190",
+      "guideline_url": null,
+      "assets": [],
+      "usage": {
+        "summary": "신구대학교가 공개한 심볼마크 해설을 소개합니다. 도안을 바꾸거나 원본을 재배포할 수 있는 허가는 확인되지 않았습니다. 상품이나 홍보물에 넣기 전에 대학에 사용 범위를 문의하세요.",
+        "approval": "not-stated",
+        "redistribution": "unknown",
+        "preview": "unknown",
+        "policy_url": null
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2026-12-26",
         "source_scope": "page"
       },
       "related_fonts": []
