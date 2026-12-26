@@ -1,12 +1,14 @@
 """다운로드 점검 회귀 테스트. 네트워크 접속 없이 python3 -I tools/test_download_links.py 로 실행."""
 from io import BytesIO
 from pathlib import Path
+import json
 import runpy
 import tempfile
 import subprocess
 import unittest
 from unittest.mock import patch
 from urllib.error import HTTPError, URLError
+from urllib.parse import urlsplit
 
 watch = runpy.run_path(str(Path(__file__).with_name("watch_sources.py")))
 probe = watch["probe_link"]
@@ -14,6 +16,22 @@ URL = "https://example.org/font.zip"
 
 
 class DownloadTests(unittest.TestCase):
+    def test_verified_official_font_downloads(self):
+        data = Path(__file__).resolve().parents[1] / "html" / "data"
+        files = json.loads((data / "dl_files.json").read_text(encoding="utf-8"))
+        pages = json.loads((data / "links.json").read_text(encoding="utf-8"))
+        for fid, domain, weights in [
+            ("k-770-balsa", "770.kr", ["Regular"]),
+            ("k-thecircle", "www.thecircle.or.kr", ["B", "M", "L"]),
+        ]:
+            with self.subTest(font=fid):
+                entries = files[fid]
+                for item in [pages[fid], *entries]:
+                    url = urlsplit(item["url"])
+                    self.assertEqual((url.scheme, url.netloc), ("https", domain))
+                for ext in ("TTF", "OTF"):
+                    self.assertCountEqual([r["w"] for r in entries if r["fmt"] == ext], weights)
+
     def response(self, body, url=URL, code=200, direct=True):
         stream = BytesIO(body)
         stream.status = code

@@ -532,5 +532,67 @@
   "keep_re": [
    "/TrajectMono\\-v0\\.1\\.0\\.zip$"
   ]
+ },
+ "k-770-balsa": {
+  "keep_re": [
+   "^https://"
+  ],
+  "add": [
+   {
+    "url": "https://770.kr/data/skin/front/dmedi/770Balsa-Regular.ttf",
+    "fmt": "TTF",
+    "w": "Regular",
+    "file": "770Balsa-Regular.ttf"
+   },
+   {
+    "url": "https://770.kr/data/skin/front/dmedi/770Balsa-Regular.otf",
+    "fmt": "OTF",
+    "w": "Regular",
+    "file": "770Balsa-Regular.otf"
+   }
+  ]
+ },
+ "k-thecircle": {
+  "keep_re": [
+   "^https://"
+  ],
+  "add": [
+   {
+    "url": "https://www.thecircle.or.kr/assets/file/TheCircleB.ttf",
+    "fmt": "TTF",
+    "w": "B",
+    "file": "TheCircleB.ttf"
+   },
+   {
+    "url": "https://www.thecircle.or.kr/assets/file/TheCircleB.otf",
+    "fmt": "OTF",
+    "w": "B",
+    "file": "TheCircleB.otf"
+   },
+   {
+    "url": "https://www.thecircle.or.kr/assets/file/TheCircleM.ttf",
+    "fmt": "TTF",
+    "w": "M",
+    "file": "TheCircleM.ttf"
+   },
+   {
+    "url": "https://www.thecircle.or.kr/assets/file/TheCircleM.otf",
+    "fmt": "OTF",
+    "w": "M",
+    "file": "TheCircleM.otf"
+   },
+   {
+    "url": "https://www.thecircle.or.kr/assets/file/TheCircleL.ttf",
+    "fmt": "TTF",
+    "w": "L",
+    "file": "TheCircleL.ttf"
+   },
+   {
+    "url": "https://www.thecircle.or.kr/assets/file/TheCircleL.otf",
+    "fmt": "OTF",
+    "w": "L",
+    "file": "TheCircleL.otf"
+   }
+  ]
  }
 }

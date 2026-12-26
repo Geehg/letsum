@@ -125,7 +125,7 @@ const LICENSE_INFO = {
   "쿠키런 글꼴 이용조건": { full: "쿠키런 글꼴 라이선스(데브시스터즈, 2024.05)", short: "쿠키런 무료 이용(게임 업계 제외)", note: "개인·기업 무료, 온/오프라인·상품·광고 등 상업적 사용 가능 / ⚠ 게임 산업군은 상업·비상업 모든 사용 금지(마케팅물·게임 관련 굿즈 포함) / 수정·유료 판매 금지, 원본 그대로 사용 / 캐릭터 딩벳 10자(U+E000~E009)는 비상업 용도만", url: "https://www.cookierunfont.com/" },
   "영덕군 전용서체 이용조건": { full: "영덕군 전용 서체 안내", short: "영덕군 무료 이용", note: "개인·기업 누구나 무료, 자유롭게 상업적 이용 가능 / 글꼴 유료 판매·왜곡 변형 금지", url: "https://www.yd.go.kr/?page_id=120264" },
   "영암군 전용서체 이용조건": { full: "영암군 전용서체 저작권 안내", short: "영암군 무료 이용", note: "누구나 무료로 영상·인쇄·웹 등에 자유롭게 사용 / 유료 판매·왜곡·변형 금지", url: "https://www.yeongam.go.kr/home/www/new_plus/introduce/introduce_11/introduce_11_05" },
-  "동그라미재단 서체 이용조건": { full: "동그라미 서체 사용 안내(동그라미재단)", short: "동그라미 무료 이용", note: "개인·기업 누구나 무료, 자유롭게 수정·재배포 가능, 출처 표기 권장 / 글꼴 유료 판매 금지 · 재단 안내: 서체를 쓴 인쇄물·광고물은 재단 홍보에 활용될 수 있음(원치 않으면 요청 가능)", url: "http://www.thecircle.or.kr/kor/data-room/circle-font.html" },
+  "동그라미재단 서체 이용조건": { full: "동그라미 서체 사용 안내(동그라미재단)", short: "동그라미 무료 이용", note: "개인·기업 누구나 무료, 자유롭게 수정·재배포 가능, 출처 표기 권장 / 글꼴 유료 판매 금지 · 재단 안내: 서체를 쓴 인쇄물·광고물은 재단 홍보에 활용될 수 있음(원치 않으면 요청 가능)", url: "https://www.thecircle.or.kr/kor/data-room/circle-font.html" },
   "한그리아 헬스셋 이용조건": { full: "헬스셋 무료폰트 안내(한그리아)", short: "헬스셋 무료 이용", note: "회사·개인 누구나 용도에 제한 없이 사용, 상업적 이용 가능 / 재배포·수정 조항은 원문에 없음 — 파일 공유 전 배포처 확인 권장", url: "http://shop2.hangria.cafe24.com/surl/P/98/" },
   "레코체 이용조건": { full: "레코체 사용범위(레시피코리아)", short: "레코체 무료 이용", note: "개인·상업적 용도 사용 가능, 게임·유료 소프트웨어는 출처 표기 시 사용 가능 / 폰트 파일 판매·거래 금지, 폰트 원본 수정 금지, 상표 등록 금지", url: "https://www.recipekorea.com/bbs/board.php?bo_table=ld_0308&wr_id=2479" },
   "교보 손글씨 이용조건": { full: "교보 손글씨 라이선스(교보문고)", short: "교보 손글씨 무료 이용", note: "개인·기업 누구나 무료, 인쇄·CI/BI(원형 그대로)·웹사이트·웹서버용 폰트·영상·디바이스·eBook·임베딩 사용 가능 / 수정·변경(디지털 포맷 변경)·개작·개명·재배포·유료양도·재판매 금지, 공서양속에 반하는 사용 금지 · 교보 안내: 서체를 쓴 인쇄물·광고물은 캠페인 홍보에 활용될 수 있음", url: "https://store.kyobobook.co.kr/handwriting/font" },
@@ -371,7 +371,7 @@ const MOODS = ["단정한", "차분한", "따뜻한", "세련된", "고전적", 
 
 const LS_DETAIL = JSON.parse(document.getElementById("detailPreviewData").textContent);
 const FONTS = LS_DETAIL.fonts;
-const DETAIL_CATALOG = {"ko":"/data/detail-catalog-ko.json?v=91f802220e","en":"/data/detail-catalog-en.json?v=a663f47b89","db":"/data/detail-catalog-db.json?v=3e4466a543"}[window.LS_LANG];
+const DETAIL_CATALOG = {"ko":"/data/detail-catalog-ko.json?v=fa9b7a1418","en":"/data/detail-catalog-en.json?v=a663f47b89","db":"/data/detail-catalog-db.json?v=3e4466a543"}[window.LS_LANG];
 const SAMPLE_LINES = [
   { cat: "시", t: "죽는 날까지 하늘을 우러러 한 점 부끄럼이 없기를", src: "윤동주 「서시」" },
   { cat: "시", t: "나 보기가 역겨워 가실 때에는 말없이 고이 보내 드리우리다", src: "김소월 「진달래꽃」" },
