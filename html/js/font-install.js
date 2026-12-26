@@ -2,7 +2,12 @@
 const sheet = document.createElement('link');
 sheet.rel = 'stylesheet';
 sheet.href = '/css/font-install.css?v=1';
-document.head.append(sheet);
+// Wait for the stylesheet before showing the dialog, even on the first uncached visit.
+await new Promise((resolve, reject) => {
+  sheet.onload = resolve;
+  sheet.onerror = reject;
+  document.head.append(sheet);
+});
 
 const t = (ko, en) => document.documentElement.lang === 'en' ? en : ko;
 function platform() {

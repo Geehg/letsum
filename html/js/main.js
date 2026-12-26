@@ -2025,7 +2025,7 @@ import "@fontsource/${f.id}/400.css";</pre>
     document.addEventListener('ls:ui-language', labelHelp);
     help.onclick = async () => {
       try {
-        const installer = await import('/js/font-install.js?v=1');
+        const installer = await import('/js/font-install.js?v=2');
         await namesLoad;
         installer.openInstall({name:f.name, formats:f.formats, sourceOnly:f.sourceOnly, names:NAMES[f.id],
           selected:document.getElementById('tW')?.value});

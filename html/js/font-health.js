@@ -114,7 +114,7 @@
     help.setAttribute('aria-haspopup','dialog');
     help.onclick=async()=>{
       try {
-        const mod=await import('/js/font-install.js?v=1');
+        const mod=await import('/js/font-install.js?v=2');
         mod.openInstall({name:m.fam,names:{w:{[m.weight||400]:m}},formats:[r.format],fromScanner:true});
       } catch { location.href='/guide.html#install'; }
     };
