@@ -165,3 +165,18 @@
   .font-detail-page .usage-matrix tbody td:first-of-type{grid-column:1/-1;grid-row:2;color:var(--ink2)}
   .font-detail-page .usage-matrix tbody td:last-child{grid-column:2;grid-row:1;max-width:48vw}
 }
+
+.font-install-open{min-height:40px;padding:0 10px;font-size:13px;font-weight:600;white-space:nowrap;color:var(--ink2);text-decoration:underline;text-underline-offset:4px}
+.font-install-open:hover{color:var(--ink)}
+.font-install-open b{display:none}
+@media(max-width:600px){
+  .font-install-open{padding:0 4px;font-size:12px}
+  .font-install-open span{display:none}
+  .font-install-open b{display:inline}
+}
+@media(max-width:480px){
+  .font-detail-page .font-modal-toolbar{flex-wrap:wrap;gap:2px 8px}
+  .font-detail-page .font-modal-name{flex:1 0 100%;font-size:13px}
+  .font-detail-page .font-modal-actions{width:100%;flex-wrap:wrap}
+  .font-detail-page #fontDownload{margin-left:auto}
+}

@@ -19,3 +19,11 @@
 #ml-grid[data-view] .ml-card[hidden]{display:none}.ml-feed .ig-sample .sm-t{font-size:clamp(18px,calc(12cqw * var(--ml-scale,1)),80px)}
 
 .ml-feed-dialog.font-detail .ml-dialog-close{float:none;padding:0}
+
+.ml-feed-dialog .ml-install{font-size:12px;font-weight:600;min-height:40px;white-space:nowrap;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:520px){
+  .ml-feed-dialog .font-modal-toolbar{flex-wrap:wrap}
+  .ml-feed-dialog .font-modal-name{flex-basis:100%}
+  .ml-feed-dialog .font-modal-actions{width:100%;flex-wrap:wrap}
+  .ml-feed-dialog .font-modal-actions .btn{margin-left:auto}
+}

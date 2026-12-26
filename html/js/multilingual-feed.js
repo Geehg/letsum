@@ -11,7 +11,11 @@ function openDialog(title,html,font){
  dialogOpener=document.activeElement;oldOverflow=document.body.style.overflow;document.body.style.overflow='hidden';
  dialog.className='ml-feed-dialog'+(font?' font-detail':'');
  const close='<button class="ml-dialog-close" type="button" aria-label="닫기">×</button>';
- dialog.innerHTML=font?`<div class="font-modal-toolbar"><span class="font-modal-name" translate="no">${esc(title)}</span><div class="font-modal-actions"><a class="btn" href="${esc(font.official)}" target="_blank" rel="noopener">배포처에서 받기 ↗</a>${close}</div></div><div class="font-modal-body"><h2 id="ml-dialog-title" translate="no">${esc(title)}</h2>${html}</div>`:`${close}<h2 id="ml-dialog-title">${esc(title)}</h2>${html}`;
+ dialog.innerHTML=font?`<div class="font-modal-toolbar"><span class="font-modal-name" translate="no">${esc(title)}</span><div class="font-modal-actions"><button class="ml-install" type="button" aria-haspopup="dialog" translate="no">${document.documentElement.lang==='en'?'Help':'설치 도움'}</button><a class="btn" href="${esc(font.official)}" target="_blank" rel="noopener">배포처에서 받기 ↗</a>${close}</div></div><div class="font-modal-body"><h2 id="ml-dialog-title" translate="no">${esc(title)}</h2>${html}</div>`:`${close}<h2 id="ml-dialog-title">${esc(title)}</h2>${html}`;
+ if(font) dialog.querySelector('.ml-install').onclick=async()=>{
+   try { (await import('/js/font-install.js?v=1')).openInstall({name:font.name,names:{fam:font.name}}); }
+   catch { location.href='/guide.html#install'; }
+ };
  dialog.querySelector('.ml-dialog-close').onclick=()=>dialog.close();dialog.showModal();dialog.scrollTop=0;
 }
 const compare=document.createElement('button');compare.className='ml-compare-open';compare.type='button';document.querySelector('.ml-viewbar').append(compare);

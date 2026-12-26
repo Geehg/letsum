@@ -244,6 +244,14 @@
   }
   async function analyze(files, format) {
     if (busy || !files.length) return;
+    if (!format && window.FontHealth) {
+      const fonts = files.filter(FontHealth.accepts);
+      if (fonts.length) {
+        files = files.filter(file => !FontHealth.accepts(file));
+        FontHealth.scan(fonts, !files.length);
+        if (!files.length) return;
+      }
+    }
     if (files.length>12) {status.textContent='한 번에 12개까지 선택해 주세요.';return;}
     if (format && files.every(file => extensionOf(file) !== format)) {
       status.textContent = wrongFormat;
@@ -333,6 +341,7 @@
     });
   }
   input.accept = [...formats].map(format => '.' + format).join(',');
+  if (window.FontHealth) input.accept += ',' + byId('fh-files').accept;
   bindFileZone(drop, input);
   for (const card of formatCards) bindFileZone(card, card.querySelector('input'), card.dataset.format);
   byId('clear-files').onclick=()=>{if(busy)return; selected.clear();findings=[];filesList.replaceChildren();input.value='';status.textContent='';downloadStatus.textContent='';render();};

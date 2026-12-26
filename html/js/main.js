@@ -1124,7 +1124,7 @@
     const n = NAMES[f.id] || {}; const w4 = (n.w || {})[400] || Object.values(n.w || {})[0] || {};
     const gfPage = !EN ? false : /fonts\.google\.com/.test((f.dl || {}).page || "");
     const steps = {
-      win: ["받은 zip 파일을 <b>오른쪽 클릭 → 압축 풀기</b>", "글꼴 파일(.ttf·.otf)을 <b>오른쪽 클릭 → 모든 사용자용으로 설치</b>", "쓰던 프로그램(파워포인트·포토샵 등)을 <b>껐다 켜면</b> 목록에 보입니다"],
+      win: ["받은 zip 파일을 <b>오른쪽 클릭 → 압축 풀기</b>", "글꼴 파일(.ttf·.otf)을 <b>오른쪽 클릭 → 설치</b>", "쓰던 프로그램(파워포인트·포토샵 등)을 <b>껐다 켜면</b> 목록에 보입니다"],
       mac: ["받은 zip 파일을 <b>더블클릭</b>하면 폴더가 풀립니다", "글꼴 파일(.ttf·.otf)을 <b>더블클릭 → 서체 설치</b>", "쓰던 프로그램을 <b>껐다 켜면</b> 목록에 보입니다"],
       ios: ["아이폰·아이패드는 글꼴 설치를 지원하는 앱에서만 쓸 수 있어요", "PC나 Mac에서 설치해 작업하는 것을 권합니다"],
       android: ["안드로이드는 앱마다 글꼴 추가 방법이 다릅니다", "PC나 Mac에서 설치해 작업하는 것을 권합니다"],
@@ -1909,7 +1909,9 @@
     detailHost.innerHTML = `
       <div class="font-modal-toolbar">
         <span class="font-modal-name" translate="no">${esc(f.name)}</span>
-        <div class="font-modal-actions"><div id="fontDownload" data-fid="${f.id}">${detailDownload(f, dl)}</div><a class="detail-back" href="${detailBackURL()}" aria-label="폰트 목록으로 돌아가기">목록으로</a></div>
+        <div class="font-modal-actions">
+          <button class="font-install-open" type="button" aria-haspopup="dialog" translate="no"><span>설치가 안 되나요?</span><b>설치 도움</b></button>
+          <div id="fontDownload" data-fid="${f.id}">${detailDownload(f, dl)}</div><a class="detail-back" href="${detailBackURL()}" aria-label="폰트 목록으로 돌아가기">목록으로</a></div>
       </div>
       ${art ? `<div class="detail-station" style="--station-family:${f.family};--station-weight:${titleWeight}">
         ${art}
@@ -1978,7 +1980,7 @@
         <p class="note" style="margin-top:8px">${dl.ok ? `파일은 LETSUM이 아니라 <b>원 배포처(${esc(dl.srcName)})</b>에서 내려받습니다. ${esc(f.downloadNote || "라이선스 원문은 배포처에서 함께 확인하세요.")}` : ""} 받은 뒤가 막히면 아래 설치 안내를 펼쳐 보세요.</p>
         <details class="howto"><summary>설치 · PPT/한글 적용 안내 (Windows · Mac · 아이폰 · 갤럭시)</summary>
           <div class="howto-body">
-            <p><b>Windows</b> — ZIP 압축을 풀고 .ttf/.otf 파일을 우클릭 → <b>모든 사용자용으로 설치</b>. 여러 굵기 파일은 전부 설치합니다.</p>
+            <p><b>Windows</b> — ZIP 압축을 풀고 .ttf/.otf 파일을 우클릭 → <b>설치</b>. 같은 굵기는 한 형식만 설치하세요.</p>
             <p><b>Mac</b> — 파일을 더블클릭 → 서체 관리자에서 <b>설치</b>. 또는 서체 관리자에 드래그.</p>
             <p><b>PPT·한글·포토샵에 안 보일 때</b> — ① 프로그램을 <b>완전히 종료 후 다시 실행</b> ② 목록에는 파일명이 아니라 <b>글꼴 이름</b>(이 폰트는 "${esc(f.en)}" 또는 "${esc(f.name)}")으로 뜹니다 ③ .woff/.woff2는 웹 전용이라 설치되지 않습니다 ④ 다른 PC에서 열면 글꼴이 바뀌니 PPT는 <b>파일 &gt; 옵션 &gt; 저장 &gt; 파일의 글꼴 포함</b>으로 저장하거나 PDF로 보내세요.</p>
             <p><b>아이폰</b> — iOS는 폰트 설치 앱(예: iFont, Fontcase)으로 프로필을 설치해야 하며, 시스템 글꼴은 바뀌지 않고 Pages·Keynote 등 앱 안에서만 쓸 수 있습니다. <b>갤럭시</b> — 설정 &gt; 디스플레이 &gt; 글꼴에서는 Galaxy Store 글꼴만 적용됩니다. 문서 앱 안에서 쓰려면 앱별 글꼴 추가 기능을 이용하세요.</p>
@@ -2013,6 +2015,22 @@ import "@fontsource/${f.id}/400.css";</pre>
         <p class="note rv-side-note" id="rvSideNote">리뷰는 오른쪽 창에서 보고 남길 수 있어요.</p>
         <div class="rv-inline" id="rvInline"></div></div>
       <p class="disclaimer">※ 위 사용 범위는 참고용으로, 정확한 사용 범위는 이용 전 폰트 저작권자에게 확인하시기 바랍니다. 사용 범위는 저작권자의 규정에 따라 달라질 수 있습니다.</p></div>`;
+    const help = detailHost.querySelector('.font-install-open');
+    const labelHelp = () => {
+      const english = document.documentElement.lang === "en";
+      help.firstElementChild.textContent = english ? "Installation help" : "설치가 안 되나요?";
+      help.lastElementChild.textContent = english ? "Help" : "설치 도움";
+    };
+    labelHelp();
+    document.addEventListener('ls:ui-language', labelHelp);
+    help.onclick = async () => {
+      try {
+        const installer = await import('/js/font-install.js?v=1');
+        await namesLoad;
+        installer.openInstall({name:f.name, formats:f.formats, sourceOnly:f.sourceOnly, names:NAMES[f.id],
+          selected:document.getElementById('tW')?.value});
+      } catch { location.href = '/guide.html#install'; }
+    };
     // Returning to the catalog uses its history entry, retaining filters and scroll.
     detailHost.querySelector('.detail-back').addEventListener('click', e => {
       try { const ref = new URL(document.referrer);

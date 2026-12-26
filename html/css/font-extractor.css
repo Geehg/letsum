@@ -294,3 +294,61 @@
   .im-scan[data-state="running"] .im-scan-light { animation: none; }
   #im-scan .im-optics i { display: none; animation: none; }
 }
+
+/* A compact file drop zone stays visible when the image finder is open. */
+.fh { scroll-margin-top:132px; margin-bottom:18px; border:1px solid var(--rule2); border-radius:8px; background:var(--scanner-card); color:var(--ink); word-break:keep-all; overflow-wrap:anywhere }
+.fh:target { border-color:var(--ink) }
+.fh[data-drag=on] { outline:3px solid var(--ok);outline-offset:2px }
+.fh [hidden] { display:none!important }
+.fh-drop,.fh-info,.fh-row,.fh-bar,#fh-local,.fh-identity { display:flex;align-items:center;gap:12px }
+.fh-drop { padding:20px;gap:16px }
+.fh-drop svg { flex:none;width:44px;height:44px;padding:8px;border-radius:10px;background:var(--lime);color:var(--lime-ink) }
+.fh-lead { flex:1 }
+.fh-lead h2 { font-size:19px; line-height:1.35;letter-spacing:-.035em }
+.fh-lead p,.fh-result p,#fh-note { font-size:14px;line-height:1.6;color:var(--ink2);margin-top:4px }
+.fh-pick { position:relative;overflow:hidden;cursor:pointer;padding:12px 20px;min-height:44px;background:var(--ink);color:var(--paper);border-radius:6px;font-size:14px;font-weight:700;text-align:center }
+.fh-pick:hover { background:var(--ink2) }
+.fh-pick input { position:absolute;inset:0;height:100%;width:100%;opacity:0;cursor:pointer }
+.fh button:focus-visible,.fh-pick:focus-within { outline:2px solid var(--ok);outline-offset:3px }
+.fh-info { padding:10px 20px; border-top:1px solid var(--rule);font-size:12px;line-height:1.5;color:var(--ink2);background:var(--paper2);border-radius:0 0 8px 8px }
+.fh-info,.fh-bar,.fh-row { justify-content:space-between }
+.fh-info,.fh-row,.fh-identity,#fh-local { flex-wrap:wrap;row-gap:4px }
+.fh-info span:last-child { display:flex;align-items:center;gap:6px }
+.fh-info span:last-child::before { content:'';display:inline-block;height:6px;width:6px;border-radius:50%;background:var(--ok) }
+#fh-output { padding:18px 20px 4px }
+.fh-bar h3 { font:700 16px/1.5 var(--sans) }
+.fh button { flex:none; padding:7px 12px; font-size:13px;font-weight:650;border:1px solid var(--rule2);border-radius:5px;background:var(--scanner-card) }
+.fh button:enabled:hover { background:var(--paper2) }
+.fh button:disabled { opacity:.55;cursor:wait }
+#fh-note { margin:4px 0 14px;font-size:13px }
+#fh-local { margin:10px 0 16px;font-size:13px;color:var(--ink2) }
+#fh-local button { color:var(--ink) }
+.fh-result { padding:18px 0;border-top:1px solid var(--rule) }
+.fh-result h4 { font-size:15px;font-weight:650;unicode-bidi:plaintext;word-break:break-all }
+.fh-verdict { font-size:13px;font-weight:700;color:var(--ok);display:inline-flex;gap:6px;align-items:center }
+.fh-verdict::before { content:'✓' }
+.fh-result[data-state=warn] .fh-verdict,.fh-result .fh-warning { color:var(--cond) }
+.fh-result[data-state=error] .fh-verdict { color:var(--no) }
+.fh-result:not([data-state=ok]) .fh-verdict::before { content:'!' }
+.fh-identity { font-size:13px;color:var(--ink2);margin-top:10px }
+.fh-identity strong { font-size:19px;line-height:1.4;color:var(--ink);letter-spacing:-.025em }
+.fh-result dl { display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr)); gap:12px;background:var(--paper);padding:14px 16px;margin:12px 0;border-radius:6px }
+.fh-result dl:has(> :nth-child(5)) { grid-template-columns:minmax(0,1.5fr) repeat(4,minmax(0,1fr)) }
+.fh-result dt,.fh-result .fh-row>span:not(.fh-verdict) { font-size:12px;color:var(--ink2) }
+.fh-result dd { font-size:14px;font-weight:600;line-height:1.5;margin-top:4px }
+.fh-result dl div:first-child dd { font:600 13px/1.6 var(--mono);word-break:break-all;user-select:all }
+.fh-result .fh-row:last-child { margin-top:10px }
+.fh-result .fh-row>span:not(.fh-verdict) { flex:1 }
+@media(max-width:760px) {
+  .fh { scroll-margin-top:160px }
+  .fh-result dl,.fh-result dl:has(> :nth-child(5)) { grid-template-columns:repeat(2,minmax(0,1fr));gap:14px }
+  .fh-result dl>div:first-child { grid-column:1 / -1 }
+  .fh-drop { padding:16px;gap:12px;flex-wrap:wrap }
+  .fh-lead { min-width:calc(100% - 60px) }
+  .fh-pick { width:100% }
+  .fh-info { padding:10px 16px }
+  #fh-output { padding:16px 16px 0 }
+  .fh-bar h3 { font-size:14px }
+  .fh-result .fh-row:first-child { align-items:start }
+  .fh-result h4 { font-size:14px }
+}

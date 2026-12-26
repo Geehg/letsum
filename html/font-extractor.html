@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>폰트 스캐너 | 이미지로 한글 폰트 찾기·파일 글꼴 확인 | 렛섬</title>
 <link rel="canonical" href="https://letsum.app/font-extractor.html">
-<meta name="description" content="이미지에서 닮은 한글 폰트를 찾아보세요(베타). PSD·PDF·PPT·HWPX 등에 쓰인 글꼴과 이용조건도 브라우저에서 확인할 수 있습니다.">
+<meta name="description" content="이미지로 한글 폰트를 찾고 PSD·PDF·PPT에 쓰인 글꼴을 확인하세요. 폰트 건강검진으로 TTF·OTF 파일의 오류와 중복 가능성을 기기에서 검사합니다.">
 <meta property="og:url" content="https://letsum.app/font-extractor.html">
 <meta property="og:image" content="https://letsum.app/img/og-main.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="렛섬 — 상업용 무료 한글 폰트"><meta property="og:site_name" content="LETSUM(렛섬)"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">
-<meta property="og:type" content="website"><meta property="og:title" content="폰트 스캐너 | 이미지로 한글 폰트 찾기·파일 글꼴 확인 | 렛섬"><meta property="og:description" content="이미지에서 닮은 한글 폰트를 찾아보세요(베타). PSD·PDF·PPT·HWPX 등에 쓰인 글꼴과 이용조건도 브라우저에서 확인할 수 있습니다.">
+<meta property="og:type" content="website"><meta property="og:title" content="폰트 스캐너 | 이미지로 한글 폰트 찾기·파일 글꼴 확인 | 렛섬"><meta property="og:description" content="이미지로 한글 폰트를 찾고 PSD·PDF·PPT에 쓰인 글꼴을 확인하세요. 폰트 건강검진으로 TTF·OTF 파일의 오류와 중복 가능성을 기기에서 검사합니다.">
 <script>try{var t=localStorage.getItem("ls_theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=20261028"><link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261028"><link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=20261028">
 <link rel="stylesheet" href="css/style.css?v=ce289e0220">
-<link rel="stylesheet" href="css/font-extractor.css?v=15">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"렛섬 폰트 스캐너","url":"https://letsum.app/font-extractor.html","inLanguage":"ko","applicationCategory":"DesignApplication","operatingSystem":"Web","description":"이미지에서 닮은 한글 폰트를 찾아보세요(베타). PSD·PDF·PPT·HWPX 등에 쓰인 글꼴과 이용조건도 브라우저에서 확인할 수 있습니다.","featureList":["이미지로 한글 폰트 찾기 (베타)","파일에 쓰인 글꼴 확인","폰트 사용 조건 확인"]}</script>
+<link rel="stylesheet" href="css/font-extractor.css?v=16">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"렛섬 폰트 스캐너","url":"https://letsum.app/font-extractor.html","inLanguage":"ko","applicationCategory":"DesignApplication","operatingSystem":"Web","description":"이미지로 한글 폰트를 찾고 PSD·PDF·PPT에 쓰인 글꼴을 확인하세요. 폰트 건강검진으로 TTF·OTF 파일의 오류와 중복 가능성을 기기에서 검사합니다.","featureList":["이미지로 한글 폰트 찾기 (베타)","파일에 쓰인 글꼴 확인","폰트 사용 조건 확인","폰트 건강검진"]}</script>
 <!--HEADER_BRAND--><link rel="stylesheet" href="/css/header-brand.css?v=cd0152c521"><!--/HEADER_BRAND-->
 <!--UI_LANGUAGE--><link rel="stylesheet" href="/css/ui-language.css?v=f6aa8bf234"><script src="/js/ui-language.js?v=f6aa8bf234"></script><!--/UI_LANGUAGE-->
 <!--FAMILY_SITES--><link rel="stylesheet" href="/css/family-sites.css?v=828b693505"><!--/FAMILY_SITES--><!--CONTACT_STYLE--><link rel="stylesheet" href="/css/contact.css?v=b8558de9e4"><!--/CONTACT_STYLE--><!--ADSENSE--><meta name="google-adsense-account" content="ca-pub-7515626837780401"><!--/ADSENSE--></head>
@@ -32,6 +32,31 @@
 <main class="wrap extractor" data-catalog-version="d4d0b0234f9228fb">
   <h1>폰트 스캐너</h1>
   <p class="ex-intro">파일에 쓰인 글꼴과 이용조건을 확인하세요. 파일은 기기 안에서 분석합니다.</p>
+  <section id="font-health" class="fh" aria-labelledby="fh-title" translate="no">
+    <div class="fh-drop">
+      <svg aria-hidden="true" viewBox="0 0 32 32" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12V5h22v7M5 20v7h22v-7M2 16h8l3-6 5 12 3-6h9"/></svg>
+      <div class="fh-lead">
+        <h2 id="fh-title">폰트 건강검진</h2>
+        <p id="fh-prompt">TTF · OTF · ZIP 파일을 놓으면 설치 오류와 중복 가능성을 확인해요.</p>
+      </div>
+      <label class="fh-pick"><span id="fh-label">폰트 파일 선택</span>
+        <input type="file" id="fh-files" accept=".ttf,.otf,.zip,.ttc,.otc,.woff,.woff2" multiple aria-describedby="fh-prompt fh-limits">
+      </label>
+    </div>
+    <div class="fh-info">
+      <span id="fh-limits">폰트당 64 MB · 압축 해제 후 최대 24개, 총 200 MB</span>
+      <span id="fh-private">이 기기에서만 검사 · 게시판 기록 없음</span>
+    </div>
+    <div id="fh-output" hidden>
+      <div class="fh-bar"><h3 id="fh-status" role="status" aria-live="polite"></h3><button type="button" id="fh-clear">결과 지우기</button></div>
+      <p id="fh-note"></p>
+      <div id="fh-local" hidden>
+        <button type="button" id="fh-compare" aria-describedby="fh-permission">설치된 폰트와 비교</button>
+        <span id="fh-permission"></span>
+      </div>
+      <div id="fh-results"></div>
+    </div>
+  </section>
   <details id="image-finder" class="image-finder" open>
     <summary><span>이미지로 한글 폰트 찾기</span> <small class="im-beta">베타 서비스</small> <small><span data-ko="한글 목록" data-en="Korean catalogue">한글 목록</span> <span id="im-family-count">1,430종</span></small> <small class="im-drop-hint">여기에 이미지 놓기</small></summary>
     <p class="im-coverage"><span data-ko="자동 대조" data-en="Automatic comparison">자동 대조</span> <strong id="im-auto-count">1,347종</strong> · <span data-ko="기기 원본 대조" data-en="Local originals">기기 원본 대조</span> <strong id="im-local-count">83종</strong> · <a href="#im-original-panel" id="im-paid-link" data-ko="유료 서체 3종 추가 연결" data-en="Connect 3 commercial families">유료 서체 3종 추가 연결</a></p>
@@ -175,7 +200,7 @@
       <p>지원하는 형식의 파일을 여기에 놓으세요.</p>
     </div>
     <label class="ex-pick"><span>파일 선택</span><input type="file" id="documents" accept=".psd,.ppt,.pptx,.pdf,.hwpx,.docx,.xlsx,.idml" multiple></label>
-    <small>모든 형식 파일당 최대 2 GB · 한 번에 최대 12개</small>
+    <small>문서당 최대 2 GB · 문서 최대 12개 · 폰트 파일은 위 건강검진 기준 적용</small>
   </div>
   <p id="status" role="status"></p><ul id="file-list" class="ex-files"></ul>
   <section id="results" hidden>
@@ -212,7 +237,8 @@
 <script defer src="/js/image-font-local.js?v=2"></script>
 <script defer src="/js/image-font-progress.js?v=2"></script>
 <script defer src="/js/image-font-match.js?v=18"></script>
-<script src="/js/font-extractor.js?v=9"></script>
+<script src="/js/font-health.js?v=1"></script>
+<script src="/js/font-extractor.js?v=10"></script>
 <script src="js/common.js?v=219a96aa79" data-base=""></script>
 <script src="js/pv.js?v=1" defer></script>
 </body>
