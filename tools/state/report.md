@@ -1,36 +1,186 @@
-# 배포처 수집 보고 — 2026-12-21
+# 배포처 수집 보고 — 2026-12-28
 
-카탈로그 587종 · 루트 수집 google 38, fontsource 55, github 6, kogl 634, pages 3, news 23 · 사이트 반영 260종 · 검수 대기 247종 · 다운로드 링크 1397/1410 정상 · 브라우저 확인 필요 1
+카탈로그 704종 · 루트 수집 google 38, fontsource 173, github 6, kogl 634, pages 3, news 52 · 사이트 반영 260종 · 검수 대기 364종 · 다운로드 링크 1389/1412 정상 · 브라우저 확인 필요 1
 
-- 🆕 새 폰트 발견: **Bit Bit**
-- 🆕 새 폰트 발견: **Pear Sans**
+- 🆕 새 폰트 발견: **Bangulmo**
+- 🆕 새 폰트 발견: **Baramtteok**
+- 🆕 새 폰트 발견: **Batang**
+- 🆕 새 폰트 발견: **BatangChe**
+- 🆕 새 폰트 발견: **Daenggi**
+- 🆕 새 폰트 발견: **Dancing Peoples**
+- 🆕 새 폰트 발견: **Dancing Peoples Mono**
+- 🆕 새 폰트 발견: **Daritdol**
+- 🆕 새 폰트 발견: **Dotum**
+- 🆕 새 폰트 발견: **DotumChe**
+- 🆕 새 폰트 발견: **FryTyranno**
+- 🆕 새 폰트 발견: **Fusion Pixel 10px Monospaced JP**
+- 🆕 새 폰트 발견: **Fusion Pixel 10px Monospaced KR**
+- 🆕 새 폰트 발견: **Fusion Pixel 10px Monospaced SC**
+- 🆕 새 폰트 발견: **Fusion Pixel 10px Monospaced TC**
+- 🆕 새 폰트 발견: **Fusion Pixel 10px Proportional JP**
+- 🆕 새 폰트 발견: **Fusion Pixel 10px Proportional KR**
+- 🆕 새 폰트 발견: **Fusion Pixel 10px Proportional SC**
+- 🆕 새 폰트 발견: **Fusion Pixel 10px Proportional TC**
+- 🆕 새 폰트 발견: **Fusion Pixel 12px Monospaced JP**
+- 🆕 새 폰트 발견: **Fusion Pixel 12px Monospaced KR**
+- 🆕 새 폰트 발견: **Fusion Pixel 12px Monospaced SC**
+- 🆕 새 폰트 발견: **Fusion Pixel 12px Monospaced TC**
+- 🆕 새 폰트 발견: **Fusion Pixel 12px Proportional JP**
+- 🆕 새 폰트 발견: **Fusion Pixel 12px Proportional KR**
+- 🆕 새 폰트 발견: **Fusion Pixel 12px Proportional SC**
+- 🆕 새 폰트 발견: **Fusion Pixel 12px Proportional TC**
+- 🆕 새 폰트 발견: **Fusion Pixel 8px Monospaced JP**
+- 🆕 새 폰트 발견: **Fusion Pixel 8px Monospaced KR**
+- 🆕 새 폰트 발견: **Fusion Pixel 8px Monospaced SC**
+- 🆕 새 폰트 발견: **Fusion Pixel 8px Monospaced TC**
+- 🆕 새 폰트 발견: **Fusion Pixel 8px Proportional JP**
+- 🆕 새 폰트 발견: **Fusion Pixel 8px Proportional KR**
+- 🆕 새 폰트 발견: **Fusion Pixel 8px Proportional SC**
+- 🆕 새 폰트 발견: **Fusion Pixel 8px Proportional TC**
+- 🆕 새 폰트 발견: **Gawitbap**
+- 🆕 새 폰트 발견: **Gubeungwan**
+- 🆕 새 폰트 발견: **Gulim**
+- 🆕 새 폰트 발견: **GulimChe**
+- 🆕 새 폰트 발견: **Gungsuh**
+- 🆕 새 폰트 발견: **GungsuhChe**
+- 🆕 새 폰트 발견: **Gwiyal**
+- 🆕 새 폰트 발견: **Hada Batang**
+- 🆕 새 폰트 발견: **Hada Condensed**
+- 🆕 새 폰트 발견: **Hada Mono**
+- 🆕 새 폰트 발견: **Hada Round**
+- 🆕 새 폰트 발견: **Hada Sans**
+- 🆕 새 폰트 발견: **Interop**
+- 🆕 새 폰트 발견: **Jilju**
+- 🆕 새 폰트 발견: **Jusaseon**
+- 🆕 새 폰트 발견: **Kiunmo**
+- 🆕 새 폰트 발견: **Limgul 11**
+- 🆕 새 폰트 발견: **Limgul 12**
+- 🆕 새 폰트 발견: **Limgul 14**
+- 🆕 새 폰트 발견: **Limgul 16**
+- 🆕 새 폰트 발견: **Limgul 18**
+- 🆕 새 폰트 발견: **Limgul 24**
+- 🆕 새 폰트 발견: **Limgul Mono 11**
+- 🆕 새 폰트 발견: **Limgul Mono 12**
+- 🆕 새 폰트 발견: **Limgul Mono 14**
+- 🆕 새 폰트 발견: **Limgul Mono 16**
+- 🆕 새 폰트 발견: **Limgul Mono 18**
+- 🆕 새 폰트 발견: **Limgul Mono 24**
+- 🆕 새 폰트 발견: **LXGW WenKai**
+- 🆕 새 폰트 발견: **LXGW WenKai KR**
+- 🆕 새 폰트 발견: **LXGW WenKai Mono KR**
+- 🆕 새 폰트 발견: **Mokkakgi**
+- 🆕 새 폰트 발견: **Oraksil**
+- 🆕 새 폰트 발견: **Pretendard GOV**
+- 🆕 새 폰트 발견: **Pretendard JP**
+- 🆕 새 폰트 발견: **Sarasa Gothic J**
+- 🆕 새 폰트 발견: **Sarasa Gothic SC**
+- 🆕 새 폰트 발견: **Semokkol**
+- 🆕 새 폰트 발견: **Siltteugi**
+- 🆕 새 폰트 발견: **Sotdae**
+- 🆕 새 폰트 발견: **Source Han Sans VF**
+- 🆕 새 폰트 발견: **Source Han Serif VF**
+- 🆕 새 폰트 발견: **Suhgung 11**
+- 🆕 새 폰트 발견: **Suhgung 12**
+- 🆕 새 폰트 발견: **Suhgung 14**
+- 🆕 새 폰트 발견: **Suhgung 16**
+- 🆕 새 폰트 발견: **Suhgung 18**
+- 🆕 새 폰트 발견: **Suhgung 24**
+- 🆕 새 폰트 발견: **Suhgung Mono 11**
+- 🆕 새 폰트 발견: **Suhgung Mono 12**
+- 🆕 새 폰트 발견: **Suhgung Mono 14**
+- 🆕 새 폰트 발견: **Suhgung Mono 16**
+- 🆕 새 폰트 발견: **Suhgung Mono 18**
+- 🆕 새 폰트 발견: **Suhgung Mono 24**
+- 🆕 새 폰트 발견: **Taengja**
+- 🆕 새 폰트 발견: **Tangba 11**
+- 🆕 새 폰트 발견: **Tangba 12**
+- 🆕 새 폰트 발견: **Tangba 14**
+- 🆕 새 폰트 발견: **Tangba 16**
+- 🆕 새 폰트 발견: **Tangba 18**
+- 🆕 새 폰트 발견: **Tangba 24**
+- 🆕 새 폰트 발견: **Tangba Mono 11**
+- 🆕 새 폰트 발견: **Tangba Mono 12**
+- 🆕 새 폰트 발견: **Tangba Mono 14**
+- 🆕 새 폰트 발견: **Tangba Mono 16**
+- 🆕 새 폰트 발견: **Tangba Mono 18**
+- 🆕 새 폰트 발견: **Tangba Mono 24**
+- 🆕 새 폰트 발견: **Umdot 11**
+- 🆕 새 폰트 발견: **Umdot 12**
+- 🆕 새 폰트 발견: **Umdot 14**
+- 🆕 새 폰트 발견: **Umdot 16**
+- 🆕 새 폰트 발견: **Umdot 18**
+- 🆕 새 폰트 발견: **Umdot 24**
+- 🆕 새 폰트 발견: **Umdot Mono 11**
+- 🆕 새 폰트 발견: **Umdot Mono 12**
+- 🆕 새 폰트 발견: **Umdot Mono 14**
+- 🆕 새 폰트 발견: **Umdot Mono 16**
+- 🆕 새 폰트 발견: **Umdot Mono 18**
+- 🆕 새 폰트 발견: **Umdot Mono 24**
+- 🆕 새 폰트 발견: **Unifont**
+- 🆕 새 폰트 발견: **x10y12pxDenkiChipHangul**
+- 🆕 새 폰트 발견: **x12y12pxMaruMinyaHangul**
 - 📄 페이지 변경 감지: **문체부 안심 글꼴파일 서비스** — 사람이 확인 → https://www.mcst.go.kr/site/s_policy/subPolicy/contents/contents09.jsp
-- 📰 새 배포 소식: "임직원 손글씨가 서체로"…다나와, '폰트 5종' 무료 공개 - 뉴스1 → https://news.google.com/rss/articles/CBMiXEFVX3lxTE95eXdoY29pU2dFMWN6U004cERIbzNRZl9aUzZkZ2tuRjdMNDJLUldRVy1uMkUta1Z0RF90S09ZNTBrdTNNX1QwZkloY2lHeXNjN19KT3RVUjQtUUtf?oc=5
-- 📰 새 배포 소식: 다나와, 손글씨 담은 글꼴 5종 무료 공개 - 넥스트데일리 → https://news.google.com/rss/articles/CBMib0FVX3lxTFBqY3c1YngtRGVCcldSbjRKUUJIcUlrNHhzWDRrV3dLUUozRERKd2VvUlBlYjdEWDdVN1RTOVVON1N5bWFHNVg2NHdsMHdsRzZyLXpzSGZRX0FwcFBSMTNJaTJ6azdRTjMzZ0ZZOWVUWdIBc0FVX3lxTE0tVE42c05lc01fTmhUWWgweDR2NDRsdTdFb19FTjBmVjNRc2ZXU3c4OGxTdEw2akFZMXpkTzFzS011eVVoNWQ5Wl8yNnZ2OGh0b2V4MEFNWjRGXzZfYkprX05OWDJ2Ql9zV3o5NThTNXJWc1E?oc=5
-- 📰 새 배포 소식: 다나와, 임직원 손글씨체 포함 '폰트 5종' 무료 공개 - 신아일보 → https://news.google.com/rss/articles/CBMicEFVX3lxTE16VHJpaGtadXJIRmlQZTZIWXlqTlpSeGsycmhHRTY3d2U4RHdFOUZINEkyR2gzUThoSk9oOUp0SDhsck5KWFNvaE9vYUI4UE91T2d3RUtCbmRhZFU2dTR1alJxN2tCZkRXajJWeEVnSkk?oc=5
-- 📰 새 배포 소식: 최저가 찾아주던 다나와, '0원 글꼴' 내놨다 - 아이뉴스24 → https://news.google.com/rss/articles/CBMiS0FVX3lxTFA2bVNaQ0V1M0tJY3hEZXhMQlUtTTM2blFUdVBRbTR6YTFCV0VGM1lBRGZNVmZRVkVzTXpzYlpuOEFJelB5OFh6NUlQNA?oc=5
-- 📰 새 배포 소식: [IT라운지] 헥토 '걸음 기부'·다나와 '무료 글꼴'·마키나-LIG '협약'·3명 중 1명 '알바 투잡'·'GEO링크' 출시·여기어때 '테마 크루즈'·뷰런 'CES 참가' - 뉴스웍스 → https://news.google.com/rss/articles/CBMib0FVX3lxTE84Um1TYVMxRVhhSmViZW1FX0lsQXpGVUJCaU01LXl4eHZpMVFxRTNJMExZTUo2TXJpeXF2b2NDSjZxd3poZEswSVIxcmhCOWNaZEZ2QWNDbGIxMEJIZG5pRW5YTThvdm51WUd5bnhXa9IBc0FVX3lxTE01eTdMU3N6bnJCdEpUc3FnZlRBdjRFa3VzSGZfS0xDR2N1YmxlVmpsM3Q3bkpFUzc3RllSME43c1lMNkRzODNBemlIZEs3ekJYTVdsdVJqYVQ2WlBjeEU1dk1rVmxDcXZWZmF3N00weGZmc00?oc=5
-- 📰 새 배포 소식: 콘텐츠 디자이너 ‘디셋’, 무료 폰트·디자인 자료 공유 사이트 개설 - 서울경제TV → https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MYy1VV1B1UmtvdGY3Ml9CSHc1TkFuM2ViY0xJRHNDZWpHTDRIZXpDXzVMQVkyQ3pUSUJCZVNQOTlBdDVueW81Q3Y1RUdsdDZBeDN6RTlVMmMta2hlclRadFpnOXY?oc=5
-- 📰 새 배포 소식: 다나와, 임직원 손글씨체 포함 ‘다나와 폰트 5종’ 무료 공개 - 데일리안 → https://news.google.com/rss/articles/CBMimAJBVV95cUxPcUQ3QlAtanhyeFQySThidUQ2QS1EamtCcm9PYmQ2SU9xLVNkV003ZTRPd1lGNllWaEdSUFc1RzJTTUw2R08zUGttSTNHVmx2RjE5VV82MnFYbncxbm51QzA5VTZ5clJDSzBEYnBNcGs2clhycl9qSjdjZzJLZUtkMk5Edm5Dc2FzLURNUFZGSWVLY1o3NEh6cWVPdmw0ZHE2QnlDVXdsSTlJbllFWlZxc1QxeWd0dzA0Y2Fhc1kxNHdRTWk2QUc0T3hwQThVTjJFdXYtbWUyaElwR0VwVmlKNXhULTI0MXJ5UzRqMVREMFRTOHRTVjM2U0EwMDQ3ZE9NM1ZzeDlpTXh4TUV4U2wtbkU1WkdnYmlp?oc=5
-- 📰 새 배포 소식: 다나와, 직원 손글씨 등 무료 폰트 5종 공개…상업용도 허용 - 뉴스탭 → https://news.google.com/rss/articles/CBMibEFVX3lxTE1LekxKZkdKZEtXMFNOUGk1RC1KZmZFTXg0TzQ1REROY0xUa3RHbG9NRl8yNzk5RHlLQVdBejY2WE0zRlRRN1JnbUhHd2ktY0VSYlFRaTMtTHlzVVZXTjlHREExWW9CeGlXQzh1YQ?oc=5
-- 📰 새 배포 소식: 시청 외벽문구부터 청첩장까지…`부산단디체` 인기라예 - 국제신문 → https://news.google.com/rss/articles/CBMijgFBVV95cUxQNGxwMkNkOUNSZ0VHRVhfdmZPejhubXBDbTVnYXZtakQzTnpjN3VCLXFQUTMwX000OWQwZVFHUjY4dTNlZGhaNDZEMUFMdGVIUGd1NC1fajhrMzVOWDhkcVJlc1hNeWczU1p1dHM4M1dHM0Qzclg1NnNkdEVwNXlJdTRsRVd1R3BHLUtuQUNn?oc=5
-- 📰 새 배포 소식: “쇼핑몰 글꼴 사용비 부담 줄인다”…다나와, 폰트 5종 무료 공개 - 전자신문 → https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUSVQzOC12TURUS3VfQ01CX2hzSzk1UUpIVnlOWVpJYXRIbDc1UDJrOUxTN2pLUUtwclZVdjczdkN2MmhsckZ2RTA3Umcxdw?oc=5
-- 📰 새 배포 소식: [더벨]다나와, 임직원 손글씨체 3종 등 폰트 5종 무료 공개 - 머니투데이 → https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KeHRnMDY1SzFidGd6SHFqU0Zic1gyZXpqOER3LTJYamljazNHLXIyQmxaLTdYRUs4aWNmbkxaSFJRcGVHX0laa3oteExkZGU0dmNFV29MVk9tSnN0YVZjZkZhX1FwRWNQ0gFuQVVfeXFMTjBlXzFDaWxjdkpzWE9nZF9SVFJ2OGdlZnZwUTFGV1ZKa1JBcUF3UzVjVVFjamFJVjN1LU1qYjMwRG1JNkszM2VpV3dqYW03enZCM1QxTUprU1Y4WlF6WkxhRDhBRWV1enNGNnlVdHc?oc=5
-- 📰 새 배포 소식: 다나와가 임직원이 직접 쓴 손글씨체 3종과 브랜드체 2종으로 이뤄진 '다나와 폰트 5종'을 무료로 공개했다. /다나와 웹사이트 갈무리 - 전자신문 → https://news.google.com/rss/articles/CBMizwlBVV95cUxQVHBZbllDYjRqaHpUUC1qYm9RNnNzdzVIejBKaHlldmlPMVRLdDJNWUVxVlVBekVYMy1OdGRQSFV4R0R2Z2lQSjhkcVd4VnlkNVd3R1BWOWtEOHViTV9jdHNzU1ZwRDdJSWNWT3V2TDY4QjdEUW1HbDRfTm9KZTFNTTlxVWh1VTdmbE90VTZCaHFSeHloWVBILXNXaXl6WTZ3RWhVRmk2Nm5MbUxBM3dvR0dHcEtFNlRoRnlXRDBUamNYLUpZRmw0WGNlTERPU1BXUjltY3B0MEFlTVdiSWQtbFJxV18xSzNIT09yVGlwX09NVUl6Q1VCWW5uZlR2NDBPcWI4N2ZxcjNfZTNmQjl5U1NmVl9IeWQtM1RLUHI5VVVhNGY3RThkWTRIZGF1S3paVzNta0tGNC1ZMG5vRjFvRW5kaGNMTUVfODF3TGgyUnFwMG1jUmJnblFUX1Z0YmkwazFtTmMyYWJSMlRVbFdrdFlxdEhvZGExTm5fMnRMOTNMY1VOYUlPLTJwSVJkaVUycHY3NUNwM3ZfdHFjd2FtdS1zWDFZSXFaNlhSNkg0M3NUR1RLMXlGXzFTblM2SWVEeXlHU0Rha0FZeW5hSER1eUZuWTYyUHBDSngxSGpoQ1Y4MTZTWnFrcHJBeHloLWptZjRZaHdNM1hPcFpPRDhLaFg3UUkyLW9JSGpkcDNhOE9OUzdpVGpsU3BwUWhOTW1kWWFRQzgyVGxiS1VkLXVyYThDN2xzSGdHZjU2M3NWUnMtb093M0xlSXpHN3FUNjNWalFQeWIybHZkYTJ6R2U1NHltb1k0dy1pc2F6R3MyanR3ZXk0MWZBQ2hpb1RzeXRkYlV2Z3BwbU5PRkVoVGIxWkhnZlNBQW8wR0dUVGM3SW1fUU1PdmI0bmxHUVdETGFkdlpETFJSVUZHa1Y1YmV3QUdOaGJJODRnRTltWUZXU0RIWFo3TnBQeVdZb0l4UnNiV2FqRU4xVzFTdGo1Z1h4Y29ReWdxbkdlaGZvd1JYeHVFUGNDUUppX0R2SUxaT2F0V0dhal9WcnlGU2M2UGRlVmpNZ3ZFNk9Sa25CdFlveGlyYWVIbjVkV0Y5MW0xQWdySE8ycFd3M0t4NVpMYWF2b0g5SnFFM3JGV1Y3UHlSSzRZcVctQW5MS3pycV9DYm9jakYxZ0RkazRURnBpMngxQXZ2WmFuLTNnYnJzRXc4QnFRQmxSUzFMNGRISzRkYUp1Q0IyR01vRDNfakxyalp2NTlSZHNaRzNtclJtNEJ2Nkt3MGdHRWFzRWFCbzhTUU5Kbk9zU3JXd29qeHZndjZkb255Qm5MeXBRWEtXcW15b3RyM3FESTBYbUx5c1UxTmg5dTdlWDFLUkJ4R2pNcnBlSmlFdkhNOGR3eUxqNGZqa2QtN2tOa1RWdEozd25jWUxLUDRGQzJ1ZEpXNHRUZjl2QXR2dEJRRUFhOHJ4YjdLcmlMVU5Hckw3Nm9DMTVTdmNoOEN3c3NXTDlkNU1ZR01DamJMc1ZzNV9MVWxMOU5qOUZ3ZXlHLTM3dTc0WjhkUzlXQVJjcE8zeHpyNHY4aWlxanI4UHdFTVR5cEo0N09XZGZLSGtKRzdwbkZwM3hxZXg0dkJ5cGdhMkRZN2NNa1pR?oc=5
-- 📰 새 배포 소식: 구글 '나노바나나 3' 공개… AI 이미지 시장, '무한 뽑기'에서 '정밀 편집'으로 판이 바뀐다 - 패트론타임스 → https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XZGFJNE95SG55Uks0NUNTZ0tRSEhVbU9STXJIU01lRElxQ1poTW5wR2ZybTNoQnNVOU44SkxFdnNSTTBKQmFORTE0aG5oaGlsem5j?oc=5
-- 📰 새 배포 소식: 긴트, ‘백만불 수출의 탑’ 수상 ··· 日 필두로 글로벌 공략 가속화 - 데이터넷 → https://news.google.com/rss/articles/CBMibEFVX3lxTE5YTEpOa1Z6TmFIN0FhaGhJdGdyX3BoNnR4WW1WS21PZWctRGM4eWNMaUZfcWFqc1U0bzVvSkNWdUxicncxTnZnZENUUm5ZY3prSjZoTWVreXJUcWRvTGNNUEJxNElNa2dfUUtySw?oc=5
-- 📰 새 배포 소식: 지스킬 홈페이지 해킹으로 악성코드 유포, 윈도우 클린 설치 권장 - 보드나라 → https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTZGF6bmJfZGJOUHgxUDJ3Y1g5Ry1GX3B2SkhfbUxjVDFQOFRzdDNWemJ2QjFYQkk5Q0F1UDY1Unh6RS1yN0FBa1JIaVJJOUp6ZHZNZXJlZ1NJSFB2QTZBdTlBRQ?oc=5
+- 📰 새 배포 소식: GS건설, ‘자이’ 전용 글꼴 공개…내년 1월 무료 배포 - 이데일리 → https://news.google.com/rss/articles/CBMigAFBVV95cUxPN0l0THF0TEZGbUtmTmhqVnF0aTdwQ1JJenZZM3pxc2RjS0FpY1NtY2dGU1hKR1hJZWRlTWVuZE03TzJLalNYU0VTZ3M4cEozZFp2ODNiYWpVS1MtZDZxR0l0eFA1VDFlbzlSX0VpR3p2eDZnb2dadGZLZHdfUlgwZQ?oc=5
+- 📰 새 배포 소식: GS건설, 자이 전용서체 '자이산스_결' 공개…내년 1월 무료 배포 - 아이뉴스24 → https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QYkhuRE1JN0Z1MnFTMnZ2Vjc4RTNmbWZueEJMb2NlZlBiWTcwMDZTZkpMM0tPUkJ0SjBRaWpGRGkwSU9Gazc4T3ZtNA?oc=5
+- 📰 새 배포 소식: GS건설, 자이 로고 곡선 담은 전용서체 개발…내년 1월 무료 배포 - 글로벌이코노믹 → https://news.google.com/rss/articles/CBMihAFBVV95cUxNY2Fuclk5YjRoN01ZSHlrVEpwQUxCeHNJSmJveUx5WjRIanRJakZrZXZmZmsycS04dmkxQUtJNVpLY1JNYzg1NG80QmNzM2w0aGc5RzBSaFdwMktHYW9ZaEpKaWtjR0RhdURBM3g5aVJGNTBhRTVOaW8tZHVMQTJheGJKZng?oc=5
+- 📰 새 배포 소식: GS건설, 자이 전용서체 '자이산스_결' 공개...내년 1월 무료 배포 - 뉴스핌 → https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nUFBJZzFZTUZhdkRPb2s4Vy0zbDRrTFhTb0xOR3JJdjF4Wm9lZUFMYXhmZEZCYkRYc1Y2UVNiVGtvUkpOeFBGRm1qVnY3eXJqZXNYalYtX3h5Z1Z4?oc=5
+- 📰 새 배포 소식: GS건설, 자이 전용서체 개발… 내년 1월 무료 배포 - 아주경제 → https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YbjhsWHFiemhpMXlqWnFtZ0RWVFZHQVBhYnFUUVJ5VjRYMnpfVmQ4R3RFY0gyWU5KSDlNWUFERTRzaXRjWEQzZ3lwU1RsSzl3Y0hrMkt2SW9lQQ?oc=5
+- 📰 새 배포 소식: GS건설, 전용서체 공개... 1월 무료 배포 - 스마트투데이 → https://news.google.com/rss/articles/CBMiX0FVX3lxTE51WGJ0a3EyT3pzOERmUVhJdmh2WWxjVUZvUU0ybC1KQ0hKUTZ6S0VIVjZ2OW1XVmJKdDVxaHhpVGVzd3hnRmY4M0NhRDdpSFBZS3hEV2tocFFzOV9JSVlj?oc=5
+- 📰 새 배포 소식: GS건설, 자이 전용서체 개발…내년 1월 무료 배포 - 코리아리포트 → https://news.google.com/rss/articles/CBMicEFVX3lxTFBtWUcxQkY2SU16TlBqRmswdGRuYlBHRjhRb1ZMNmt5S0wyQUEwSXJhOXU4bDJ0UFAzT0tSWVNlNC1wRTI3X0dMeFVBeUlwM0l1NkZPSXF4bGZkRER2bmVOclZXNFNQLXVjTXh1LWNTUEg?oc=5
+- 📰 새 배포 소식: GS건설, 자이 전용서체 ‘자이산스_결’ 공개 - 한국주택경제신문 → https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CUkMyME0yZzVNZWJXUE5zZUs4VTlCX3lrS05HeTRDQnFuN011RmxtVHB3TmJRQUlVOEUzRG5OZ0hZX0x3NEJUcEoxUGxZZTdBeFNtYmo5WXhGX3I3QW5IaEE5ZF9hcl9N?oc=5
+- 📰 새 배포 소식: GS건설, 전용서체 '자이산스_결' 공개…내년 1월 무료 배포 - 뉴스락 → https://news.google.com/rss/articles/CBMibEFVX3lxTFBwenBGbTlJUjJNOGdzbjhIWVl1R3FDMC1jaWNRbFhiWHJfZ0xoemRSdl9Fd00yZ3laeC1QMXZkd2ZLSk5mVXJyN201eEdoRXBlM1JtYlpua252VUtsS0JTRUhSVGgxREJDSlpmaw?oc=5
+- 📰 새 배포 소식: GS건설, 전용서체 '자이산스_결' 개발…내년 1월 무료 배포 - 뉴스1 → https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hNDJFYW1kNmxlaXd3U1l3OFVmekdlU2VrR202ZmpJOTlwWTJsSmhUd2ZoY3ZCdW1WMUlObm1xbVRqc1hsTnlWVnBUbWxqSEFCc19PMHpfNWNzYlU?oc=5
+- 📰 새 배포 소식: GS건설, 자이 전용서체 ‘자이산스_결’ 공개...내년 1월 무료 배포 - 비즈월드 → https://news.google.com/rss/articles/CBMia0FVX3lxTFBPTTdBbVRCVHdmVXdSbl93RWM1N0VRczN0dkdWNy0wcm1LaGRMeXBZX2pEWXIzY01iM3F1MU93b2JYbXRKa2NZN3RDeDNXTE5QVXEwWklWOG9FSHhIaDJhTkFkTTRpcWxaMkFj?oc=5
+- 📰 새 배포 소식: [뉴스워커_GS건설] 자이 전용서체 무료 배포 예정…개인 비상업적 이용 가능 - 뉴스워커 → https://news.google.com/rss/articles/CBMicEFVX3lxTE5zSVNzMDdyR0F0ME90dlZVaE1CREU2UGhEOWc5a1Fwc1hzODI4MlYtcHIwdlJBQ2dCSDl1WElHUGpKQWRzRmlaRHQ4ajU0N2RSOGVBZnFrZ3NObEQ5X01aZG1FTkpKSllCbnhDTnhWTWPSAXRBVV95cUxOaDRlWU40aVcxX1hCN01wNWhBeEcybS1OZktvSnVnVzkwV3h5RTBwMVlsSHVJeFJHRTk2TXE2UXB0VVlLeDdfVXc4OEZ4STZ1LTRVMVFzMkE1NmtnYzJKZG8zSHl1MnphbjRaWEphN3o3dUptMA?oc=5
+- 📰 새 배포 소식: GS건설, 자이 전용서체 ‘자이산스_결’ 공개…내년 1월 무료 배포 - 포인트데일리 → https://news.google.com/rss/articles/CBMicEFVX3lxTE1PRkZtcUtsbW9JSXpyTm9seVo0eHY1bzFDSVkwaG0zN19pNUJoRURMZm10NlpQR1JqSTVEODc0a210bVpaS2JyT1QzbVlTdG40LUlsQnlGbWVxQ1FTenFLRjJhemo4UXZ1eTg3RjVJUVrSAXRBVV95cUxNdVZTNWd6RDBZeEs5Vk1EQk1iTEZmZEVEeGl5RmpqOHpSRTNWZEVzZ1RMNWZVU1RSTGRrbGxIZkdDSW5pWTZBZGhrQmhEal96UGN4amotWFZqZzFzMllGV1JSQWFGLU94cGhoUW5xb1hlbkxHUg?oc=5
+- 📰 새 배포 소식: GS건설, 자이 전용 서체 ‘자이산스_결’ 개발…내년 1월 무료 배포 - 데이터뉴스 → https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NQW5ZZzgyMmEwVG9RWTVIWFN2MjJPaU5JVDZ3LS1WNmlLUDVVZnliQjliQ19RLVRkaWF6WU9DMDFCZlQ3Y19WWjZXQUF1RGtWRWpyLWNfRkpWMGl0TlRn?oc=5
+- 📰 새 배포 소식: GS건설, 자이 전용서체 ‘자이산스_결’개발…내년 1월 무료 배포 - 브릿지경제 → https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHTGNsSGRTMm9hU2lnNXZuVHNQNWY1dDhPMzl2M1BJT0thZ3BCS3BHMGw5Q3owOFJkQkxBUDZ3ek1jZ1Rvb0h3dnJWa0pzYy1TUEd3TjVUa2cwUQ?oc=5
+- 📰 새 배포 소식: GS건설, 자이 로고 곡선 담은 ‘자이산스_결’ 내년 1월 무료 배포 - 스페셜경제 → https://news.google.com/rss/articles/CBMibEFVX3lxTE1TYzF3M1lIb0tlcFdRTWhfcS1qNEQ4OW51SERuWlhFc1lUb0M1enlERXdqdnFESE5Gc2c1UVhXNXdNT1FJWWg3a1BFQ1plUGNEWGFrU1Zld3ZlYldRa0ZtN1NQYmREWTAwOFFLSA?oc=5
+- 📰 새 배포 소식: GS건설, 주거 브랜드 자이 담은 서체 ‘자이산스_결’ 공개…내년 1월 배포 - 소셜밸류 → https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HeWVlelNTaHdCcFpWbFA5SVJhNndCcEtWSXVOTXZtRU11aXhySE5MMkxmX1F2eGZHTW1mMUpYZmU0Zk0zdkhhejQyWm5JbFJRMUlwSWpOOG81SWdtLXFUUmlqa9IBbEFVX3lxTE0wZ1ZRVTJHUjZFWnNkTVJUQU9rVHU4MF81d3ZkNFBVNHlmc1daZ3NsdkVCRmdjT0YxMWxXcmltMElTUUZWWDJQT2MwZ2tYMGlIU2ZPSHU4RDJ6S2ZBOEV0T2lWRXhWeVRhRW1pOQ?oc=5
+- 📰 새 배포 소식: GS건설, 자이 BI 담은 전용서체 ‘자이산스_결’ 공개…내년 1월 무료 배포 - 공감신문 → https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IYlUxcFZqdEc0a2M2T0FqUHc3S1NDeXI0NkE0RHNuaFMtZG5GZ2s2ZjEtUDB2R0VremJRMWJvWmJCRnJEQm1XcXN6MDJaVVFqRk1YU1duQktLVWRoOG1mMFpuX3BVWDh1?oc=5
+- 📰 새 배포 소식: GS건설, 자이 전용서체 '자이산스_결' 개발···내년 1월 무료 배포 - 한국NGO신문 → https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QV3JSbkozbWp6U2Q4MG9qVDItbHZ4Q0NFSmRUdmk5MFItWncyTWdCQVBKR0VpREJaYU5CTUx0Y3V6Q21UVFY4RkNsYU5uNXpfVV94U2pWbm94ZXhwWEE4YWtXZ1ppMzFX?oc=5
+- 📰 새 배포 소식: 기아 PV5 누적 7만대 돌파…GS건설 자이 서체 배포·코웨이 대상·SK트리켐 대통령상·KCC글라스 ESG A등급 - 데일리팝 → https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtaWdQOE54dXdTNTFGQ0llbXk5M1dWdFpBeFlyOVdSdTN0NUlDc0lWTTVINXNaMlgxcG42ZWVBRllZM21oS3o2bGQyaVp4ZHBQS2hWMFd1a25FaHV3TWZ6UlpmbkJNSnU3?oc=5
+- 📰 새 배포 소식: GS건설, 자이 전용서체 ‘자이산스_결’ 개발…내년 1월 무료 배포 - 뉴스인사이드 → https://news.google.com/rss/articles/CBMibkFVX3lxTE9URkZ6Yzk0VmhJWGNsM0sxOTEwZ3c2LWlUY0N3WWwyaEtKMm84cFJjeVl6b01KMk1ZbXlLS1FwWXRTZ3pfOXI2NTBna2xrSFV6RGJrU0h6ZjRiNXFaWUhpaklLRFR3aGNhN1NuWDZ3?oc=5
+- 📰 새 배포 소식: GS건설, 자이 브랜드 정체성 담은 전용서체 ‘자이산스_결’ 공개 - 팝콘뉴스 → https://news.google.com/rss/articles/CBMickFVX3lxTE40OE5kZlhOYjh1LXdCcUk1UTEza1JkazVwV3JraXJRS1VnU1F3c1lpakhIeThQUFVtMVBLM2xKLVJfSldnczM3R054anBNaTlrUEV5ejdPWGNfeVdyVXVGbFJWWnA2Mi15STNiSFk4ZFVKd9IBckFVX3lxTE40OE5kZlhOYjh1LXdCcUk1UTEza1JkazVwV3JraXJRS1VnU1F3c1lpakhIeThQUFVtMVBLM2xKLVJfSldnczM3R054anBNaTlrUEV5ejdPWGNfeVdyVXVGbFJWWnA2Mi15STNiSFk4ZFVKdw?oc=5
+- 📰 새 배포 소식: GS건설 전용서체 공개…‘보는 브랜드에서 직접 쓰는 브랜드로’ - 재경일보 → https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xQXZDdmhkVVNFMmhyTHlIMVBGckdJbmpucUVLUmhQRTd2Qk9UZzlGdnVDeXJBRDFkUnJ2TGwxNExPYnNNaHl0WkU0NA?oc=5
+- 📰 새 배포 소식: 건설업계, 전용서체 ‘자이산스_결’ 개발 무료배포·임원인사 단행 - 여성소비자신문 → https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhb0hBaVlnYVQzQ0NZbE16a3Q3UV9tMWpVemhaVXNHdzZWWXhYaGVrUlFmWG9ubGNZUW9iVmdTa29zMmpodU1LRnBMdEZSeGlvczdzeFJ4MGxPeHJoNk5JNERLaXhGSDg?oc=5
+- 📰 새 배포 소식: 손글씨 폰트를 무료로 나누는 이유 - 브런치 → https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xdUstWlJzS3ZqVTZQdF9BYjJIemdKSmpGWjRwSFRKR1VyQWY3ek5CeWx2VFc1dkxMa1dEQ2EyUDlwSVA5YUpMX1lSWXMxdG5CU3c?oc=5
+- 📰 새 배포 소식: 디셋, 세로형 숏폼용 무료 폰트 '깔롱체' 출시 - 시선뉴스 → https://news.google.com/rss/articles/CBMibkFVX3lxTE5WS1JIaTZPSl9VNE03enpyVW90WWFFR00wOVFOVmkwNGNuck8xUXlFdjV1b0tWUTVRUG1uUEx0TkRJblAxb3BSVmM2V2pJNXd1UzNfZ0ZTSjlLUVdEaWtwcmpZSDRtQnlfTm5SZ1pB0gFyQVVfeXFMT0MxemE3U1BZamtNdnNZN2JMTDlsZDA4SzlCZW1IZHNIdmdDYVpVQkJXTjl5ejNvdHoySUlEWEdGd3RtaXpKaUIwZlhPQ1BuSTZscEdPeWFwOE5NbE1BVThScHhyemJQTHV4MUJHSXVSY2lR?oc=5
+- 📰 새 배포 소식: 아파트 브랜드 '자이', 이제 글씨체로 만난다···전용서체 무료 공개 - 스마트비즈 → https://news.google.com/rss/articles/CBMibEFVX3lxTE8wYUM0UUt4akVoZTk3X3JnblNValZ1OTBwU05QTUY3b3UwbGQ4NnFQZ0dBcmpMaFc2OExXdDlDR2NZQzhLYXU5THNpRURSMHRBU2ZYVm12S0o2Mk9QVmJWaDl2LUlHdkRydmV2dw?oc=5
+- 📰 새 배포 소식: GS건설, 자이 전용서체 공개… 아파트 넘어 일상으로 - S저널 → https://news.google.com/rss/articles/CBMibkFVX3lxTE0tWW1ZNVpoWG0wN2kxandEOC0xZnpMQ3J4enJVcWhuTVFRNGpRcDFfQk1JODFJWUluSjN4LTlTb3NNbF9HR25EV1ctZFMyMmFDMTU5Uk9wbE1oZE1RbF9fUUI5MFVwTjlQMVF6OHJn?oc=5
+- 📰 새 배포 소식: GS건설, 전용서체 '자이산스_결' 제작…1월 무료 공개 - 뉴시스 → https://news.google.com/rss/articles/CBMiYEFVX3lxTE01M29TbnMyWnRHZ2dXM1RKeUVUNXMwYWtIVm5vVTJteGN2V3BFb2lVaUR6N1hXRjZvZkVTNWE2UC1jUHZWVHQ1WGQ0djNUMk83ZGVfeFhoR0RMRjA4b2hjetIBeEFVX3lxTFByQlYxcU5DR0xxdVByRXJSU0k1aU1pYkY5V0tmR2sxQ3RSR3hGOVBzdFZUT1pDUXIwb0dQNHN2YTZHN2hBcG9QM0k2WF9zdEExZ0QxM0dWUWk2cEJvSjUyand0QTc2akpSZE9SbzQtMXU1QUVkT3V1bw?oc=5
+- 📰 새 배포 소식: GS건설, 자이 아이덴티티 전용서체 '자이산스_결' 공개 - 마일드경제 → https://news.google.com/rss/articles/CBMia0FVX3lxTE1GanZ3VVFremFBQkdlUDZvX0Q5Uk5wczVTNXpoYlZmU0N4SmplR0tqQWdiNm5GX3AxOUROTnpXb1RNUXVMaHYyemFEckloMmx3ODlJYm9qMm4waFpYdDJwQTl2V2NpZGRtV1Rz?oc=5
+- 📰 새 배포 소식: GS건설 아파트 브랜드 전용서체 공개 - 아시아경제 → https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TX1U2MV9ZVTQzWWhDZjE4VTdHdGh2YnQ3dWFiM0IydnRNUUdmeFFtNVh5Sm9DUndfUVZVWVd1djVFME8zVWZ1Wl9EbnByX1ZObVIzeUVJdm9vUVlhc1Q2cA?oc=5
+- 📰 새 배포 소식: GS건설, 자이 전용서체 ‘자이산스_결’ 공개…브랜드 경험 일상으로 확장 - 나눔경제뉴스 → https://news.google.com/rss/articles/CBMibEFVX3lxTFA3THhOT211aU90RkdrRlQ5aEgzY01TaGlBZzdpVVIxRGlBQTJGdUpBLVdOMmNFTVR1b0VvdFFMeU1QOTU3RmxRdWV6SDZ1MzR2czhCeUxCM1B1N1hxU2lBVUVYeVNmcDdtd3luaw?oc=5
+- 📰 새 배포 소식: GS건설, 자이 전용서체 '자이산스_결' 공개 - 파이낸셜포스트 → https://news.google.com/rss/articles/CBMidEFVX3lxTE4zYk13Zm5yWXRhTEt3Y3VveXJaY2pscGJfOFhjOVVObVo5Y1dtam1wZks0UjMzQ1phc3hndnBmZ1VpTU4wTzlFbXpjblM1VzBwZDdCQkYwYnRYelB6UnNYMVZnX28tZ3VndVFmUkQwZ0FoakRh?oc=5
+- 📰 새 배포 소식: "자이 로고 곡선이 글꼴로"…GS건설, 전용서체 공개 - 중앙이코노미뉴스 → https://news.google.com/rss/articles/CBMickFVX3lxTE1IVXhCVmpCalNiZUNrUmpJM2xRQk1iam5JRmFLd2QxOFZNZk52LVdpeVVrVTNfVWdhcFk5U2V3eWpxNEtOV29OX3RTWUJhYUtralU5UERFempMTmR5R1g1ZW44dmJQRWI5eENnOC1XUEVhUQ?oc=5
+- 📰 새 배포 소식: 건축의 선에서 일상의 글자로…GS건설, 자이 전용서체 ‘자이산스_결’ 공개 - 더페어 → https://news.google.com/rss/articles/CBMicEFVX3lxTE9xdmY3dWIxdk9VMDA5YjdEblIzaVNmaV9Jb3IwTkZtWGdHNEZTM3FXZFJabkJaUFZqeTVsN0VCdVRoWk8xQ1FQU080RmFQWkt0TjVPamlwQ19EX2x5QXgxVmtUeHNJRmJCZzhHQWV2TkjSAXRBVV95cUxNNTFYVGo3eGFYTEV1QkRDeUF3cVBzSzl4TFZySFdBVndzZFNTVGVOVjgxbm1nTWxEd08zTlpYS2c1Z3RqUjBIZTB2RmpvS2lJYWJBN3FLT2ZHRkg0OXJ6VGFoT2VqYlpzYXFPYnJqRkJVek9PSg?oc=5
+- 📰 새 배포 소식: GS건설, ‘자이 전용서체’ 내년 무료 공개…“보는 브랜드서 쓰는 브랜드로” - 뉴시안 → https://news.google.com/rss/articles/CBMibEFVX3lxTE1sc280NHNiSlUzSllHNUx0Ni13WHJ3YVJ4RG90cmI2MXRYSnNhY2hqLXc1NktheU0wbEZFU0ZuS19JMzRXNTZlUVJvRFB3c0oxTGR6LWlHR1RjUUNZSl9FNjV6WmFYeVdTdFUxTQ?oc=5
+- 📰 새 배포 소식: 아파트 넘어 ‘자이 글꼴’까지…GS건설, 전용서체 공개 - 아시아투데이 → https://news.google.com/rss/articles/CBMibkFVX3lxTE84M0Q0SHNhaThGM3RQazdOUDR3UDdVbTVYX2paX3A5R0JnRm1ELTZQVjVqSmRhSnZKRTJSRHZGd09SUV8wbm9mQ1Fzd0dYVWFKTWFXV1Y3Y3ZQdHU3a1RGTk5sUjhWZnkzbDhCY2p3?oc=5
+- 📰 새 배포 소식: GS건설·DL이앤씨, 자이 전용서체 공개와 안전·플랜트 조직 쇄신 - 라이센스뉴스 → https://news.google.com/rss/articles/CBMia0FVX3lxTE9YUnZ5LWtsVlJaLXgwMVZiaFV3eFB5R0p4ZkdZTXo1MG9fWjEwYjl6alhieE1YRHVPUUxEOWRJR0ZrdEtjZ2NhNzJQX1FtLU12LWpsckFCZ1ljdkNqUTZYLTZqTE4tYkRJYmVJ?oc=5
+- 📰 새 배포 소식: GS건설, 자이 브랜드 정체성 담은 전용서체 ‘자이산스-결’ 공개 - 퍼블릭타임스 → https://news.google.com/rss/articles/CBMiakFVX3lxTE5JTEpESmVoTWlkN3EzcGs0MzcwTG1walgxMkZNOWlNTUFZU2xDWGlhUk52SHhDSjBvY09TZFk1LWdMSkwzeGd5RkF3N0dLU0c1TWQtQlNHd0lyeVdmRm1UV1pvek1XT1NhTGfSAW5BVV95cUxQbW1hQ05uemhKd3UtWVNIczN0UFhnNXpncUtRWnBuQ3Z0b3RnNzZFX0tUMkRFQ3AwUW50ckF6LWQ1NWxUZmt4Vk5CcGRINlFmNEI2LUpqZ2ZHN0xJb3NsQVN5dVlDU0NIeHNvcFZNQQ?oc=5
+- 📰 새 배포 소식: GS건설, 자이 전용 글꼴 '자이산스_결' 개발…내년 1월 무료 공개 - 코리아데일리 → https://news.google.com/rss/articles/CBMickFVX3lxTFBISmluOXdBSTM4OUFwWDFnYzF3Wkl3Y2NNTzhGUVBvRTR5Zzdybk0yak12N1lKZF9UMUFqYllTbmw2eHlEVHBFSEZDc2xYMFFVRHh4b3ZKdFhyd2NaRC1wc0xMYlFpQjlabGVRT2VTRG41dw?oc=5
 - 🔎 자동 점검 제한: **k-yuhan-green-forest** (403) — 브라우저에서 공식 다운로드 확인 필요
+- 🔗 다운로드 직링크 끊김: **k-busan-dandi-gothic** (<urlopen error timed out>) — 사이트는 배포처 페이지로 자동 안내 중, 링크 갱신 필요
+- 🔗 다운로드 직링크 끊김: **k-busan-dandi-myeongjo** (<urlopen error timed out>) — 사이트는 배포처 페이지로 자동 안내 중, 링크 갱신 필요
+- 🔗 다운로드 직링크 끊김: **k-busan-dandi-handwriting** (<urlopen error timed out>) — 사이트는 배포처 페이지로 자동 안내 중, 링크 갱신 필요
+- 🔗 다운로드 직링크 끊김: **k-freesentation** (The read operation timed out) — 사이트는 배포처 페이지로 자동 안내 중, 링크 갱신 필요
 - 🔗 다운로드 직링크 끊김: **k-jne-ttobak** (<urlopen error timed out>) — 사이트는 배포처 페이지로 자동 안내 중, 링크 갱신 필요
 - 🔗 다운로드 직링크 끊김: **k-jne-bareun** (<urlopen error timed out>) — 사이트는 배포처 페이지로 자동 안내 중, 링크 갱신 필요
 - 🔗 다운로드 직링크 끊김: **k-jne-yuna** (<urlopen error timed out>) — 사이트는 배포처 페이지로 자동 안내 중, 링크 갱신 필요
 - 🔗 다운로드 직링크 끊김: **k-inje-haneulnaerin** (<urlopen error [SSL: CERTIFICATE_VERIFY_) — 사이트는 배포처 페이지로 자동 안내 중, 링크 갱신 필요
+- 🔗 다운로드 직링크 끊김: **k-yeongam-wolchulsan** (<urlopen error timed out>) — 사이트는 배포처 페이지로 자동 안내 중, 링크 갱신 필요
+- 🔗 다운로드 직링크 끊김: **k-rokaf-sans** (<urlopen error timed out>) — 사이트는 배포처 페이지로 자동 안내 중, 링크 갱신 필요
+- 🔗 다운로드 직링크 끊김: **k-rokaf-slab** (<urlopen error timed out>) — 사이트는 배포처 페이지로 자동 안내 중, 링크 갱신 필요
+- 🔗 다운로드 직링크 끊김: **k-ridi-batang** (403) — 사이트는 배포처 페이지로 자동 안내 중, 링크 갱신 필요
 - 🔗 다운로드 직링크 끊김: **k-one-mobile** (404) — 사이트는 배포처 페이지로 자동 안내 중, 링크 갱신 필요
 - 🔗 다운로드 직링크 끊김: **k-one-mobile-title** (404) — 사이트는 배포처 페이지로 자동 안내 중, 링크 갱신 필요
 - 🔗 다운로드 직링크 끊김: **k-one-mobile-pop** (404) — 사이트는 배포처 페이지로 자동 안내 중, 링크 갱신 필요
+- 🔗 다운로드 직링크 끊김: **k-tmoney-roundwind** (<urlopen error timed out>) — 사이트는 배포처 페이지로 자동 안내 중, 링크 갱신 필요
 - 🔗 다운로드 직링크 끊김: **k-goorm-sans** (429) — 사이트는 배포처 페이지로 자동 안내 중, 링크 갱신 필요
 - 🔗 다운로드 직링크 끊김: **k-goorm-sans-code** (429) — 사이트는 배포처 페이지로 자동 안내 중, 링크 갱신 필요
 - 🔗 다운로드 직링크 끊김: **k-dcu** (<urlopen error timed out>) — 사이트는 배포처 페이지로 자동 안내 중, 링크 갱신 필요
+- 🔗 다운로드 직링크 끊김: **k-deogon-princess** (<urlopen error timed out>) — 사이트는 배포처 페이지로 자동 안내 중, 링크 갱신 필요
 - 🔗 다운로드 직링크 끊김: **k-seocho-dotum** (<urlopen error timed out>) — 사이트는 배포처 페이지로 자동 안내 중, 링크 갱신 필요
 - 🔗 다운로드 직링크 끊김: **k-seocho-batang** (<urlopen error timed out>) — 사이트는 배포처 페이지로 자동 안내 중, 링크 갱신 필요
 

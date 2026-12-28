@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-28",
  "items": {
   "k-kccdodamdodam": {
    "page": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13209184&menuNo=200023",
@@ -821,7 +821,7 @@
    "palette": [
     {
      "hex": "#033074",
-     "score": 6,
+     "score": 7,
      "src": "CSS 빈도"
     },
     {
@@ -830,13 +830,28 @@
      "src": "CSS 빈도"
     },
     {
+     "hex": "#1e1e1e",
+     "score": 4,
+     "src": "CSS 빈도"
+    },
+    {
      "hex": "#ffffff",
      "score": 3,
      "src": "CSS 빈도"
     },
     {
-     "hex": "#1e1e1e",
-     "score": 3,
+     "hex": "#4486d4",
+     "score": 1,
+     "src": "CSS 빈도"
+    },
+    {
+     "hex": "#2d69c2",
+     "score": 1,
+     "src": "CSS 빈도"
+    },
+    {
+     "hex": "#72a5f5",
+     "score": 1,
      "src": "CSS 빈도"
     }
    ],
@@ -859,216 +874,18 @@
   },
   "k-busan-dandi-gothic": {
    "page": "https://www.busan.go.kr/bhbusan/font",
-   "palette": [
-    {
-     "hex": "#ffffff",
-     "score": 177.3,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#cccccc",
-     "score": 58.3,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#333333",
-     "score": 55,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#dddddd",
-     "score": 54,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#666666",
-     "score": 50.3,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#1e4da4",
-     "score": 32,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#959595",
-     "score": 29,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#000000",
-     "score": 19,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#fa4747",
-     "score": 14,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#2f5883",
-     "score": 14,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#eeeeee",
-     "score": 13,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#aaaaaa",
-     "score": 12.4,
-     "src": "CSS 빈도"
-    }
-   ],
-   "suggest": {
-    "bg": "#ced8eb",
-    "fg": "#333333",
-    "ac": "#1e4da4",
-    "acInk": "#ffffff"
-   }
+   "palette": [],
+   "error": "<urlopen error timed out>"
   },
   "k-busan-dandi-myeongjo": {
    "page": "https://www.busan.go.kr/bhbusan/font",
-   "palette": [
-    {
-     "hex": "#ffffff",
-     "score": 177.3,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#cccccc",
-     "score": 58.3,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#333333",
-     "score": 55,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#dddddd",
-     "score": 54,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#666666",
-     "score": 50.3,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#1e4da4",
-     "score": 32,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#959595",
-     "score": 29,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#000000",
-     "score": 19,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#fa4747",
-     "score": 14,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#2f5883",
-     "score": 14,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#eeeeee",
-     "score": 13,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#aaaaaa",
-     "score": 12.4,
-     "src": "CSS 빈도"
-    }
-   ],
-   "suggest": {
-    "bg": "#ced8eb",
-    "fg": "#333333",
-    "ac": "#1e4da4",
-    "acInk": "#ffffff"
-   }
+   "palette": [],
+   "error": "<urlopen error timed out>"
   },
   "k-busan-dandi-handwriting": {
    "page": "https://www.busan.go.kr/bhbusan/font",
-   "palette": [
-    {
-     "hex": "#ffffff",
-     "score": 177.3,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#cccccc",
-     "score": 58.3,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#333333",
-     "score": 55,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#dddddd",
-     "score": 54,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#666666",
-     "score": 50.3,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#1e4da4",
-     "score": 32,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#959595",
-     "score": 29,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#000000",
-     "score": 19,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#fa4747",
-     "score": 14,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#2f5883",
-     "score": 14,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#eeeeee",
-     "score": 13,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#aaaaaa",
-     "score": 12.4,
-     "src": "CSS 빈도"
-    }
-   ],
-   "suggest": {
-    "bg": "#ced8eb",
-    "fg": "#333333",
-    "ac": "#1e4da4",
-    "acInk": "#ffffff"
-   }
+   "palette": [],
+   "error": "<urlopen error timed out>"
   },
   "k-busan-goeun": {
    "page": "https://blog.naver.com/with_pen/224432897441",
@@ -54245,74 +54062,8 @@
   },
   "k-tmoney-roundwind": {
    "page": "https://www.koreasmartcard.com/aeb/cmnctn/ci/ci.dev",
-   "palette": [
-    {
-     "hex": "#ffffff",
-     "score": 195,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#920783",
-     "score": 70,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#cccccc",
-     "score": 60.2,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#000000",
-     "score": 42,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#666666",
-     "score": 42,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#333333",
-     "score": 34,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#f08300",
-     "score": 34,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#e7d1b9",
-     "score": 21.9,
-     "src": "대표 이미지"
-    },
-    {
-     "hex": "#eeeeee",
-     "score": 20,
-     "src": "CSS 변수"
-    },
-    {
-     "hex": "#555555",
-     "score": 18,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#0066cc",
-     "score": 10,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#76357a",
-     "score": 9,
-     "src": "CSS 빈도"
-    }
-   ],
-   "suggest": {
-    "bg": "#e7d1b9",
-    "fg": "#000000",
-    "ac": "#920783",
-    "acInk": "#ffffff"
-   }
+   "palette": [],
+   "error": "<urlopen error timed out>"
   },
   "k-kmu80-sungkok": {
    "page": "https://www.kookmin.ac.kr/comm/menu/user/0a4f7cf187cc3164678352bc3f4575b3/content/index.do",
@@ -54513,74 +54264,8 @@
   },
   "k-im-hyemin": {
    "page": "https://www.imbank.co.kr/cms/imhyemin/",
-   "palette": [
-    {
-     "hex": "#060001",
-     "score": 73,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#ffffff",
-     "score": 34.0,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#f8e487",
-     "score": 6.3,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#525252",
-     "score": 6,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#eaeaea",
-     "score": 4.9,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#96ca3a",
-     "score": 4,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#d7d7df",
-     "score": 2,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#c5c5c4",
-     "score": 1.4,
-     "src": "대표 이미지"
-    },
-    {
-     "hex": "#897e77",
-     "score": 1.3,
-     "src": "대표 이미지"
-    },
-    {
-     "hex": "#ffeeaa",
-     "score": 1,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#ffff00",
-     "score": 1,
-     "src": "CSS 빈도"
-    },
-    {
-     "hex": "#f0c85e",
-     "score": 1,
-     "src": "CSS 빈도"
-    }
-   ],
-   "suggest": {
-    "bg": "#ffeeaa",
-    "fg": "#060001",
-    "ac": "#628326",
-    "acInk": "#060001"
-   }
+   "palette": [],
+   "error": "<urlopen error timed out>"
   },
   "k-godo-maum": {
    "page": "https://design.godo.co.kr/custom/free-font.php",
@@ -54806,12 +54491,12 @@
    "palette": [
     {
      "hex": "#f2f2f0",
-     "score": 379,
+     "score": 391,
      "src": "CSS 변수"
     },
     {
      "hex": "#0b0b0c",
-     "score": 196.4,
+     "score": 198.4,
      "src": "CSS 빈도"
     },
     {
@@ -54826,12 +54511,12 @@
     },
     {
      "hex": "#005afa",
-     "score": 18,
+     "score": 19,
      "src": "CSS 빈도"
     },
     {
      "hex": "#fa00dc",
-     "score": 10,
+     "score": 11,
      "src": "CSS 빈도"
     },
     {
@@ -54860,7 +54545,7 @@
      "src": "CSS 빈도"
     },
     {
-     "hex": "#1f6bff",
+     "hex": "#e6a0a0",
      "score": 4,
      "src": "CSS 빈도"
     }
@@ -58137,7 +57822,7 @@
     },
     {
      "hex": "#dddddd",
-     "score": 95,
+     "score": 97,
      "src": "CSS 빈도"
     },
     {
@@ -58350,7 +58035,7 @@
     },
     {
      "hex": "#dddddd",
-     "score": 96,
+     "score": 95,
      "src": "CSS 빈도"
     },
     {
@@ -58365,7 +58050,7 @@
     },
     {
      "hex": "#6c757d",
-     "score": 33,
+     "score": 34,
      "src": "CSS 빈도"
     },
     {
@@ -58522,17 +58207,17 @@
    "palette": [
     {
      "hex": "#f2f2f0",
-     "score": 723,
+     "score": 737,
      "src": "CSS 변수"
     },
     {
      "hex": "#0b0b0c",
-     "score": 345.4,
+     "score": 348.4,
      "src": "CSS 빈도"
     },
     {
      "hex": "#6e6e72",
-     "score": 60,
+     "score": 59,
      "src": "CSS 빈도"
     },
     {
@@ -58542,12 +58227,12 @@
     },
     {
      "hex": "#005afa",
-     "score": 31,
+     "score": 32,
      "src": "CSS 빈도"
     },
     {
      "hex": "#fa00dc",
-     "score": 16,
+     "score": 17,
      "src": "CSS 빈도"
     },
     {
@@ -58593,17 +58278,17 @@
    "palette": [
     {
      "hex": "#f2f2f0",
-     "score": 723,
+     "score": 737,
      "src": "CSS 변수"
     },
     {
      "hex": "#0b0b0c",
-     "score": 345.4,
+     "score": 348.4,
      "src": "CSS 빈도"
     },
     {
      "hex": "#6e6e72",
-     "score": 60,
+     "score": 59,
      "src": "CSS 빈도"
     },
     {
@@ -58613,12 +58298,12 @@
     },
     {
      "hex": "#005afa",
-     "score": 31,
+     "score": 32,
      "src": "CSS 빈도"
     },
     {
      "hex": "#fa00dc",
-     "score": 16,
+     "score": 17,
      "src": "CSS 빈도"
     },
     {
@@ -58948,17 +58633,17 @@
    "palette": [
     {
      "hex": "#f2f2f0",
-     "score": 723,
+     "score": 737,
      "src": "CSS 변수"
     },
     {
      "hex": "#0b0b0c",
-     "score": 345.4,
+     "score": 348.4,
      "src": "CSS 빈도"
     },
     {
      "hex": "#6e6e72",
-     "score": 60,
+     "score": 59,
      "src": "CSS 빈도"
     },
     {
@@ -58968,12 +58653,12 @@
     },
     {
      "hex": "#005afa",
-     "score": 31,
+     "score": 32,
      "src": "CSS 빈도"
     },
     {
      "hex": "#fa00dc",
-     "score": 16,
+     "score": 17,
      "src": "CSS 빈도"
     },
     {
@@ -60240,145 +59925,13 @@
   },
   "k-hcr-batang": {
    "page": "https://www.hancom.com/support/downloadCenter/download?categoryCode=15",
-   "palette": [
-    {
-     "hex": "#ffffff",
-     "score": 469.5,
-     "src": "CSS 변수"
-    },
-    {
-     "hex": "#d9d9d9",
-     "score": 135.3,
-     "src": "CSS 변수"
-    },
-    {
-     "hex": "#131314",
-     "score": 122.5,
-     "src": "CSS 변수"
-    },
-    {
-     "hex": "#b7b9c1",
-     "score": 102,
-     "src": "CSS 변수"
-    },
-    {
-     "hex": "#333333",
-     "score": 76,
-     "src": "CSS 변수"
-    },
-    {
-     "hex": "#ececec",
-     "score": 56,
-     "src": "CSS 변수"
-    },
-    {
-     "hex": "#000000",
-     "score": 49,
-     "src": "CSS 변수"
-    },
-    {
-     "hex": "#f05323",
-     "score": 44,
-     "src": "CSS 변수"
-    },
-    {
-     "hex": "#666666",
-     "score": 39,
-     "src": "CSS 변수"
-    },
-    {
-     "hex": "#4592ff",
-     "score": 37,
-     "src": "CSS 변수"
-    },
-    {
-     "hex": "#555555",
-     "score": 31.3,
-     "src": "CSS 변수"
-    },
-    {
-     "hex": "#999999",
-     "score": 28.4,
-     "src": "CSS 변수"
-    }
-   ],
-   "suggest": {
-    "bg": "#fcd9cf",
-    "fg": "#131314",
-    "ac": "#c0421c",
-    "acInk": "#ffffff"
-   }
+   "palette": [],
+   "error": "robots.txt 차단"
   },
   "k-hcr-dotum": {
    "page": "https://www.hancom.com/support/downloadCenter/download?categoryCode=15",
-   "palette": [
-    {
-     "hex": "#ffffff",
-     "score": 469.5,
-     "src": "CSS 변수"
-    },
-    {
-     "hex": "#d9d9d9",
-     "score": 135.3,
-     "src": "CSS 변수"
-    },
-    {
-     "hex": "#131314",
-     "score": 122.5,
-     "src": "CSS 변수"
-    },
-    {
-     "hex": "#b7b9c1",
-     "score": 102,
-     "src": "CSS 변수"
-    },
-    {
-     "hex": "#333333",
-     "score": 76,
-     "src": "CSS 변수"
-    },
-    {
-     "hex": "#ececec",
-     "score": 56,
-     "src": "CSS 변수"
-    },
-    {
-     "hex": "#000000",
-     "score": 49,
-     "src": "CSS 변수"
-    },
-    {
-     "hex": "#f05323",
-     "score": 44,
-     "src": "CSS 변수"
-    },
-    {
-     "hex": "#666666",
-     "score": 39,
-     "src": "CSS 변수"
-    },
-    {
-     "hex": "#4592ff",
-     "score": 37,
-     "src": "CSS 변수"
-    },
-    {
-     "hex": "#555555",
-     "score": 31.3,
-     "src": "CSS 변수"
-    },
-    {
-     "hex": "#999999",
-     "score": 28.4,
-     "src": "CSS 변수"
-    }
-   ],
-   "suggest": {
-    "bg": "#fcd9cf",
-    "fg": "#131314",
-    "ac": "#c0421c",
-    "acInk": "#ffffff"
-   }
+   "palette": [],
+   "error": "robots.txt 차단"
   },
   "k-hallym-gothic": {
    "page": "https://www.hallym.ac.kr/hallym/410/subview.do",
@@ -60771,6 +60324,148 @@
     "bg": "#ffc7c7",
     "fg": "#333333",
     "ac": "#cc0000",
+    "acInk": "#ffffff"
+   }
+  },
+  "k-bookk-gothic": {
+   "page": "https://bookk.co.kr/font",
+   "palette": [
+    {
+     "hex": "#181a1f",
+     "score": 29.7,
+     "src": "대표 이미지"
+    },
+    {
+     "hex": "#cccccc",
+     "score": 10,
+     "src": "CSS 빈도"
+    },
+    {
+     "hex": "#0066cc",
+     "score": 6,
+     "src": "CSS 빈도"
+    },
+    {
+     "hex": "#ffffff",
+     "score": 6,
+     "src": "CSS 빈도"
+    },
+    {
+     "hex": "#444444",
+     "score": 5,
+     "src": "CSS 빈도"
+    },
+    {
+     "hex": "#000000",
+     "score": 4,
+     "src": "CSS 빈도"
+    },
+    {
+     "hex": "#e60000",
+     "score": 2,
+     "src": "CSS 빈도"
+    },
+    {
+     "hex": "#ff9900",
+     "score": 2,
+     "src": "CSS 빈도"
+    },
+    {
+     "hex": "#ffff00",
+     "score": 2,
+     "src": "CSS 빈도"
+    },
+    {
+     "hex": "#008a00",
+     "score": 2,
+     "src": "CSS 빈도"
+    },
+    {
+     "hex": "#9933ff",
+     "score": 2,
+     "src": "CSS 빈도"
+    },
+    {
+     "hex": "#aaaaaa",
+     "score": 1,
+     "src": "CSS 빈도"
+    }
+   ],
+   "suggest": {
+    "bg": "#c7ddf4",
+    "fg": "#181a1f",
+    "ac": "#0066cc",
+    "acInk": "#ffffff"
+   }
+  },
+  "k-bookk-myungjo": {
+   "page": "https://bookk.co.kr/font",
+   "palette": [
+    {
+     "hex": "#181a1f",
+     "score": 29.7,
+     "src": "대표 이미지"
+    },
+    {
+     "hex": "#cccccc",
+     "score": 10,
+     "src": "CSS 빈도"
+    },
+    {
+     "hex": "#0066cc",
+     "score": 6,
+     "src": "CSS 빈도"
+    },
+    {
+     "hex": "#ffffff",
+     "score": 6,
+     "src": "CSS 빈도"
+    },
+    {
+     "hex": "#444444",
+     "score": 5,
+     "src": "CSS 빈도"
+    },
+    {
+     "hex": "#000000",
+     "score": 4,
+     "src": "CSS 빈도"
+    },
+    {
+     "hex": "#e60000",
+     "score": 2,
+     "src": "CSS 빈도"
+    },
+    {
+     "hex": "#ff9900",
+     "score": 2,
+     "src": "CSS 빈도"
+    },
+    {
+     "hex": "#ffff00",
+     "score": 2,
+     "src": "CSS 빈도"
+    },
+    {
+     "hex": "#008a00",
+     "score": 2,
+     "src": "CSS 빈도"
+    },
+    {
+     "hex": "#9933ff",
+     "score": 2,
+     "src": "CSS 빈도"
+    },
+    {
+     "hex": "#aaaaaa",
+     "score": 1,
+     "src": "CSS 빈도"
+    }
+   ],
+   "suggest": {
+    "bg": "#c7ddf4",
+    "fg": "#181a1f",
+    "ac": "#0066cc",
     "acInk": "#ffffff"
    }
   }

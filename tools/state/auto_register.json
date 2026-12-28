@@ -86,8 +86,8 @@
  "lxgw/LxgwWenkaiKR": {
   "result": "skip",
   "why": "jsDelivr 목록 실패(HTTP Error 403: Forbidden)",
-  "pushed": "2026-12-20T09:14:12Z",
-  "checked": "2026-12-21"
+  "pushed": "2026-12-27T09:45:23Z",
+  "checked": "2026-12-28"
  },
  "quiple/x10y12pxDenkiChipHangul": {
   "result": "added",
@@ -218,8 +218,8 @@
  "hunterhogan/Integrated_code_fire_font": {
   "result": "skip",
   "why": "라이선스 NOASSERTION",
-  "pushed": "2026-12-20T05:53:46Z",
-  "checked": "2026-12-21"
+  "pushed": "2026-12-27T05:03:43Z",
+  "checked": "2026-12-28"
  },
  "xkho/presevka": {
   "result": "skip",
@@ -367,9 +367,9 @@
  },
  "partrita/FiraD2": {
   "result": "skip",
-  "why": "별 5개(기준 15)",
-  "pushed": "2026-12-06T03:06:02Z",
-  "checked": "2026-12-07"
+  "why": "별 6개(기준 15)",
+  "pushed": "2026-12-27T04:56:45Z",
+  "checked": "2026-12-28"
  },
  "shake-fonts/shake-nemo": {
   "result": "skip",
@@ -428,8 +428,8 @@
  "sinsickworks/sinsick-font": {
   "result": "skip",
   "why": "라이선스 NOASSERTION",
-  "pushed": "2026-12-21T02:51:15Z",
-  "checked": "2026-12-21"
+  "pushed": "2026-12-21T15:03:59Z",
+  "checked": "2026-12-28"
  },
  "plastic041/donguri": {
   "result": "skip",
@@ -440,50 +440,50 @@
  "foldedpress/semokkol": {
   "result": "skip",
   "why": "별 0개(기준 15)",
-  "pushed": "2026-12-17T14:24:52Z",
-  "checked": "2026-12-21"
+  "pushed": "2026-12-26T01:44:56Z",
+  "checked": "2026-12-28"
  },
  "foldedpress/jusaseon": {
   "result": "skip",
   "why": "별 0개(기준 15)",
-  "pushed": "2026-12-17T14:26:15Z",
-  "checked": "2026-12-21"
+  "pushed": "2026-12-26T01:45:05Z",
+  "checked": "2026-12-28"
  },
  "foldedpress/oraksil": {
   "result": "skip",
   "why": "별 0개(기준 15)",
-  "pushed": "2026-12-17T14:26:27Z",
-  "checked": "2026-12-21"
+  "pushed": "2026-12-26T01:45:12Z",
+  "checked": "2026-12-28"
  },
  "foldedpress/mokkakgi": {
   "result": "skip",
   "why": "별 0개(기준 15)",
-  "pushed": "2026-12-17T14:25:08Z",
-  "checked": "2026-12-21"
+  "pushed": "2026-12-26T01:45:06Z",
+  "checked": "2026-12-28"
  },
  "foldedpress/bangulmo": {
   "result": "skip",
   "why": "별 0개(기준 15)",
-  "pushed": "2026-12-17T14:26:02Z",
-  "checked": "2026-12-21"
+  "pushed": "2026-12-25T10:17:30Z",
+  "checked": "2026-12-28"
  },
  "foldedpress/gubeungwan": {
   "result": "skip",
   "why": "별 0개(기준 15)",
-  "pushed": "2026-12-17T14:25:35Z",
-  "checked": "2026-12-21"
+  "pushed": "2026-12-26T01:44:58Z",
+  "checked": "2026-12-28"
  },
  "foldedpress/kiunmo": {
   "result": "skip",
   "why": "별 0개(기준 15)",
-  "pushed": "2026-12-17T14:25:47Z",
-  "checked": "2026-12-21"
+  "pushed": "2026-12-25T10:17:37Z",
+  "checked": "2026-12-28"
  },
  "foldedpress/jilju": {
   "result": "skip",
   "why": "별 0개(기준 15)",
-  "pushed": "2026-12-17T14:25:22Z",
-  "checked": "2026-12-21"
+  "pushed": "2026-12-26T01:45:13Z",
+  "checked": "2026-12-28"
  },
  "nk-mjk/gureum-font": {
   "result": "skip",
@@ -500,7 +500,115 @@
  "AtlanYuey/AY-Fonts": {
   "result": "skip",
   "why": "별 1개(기준 15)",
-  "pushed": "2026-12-19T22:37:54Z",
-  "checked": "2026-12-21"
+  "pushed": "2026-12-27T15:03:52Z",
+  "checked": "2026-12-28"
+ },
+ "foldedpress/gawitbap": {
+  "result": "skip",
+  "why": "별 0개(기준 15)",
+  "pushed": "2026-12-26T07:21:20Z",
+  "checked": "2026-12-28"
+ },
+ "foldedpress/baramtteok": {
+  "result": "skip",
+  "why": "별 0개(기준 15)",
+  "pushed": "2026-12-26T07:21:13Z",
+  "checked": "2026-12-28"
+ },
+ "foldedpress/siltteugi": {
+  "result": "skip",
+  "why": "별 0개(기준 15)",
+  "pushed": "2026-12-26T07:21:33Z",
+  "checked": "2026-12-28"
+ },
+ "foldedpress/sotdae": {
+  "result": "skip",
+  "why": "별 0개(기준 15)",
+  "pushed": "2026-12-26T07:21:18Z",
+  "checked": "2026-12-28"
+ },
+ "foldedpress/taengja": {
+  "result": "skip",
+  "why": "별 0개(기준 15)",
+  "pushed": "2026-12-26T07:20:43Z",
+  "checked": "2026-12-28"
+ },
+ "foldedpress/daenggi": {
+  "result": "skip",
+  "why": "별 0개(기준 15)",
+  "pushed": "2026-12-26T07:21:05Z",
+  "checked": "2026-12-28"
+ },
+ "foldedpress/gwiyal": {
+  "result": "skip",
+  "why": "별 0개(기준 15)",
+  "pushed": "2026-12-26T07:21:07Z",
+  "checked": "2026-12-28"
+ },
+ "foldedpress/daritdol": {
+  "result": "skip",
+  "why": "별 0개(기준 15)",
+  "pushed": "2026-12-26T07:21:28Z",
+  "checked": "2026-12-28"
+ },
+ "WEB-0/seoul-display-type": {
+  "result": "skip",
+  "why": "별 0개(기준 15)",
+  "pushed": "2026-12-27T10:26:39Z",
+  "checked": "2026-12-28"
+ },
+ "Euphrosina/TingLuWenKai": {
+  "result": "skip",
+  "why": "별 9개(기준 15)",
+  "pushed": "2026-12-23T08:33:06Z",
+  "checked": "2026-12-28"
+ },
+ "texish/font-noto-cjk": {
+  "result": "skip",
+  "why": "별 0개(기준 15)",
+  "pushed": "2026-12-27T06:00:59Z",
+  "checked": "2026-12-28"
+ },
+ "vibe42-ai/vibe42-fonts": {
+  "result": "skip",
+  "why": "별 0개(기준 15)",
+  "pushed": "2026-12-24T07:13:31Z",
+  "checked": "2026-12-28"
+ },
+ "baphont/WAAKU-Hand": {
+  "result": "skip",
+  "why": "별 0개(기준 15)",
+  "pushed": "2026-12-26T20:07:30Z",
+  "checked": "2026-12-28"
+ },
+ "Transparence1/JetGothic": {
+  "result": "skip",
+  "why": "별 1개(기준 15)",
+  "pushed": "2026-12-27T11:23:15Z",
+  "checked": "2026-12-28"
+ },
+ "kevin9327/geulssi": {
+  "result": "skip",
+  "why": "라이선스 MIT",
+  "pushed": "2026-11-17T10:05:49Z",
+  "checked": "2026-12-28"
+ },
+ "LoveBlonde/hangul-mcu-font": {
+  "result": "skip",
+  "why": "라이선스 MIT",
+  "pushed": "2026-12-26T23:22:11Z",
+  "checked": "2026-12-28"
+ },
+ "kevin9327/hangul-fonts": {
+  "result": "skip",
+  "why": "라이선스 MIT",
+  "pushed": "2026-11-17T01:12:35Z",
+  "checked": "2026-12-28"
+ },
+ "kevin9327/story-sticker": {
+  "result": "skip",
+  "why": "라이선스 MIT",
+  "pushed": "2026-11-17T06:11:12Z",
+  "checked": "2026-12-28"
  }
 }
