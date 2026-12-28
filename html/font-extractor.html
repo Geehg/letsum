@@ -12,7 +12,7 @@
 <script>try{var t=localStorage.getItem("ls_theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=20261028"><link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261028"><link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=20261028">
 <link rel="stylesheet" href="css/style.css?v=ce289e0220">
-<link rel="stylesheet" href="css/font-extractor.css?v=16">
+<link rel="stylesheet" href="css/font-extractor.css?v=17">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"렛섬 폰트 스캐너","url":"https://letsum.app/font-extractor.html","inLanguage":"ko","applicationCategory":"DesignApplication","operatingSystem":"Web","description":"이미지로 한글 폰트를 찾고 PSD·PDF·PPT에 쓰인 글꼴을 확인하세요. 폰트 건강검진으로 TTF·OTF 파일의 오류와 중복 가능성을 기기에서 검사합니다.","featureList":["이미지로 한글 폰트 찾기 (베타)","파일에 쓰인 글꼴 확인","폰트 사용 조건 확인","폰트 건강검진"]}</script>
 <!--HEADER_BRAND--><link rel="stylesheet" href="/css/header-brand.css?v=cd0152c521"><!--/HEADER_BRAND-->
 <!--UI_LANGUAGE--><link rel="stylesheet" href="/css/ui-language.css?v=f6aa8bf234"><script src="/js/ui-language.js?v=f6aa8bf234"></script><!--/UI_LANGUAGE-->
@@ -148,7 +148,7 @@
     <label class="ex-format" data-format="psd">
       <span class="ex-format-top" aria-hidden="true"><span class="ex-file-icon">PSD</span><span class="ex-open">↗</span></span>
       <strong>포토샵 PSD</strong>
-      <span class="ex-scope">편집 가능한 문자 레이어에서 글꼴 이름을 찾습니다.</span>
+      <span class="ex-scope" data-ko="편집 가능한 문자 레이어의 폰트 목록과 링크를 HTML로 저장합니다." data-en="Save fonts and links from editable text layers as HTML.">편집 가능한 문자 레이어의 폰트 목록과 링크를 HTML로 저장합니다.</span>
       <input type="file" accept=".psd" multiple aria-label="PSD 파일 선택">
     </label>
     <label class="ex-format" data-format="pptx">
@@ -206,7 +206,12 @@
   <section id="results" hidden>
     <div class="ex-bar"><h2>분석 결과</h2><button type="button" id="clear-files">목록 지우기</button></div>
     <p>이름이 일치하는 서체의 이용조건을 표시합니다. 문서에 사용된 버전과 보유한 라이선스는 별도로 확인하세요.</p>
-    <div class="ex-download"><button type="button" id="download-fonts" disabled>무료 폰트 일괄받기</button><span id="download-count" aria-live="polite"></span></div>
+    <div class="ex-download">
+      <button type="button" id="download-report" disabled aria-describedby="report-guide" data-ko="폰트 목록 HTML 저장" data-en="Save font list as HTML">폰트 목록 HTML 저장</button>
+      <button type="button" id="download-fonts" disabled>무료 폰트 일괄받기</button>
+      <span id="download-count" aria-live="polite"></span>
+    </div>
+    <p class="ex-download-guide" id="report-guide" data-ko="공유용 HTML에 파일명, 글꼴 이름, 참조 위치와 링크가 담깁니다. 원본 문서와 폰트 파일은 포함되지 않습니다." data-en="The shareable HTML includes filenames, font names, locations and links. Original documents and font files are excluded.">공유용 HTML에 파일명, 글꼴 이름, 참조 위치와 링크가 담깁니다. 원본 문서와 폰트 파일은 포함되지 않습니다.</p>
     <p class="ex-download-guide">유료·번들 글꼴 옆에서 대체 폰트를 선택하면 공식 원본과 라이선스를 ZIP에 함께 담습니다.</p>
     <p id="download-status" role="status"></p><div id="groups"></div>
   </section>
@@ -238,7 +243,7 @@
 <script defer src="/js/image-font-progress.js?v=2"></script>
 <script defer src="/js/image-font-match.js?v=18"></script>
 <script src="/js/font-health.js?v=2"></script>
-<script src="/js/font-extractor.js?v=10"></script>
+<script src="/js/font-extractor.js?v=11"></script>
 <script src="js/common.js?v=219a96aa79" data-base=""></script>
 <script src="js/pv.js?v=1" defer></script>
 </body>

@@ -162,7 +162,8 @@ onmessage = async ({data:{file}}) => {
     } else throw Error('지원하지 않는 파일 형식입니다.');
     const fonts = Array.from(evidence, ([name, {direct, declared}]) => ({
       name, declarationOnly:!direct.size, count:direct.size + declared.size,
-      refs:[...direct, ...declared].slice(0,6)
+      // PSD references are numbered text layers. Keep every location for handoff.
+      refs:ext === 'psd' ? [...direct] : [...direct, ...declared].slice(0,6)
     }));
     postMessage({fonts});
   } catch (error) {
