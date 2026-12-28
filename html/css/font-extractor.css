@@ -87,6 +87,9 @@
 .ex-bar,.ex-download,.ex-links{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .ex-bar{justify-content:space-between;margin:26px 0 8px}.ex-bar button,.ex-links a{text-decoration:underline;text-underline-offset:.2em}
 .ex-download{margin:16px 0}.ex-download button:disabled{opacity:.55;cursor:default}
+#download-report{background:var(--lime);color:var(--lime-ink)}
+#results .ex-download button{border-radius:4px}
+@media(max-width:650px){#results .ex-download{gap:8px}#results .ex-download button{width:100%}}
 #groups h3{border-bottom:2px solid var(--ink);padding-bottom:8px;margin-top:26px}
 #groups article{padding:15px 0;border-bottom:1px solid var(--rule);overflow-wrap:anywhere}
 #groups h4{font-size:19px}.ex-meta{margin:3px 0 6px}.ex-links{margin:8px 0;font-size:14px}.ex-links span{background:var(--lime);color:var(--lime-ink);padding:2px 7px;font-weight:bold}
