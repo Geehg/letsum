@@ -27,7 +27,8 @@ def reconcile(data, rows, catalog):
         suffix = (
             r'(?:\([^()]+\))? (?:'
             r'(?:(?:CI|BI|HI|MI|UI|SI|교표·UI|심볼·UI|심볼마크·UI) )?로고'
-            r'|(?:UI )?심볼마크·로고|UI 심볼마크) 소개(?= |$)'
+            r'|(?:UI )?심볼마크·로고|UI 심볼마크|교표|심벌|심벌마크|심볼마크|메인심볼'
+            r'|심벌마크·로고|엠블럼·심벌마크|심볼마크·엠블럼|심볼로고·UI|심볼·로고) 소개(?= |$)'
         )
         if not re.match(re.escape(org) + suffix, title):
             raise ValueError(f'기관과 제목 확인 필요 {org} {title}')
