@@ -470,6 +470,10 @@ async function admin(url, req, env) {
   if (req.method === "POST" && url.pathname === "/api/admin/site-display") return siteDisplaySave(req, env);
   if (req.method === "POST" && url.pathname === "/api/admin/samples") return samplesSave(req, env);
   if (req.method === "GET" && url.pathname === "/api/admin/traffic") return trafficReport(url, env);
+  if (req.method === "GET" && url.pathname === "/api/admin/detail-followup") {
+    const { results } = await env.DB.prepare("SELECT data FROM settings WHERE key GLOB 'gsc-detail:*' ORDER BY json_extract(data,'$.last_index_check') DESC, key").all();
+    return json({ rows: results.map(row => JSON.parse(row.data)) }, 200, { "cache-control": "private, no-store" });
+  }
   if (req.method === "POST" && url.pathname === "/api/admin/gsc-inspect") {
     if (url.hostname !== "letsum.app") return bad("렛섬에서만 사용할 수 있습니다.",403);
     return json(await inspectDetails(await body(req), env, googleToken));

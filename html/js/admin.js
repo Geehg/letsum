@@ -597,7 +597,37 @@
   $("#tfLoad").addEventListener("click", () => loaders.traffic());
   $("#tfDays").addEventListener("change", () => loaders.traffic());
 
+  async function loadDetailFollowup() {
+    const out = $("#detailFollowup"), count = $("#detailCount"), filter = $("#detailType");
+    count.textContent = "검사 기록을 불러오는 중…";
+    try {
+      const { rows } = await call("detail-followup");
+      const status = { eligible: "접근 가능", indexed: "색인됨", unindexed: "미색인", unknown: "미확인",
+        quota_exceeded: "검사 한도 도달", forbidden: "접근 거부 (403)", blocked_403: "접근 거부 (403)",
+        http_403: "접근 거부 (403)", pending: "검사 대기" };
+      const format = d => d ? d.replace("T", " ").replace(/(:\d{2})[+]09:00$/, "$1 KST") : "—";
+      const render = () => {
+        const visible = rows.map(r => ({ ...r, type: r.url.includes("/logos/") ? "로고" : r.url.includes("/mascots/") ? "캐릭터" : "폰트" }))
+          .filter(r => filter.value === "전체" || filter.value === r.type);
+        count.textContent = visible.length + "건 · 마지막 확인 시점 기준";
+        const body = visible.map(r => {
+          const reason = r.hold_reason || (r.live_status === "quota_exceeded" ? "실제 URL 검사 한도 도달 · 재검사 대기" :
+            /403|forbidden/i.test(r.live_status || "") ? "Google 접근 거부 (403) · 재검사 필요" : "—");
+          return `<tr><th><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)}</a></th>${[r.type, status[r.live_status] || r.live_status || "미검사", format(r.accepted_at), status[r.index_status] || r.index_status || "미확인", reason, format(r.last_index_check)].map(v => `<td>${esc(v)}</td>`).join("")}</tr>`;
+        }).join("");
+        out.innerHTML = visible.length ? `<table class="spec mt-tbl"><thead><tr>${["상세 페이지","유형","실제 URL 검사","색인 요청 접수일","색인 상태","보류 사유","마지막 색인 확인"].map(h => `<th scope="col">${h}</th>`).join("")}</tr></thead><tbody>${body}</tbody></table>` : "해당 유형의 검사 기록이 없습니다.";
+      };
+      filter.onchange = render;
+      render();
+    } catch (error) {
+      filter.onchange = null;
+      out.textContent = "";
+      count.textContent = "검사 기록 조회 실패 · " + error.message;
+    }
+  }
+
   loaders.keywords = async function () {
+    loadDetailFollowup();
     const days = $("#kwDays").value;
     const gEl = $("#gscOut"), kEl = $("#kwOut"), sEl = $("#sqOut");
     gEl.innerHTML = kEl.innerHTML = sEl.innerHTML = '<p class="note">불러오는 중…</p>';
