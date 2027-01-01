@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26",
+  "updated_at": "2027-01-01",
   "sources": [
     {
       "id": "mc-q20714-src",
@@ -7843,6 +7843,17 @@
       "scope": "page",
       "observation": "산리오가 공개한 캐릭터 그림은 가정에서 개인적으로 보거나 법에서 별도로 허용한 범위에서만 쓸 수 있습니다. 다른 사이트에 게시하거나 배포·판매할 수 없고, 그림의 일부를 바꾸는 것도 금지됩니다. 상품과 광고에 사용하려면 사전에 산리오의 허가를 받으세요.",
       "note": "개인 감상과 외부 공개·상업적 사용을 구분합니다."
+    },
+    {
+      "id": "mc-plan9-glenda-src0",
+      "title": "Plan 9 공식 캐릭터 소개 및 이미지 이용 안내",
+      "url": "https://9p.io/plan9/glenda.html",
+      "publisher": "Plan 9 Foundation",
+      "language": "en",
+      "checked_at": "2027-01-01",
+      "scope": "page",
+      "observation": "제작자와 고해상도 판본, 물품 제작 시 안내를 확인했습니다.",
+      "note": "공식 출처에서 원본과 안내를 확인하세요."
     }
   ]
 }

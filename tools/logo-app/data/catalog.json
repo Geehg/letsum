@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "version": "0.1.0",
-  "updated_at": "2026-12-26",
+  "updated_at": "2027-01-01",
   "scope_note": "공식 페이지 본문을 확인한 초기 안내 데이터입니다. source-reviewed는 출처 검토 상태이며 최신 로고·이용허락·실제 파일 다운로드 검증을 뜻하지 않습니다. 제3자 로고 이미지는 포함하지 않았고 모든 파일 메타데이터 및 직접 다운로드 URL은 미검증으로 null입니다.",
   "records": [
     {
@@ -47965,6 +47965,96 @@
       "review": {
         "status": "source-reviewed",
         "checked_at": "2026-12-26",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-cncf-opentelemetry",
+      "kind": "product",
+      "organization_id": "cncf",
+      "organization_name": "Cloud Native Computing Foundation",
+      "name": "오픈텔레메트리 로고",
+      "name_en": "OpenTelemetry Logo",
+      "aliases": [
+        "OTel",
+        "오텔"
+      ],
+      "category": "nonprofit",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "트레이스·메트릭·로그 같은 관측 데이터를 다루는 OpenTelemetry 프로젝트의 로고입니다.",
+      "source_ids": [
+        "oss-cncf-opentelemetry-src0",
+        "oss-cncf-opentelemetry-src1",
+        "oss-cncf-opentelemetry-src2"
+      ],
+      "source_url": "https://github.com/cncf/artwork/tree/main/projects/opentelemetry",
+      "guideline_url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "assets": [],
+      "usage": {
+        "summary": "프로젝트를 지칭할 때는 공식 도안을 확인하세요. 재단의 후원이나 인증으로 오인될 표현은 피하고, 상품이나 광고에 쓰려면 상표 지침의 허가 요건을 확인하세요.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.linuxfoundation.org/legal/trademark-usage"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2027-01-01",
+        "source_scope": "page"
+      },
+      "related_fonts": []
+    },
+    {
+      "id": "oss-cncf-cloudevents",
+      "kind": "product",
+      "organization_id": "cncf",
+      "organization_name": "Cloud Native Computing Foundation",
+      "name": "클라우드이벤트 로고",
+      "name_en": "CloudEvents Logo",
+      "aliases": [
+        "Cloud Events",
+        "클라우드이벤츠"
+      ],
+      "category": "nonprofit",
+      "sectors": [
+        "ict-digital"
+      ],
+      "country": null,
+      "region": null,
+      "summary": "서로 다른 시스템 사이에서 이벤트 데이터를 같은 형식으로 주고받기 위한 CloudEvents 규격의 로고입니다.",
+      "source_ids": [
+        "oss-cncf-cloudevents-src0",
+        "oss-cncf-cloudevents-src1",
+        "oss-cncf-cloudevents-src2"
+      ],
+      "source_url": "https://github.com/cncf/artwork/tree/main/projects/cloudevents",
+      "guideline_url": "https://www.linuxfoundation.org/legal/trademark-usage",
+      "assets": [],
+      "usage": {
+        "summary": "프로젝트를 지칭할 때는 공식 도안을 확인하세요. 재단의 후원이나 인증으로 오인될 표현은 피하고, 상품이나 광고에 쓰려면 상표 지침의 허가 요건을 확인하세요.",
+        "approval": "conditional",
+        "redistribution": "restricted",
+        "preview": "restricted",
+        "policy_url": "https://www.linuxfoundation.org/legal/trademark-usage"
+      },
+      "version": {
+        "status": "unconfirmed",
+        "introduced_at": null,
+        "label": null
+      },
+      "review": {
+        "status": "source-reviewed",
+        "checked_at": "2027-01-01",
         "source_scope": "page"
       },
       "related_fonts": []

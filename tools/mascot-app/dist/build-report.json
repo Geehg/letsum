@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-25T23:17:34.814Z",
+  "built_at": "2027-01-01T14:20:33.613Z",
   "catalog_version": "0.1.0",
-  "catalog_sha256": "cc206f85ebf592f8c9a6e8757a35d5995e617f6ceca2a3694960e2480c5fec52",
+  "catalog_sha256": "1c5e37c8bebbb6e6c4ddb811983ac9196a1975342e83ff3bf23af803cfccb924",
   "canonical_base_url": "https://letsum.app/mascots/",
   "html_pages": [
     {
@@ -263,6 +263,10 @@
     {
       "file": "brands/mc-q624134/index.html",
       "route": "/brand/mc-q624134"
+    },
+    {
+      "file": "brands/mc-plan9-glenda/index.html",
+      "route": "/brand/mc-plan9-glenda"
     },
     {
       "file": "brands/mc-q50209/index.html",
@@ -2385,7 +2389,7 @@
       "route": "/brand/mw-689b1c2153"
     }
   ],
-  "public_records": 593,
+  "public_records": 594,
   "warnings": [
     "record mc-q104099625: needs review; research metadata does not authorize publication",
     "record mc-q11232850: needs review; research metadata does not authorize publication",
