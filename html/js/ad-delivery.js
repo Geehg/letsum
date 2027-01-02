@@ -1,4 +1,4 @@
-import {record} from './ad-diagnostics.js?v=527d0697d1';
+import {record} from './ad-diagnostics.js?v=6feb8c7b82';
 
 // Only known attribution parameters and the two public UI languages are ignored. Private/shared UI parameters still disallow banners.
 const attribution=/^(?:utm_(?:source|medium|campaign|content|term|id|source_platform|creative_format|marketing_tactic)|srsltid|gclid|dclid|gbraid|wbraid|gad_source|gad_campaignid|fbclid|msclkid|n_media|n_query|n_rank|n_ad_group|n_ad|n_keyword_id|n_keyword|n_campaign_type|n_ad_group_type|n_match|n_mall_id|n_mall_pid|n_ad_extension|NaPm)$/i;
@@ -50,13 +50,13 @@ export function watchUnit(unit,host,group,change=()=>{}) {
   const view=host.ownerDocument?.defaultView;
   if(!view?.MutationObserver)return ()=>{};
   let removePick,previous;
-  function transition(state) {
+  function transition(state,diagnostic=state) {
     if(previous===state)return;
     previous=state;
     clearTimeout(timer);
     if(removePick){removePick();removePick=null;}
     delete host.dataset.lsAdFailure;
-    record(group,state,unit);
+    record(group,diagnostic,unit);
     if(state==='unfilled'){
       removePick=showPick(host,group);
       record(group,'fallback',unit);
@@ -76,8 +76,10 @@ export function watchUnit(unit,host,group,change=()=>{}) {
     if(!previous)transition('timeout');
   },15000);
   inspect();
-  return (reason='script-error')=>{
+  return (reason='script-error',cause='unknown')=>{
     inspect();
-    if(!previous)transition(reason);
+    if(!previous||previous==='timeout'){
+      transition(reason,group==='fonts-side-v2'&&reason==='script-error'?'script-'+cause:reason);
+    }
   };
 }

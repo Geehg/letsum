@@ -8,6 +8,7 @@ const positions = new Set([
 ]);
 const outcomes = new Set(['filled','unfilled','unfill-optimized','script-error','push-error']);
 export function isDiagnostic(group,event) {
+  if(group==='fonts-side-v2')return isDiagnostic('fonts-side',event)||['script-csp','script-offline','script-http4','script-http5','script-unknown'].includes(event);
   if(group==='settings') return event==='config-error'||event==='config-timeout';
   return positions.has(group)&&(outcomes.has(event)||event==='request'||event==='timeout'||event==='fallback');
 }

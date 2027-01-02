@@ -1,4 +1,4 @@
-import {isDiagnostic} from './ad-diagnostics.js?v=527d0697d1';
+import {isDiagnostic} from './ad-diagnostics.js?v=6feb8c7b82';
 import {FEED_VARIANTS} from './feed-experiment.js?v=693b9176a1';
 
 const positions = new Map(Object.entries({
@@ -75,6 +75,22 @@ function table(title,rows,daily=false) {
     }).join('')}</tbody></table></div>`;
 }
 
+function railComparison(rail){
+  if(!rail)return '';
+  // Production D1, seven complete KST days before the instrumented release.
+  const baseline=21046/21959*100;
+  const pct=rail.requests?100*rail.failures/rail.requests:null;
+  const delta=pct===null?null:pct-baseline;
+  const causes={'script-csp':'브라우저 보안 정책 차단','script-offline':'실패 시 오프라인','script-http4':'HTTP 4xx','script-http5':'HTTP 5xx','script-unknown':'브라우저가 사유를 제공하지 않음'};
+  return `<h4>폰트 상세 PC 측면 · 스크립트 실패율</h4>
+    <table class="ar-table"><thead><tr><th>집계 기간</th><th>요청 시도</th><th>실패 자리</th><th>실패율</th></tr></thead><tbody>
+    <tr><th>배포 전 · 12월 26일~1월 1일</th><td>21,959</td><td>21,046</td><td>${baseline.toFixed(2)}%</td></tr>
+    <tr><th>배포 후 · 선택 기간의 새 버전</th><td>${count(rail.requests)}</td><td>${count(rail.failures)}</td><td>${pct===null?'—':pct.toFixed(2)+'%'}</td></tr></tbody></table>
+    <p>${delta===null?'새 버전의 요청 기록을 기다리고 있습니다.':`관측 차이 ${delta>0?'+':''}${delta.toFixed(2)}%p · 기간 및 방문 구성에 따라 달라집니다.`}</p>
+    <p class="note">${Object.entries(causes).map(([key,label])=>label+' '+count(rail.causes[key]||0)+'건').join(' · ')}</p>
+    <p class="note">새 버전에서 크롤러·자동 브라우저 이름으로 들어온 요청 ${count(rail.crawlerRequests)}자리, 실패 ${count(rail.crawlerFailures)}자리. 브라우저가 신고한 이름 기준이며 전체 수치에 포함됩니다. DNT·GPC 사용 환경은 집계에서 제외됩니다.</p>`;
+}
+
 export function diagnosticsHTML(data) {
   const {total:r,byPosition,byDay,byVariant}=summarize(data);
   if(!byDay.size)return '<p class="aa-hint">선택한 기간에 도착한 진단 기록이 없습니다. 실제 광고 요청 수는 Google 광고 성과에서 확인하세요.</p>';
@@ -90,6 +106,7 @@ export function diagnosticsHTML(data) {
   ];
   return (requests(r)?`<div class="ar-kpis">${kpis.map(([label,value,note])=>`<div><span>${label}</span><strong>${value}</strong><small>${note}</small></div>`).join('')}</div>`:'')+
     `<p class="${r['config-error']||r['config-timeout']?'aa-hint':'note'}">요청 실행 오류 ${count(r['push-error'])}건 · 미배정 후 자체 콘텐츠 표시 ${count(r.fallback)}건<br>광고 요청 전 설정 조회 오류 ${count(r['config-error'])}건 · 설정 응답 지연 ${count(r['config-timeout'])}건</p>
+    ${railComparison(data.rail)}
     ${experimentTable(byVariant)}
     <details class="ar-daily"><summary>위치별·날짜별 진단 보기</summary>
       <p class="note">기록이 도착한 위치와 날짜만 표시합니다. 표를 옆으로 밀어 오류 유형을 확인하세요.</p>

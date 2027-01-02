@@ -1,5 +1,5 @@
-import {publicQuery,watchUnit} from './ad-delivery.js?v=ef6ddee8d9';
-import {record} from './ad-diagnostics.js?v=527d0697d1';
+import {publicQuery,watchUnit} from './ad-delivery.js?v=a09a5a1327';
+import {record} from './ad-diagnostics.js?v=6feb8c7b82';
 import {normalize, eligible, layoutCSS, PAGE_GROUPS, LISTING_GROUPS, LISTING_ANCHORS, sideSettings, readAdPreference, adPrivacy} from './ad-settings.js?v=cd15372dea';
 
 const SLOP=1; // CSS px tolerance for subpixel layout
@@ -10,7 +10,7 @@ export async function initAds({document=globalThis.document, window=globalThis.w
   const key=document.querySelector('script[data-ls-feed]')?.dataset?.lsFeed;
   function mountLayout(options){
     if(!key||!window.IntersectionObserver||!window.ResizeObserver)return;
-    import('./feed-ads.js?v=afc634e5bf').then(({mountFeed})=>mountFeed({key,...options}))
+    import('./feed-ads.js?v=2841d9b15a').then(({mountFeed})=>mountFeed({key,...options}))
       .catch(()=>{/* Feed failures must not disable the existing banners. */});
   }
   const bannerURL=()=>!location.hash&&publicQuery(location.search);
@@ -45,10 +45,13 @@ export async function initAds({document=globalThis.document, window=globalThis.w
   }
   let scriptStarted=false,failed=false,loaded=false,npa=false;
   const onFailure=new Set();
+  let loadCause='unknown';
+
   function request(collapse){
     // Recheck at lazy load, including subsequent feed cards. Never downgrade NPA on this page.
     const current=privacy();
-    if(failed||current.blocked){collapse?.();return;}
+    if(current.blocked){collapse?.('privacy');return;}
+    if(failed){collapse?.('script-error',loadCause);return;}
     if(collapse&&!loaded)onFailure.add(collapse);
     if(current.nonPersonalized&&!npa) {
       (window.adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=1;
@@ -59,12 +62,25 @@ export async function initAds({document=globalThis.document, window=globalThis.w
       const script=document.createElement('script');script.async=true;script.crossOrigin='anonymous';
       script.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+config.publisher;
       // Google's published CMP handles applicable consent. No homemade consent bypass.
+      let policyBlocked=false;
+      const onPolicy=event=>{
+        if(event.disposition==='enforce'&&event.effectiveDirective?.startsWith('script-src')&&
+          (event.blockedURI===script.src||event.blockedURI==='https://pagead2.googlesyndication.com'||
+           event.blockedURI===script.src.split('?')[0]))policyBlocked=true;
+      };
+      document.addEventListener?.('securitypolicyviolation',onPolicy);
+      const stopPolicy=()=>document.removeEventListener?.('securitypolicyviolation',onPolicy);
       script.addEventListener?.('error',()=>{
         failed=true;
-        for(const collapse of onFailure)collapse();
+        const entries=window.performance?.getEntriesByName?.(script.src)||[];
+        const status=entries[entries.length-1]?.responseStatus||0;
+        loadCause=policyBlocked?'csp':navigator.onLine===false?'offline':
+          status>=500&&status<600?'http5':status>=400&&status<500?'http4':'unknown';
+        stopPolicy();
+        for(const collapse of onFailure)collapse('script-error',loadCause);
         onFailure.clear();
       });
-      script.addEventListener?.('load',()=>{loaded=true;onFailure.clear();});
+      script.addEventListener?.('load',()=>{loaded=true;stopPolicy();onFailure.clear();});
       document.head.appendChild(script);
     }
     try { (window.adsbygoogle=window.adsbygoogle||[]).push({}); }
@@ -118,12 +134,14 @@ export async function initAds({document=globalThis.document, window=globalThis.w
   }
   function start(p) {
     if(started.has(p)||!fits(p)) return;
+    const tracedRail=group==='fonts'&&isSide(p);
+    if(tracedRail&&(navigator.onLine===false||privacy().blocked))return;
     const template=p.querySelector('template');if(!template)return;
     const unit=template.content.firstElementChild.cloneNode(true);
     unit.dataset.adClient=config.publisher;
     unit.dataset.adSlot=config.placements[listing?group:isSide(p)?'side':group].slot;
     template.replaceWith(unit);started.add(p);
-    const diagnosticGroup=isSide(p)&&!listing?group+'-side':group;
+    const diagnosticGroup=tracedRail?'fonts-side-v2':isSide(p)&&!listing?group+'-side':group;
     if(isSide(p)&&sideSettings(config,group).size.endsWith('x250'))p.dataset.short='true';
     request(watchUnit(unit,p,diagnosticGroup));
   }
@@ -151,6 +169,7 @@ export async function initAds({document=globalThis.document, window=globalThis.w
   const refresh=()=>{visibility();placements.forEach(start);};
   window.addEventListener('resize',refresh,{passive:true});
   window.addEventListener('pageshow',refresh);
+  if(group==='fonts')window.addEventListener('online',refresh);
   document.addEventListener?.('visibilitychange',refresh);
   document.fonts?.ready?.then(refresh);
   // An element can gain its usable width without a window resize or a new intersection.

@@ -75,3 +75,15 @@ test('whitelist only exact feed experiments, fold totals for old clients and sto
   assert.equal(variantRows.find(r=>r.variant==='native8'&&r.event==='request').n,2);
   assert.equal(variantRows.find(r=>r.variant==='display16'&&r.event==='request').n,1);
 });
+
+test('new rail cohort folds into legacy totals once and isolates attributed failures',async t=>{
+  const {post,read}=setup(t);
+  const v2={...row,g:'fonts-side-v2'};
+  await post([{...row,g:'fonts-side'},v2,{...v2,s:'script-csp'}],{'user-agent':'ExampleBot'});
+  await post([v2,{...v2,s:'filled'}]);
+  await post({...v2,s:'script-http5'},{dnt:'1'});
+  const {rail,rows}=await (await read()).json();
+  assert.deepEqual(rail,{requests:2,failures:1,crawlerRequests:1,crawlerFailures:1,causes:{'script-csp':1}});
+  assert.equal(rows.find(r=>r.group==='fonts-side'&&r.event==='request').n,3);
+  assert.equal(rows.find(r=>r.event==='script-error').n,1);
+});

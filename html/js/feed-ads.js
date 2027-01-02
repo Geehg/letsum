@@ -1,4 +1,4 @@
-import {publicQuery,watchUnit} from './ad-delivery.js?v=ef6ddee8d9';
+import {publicQuery,watchUnit} from './ad-delivery.js?v=a09a5a1327';
 import {FEED_UNITS,FEED_LAYOUT,normalizeFeed} from './feed-settings.js?v=20d58d1bf3';
 import {servingReason,adPrivacy,readAdPreference} from './ad-settings.js?v=cd15372dea';
 import {chooseFeedVariant} from './feed-experiment.js?v=693b9176a1';
