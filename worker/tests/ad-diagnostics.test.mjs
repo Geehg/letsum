@@ -82,7 +82,11 @@ test('new rail cohort folds into legacy totals once and isolates attributed fail
   await post([{...row,g:'fonts-side'},v2,{...v2,s:'script-csp'}],{'user-agent':'ExampleBot'});
   await post([v2,{...v2,s:'filled'}]);
   await post({...v2,s:'script-http5'},{dnt:'1'});
-  const {rail,rows}=await (await read()).json();
+  const {rail,railDays,rows}=await (await read()).json();
+  assert.equal(railDays.length,7);
+  assert.deepEqual(railDays.at(-1).automatic,{requests:1,failures:1,causes:{'script-csp':1}});
+  assert.deepEqual(railDays.at(-1).regular,{requests:1,failures:0,causes:{}});
+  assert.equal(railDays[0].automatic.requests,0);
   assert.deepEqual(rail,{requests:2,failures:1,crawlerRequests:1,crawlerFailures:1,causes:{'script-csp':1}});
   assert.equal(rows.find(r=>r.group==='fonts-side'&&r.event==='request').n,3);
   assert.equal(rows.find(r=>r.event==='script-error').n,1);

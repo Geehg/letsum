@@ -29,6 +29,11 @@ export async function adDiagnostics(db,days) {
   // Stored once per event. Preserve the original menu names and daily totals for
   // cached admin clients. The optional breakdown is a second view of those rows.
   const totals=new Map(),variants=new Map(),rail={requests:0,failures:0,crawlerRequests:0,crawlerFailures:0,causes:{}};
+  const railDays=new Map();
+  for(let offset=days-1;offset>=0;offset--){
+    const day=new Date(Date.parse(to+'T00:00:00Z')-offset*86400e3).toISOString().slice(0,10);
+    railDays.set(day,{day,regular:{requests:0,failures:0,causes:{}},automatic:{requests:0,failures:0,causes:{}}});
+  }
   for(const {day,name,n} of results) {
     const parts=name.split(':');
     let [,bucket,event]=parts;
@@ -36,9 +41,12 @@ export async function adDiagnostics(db,days) {
     if(crawler)bucket='fonts-side-v2';
     if(parts.length!==3||!valid(bucket,event))continue;
     if(bucket==='fonts-side-v2'){
-      if(event==='request'){rail.requests+=n;if(crawler)rail.crawlerRequests+=n;}
+      const cohort=railDays.get(day)[crawler?'automatic':'regular'];
+      if(event==='request'){cohort.requests+=n;rail.requests+=n;if(crawler)rail.crawlerRequests+=n;}
       if(railCauses.has(event)||event==='script-error'){
         const cause=railCauses.has(event)?event:'script-unknown';
+        cohort.failures+=n;
+        cohort.causes[cause]=(cohort.causes[cause]||0)+n;
         rail.causes[cause]=(rail.causes[cause]||0)+n;
         rail.failures+=n;if(crawler)rail.crawlerFailures+=n;
         event='script-error';
@@ -56,7 +64,7 @@ export async function adDiagnostics(db,days) {
       variants.get(id).n+=n;
     }
   }
-  return {from,to,rail,rows:[...totals.values()],variantRows:[...variants.values()]};
+  return {from,to,rail,railDays:[...railDays.values()],rows:[...totals.values()],variantRows:[...variants.values()]};
 }
 export function pruneAdDiagnostics(db) {
   // Drop KST day buckets at the daily job before the oldest sample is 30 days old.
