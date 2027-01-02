@@ -80,14 +80,16 @@ export function diagnosticsHTML(data) {
   if(!byDay.size)return '<p class="aa-hint">선택한 기간에 도착한 진단 기록이 없습니다. 실제 광고 요청 수는 Google 광고 성과에서 확인하세요.</p>';
   const places=Array.from(positions,([key,label])=>[label,byPosition.get(key)]).filter(entry=>entry[1]);
   const dates=[...byDay.entries()].sort(([a],[b])=>b.localeCompare(a));
+  const responses=r.filled+r.unfilled+r['unfill-optimized'];
+  const topFailure=places.filter(([,v])=>v['script-error']>0).sort((a,b)=>b[1]['script-error']-a[1]['script-error'])[0];
   const kpis=[
-    ['광고 요청 시도',count(r.request),'렛섬에서 요청을 시작한 자리'],
-    ['응답 중 미배정률',rate(r),`일반 ${count(r.unfilled)} · Google 최적화 ${count(r['unfill-optimized'])}`],
-    ['오류 발생',count(r['script-error']+r['push-error']),`스크립트 ${count(r['script-error'])} · 요청 ${count(r['push-error'])}`],
-    ['응답 지연',count(r.timeout),`자체 콘텐츠 표시 ${count(r.fallback)}건`]
+    ['광고 요청 시도',count(r.request),'브라우저에서 광고 로드를 시작한 자리'],
+    ['응답 중 미배정률',rate(r),`응답 ${count(responses)}자리 중 일반 ${count(r.unfilled)} · Google 최적화 ${count(r['unfill-optimized'])}`],
+    ['스크립트 로드 실패 자리',count(r['script-error']),topFailure ? `최다 위치 · ${topFailure[0]} ${count(topFailure[1]['script-error'])}자리` : '기록된 로드 실패 없음'],
+    ['응답 지연',count(r.timeout),'15초 동안 배정 결과를 확인하지 못한 자리']
   ];
   return (requests(r)?`<div class="ar-kpis">${kpis.map(([label,value,note])=>`<div><span>${label}</span><strong>${value}</strong><small>${note}</small></div>`).join('')}</div>`:'')+
-    `<p class="${r['config-error']||r['config-timeout']?'aa-hint':'note'}">광고 요청 전 설정 조회 오류 ${count(r['config-error'])}건 · 설정 응답 지연 ${count(r['config-timeout'])}건</p>
+    `<p class="${r['config-error']||r['config-timeout']?'aa-hint':'note'}">요청 실행 오류 ${count(r['push-error'])}건 · 미배정 후 자체 콘텐츠 표시 ${count(r.fallback)}건<br>광고 요청 전 설정 조회 오류 ${count(r['config-error'])}건 · 설정 응답 지연 ${count(r['config-timeout'])}건</p>
     ${experimentTable(byVariant)}
     <details class="ar-daily"><summary>위치별·날짜별 진단 보기</summary>
       <p class="note">기록이 도착한 위치와 날짜만 표시합니다. 표를 옆으로 밀어 오류 유형을 확인하세요.</p>

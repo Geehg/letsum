@@ -214,7 +214,7 @@ export async function mount(root, call) {
   });
   window.addEventListener('beforeunload',e=>{if(saved&&differs()){e.preventDefault();e.returnValue='';}});
   await reload();
-  import('./admin-ad-diagnostics.js?v=ed91064ea6').then(({mountAdDiagnostics})=>mountAdDiagnostics($('#adDiagnosticPanel'),call))
+  import('./admin-ad-diagnostics.js?v=b569669c80').then(({mountAdDiagnostics})=>mountAdDiagnostics($('#adDiagnosticPanel'),call))
     .catch(()=>{$('#adDiagnosticPanel').textContent='진단 영역을 불러오지 못했습니다. 광고 설정은 계속 사용할 수 있습니다.';});
   mountReports($('#adReportsPanel'),call,watch,$('#aaRevenue')).catch(e=>{$('#adReportsPanel').textContent='성과 조회 화면을 준비하지 못했습니다. '+e.message;});
 }
